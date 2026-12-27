@@ -1,0 +1,1 @@
+Reader.load("dm-1-front",[{"p":1,"k":"figure","e":"<img src=\"书库/assets/dm/p0001-cover01.png\" class=\"natural diagram\" alt=\"Discrete Mathematics and Its Applications · Kenneth H. Rosen · Eighth Edition\" width=\"1959\" height=\"2420\" style=\"width:24.285em;max-width:100%;height:auto;--vh-bound:59.90331vh;aspect-ratio:1959.0000 / 2420.0000\" decoding=\"async\">"}]);

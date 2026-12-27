@@ -1,0 +1,1 @@
+Reader.load("dm-2-front",[{"p":2,"k":"h2","e":"Discrete Mathematics and Its Applications","z":"离散数学及其应用"},{"p":2,"k":"p","e":"Eighth Edition","z":"第 8 版"},{"p":2,"k":"p","e":"<strong>Kenneth H. Rosen</strong><br><em>formerly AT&amp;T Laboratories</em>","z":"肯尼思·H. 罗森 <br> 曾任职于 AT&amp;T 实验室"}]);
