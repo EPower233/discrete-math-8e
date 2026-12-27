@@ -1,0 +1,1 @@
+Reader.load("dm-sup-a-3",[{"p":3,"k":"exercise","e":"<strong>2.</strong> We need three assignment statements to do the interchange, in order not to lose one of the values.","z":"<strong>2.</strong> 为了在交换时不丢失其中一个值，需要使用三条赋值语句。","a":"ex-a-3-2","l":[["原题","dm-app-3",93]]},{"p":3,"k":"code","e":"procedure interchange(x, y)\ntemp := x\nx := y\ny := temp","a":"code-3-105"}]);
