@@ -1,0 +1,21 @@
+# About the Author
+
+原版第 8 页 · [中文](../zh/dm-8-front.md) · [目录](../目录.md)
+
+[参校 · 中文第 8 版 · 作者简介](../../references/dm.pdf#page=18)
+
+<a id="b0"></a>
+
+Kenneth H. Rosen received his B.S. in Mathematics from the University of Michigan, Ann Arbor (1972), and his Ph.D. in Mathematics from M.I.T. (1976), where he wrote his thesis in number theory under the direction of Harold Stark. Before joining Bell Laboratories in 1982, he held positions at the University of Colorado, Boulder; The Ohio State University, Columbus; and the University of Maine, Orono, where he was an associate professor of mathematics. He enjoyed a long career as a Distinguished Member of the Technical Staff at AT&amp;T Bell Laboratories (and AT&amp;T Laboratories) in Monmouth County, New Jersey. While working at Bell Labs, he taught at Monmouth University, teaching courses in discrete mathematics, coding theory, and data security. After leaving AT&amp;T Labs, he became a visiting research professor of computer science at Monmouth University, where he has taught courses in algorithm design, computer security and cryptography, and discrete mathematics.
+
+<a id="b1"></a>
+
+Dr. Rosen has published numerous articles in professional journals on number theory and on mathematical modeling. He is the author of the widely used <em>Elementary Number Theory and</em> <em>Its Applications</em>, published by Pearson, currently in its sixth edition, which has been translated into Chinese. He is also the author of <em>Discrete Mathematics and Its Applications</em>, published by McGraw-Hill, currently in its eighth edition. <em>Discrete Mathematics and Its Applications</em> has sold more than 450,000 copies in North America during its lifetime, and hundreds of thousands of copies throughout the rest of the world. This book has also been translated into many languages, including Spanish, French, Portuguese, Greek, Chinese, Vietnamese, and Korean. He is also coauthor of <em>UNIX: The Complete Reference</em>; <em>UNIX System</em> <em>V</em> <em>Release 4: An Introduction</em>; and <em>Best</em> <em>UNIX Tips Ever</em>, all published by Osborne McGraw-Hill. These books have sold more than 150,000 copies, with translations into Chinese, German, Spanish, and Italian. Dr. Rosen is also the editor of both the first and second editions (published in 1999 and 2018, respectively) of the <em>Handbook of Discrete and Combinatorial Mathematics</em>, published by CRC Press. He has served as the advisory editor of the CRC series of books in discrete mathematics, sponsoring more than 70 volumes on diverse aspects of discrete mathematics, many of which are introduced in this book. He is an advisory editor for the CRC series of mathematics textbooks, where he has helped more than 30 authors write better texts. Dr. Rosen serves as an Associate Editor for the journal <em>Discrete Mathematics</em>, where he handles papers in many areas, including graph theory, enumeration, number theory, and cryptography.
+
+<a id="b2"></a>
+
+Dr. Rosen has had a longstanding interest in integrating mathematical software into the educational and professional environments. He has worked on several projects with Waterloo Maple Inc.’s Maple<sup>TM</sup> software in both these areas. Dr. Rosen has devoted a great deal of energy to ensuring that the online homework for <em>Discrete Mathematics and its Applications</em> is a superior teaching tool. Dr. Rosen has also worked with several publishing companies on their homework delivery platforms.
+
+<a id="b3"></a>
+
+At Bell Laboratories and AT&amp;T Laboratories, Dr. Rosen worked on a wide range of projects, including operations research studies, product line planning for computers and data communications equipment, technology assessment and innovation, and many other efforts. He helped plan AT&amp;T’s products and services in the area of multimedia, including video communications, speech recognition, speech synthesis, and image networking. He evaluated new technology for use by AT&amp;T and did standards work in the area of image networking. He also invented many new services, and holds more than 70 patents. One of his more interesting projects involved helping evaluate technology for the AT&amp;T attraction that was part of EPCOT Center. After leaving AT&amp;T, Dr. Rosen has worked as a technology consultant for Google and for AT&amp;T.
