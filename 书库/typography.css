@@ -1,0 +1,301 @@
+/* KaTeX math typography, one-page fit tables, and crisp SVG/dark-mode presentation. */
+
+/* Prevent KaTeX hidden MathML / wide sub-boxes from widening document viewport */
+#flow {
+  overflow-x: clip;
+}
+
+#flow [data-tex] .katex {
+  position: relative;
+}
+
+/* KaTeX elements inside reader flow */
+#flow [data-tex] {
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.14s;
+}
+
+#flow [data-tex]:hover {
+  background: color-mix(in srgb, var(--mint) 65%, transparent);
+}
+
+#flow [data-tex] .katex {
+  font-size: 1.06em;
+  line-height: 1.25;
+  color: inherit;
+}
+
+#flow .tex-display[data-math-fit="scaled"] .katex {
+  font-size: calc(1.06em * var(--math-scale, 1));
+}
+
+#flow .tex-display {
+  display: block;
+  width: 100%;
+  margin: 0.55em 0;
+  padding: 0.25em 0.15em;
+  text-align: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+
+#flow .tex-display .katex-display {
+  margin: 0.25em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.15em 0;
+}
+
+#flow .tex-display .katex-display > .katex {
+  display: block;
+  text-align: center;
+  min-width: min-content;
+}
+
+#flow .tex-display .katex-display > .katex > .katex-html {
+  display: block;
+  position: relative;
+}
+
+#flow .tex-display .katex-display > .katex > .katex-html > .tag {
+  position: absolute;
+  right: 0;
+  padding-left: 1em;
+}
+
+/* Give tagged equations breathing room so tag never collides with formula body */
+#flow .tex-display:has(.tag) .katex-display > .katex > .katex-html {
+  padding-right: 3.4em;
+}
+
+#flow .k-math .cell {
+  font-family: var(--reading);
+  white-space: normal;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25em 0.1em;
+}
+
+/* Inline math inside tables & headings */
+#flow :is(th, td) [data-tex] .katex {
+  font-size: 1.02em;
+}
+
+#flow :is(th, td) [data-tex] {
+  white-space: nowrap;
+}
+
+/* Clean one-page adaptive tables: avoid unnecessary horizontal scrollbars */
+#flow .table-view {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+#flow .table-view > table {
+  width: auto;
+  max-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.94em;
+  line-height: 1.5;
+}
+
+#flow .table-view > table :is(th, td) {
+  padding: 0.42em 0.68em;
+  min-width: 1.8em;
+  vertical-align: middle;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+/* Progressive fit tiers driven by fitTypography() */
+#flow .table-view table[data-fit="compact"] {
+  font-size: 0.9em;
+}
+
+#flow .table-view table[data-fit="compact"] :is(th, td) {
+  padding: 0.34em 0.52em;
+  white-space: normal;
+}
+
+#flow .table-view table[data-fit="tight"] {
+  font-size: 0.85em;
+}
+
+#flow .table-view table[data-fit="tight"] :is(th, td) {
+  padding: 0.28em 0.42em;
+  min-width: 1.4em;
+  white-space: normal;
+}
+
+#flow .table-view table[data-fit="scaled"] {
+  font-size: var(--table-font, 13px);
+  width: 100%;
+}
+
+#flow .table-view table[data-fit="scaled"] :is(th, td) {
+  padding: 0.26em 0.38em;
+  min-width: 0;
+  white-space: normal;
+}
+
+#flow .table-view table[data-fit] code {
+  white-space: pre-wrap;
+  word-break: normal;
+}
+
+/* CLRS algorithm cost/times table (e.g. INSERTION-SORT): fits cleanly on one page */
+#flow table.cost-table {
+  width: 100%;
+  max-width: 100%;
+  font-size: 0.92em;
+}
+
+#flow table.cost-table th:first-child,
+#flow table.cost-table td:first-child {
+  text-align: left;
+  width: 68%;
+}
+
+#flow table.cost-table th:nth-child(2),
+#flow table.cost-table td:nth-child(2),
+#flow table.cost-table th:nth-child(3),
+#flow table.cost-table td:nth-child(3) {
+  text-align: center;
+  white-space: nowrap;
+  width: auto;
+  padding-inline: 0.55em;
+}
+
+#flow table.cost-table td:first-child > code {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3em;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font: 0.94em/1.55 var(--mono);
+  white-space: normal;
+  color: inherit;
+}
+
+#flow table.cost-table .ln {
+  flex: none;
+  min-width: 1.4em;
+  text-align: right;
+  color: var(--soft);
+  user-select: none;
+}
+
+#flow table.cost-table .instruction {
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+#flow table.cost-table .comment {
+  color: var(--dim);
+  font-family: var(--sans);
+  font-size: 0.94em;
+}
+
+/* Crisp SVG diagrams (redrawn with svg-diagram skill & vector artwork) */
+#flow .k-figure .cell img.vector-art {
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+html.dark #flow .k-figure .cell img.vector-art,
+:root[data-tone=dark] #flow .k-figure .cell img.vector-art {
+  background: #f8fafc;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  filter: brightness(0.95);
+}
+
+html.dark #flow .k-figure .cell img.paper.vector-art,
+:root[data-tone=dark] #flow .k-figure .cell img.paper.vector-art {
+  background: #ffffff;
+  padding: 6px 8px;
+  filter: invert(0.92) hue-rotate(180deg);
+  mix-blend-mode: screen;
+}
+
+/* Ensure figure captions sit nicely with diagrams */
+#flow .k-caption .cell {
+  font-size: 0.9em;
+  color: var(--dim);
+  line-height: 1.62;
+}
+
+/* Bilingual side-by-side column polish */
+[data-mode=bi] #flow .row.paired:not(.wide) .cells {
+  column-gap: clamp(22px, 2.8vw, 44px);
+}
+
+/* Clean callout blocks matching VitePress aesthetic */
+#flow .k-aside .cell,
+#flow .k-note .cell {
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--pane);
+  border-radius: 0 8px 8px 0;
+}
+
+#flow .k-theorem .cell,
+#flow .k-definition .cell {
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--mint);
+  border-radius: 0 8px 8px 0;
+}
+
+/* Remove stale horizontal scrollbar hint when table fits */
+#flow .row.k-table:not(.scrollable) .block-tools > span:first-child::after {
+  content: none;
+}
+
+/* Graceful placeholder when raw textbook bitmaps/scans are omitted in lightweight Git repos */
+#flow .raw-fig-placeholder,
+.media-body .raw-fig-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 18px 20px;
+  margin: 8px auto;
+  max-width: 560px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: var(--pane);
+  color: var(--dim);
+  text-align: center;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.raw-fig-badge {
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  font-size: 0.92em;
+}
+
+.raw-fig-note {
+  font-size: 0.86em;
+  color: var(--soft);
+}
+
+/* Print safety */
+@media print {
+  #flow .tex-display {
+    overflow: visible;
+  }
+  #flow .table-view > table[data-fit="scaled"] {
+    font-size: 9.5pt;
+  }
+}

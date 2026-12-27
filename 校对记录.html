@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data:; style-src 'self' file: 'unsafe-inline'; script-src 'self' file:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'">
+<title>校对记录 · 双语书架</title>
+<link rel="stylesheet" href="书库/reader.css">
+<style>
+main{width:min(1050px,calc(100% - 42px));margin:0 auto 70px}
+header,nav,.filters,footer,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:22px 0;margin-bottom:44px;justify-content:space-between}
+header a{font-weight:650;color:var(--green)} h1{font-size:clamp(2rem,4vw,3rem);line-height:1.32}
+h2{font-size:1.23rem;margin:2em 0 .6em} h3{font-size:1.03rem;font-weight:620;margin:.5em 0}
+#numbers{color:var(--dim);font-size:13px;text-wrap:balance}
+p{line-height:1.78;max-width:62em;color:var(--body);margin:.55em 0;overflow-wrap:anywhere}
+details{margin-top:20px;border-left:3px solid var(--rule);padding:4px 20px}
+summary{color:var(--green);font-weight:600;cursor:pointer}
+nav{border-bottom:1px solid var(--line);gap:8px 23px;margin-top:2.2em}
+nav a{padding:8px 0 10px;border-bottom:2px solid transparent;font-weight:570;white-space:nowrap}
+nav a.selected{color:var(--green);border-color:var(--green)}
+nav a small{opacity:.78;margin-left:6px;font-weight:400;font-variant-numeric:tabular-nums}
+.filters{margin:1.15em 0;gap:8px}input,select,button{border:1px solid var(--line);font:inherit;background:var(--lift);padding:.53em .8em;border-radius:6px;min-width:0;color:var(--ink)}
+input{flex:1;min-width:min(100%,15em)}button:hover{background:var(--lite)}button:disabled{opacity:.45;cursor:default}
+#summary{color:var(--dim);font-size:.9rem}
+#results{min-height:33vh}
+.review{display:grid;grid-template-columns:150px 1fr;column-gap:29px;border-top:1px solid var(--line);padding:18px 0}
+.side{font-size:13px;color:var(--dim);padding-top:.4em}
+.side b{font-variant-numeric:tabular-nums;color:var(--ink);display:block;margin-bottom:.45em}
+.review p{font-size:1rem;margin-top:.25em}
+.actions{margin:10px 0 3px;font-size:.9rem;color:var(--green);gap:9px 22px}
+.actions a,header a,details a{color:var(--green)}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+footer{border-top:1px solid var(--line);justify-content:space-between;padding:1.2em 0}
+#notice{font-size:.94rem;max-width:55em;color:var(--dim)}
+#landing{scroll-margin-top:8px}
+@media(max-width:530px){.filters select{flex:1;order:1}.filters input{order:0}.filters button{order:2}}
+@media(max-width:650px){header{margin-bottom:25px;gap:7px} nav{gap:3px 19px}.review{display:block}.side b{display:inline-block;margin-right:13px}details{padding:2px 0 2px 13px}.filters input{flex-basis:100%}}
+</style>
+<script defer src="书库/shelf.js"></script>
+<script defer src="书库/records.js"></script>
+<script defer src="书库/collation.js"></script>
+</head>
+<body>
+<main>
+<header><a href="双语书架.html">← 回到双语书架</a><span id="numbers"></span></header>
+<h1>校对记录</h1>
+<p>中文依照英文底本新译。不同版本的章节、习题和图表可能有出入，参校记录与正文分开。这里的页码按照 PDF 文件从第 1 页起算。</p>
+<details><summary>版本、核对范围与已知限制</summary>
+<h3>版本对应</h3>
+<p>《算法导论》英文第 4 版对照中文第 3 版，《离散数学及其应用》中英文均为第 8 版，《计算机网络》英文第 9 版对照中文第 8 版。扫描文字识别用于查找相关页，版本间的差异以原页为准。正文没有沿用旧版译文。</p>
+<p id="facts"></p>
+<h3>核对方法</h3>
+<p>逐页检查了原页文件，并在离线浏览器中逐节检查资源、布局和跳转。对照原页复核了异常处、重排表格、公式、图版和部分习题答案。自动检查能发现越界、坏图或缺失目标，仍有可能漏掉误译、错字或数学含义上的偏差。没有逐句人工审定，也没有重新演算全部习题。</p>
+<p>能保留行列的表格使用原生表格，Markdown 文稿中的普通表格可以直接编辑。带有合并单元格、颜色或复杂结构的表格保留 HTML。图内标签、文献、代码和部分数学原图沿用英文。点插图可放大，点段落旁的页码可看原页。</p>
+<div id="net-note">
+<h3>《计算机网络》英文文件不完整</h3>
+<p>原件止于第 911 页的 IPsec 实验。目录列出的部分访谈、作业和参考文献没有相应正文。校补以同册可核实的文字、图表或计算为依据，具体排印可能与原稿有差别。疑似空缺也包括裁边、表格空位和无法确认内容的留白。</p>
+<p><a id="net-last-page" href="双语书架.html#source/26/911">查看最后一页 ↗</a>　<a href="双语书架.html#book/net">查看网络教材目录 ↗</a></p>
+</div>
+</details>
+<section id="landing">
+<nav id="tabs" aria-label="分类"></nav>
+<p id="notice"></p>
+<div class="filters">
+<select id="book" aria-label="按书筛选"><option value="">全部书籍与资料</option><option value="clrs">算法导论</option><option value="dm">离散数学及其应用</option><option value="net">计算机网络</option></select>
+<input id="q" type="search" aria-label="搜索记录" placeholder="查找章节、说明或 PDF 页码">
+<button id="clear" type="button">重置</button>
+</div>
+<p id="summary" role="status"></p>
+<div id="results"></div>
+<footer><button id="prev">上一页</button><span id="where"></span><button id="next">下一页</button></footer>
+</section>
+<noscript>请使用支持 JavaScript 的浏览器打开校对记录。</noscript>
+</main>
+</body></html>

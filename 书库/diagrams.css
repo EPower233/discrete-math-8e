@@ -1,0 +1,115 @@
+/* CLRS array states and numerical panels. Keep indices attached to their data. */
+#flow .clrs-trace {
+ --fgt:#19212d; --ctan:#ffe5b5; --csky:#a9def8; --cline:#536170;
+ display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+ gap:.9em 1.25em; width:100%; max-width:100%; min-width:0;
+ font-family:var(--serif,serif); font-size:.95em; line-height:1.35;
+ font-variant-numeric:tabular-nums; text-indent:0; text-align:center;
+}
+#flow .clrs-trace .cfp {
+ flex:0 1 auto; min-width:0; max-width:100%; padding:.2em .2em .45em;
+ overflow:auto; overscroll-behavior-inline:contain; scrollbar-width:thin;
+}
+#flow .clrs-trace .cflabel { width:max-content; margin:.3em auto 0; font-weight:600 }
+#flow .clrs-trace table {
+ width:max-content; max-width:none; margin:0 auto; border-collapse:collapse;
+ background:none; border:0; border-radius:0; line-height:1.25; font-size:1em;
+}
+#flow .clrs-trace table+table { margin-top:.55em }
+#flow .clrs-trace :is(th,td) {
+ box-sizing:border-box; padding:.17em .22em; height:1.58em; min-width:1.62em;
+ font-size:1em; font-weight:400; font-family:inherit; line-height:1.2;
+ border:1px solid var(--cline); text-align:center; vertical-align:middle;
+ white-space:nowrap; color:var(--fgt); background:white;
+}
+#flow .clrs-trace :is(th,.blank) { border:0; background:none; color:inherit }
+#flow .clrs-trace th { font-weight:500 }
+#flow .clrs-trace tr:nth-child(n) { background:none }
+#flow .clrs-trace .stacks .u { border-bottom:1px solid currentColor }
+#flow .clrs-trace .stacks .slot { min-width:3.7em }
+#flow .clrs-trace .stacks .slot:first-child { padding-left:0 }
+#flow .clrs-trace .index th { padding-bottom:.03em; font-size:.92em; min-width:1.55em }
+#flow .clrs-trace .tan { background:var(--ctan); color:var(--fgt) }
+#flow .clrs-trace .sky { background:var(--csky); color:var(--fgt) }
+#flow .clrs-trace .sun { background:#fff382; color:var(--fgt) }
+#flow .clrs-trace .salmon { background:#f39976; color:var(--fgt) }
+#flow .clrs-trace .boundary { border-right:3px solid #c8252d }
+#flow .clrs-trace .from { border-left:3px solid #c8252d }
+#flow .clrs-trace .weak { color:#94551c }
+#flow .clrs-trace .section { background:transparent; height:.43em; padding:0; border:none }
+#flow .clrs-trace .pointer { position:relative; overflow:visible; font-size:1.15em; height:2.8em; vertical-align:top }
+#flow .clrs-trace .pointer span { position:absolute; top:1.5em; left:50%; transform:translateX(-50%); font-size:.84em }
+#flow .clrs-trace .pointer.last span { left:auto; right:-.3em; transform:none }
+#flow .clrs-trace .cfpad { margin-inline:.5em }
+#flow .clrs-trace .spaced { line-height:1.45; padding:.5em .6em; vertical-align:top }
+#flow .clrs-trace .curve { font-size:1.6em; height:1.1em; line-height:1; padding:0 }
+#flow .clrs-trace .u { border-bottom:1px solid currentColor }
+#flow .clrs-trace .black { border-bottom:2px solid currentColor }
+#flow .clrs-trace .bottom { vertical-align:bottom }
+#flow .clrs-trace sub,#flow .clrs-trace sup { font-size:.75em; line-height:0 }
+#flow .clrs-trace .lcs td:not(.blank) { min-width:2.04em; padding:.14em; height:2.04em; text-align:right; vertical-align:bottom }
+#flow .clrs-trace .lcs .arrow { display:inline-block; vertical-align:top; margin-right:.08em; line-height:1 }
+#flow .clrs-trace .lcs th { min-width:1.36em }
+#flow .clrs-trace .disc { display:inline-block; border-radius:50%; background:var(--csky); color:var(--fgt); width:1.4em; line-height:1.4em }
+#flow .clrs-trace .diamonds { --unit:3.85em; display:grid; grid-template-columns:repeat(var(--n), calc(var(--unit) * .5)); grid-auto-rows:calc(var(--unit) * .5); gap:0; position:relative; padding:.4em; }
+#flow .clrs-trace .diamonds :is(thead,tbody,tr) { display:contents }
+#flow .clrs-trace .diamonds :is(td,th) { display:flex; align-items:center; justify-content:center; position:relative; isolation:isolate; font-size:.9em; width:100%; height:100%; padding:0; grid-column:var(--x)/span 2; grid-row:var(--y)/span 2; }
+#flow .clrs-trace .diamonds td { border:0; background:none; }
+#flow .clrs-trace .diamonds td:before { content:""; position:absolute; inset:14.6447%; background:var(--fill,var(--ctan)); transform:rotate(45deg); z-index:-1; box-shadow:inset 0 0 0 .55px var(--cline); }
+#flow .clrs-trace .diamonds .sky { --fill:var(--csky) }
+#flow .clrs-trace .diamonds .sun { --fill:#fff382 }
+#flow .clrs-trace .diamonds .salmon { --fill:#f39976 }
+#flow .clrs-trace .diamonds .axis { font-size:1.1em; font-style:italic }
+#flow .clrs-trace .capacity th { min-width:3.3em }
+#flow .clrs-trace .capacity td { color:inherit; background:none; border:none; padding:.22em .55em }
+#flow .clrs-trace .capacity .barline { border-top:1px solid currentColor; padding-top:0; padding-bottom:0; vertical-align:top }
+#flow .clrs-trace .capacity .blocked { background:#bf2331; border-top:1px solid currentColor; border-bottom:1px solid currentColor; height:2.7em }
+#flow .clrs-trace .capacity .twice { height:5.4em }
+#flow .clrs-trace .cfgraph { width:auto; height:auto; max-width:100%; margin:0 auto; }
+#flow .clrs-trace .adj :is(th,td) { min-width:1.5em }
+#flow .clrs-trace .matrix .mfirst { border-left:1px solid currentColor }
+#flow .clrs-trace .matrix .mlast { border-right:1px solid currentColor }
+#flow .clrs-trace .matrix tbody tr:first-child td { border-top:1px solid currentColor }
+#flow .clrs-trace .matrix tbody tr:last-child td { border-bottom:1px solid currentColor }
+#flow .clrs-trace .cfpair { display:flex; justify-content:center; width:100%; flex-wrap:wrap; gap:.5em 1em; align-items:center; min-width:0 }
+#flow .clrs-trace .cfseries { display:flex; align-items:center; min-height:4.8em; justify-content:center }
+#flow .clrs-trace .cfseries .tan { padding:.38em 1.15em; border-color:#b97323; font-style:italic }
+#flow .clrs-trace .decomp .sep { min-width:.55em; width:.55em; padding:0 }
+#flow .clrs-trace .decomp .exchange { font-size:1.5em; min-width:1em; padding:0 }
+#flow .clrs-trace .decomp .side { border-right:1.5px solid var(--cline) }
+#flow .clrs-trace .decomp .under { border-bottom:1.5px solid var(--cline) }
+#flow .clrs-trace .decomp .sun { border-left:1px solid #bc971d; border-right:1px solid #bc971d }
+#flow .clrs-trace .decomp .sky { outline:1px solid #168bb9; outline-offset:-1px }
+#flow .clrs-trace .poly :is(th,td) { padding:.45em .55em }
+#flow .clrs-trace .poly .tan { border-color:#b97323 }
+#flow .clrs-trace .strings td { min-width:1.43em; padding:.16em .12em }
+#flow .clrs-trace .strings .links td { height:1.05em; padding:0 }
+#flow .clrs-trace .strings .shift { text-align:right; padding-right:.2em; font-style:italic }
+#flow .clrs-trace .strings .link { background:linear-gradient(#2695bf,#2695bf) center / 1.3px 100% no-repeat }
+#flow .clrs-trace .strings .zap { background:#cb3038; clip-path:polygon(53% 0,62% 0,45% 45%,76% 45%,48% 100%,39% 100%,59% 55%,28% 55%) }
+#flow .clrs-trace .strings .brace { border-top:1px solid currentColor; border-top-left-radius:.5em; border-top-right-radius:.5em }
+#flow .clrs-trace .strings .filled { color:#278cba }
+#flow .clrs-trace .cfeq { margin-top:.9em; width:max-content; padding:.3em }
+#flow .clrs-trace .reduction :is(th,td) { padding:.4em .6em; border:0 }
+#flow .clrs-trace .reduction .unit { background:#ffc376; color:var(--fgt); border:1px solid #b97323 }
+
+#flow .clrs-trace .lower .tan,#flow .clrs-trace .lower .sky { border:1px solid var(--cline) }
+#flow .clrs-trace .lower td.spaced { white-space:normal; width:9em; min-width:8.5em }
+#flow .clrs-trace .lower .curve { width:8.5em }
+#flow .clrs-trace .lower .blank:not(.spaced,.curve) { width:4.25em; min-width:4.25em }
+#flow .clrs-trace .lower .curve { position:relative; font-size:1em; height:1.7em; color:transparent; min-width:6.7em }
+#flow .clrs-trace .lower .curve:before { position:absolute; content:""; inset:.1em .3em .25em; border-bottom:1px solid var(--body); border-radius:0 0 50% 50%; }
+#flow .clrs-trace .lower .curve:after { content:""; position:absolute; top:.12em; right:.2em; border:solid var(--body); border-width:.4em .17em; border-color:transparent transparent var(--body) transparent; transform:rotate(44deg) }
+#flow .clrs-trace .strings .brace { position:relative; border:0; padding-top:.55em }
+#flow .clrs-trace .strings .brace:before, #flow .clrs-trace .strings .dual:after { content:""; position:absolute; inset:0 0 auto; height:.48em; border-radius:0 0 50% 50%; border-bottom:1px solid currentColor }
+#flow .clrs-trace .strings .dual:after { left:16.67%; right:0; top:.17em }
+#flow .clrs-trace .strings .dual:before { right:16.67% }
+#flow .clrs-trace .stacks .slot + td + .slot { padding-left:1.8em }
+#flow .clrs-trace .strings .digit { padding:0 .35em; text-align:left }
+#flow .clrs-trace .strings .digit.tail { text-align:right }
+#flow .clrs-trace .strings .digit span { display:inline-block }
+#flow .clrs-trace .cfswap { display:inline-block; vertical-align:middle; height:auto; font-size:.9em; transform:scaleY(1.5); }
+#flow .clrs-trace .decomp .exchange.three .cfswap { transform:scaleY(2.3) }
+#flow .clrs-trace .capacity .black { border-bottom:2px solid currentColor }
+#flow .clrs-trace .decomp .tan { box-shadow:inset 0 0 0 .55px #d49245 }
+#flow .clrs-trace .reduction .tan { background:var(--ctan); color:var(--fgt) }
