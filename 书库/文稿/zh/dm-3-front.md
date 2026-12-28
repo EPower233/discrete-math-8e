@@ -2,7 +2,7 @@
 
 原版第 3–4 页 · [English](../en/dm-3-front.md) · [目录](../目录.md)
 
-[参校 · 中文第 8 版 · 版权页](../../references/dm.pdf#page=3)
+参校 · 中文第 8 版 · 版权页 · 第 3 页
 
 <a id="b0"></a>
 

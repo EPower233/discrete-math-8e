@@ -2,7 +2,7 @@
 
 原版第 985–990 页 · [English](../en/dm-references.md) · [目录](../目录.md)
 
-[参校 · 中文第 8 版 · 参考文献](../../references/dm.pdf#page=848)
+参校 · 中文第 8 版 · 参考文献 · 第 848 页
 
 <a id="b0"></a>
 

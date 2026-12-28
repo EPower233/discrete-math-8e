@@ -2,7 +2,7 @@
 
 原版第 5–7 页 · [中文](../zh/dm-5-front.md) · [目录](../目录.md)
 
-[参校 · 中文第 8 版 · 目录](../../references/dm.pdf#page=23)
+参校 · 中文第 8 版 · 目录 · 第 23 页
 
 <a id="b0"></a>
 
@@ -150,7 +150,7 @@
 
 <a id="b36"></a>
 
-> [Contents · PDF 5](../../original/25.pdf#page=5)
+> Contents · PDF 5
 
 <a id="b37"></a>
 
@@ -302,7 +302,7 @@
 
 <a id="b74"></a>
 
-> [Contents · PDF 6](../../original/25.pdf#page=6)
+> Contents · PDF 6
 
 <a id="b75"></a>
 
@@ -454,4 +454,4 @@
 
 <a id="b112"></a>
 
-> [Contents · PDF 7](../../original/25.pdf#page=7)
+> Contents · PDF 7

@@ -4,39 +4,39 @@
 
 <a id="b0"></a>
 
-上下文无关语言，[889](../../original/25.pdf#page=913)
+上下文无关语言，[889](dm-13-1.md#b45)
 
 <a id="b1"></a>
 
-上下文有关文法，[889](../../original/25.pdf#page=913)
+上下文有关文法，[889](dm-13-1.md#b45)
 
 <a id="b2"></a>
 
-上下文有关语言，[889](../../original/25.pdf#page=913)
+上下文有关语言，[889](dm-13-1.md#b45)
 
 <a id="b3"></a>
 
-偶然式，[26](../../original/25.pdf#page=50)，[115](../../original/25.pdf#page=139)
+偶然式，[26](dm-1-2.md#b146)，[115](dm-1-8.md#b251)
 
 <a id="b4"></a>
 
-连续统假设，[185](../../original/25.pdf#page=209)–[186](../../original/25.pdf#page=210)，[196](../../original/25.pdf#page=220)
+连续统假设，[185](dm-2-5.md#b72)–[186](dm-2-5.md#b84)，[196](dm-2-review.md#b18)
 
 <a id="b5"></a>
 
-矛盾，[26](../../original/25.pdf#page=50)，[27](../../original/25.pdf#page=51)，[115](../../original/25.pdf#page=139)
+矛盾，[26](dm-1-2.md#b146)，[27](dm-1-3.md#b6)，[115](dm-1-8.md#b251)
 
 <a id="b6"></a>
 
-反证法，[90](../../original/25.pdf#page=114)–[93](../../original/25.pdf#page=117)，[116](../../original/25.pdf#page=140)
+反证法，[90](dm-1-7.md#b56)–[93](dm-1-7.md#b99)，[116](dm-1-review.md#b33)
 
 <a id="b7"></a>
 
-逆否证明法，[87](../../original/25.pdf#page=111)–[90](../../original/25.pdf#page=114)，[116](../../original/25.pdf#page=140)
+逆否证明法，[87](dm-1-7.md#b21)–[90](dm-1-7.md#b56)，[116](dm-1-review.md#b33)
 
 <a id="b8"></a>
 
-条件命题的逆否命题，[9](../../original/25.pdf#page=33)，[115](../../original/25.pdf#page=139)
+条件命题的逆否命题，[9](dm-1-1.md#b125)，[115](dm-1-8.md#b251)
 
 <a id="b9"></a>
 
@@ -44,11 +44,11 @@
 
 <a id="b10"></a>
 
-条件命题的逆命题，[9](../../original/25.pdf#page=33)，[115](../../original/25.pdf#page=139)
+条件命题的逆命题，[9](dm-1-1.md#b125)，[115](dm-1-8.md#b251)
 
 <a id="b11"></a>
 
-有向图的逆图，[702](../../original/25.pdf#page=726)
+有向图的逆图，[702](dm-10-2.md#b278)
 
 <a id="b12"></a>
 
@@ -56,31 +56,31 @@
 
 <a id="b13"></a>
 
-进制转换，[261](../../original/25.pdf#page=285)–[263](../../original/25.pdf#page=287)
+进制转换，[261](dm-4-2.md#b12)–[263](dm-4-2.md#b54)
 
 <a id="b14"></a>
 
-二进制与十六进制展开式之间的转换，[263](../../original/25.pdf#page=287)
+二进制与十六进制展开式之间的转换，[263](dm-4-2.md#b54)
 
 <a id="b15"></a>
 
-二进制与八进制展开式之间的转换，[263](../../original/25.pdf#page=287)
+二进制与八进制展开式之间的转换，[263](dm-4-2.md#b54)
 
 <a id="b16"></a>
 
-凸多边形，[359](../../original/25.pdf#page=383)
+凸多边形，[359](dm-5-2.md#b54)
 
 <a id="b17"></a>
 
-斯蒂芬·库克，[240](../../original/25.pdf#page=264)
+斯蒂芬·库克，[240](dm-3-3.md#b98)
 
 <a id="b18"></a>
 
-库克–列文定理，[240](../../original/25.pdf#page=264)
+库克–列文定理，[240](dm-3-3.md#b98)
 
 <a id="b19"></a>
 
-推论，[85](../../original/25.pdf#page=109)，[116](../../original/25.pdf#page=140)
+推论，[85](dm-1-7.md#b3)，[116](dm-1-review.md#b33)
 
 <a id="b20"></a>
 
@@ -88,7 +88,7 @@
 
 <a id="b21"></a>
 
-算法的正确性，[203](../../original/25.pdf#page=227)
+算法的正确性，[203](dm-3-1.md#b18)
 
 <a id="b22"></a>
 
@@ -96,27 +96,27 @@
 
 <a id="b23"></a>
 
-递归算法的正确性，[385](../../original/25.pdf#page=409)–[386](../../original/25.pdf#page=410)
+递归算法的正确性，[385](dm-5-4.md#b43)–[386](dm-5-4.md#b55)
 
 <a id="b24"></a>
 
-一一对应，[152](../../original/25.pdf#page=176)，[154](../../original/25.pdf#page=178)，[196](../../original/25.pdf#page=220)
+一一对应，[152](dm-2-3.md#b66)，[154](dm-2-3.md#b96)，[196](dm-2-review.md#b18)
 
 <a id="b25"></a>
 
-可数集，[180](../../original/25.pdf#page=204)–[183](../../original/25.pdf#page=207)，[196](../../original/25.pdf#page=220)
+可数集，[180](dm-2-5.md#b3)–[183](dm-2-5.md#b41)，[196](dm-2-review.md#b18)
 
 <a id="b26"></a>
 
-反例，[44](../../original/25.pdf#page=68)，[93](../../original/25.pdf#page=117)，[107](../../original/25.pdf#page=131)，[116](../../original/25.pdf#page=140)
+反例，[44](dm-1-4.md#b53)，[93](dm-1-7.md#b99)，[107](dm-1-8.md#b126)，[116](dm-1-review.md#b33)
 
 <a id="b27"></a>
 
-洛夫莱斯伯爵夫人（奥古斯塔·艾达），[31](../../original/25.pdf#page=55)，[32](../../original/25.pdf#page=56)
+洛夫莱斯伯爵夫人（奥古斯塔·艾达），[31](dm-1-3.md#b51)，[32](dm-1-3.md#b65)
 
 <a id="b28"></a>
 
-计数，[405](../../original/25.pdf#page=429)–[462](../../original/25.pdf#page=486)
+计数，[405](dm-6-intro.md#b0)–[462](dm-6-review.md#b15)
 
 <a id="b29"></a>
 
@@ -124,163 +124,163 @@
 
 <a id="b30"></a>
 
-比特串，[408](../../original/25.pdf#page=432)
+比特串，[408](dm-6-1.md#b32)
 
 <a id="b31"></a>
 
-通过将物品分配到盒子中计数，[451](../../original/25.pdf#page=475)–[454](../../original/25.pdf#page=478)
+通过将物品分配到盒子中计数，[451](dm-6-5.md#b75)–[454](dm-6-5.md#b110)
 
 <a id="b32"></a>
 
-函数，[407](../../original/25.pdf#page=431)
+函数，[407](dm-6-1.md#b18)
 
 <a id="b33"></a>
 
-生成函数与计数，[569](../../original/25.pdf#page=593)–[572](../../original/25.pdf#page=596)
+生成函数与计数，[569](dm-8-4.md#b75)–[572](dm-8-4.md#b124)
 
 <a id="b34"></a>
 
-互联网地址，[412](../../original/25.pdf#page=436)
+互联网地址，[412](dm-6-1.md#b77)
 
 <a id="b35"></a>
 
-单射函数，[407](../../original/25.pdf#page=431)
+单射函数，[407](dm-6-1.md#b18)
 
 <a id="b36"></a>
 
-口令，[411](../../original/25.pdf#page=435)
+口令，[411](dm-6-1.md#b63)
 
 <a id="b37"></a>
 
-顶点之间的路径，[723](../../original/25.pdf#page=747)–[724](../../original/25.pdf#page=748)
+顶点之间的路径，[723](dm-10-4.md#b93)–[724](dm-10-4.md#b106)
 
 <a id="b38"></a>
 
-排列，[428](../../original/25.pdf#page=452)–[431](../../original/25.pdf#page=455)
+排列，[428](dm-6-2.md#b117)–[431](dm-6-3.md#b34)
 
 <a id="b39"></a>
 
-鸽巢原理与计数，[420](../../original/25.pdf#page=444)–[426](../../original/25.pdf#page=450)
+鸽巢原理与计数，[420](dm-6-1.md#b310)–[426](dm-6-2.md#b65)
 
 <a id="b40"></a>
 
-计数原理，[406](../../original/25.pdf#page=430)–[411](../../original/25.pdf#page=435)
+计数原理，[406](dm-6-1.md#b4)–[411](dm-6-1.md#b63)
 
 <a id="b41"></a>
 
-计数问题，[405](../../original/25.pdf#page=429)，[411](../../original/25.pdf#page=435)–[412](../../original/25.pdf#page=436)
+计数问题，[405](dm-6-intro.md#b0)，[411](dm-6-1.md#b63)–[412](dm-6-1.md#b77)
 
 <a id="b42"></a>
 
-有限集的子集，[344](../../original/25.pdf#page=368)–[346](../../original/25.pdf#page=370)，[408](../../original/25.pdf#page=432)
+有限集的子集，[344](dm-5-1.md#b184)–[346](dm-5-1.md#b210)，[408](dm-6-1.md#b32)
 
 <a id="b43"></a>
 
-项集的计数，[617](../../original/25.pdf#page=641)，[665](../../original/25.pdf#page=689)
+项集的计数，[617](dm-9-2.md#b80)，[665](dm-9-6.md#b331)
 
 <a id="b44"></a>
 
-《纯数学教程》，[102](../../original/25.pdf#page=126)
+《纯数学教程》，[102](dm-1-8.md#b78)
 
 <a id="b45"></a>
 
-随机变量的协方差，[520](../../original/25.pdf#page=544)
+随机变量的协方差，[520](dm-7-4.md#b297)
 
 <a id="b46"></a>
 
-覆盖关系，[655](../../original/25.pdf#page=679)
+覆盖关系，[655](dm-9-6.md#b60)
 
 <a id="b47"></a>
 
-覆盖，[655](../../original/25.pdf#page=679)，[770](../../original/25.pdf#page=794)，[875](../../original/25.pdf#page=899)
+覆盖，[655](dm-9-6.md#b60)，[770](dm-10-8.md#b117)，[875](dm-12-4.md#b96)
 
 <a id="b48"></a>
 
-C 程序设计语言，[642](../../original/25.pdf#page=666)–[643](../../original/25.pdf#page=667)
+C 程序设计语言，[642](dm-9-5.md#b43)–[643](dm-9-5.md#b55)
 
 <a id="b49"></a>
 
-待爬取队列，[832](../../original/25.pdf#page=856)
+待爬取队列，[832](dm-11-4.md#b96)
 
 <a id="b50"></a>
 
-横向边，[834](../../original/25.pdf#page=858)
+横向边，[834](dm-11-4.md#b168)
 
 <a id="b51"></a>
 
-交叉数，[761](../../original/25.pdf#page=785)
+交叉数，[761](dm-10-7.md#b111)
 
 <a id="b52"></a>
 
-密码分析，[312](../../original/25.pdf#page=336)–[313](../../original/25.pdf#page=337)，[324](../../original/25.pdf#page=348)
+密码分析，[312](dm-4-6.md#b22)–[313](dm-4-6.md#b41)，[324](dm-4-review.md#b0)
 
 <a id="b53"></a>
 
-密码协议，[319](../../original/25.pdf#page=343)–[320](../../original/25.pdf#page=344)
+密码协议，[319](dm-4-6.md#b121)–[320](dm-4-6.md#b134)
 
 <a id="b54"></a>
 
-密码学，[310](../../original/25.pdf#page=334)–[321](../../original/25.pdf#page=345)
+密码学，[310](dm-4-5.md#b159)–[321](dm-4-6.md#b144)
 
 <a id="b55"></a>
 
-古典密码学，[311](../../original/25.pdf#page=335)–[314](../../original/25.pdf#page=338)
+古典密码学，[311](dm-4-6.md#b4)–[314](dm-4-6.md#b52)
 
 <a id="b56"></a>
 
-公钥密码学，[310](../../original/25.pdf#page=334)，[314](../../original/25.pdf#page=338)–[315](../../original/25.pdf#page=339)
+公钥密码学，[310](dm-4-5.md#b159)，[314](dm-4-6.md#b52)–[315](dm-4-6.md#b67)
 
 <a id="b57"></a>
 
-密码体制，[314](../../original/25.pdf#page=338)，[324](../../original/25.pdf#page=348)
+密码体制，[314](dm-4-6.md#b52)，[324](dm-4-review.md#b0)
 
 <a id="b58"></a>
 
-全同态密码体制，[321](../../original/25.pdf#page=345)，[324](../../original/25.pdf#page=348)
+全同态密码体制，[321](dm-4-6.md#b144)，[324](dm-4-review.md#b0)
 
 <a id="b59"></a>
 
-Paillier 密码体制，[323](../../original/25.pdf#page=347)
+Paillier 密码体制，[323](dm-4-6.md#b192)
 
 <a id="b60"></a>
 
-私钥密码体制，[314](../../original/25.pdf#page=338)–[315](../../original/25.pdf#page=339)
+私钥密码体制，[314](dm-4-6.md#b52)–[315](dm-4-6.md#b67)
 
 <a id="b61"></a>
 
-公钥密码体制，[315](../../original/25.pdf#page=339)
+公钥密码体制，[315](dm-4-6.md#b67)
 
 <a id="b62"></a>
 
-RSA 密码体制，[315](../../original/25.pdf#page=339)–[316](../../original/25.pdf#page=340)，[324](../../original/25.pdf#page=348)
+RSA 密码体制，[315](dm-4-6.md#b67)–[316](dm-4-6.md#b76)，[324](dm-4-review.md#b0)
 
 <a id="b63"></a>
 
-维数灾难，[535](../../original/25.pdf#page=559)
+维数灾难，[535](dm-8-1.md#b83)
 
 <a id="b64"></a>
 
-割边，[718](../../original/25.pdf#page=742)，[771](../../original/25.pdf#page=795)
+割边，[718](dm-10-4.md#b39)，[771](dm-10-review.md#b0)
 
 <a id="b65"></a>
 
-割集，[843](../../original/25.pdf#page=867)
+割集，[843](dm-11-review.md#b88)
 
 <a id="b66"></a>
 
-割点，[718](../../original/25.pdf#page=742)，[771](../../original/25.pdf#page=795)
+割点，[718](dm-10-4.md#b39)，[771](dm-10-review.md#b0)
 
 <a id="b67"></a>
 
-环，[771](../../original/25.pdf#page=795)
+环，[771](dm-10-review.md#b0)
 
 <a id="b68"></a>
 
-有向图中的环，[629](../../original/25.pdf#page=653)，[665](../../original/25.pdf#page=689)，[688](../../original/25.pdf#page=712)
+有向图中的环，[629](dm-9-4.md#b12)，[665](dm-9-6.md#b331)，[688](dm-10-2.md#b36)
 
 <a id="b69"></a>
 
-扬·切卡诺夫斯基，[838](../../original/25.pdf#page=862)
+扬·切卡诺夫斯基，[838](dm-11-5.md#b33)
 
 <a id="b70"></a>
 
@@ -288,99 +288,99 @@ RSA 密码体制，[315](../../original/25.pdf#page=339)–[316](../../original/
 
 <a id="b71"></a>
 
-属性，[612](../../original/25.pdf#page=636)
+属性，[612](dm-9-2.md#b10)
 
 <a id="b72"></a>
 
-复合键，[613](../../original/25.pdf#page=637)
+复合键，[613](dm-9-2.md#b24)
 
 <a id="b73"></a>
 
-字段，[612](../../original/25.pdf#page=636)
+字段，[612](dm-9-2.md#b10)
 
 <a id="b74"></a>
 
-内涵，[612](../../original/25.pdf#page=636)
+内涵，[612](dm-9-2.md#b10)
 
 <a id="b75"></a>
 
-主键，[612](../../original/25.pdf#page=636)–[613](../../original/25.pdf#page=637)
+主键，[612](dm-9-2.md#b10)–[613](dm-9-2.md#b24)
 
 <a id="b76"></a>
 
-记录，[612](../../original/25.pdf#page=636)
+记录，[612](dm-9-2.md#b10)
 
 <a id="b77"></a>
 
-数据库与关系，[612](../../original/25.pdf#page=636)–[613](../../original/25.pdf#page=637)
+数据库与关系，[612](dm-9-2.md#b10)–[613](dm-9-2.md#b24)
 
 <a id="b78"></a>
 
-数据压缩，[799](../../original/25.pdf#page=823)
+数据压缩，[799](dm-11-2.md#b45)
 
 <a id="b79"></a>
 
-数据报，[420](../../original/25.pdf#page=444)
+数据报，[420](dm-6-1.md#b310)
 
 <a id="b80"></a>
 
-数据学，[892](../../original/25.pdf#page=916)
+数据学，[892](dm-13-1.md#b78)
 
 <a id="b81"></a>
 
-数据挖掘中的关联规则，[617](../../original/25.pdf#page=641)–[619](../../original/25.pdf#page=643)
+数据挖掘中的关联规则，[617](dm-9-2.md#b80)–[619](dm-9-2.md#b102)
 
 <a id="b82"></a>
 
-数据类型，[123](../../original/25.pdf#page=147)
+数据类型，[123](dm-2-1.md#b22)
 
 <a id="b83"></a>
 
-可判定问题，[933](../../original/25.pdf#page=957)–[934](../../original/25.pdf#page=958)
+可判定问题，[933](dm-13-5.md#b58)–[934](dm-13-5.md#b66)
 
 <a id="b84"></a>
 
-十进制展开式，[260](../../original/25.pdf#page=284)
+十进制展开式，[260](dm-4-2.md#b0)
 
 <a id="b85"></a>
 
-判定问题，[933](../../original/25.pdf#page=957)，[938](../../original/25.pdf#page=962)
+判定问题，[933](dm-13-5.md#b58)，[938](dm-13-review.md#b0)
 
 <a id="b86"></a>
 
-决策树，[796](../../original/25.pdf#page=820)–[798](../../original/25.pdf#page=822)，[841](../../original/25.pdf#page=865)
+决策树，[796](dm-11-2.md#b18)–[798](dm-11-2.md#b35)，[841](dm-11-review.md#b0)
 
 <a id="b87"></a>
 
-递减函数，[151](../../original/25.pdf#page=175)
+递减函数，[151](dm-2-3.md#b54)
 
 <a id="b88"></a>
 
-解密，[311](../../original/25.pdf#page=335)
+解密，[311](dm-4-6.md#b4)
 
 <a id="b89"></a>
 
-RSA 密码体制，[317](../../original/25.pdf#page=341)–[318](../../original/25.pdf#page=342)
+RSA 密码体制，[317](dm-4-6.md#b88)–[318](dm-4-6.md#b107)
 
 <a id="b90"></a>
 
-演绎推理，[332](../../original/25.pdf#page=356)
+演绎推理，[332](dm-5-1.md#b5)
 
 <a id="b91"></a>
 
-皮埃尔·德·费马，[298](../../original/25.pdf#page=322)
+皮埃尔·德·费马，[298](dm-4-4.md#b105)
 
 <a id="b92"></a>
 
-延迟接受算法，[216](../../original/25.pdf#page=240)
+延迟接受算法，[216](dm-3-1.md#b216)
 
 <a id="b93"></a>
 
-亏缺数，[701](../../original/25.pdf#page=725)
+亏缺数，[701](dm-10-2.md#b228)
 
 <a id="b94"></a>
 
-算法的确定性，[203](../../original/25.pdf#page=227)
+算法的确定性，[203](dm-3-1.md#b18)
 
 <a id="b95"></a>
 
@@ -388,71 +388,71 @@ RSA 密码体制，[317](../../original/25.pdf#page=341)–[318](../../original/
 
 <a id="b96"></a>
 
-线性齐次递推关系的阶，[540](../../original/25.pdf#page=564)
+线性齐次递推关系的阶，[540](dm-8-1.md#b232)
 
 <a id="b97"></a>
 
-<em>n</em> 元关系的度，[611](../../original/25.pdf#page=635)
+<em>n</em> 元关系的度，[611](dm-9-2.md#b0)
 
 <a id="b98"></a>
 
-区域的度，[757](../../original/25.pdf#page=781)
+区域的度，[757](dm-10-7.md#b45)
 
 <a id="b99"></a>
 
-生态位重叠图中顶点的度，[686](../../original/25.pdf#page=710)
+生态位重叠图中顶点的度，[686](dm-10-2.md#b12)
 
 <a id="b100"></a>
 
-无向图中顶点的度，[685](../../original/25.pdf#page=709)，[771](../../original/25.pdf#page=795)
+无向图中顶点的度，[685](dm-10-2.md#b0)，[771](dm-10-review.md#b0)
 
 <a id="b101"></a>
 
-度受限生成树，[844](../../original/25.pdf#page=868)
+度受限生成树，[844](dm-11-review.md#b123)
 
 <a id="b102"></a>
 
-全集的隶属度，[146](../../original/25.pdf#page=170)
+全集的隶属度，[146](dm-2-2.md#b326)
 
 <a id="b103"></a>
 
-夏尔–让·古斯塔夫·尼古拉·德拉瓦莱·普桑，[277](../../original/25.pdf#page=301)
+夏尔–让·古斯塔夫·尼古拉·德拉瓦莱·普桑，[277](dm-4-3.md#b62)
 
 <a id="b104"></a>
 
-延迟机，[900](../../original/25.pdf#page=924)，[901](../../original/25.pdf#page=925)
+延迟机，[900](dm-13-2.md#b34)，[901](dm-13-2.md#b46)
 
 <a id="b105"></a>
 
-德·梅雷骑士，[478](../../original/25.pdf#page=502)
+德·梅雷骑士，[478](dm-7-2.md#b5)
 
 <a id="b106"></a>
 
-奥古斯塔斯·德摩根，[27](../../original/25.pdf#page=51)，[31](../../original/25.pdf#page=55)，[765](../../original/25.pdf#page=789)
+奥古斯塔斯·德摩根，[27](dm-1-3.md#b6)，[31](dm-1-3.md#b51)，[765](dm-10-8.md#b29)
 
 <a id="b107"></a>
 
-德摩根律，[27](../../original/25.pdf#page=51)
+德摩根律，[27](dm-1-3.md#b6)
 
 <a id="b108"></a>
 
-布尔代数的德摩根律，[851](../../original/25.pdf#page=875)，[855](../../original/25.pdf#page=879)
+布尔代数的德摩根律，[851](dm-12-1.md#b52)，[855](dm-12-1.md#b164)
 
 <a id="b109"></a>
 
-命题的德摩根律，[29](../../original/25.pdf#page=53)，[30](../../original/25.pdf#page=54)
+命题的德摩根律，[29](dm-1-3.md#b29)，[30](dm-1-3.md#b37)
 
 <a id="b110"></a>
 
-用数学归纳法证明，[344](../../original/25.pdf#page=368)–[346](../../original/25.pdf#page=370)
+用数学归纳法证明，[344](dm-5-1.md#b184)–[346](dm-5-1.md#b210)
 
 <a id="b111"></a>
 
-量词的德摩根律，[50](../../original/25.pdf#page=74)–[51](../../original/25.pdf#page=75)
+量词的德摩根律，[50](dm-1-4.md#b147)–[51](dm-1-4.md#b161)
 
 <a id="b112"></a>
 
-用于集合，[136](../../original/25.pdf#page=160)
+用于集合，[136](dm-2-2.md#b46)
 
 <a id="b113"></a>
 
@@ -460,87 +460,87 @@ RSA 密码体制，[317](../../original/25.pdf#page=341)–[318](../../original/
 
 <a id="b114"></a>
 
-稠密图，[705](../../original/25.pdf#page=729)，[711](../../original/25.pdf#page=735)
+稠密图，[705](dm-10-3.md#b35)，[711](dm-10-3.md#b146)
 
 <a id="b115"></a>
 
-稠密偏序集，[664](../../original/25.pdf#page=688)
+稠密偏序集，[664](dm-9-6.md#b290)
 
 <a id="b116"></a>
 
-无向图的密度，[711](../../original/25.pdf#page=735)
+无向图的密度，[711](dm-10-3.md#b146)
 
 <a id="b117"></a>
 
-否定前件的谬误，[79](../../original/25.pdf#page=103)
+否定前件的谬误，[79](dm-1-6.md#b70)
 
 <a id="b118"></a>
 
-深度优先搜索，[823](../../original/25.pdf#page=847)–[826](../../original/25.pdf#page=850)、[841](../../original/25.pdf#page=865)
+深度优先搜索，[823](dm-11-4.md#b17)–[826](dm-11-4.md#b45)、[841](dm-11-review.md#b0)
 
 <a id="b119"></a>
 
-与广度优先搜索的比较，[827](../../original/25.pdf#page=851)–[828](../../original/25.pdf#page=852)
+与广度优先搜索的比较，[827](dm-11-4.md#b53)–[828](dm-11-4.md#b63)
 
 <a id="b120"></a>
 
-有向图中的深度优先搜索，[830](../../original/25.pdf#page=854)–[832](../../original/25.pdf#page=856)
+有向图中的深度优先搜索，[830](dm-11-4.md#b79)–[832](dm-11-4.md#b96)
 
 <a id="b121"></a>
 
-组合电路的深度，[864](../../original/25.pdf#page=888)
+组合电路的深度，[864](dm-12-3.md#b61)
 
 <a id="b122"></a>
 
-错排，[588](../../original/25.pdf#page=612)–[591](../../original/25.pdf#page=615)、[592](../../original/25.pdf#page=616)
+错排，[588](dm-8-6.md#b45)–[591](dm-8-6.md#b95)、[592](dm-8-6.md#b132)
 
 <a id="b123"></a>
 
-可由……推导出，[887](../../original/25.pdf#page=911)
+可由……推导出，[887](dm-13-1.md#b24)
 
 <a id="b124"></a>
 
-推导，[887](../../original/25.pdf#page=911)
+推导，[887](dm-13-1.md#b24)
 
 <a id="b125"></a>
 
-推导树，[890](../../original/25.pdf#page=914)–[892](../../original/25.pdf#page=916)、[938](../../original/25.pdf#page=962)
+推导树，[890](dm-13-1.md#b56)–[892](dm-13-1.md#b78)、[938](dm-13-review.md#b0)
 
 <a id="b126"></a>
 
-勒内·笛卡尔，[129](../../original/25.pdf#page=153)
+勒内·笛卡尔，[129](dm-2-1.md#b112)
 
 <a id="b127"></a>
 
-顶点的后代，[783](../../original/25.pdf#page=807)、[841](../../original/25.pdf#page=865)
+顶点的后代，[783](dm-11-1.md#b14)、[841](dm-11-review.md#b0)
 
 <a id="b128"></a>
 
-确定性有限状态自动机，[910](../../original/25.pdf#page=934)、[938](../../original/25.pdf#page=962)
+确定性有限状态自动机，[910](dm-13-3.md#b68)、[938](dm-13-review.md#b0)
 
 <a id="b129"></a>
 
-偏差，[503](../../original/25.pdf#page=527)
+偏差，[503](dm-7-3.md#b134)
 
 <a id="b130"></a>
 
-标准差，[513](../../original/25.pdf#page=537)、[520](../../original/25.pdf#page=544)
+标准差，[513](dm-7-4.md#b151)、[520](dm-7-4.md#b297)
 
 <a id="b131"></a>
 
-魔鬼图对，[714](../../original/25.pdf#page=738)
+魔鬼图对，[714](dm-10-3.md#b271)
 
 <a id="b132"></a>
 
-简单多边形的对角线，[359](../../original/25.pdf#page=383)
+简单多边形的对角线，[359](dm-5-2.md#b54)
 
 <a id="b133"></a>
 
-对角矩阵，[194](../../original/25.pdf#page=218)
+对角矩阵，[194](dm-2-6.md#b97)
 
 <a id="b134"></a>
 
-对角关系，[628](../../original/25.pdf#page=652)
+对角关系，[628](dm-9-4.md#b0)
 
 <a id="b135"></a>
 
@@ -548,43 +548,43 @@ RSA 密码体制，[317](../../original/25.pdf#page=341)–[318](../../original/
 
 <a id="b136"></a>
 
-哈斯图，[654](../../original/25.pdf#page=678)–[656](../../original/25.pdf#page=680)、[666](../../original/25.pdf#page=690)
+哈斯图，[654](dm-9-6.md#b47)–[656](dm-9-6.md#b70)、[666](dm-9-review.md#b33)
 
 <a id="b137"></a>
 
-状态图，[899](../../original/25.pdf#page=923)
+状态图，[899](dm-13-2.md#b19)
 
 <a id="b138"></a>
 
-文氏图，[124](../../original/25.pdf#page=148)–[125](../../original/25.pdf#page=149)
+文氏图，[124](dm-2-1.md#b37)–[125](dm-2-1.md#b48)
 
 <a id="b139"></a>
 
-图的直径，[777](../../original/25.pdf#page=801)
+图的直径，[777](dm-10-review.md#b242)
 
 <a id="b140"></a>
 
-字典序，[458](../../original/25.pdf#page=482)
+字典序，[458](dm-6-6.md#b4)
 
 <a id="b141"></a>
 
-骰子，[514](../../original/25.pdf#page=538)–[515](../../original/25.pdf#page=539)
+骰子，[514](dm-7-4.md#b166)–[515](dm-7-4.md#b186)
 
 <a id="b142"></a>
 
-十二面体骰子，[522](../../original/25.pdf#page=546)
+十二面体骰子，[522](dm-7-review.md#b65)
 
 <a id="b143"></a>
 
-八面体骰子，[522](../../original/25.pdf#page=546)
+八面体骰子，[522](dm-7-review.md#b65)
 
 <a id="b144"></a>
 
-差，[A–6](../../original/25.pdf#page=972)
+差，[A–6](dm-app-1.md#b81)
 
 <a id="b145"></a>
 
-差分方程，[539](../../original/25.pdf#page=563)
+差分方程，[539](dm-8-1.md#b189)
 
 <a id="b146"></a>
 
@@ -592,135 +592,135 @@ RSA 密码体制，[317](../../original/25.pdf#page=341)–[318](../../original/
 
 <a id="b147"></a>
 
-后向差分，[539](../../original/25.pdf#page=563)
+后向差分，[539](dm-8-1.md#b189)
 
 <a id="b148"></a>
 
-公差，[166](../../original/25.pdf#page=190)
+公差，[166](dm-2-4.md#b14)
 
 <a id="b149"></a>
 
-一阶差分，[539](../../original/25.pdf#page=563)
+一阶差分，[539](dm-8-1.md#b189)
 
 <a id="b150"></a>
 
-一阶前向差分，[595](../../original/25.pdf#page=619)
+一阶前向差分，[595](dm-8-review.md#b109)
 
 <a id="b151"></a>
 
-前向差分，[595](../../original/25.pdf#page=619)
+前向差分，[595](dm-8-review.md#b109)
 
 <a id="b152"></a>
 
-多重集的差，[143](../../original/25.pdf#page=167)
+多重集的差，[143](dm-2-2.md#b153)
 
 <a id="b153"></a>
 
-集合的差，[135](../../original/25.pdf#page=159)，[136](../../original/25.pdf#page=160)，[196](../../original/25.pdf#page=220)
+集合的差，[135](dm-2-2.md#b25)，[136](dm-2-2.md#b46)，[196](dm-2-review.md#b18)
 
 <a id="b154"></a>
 
-(k + 1) 阶差分，[539](../../original/25.pdf#page=563)、[595](../../original/25.pdf#page=619)
+(k + 1) 阶差分，[539](dm-8-1.md#b189)、[595](dm-8-review.md#b109)
 
 <a id="b155"></a>
 
-对称差，[145](../../original/25.pdf#page=169)、[196](../../original/25.pdf#page=220)
+对称差，[145](dm-2-2.md#b242)、[196](dm-2-review.md#b18)
 
 <a id="b156"></a>
 
-Diffie–Hellman 密钥协商协议，[319](../../original/25.pdf#page=343)
+Diffie–Hellman 密钥协商协议，[319](dm-4-6.md#b121)
 
 <a id="b157"></a>
 
-数字电路，[22](../../original/25.pdf#page=46)–[23](../../original/25.pdf#page=47)
+数字电路，[22](dm-1-2.md#b52)–[23](dm-1-2.md#b66)
 
 <a id="b158"></a>
 
-数字签名，[320](../../original/25.pdf#page=344)、[324](../../original/25.pdf#page=348)
+数字签名，[320](dm-4-6.md#b134)、[324](dm-4-review.md#b0)
 
 <a id="b159"></a>
 
-有向图，[665](../../original/25.pdf#page=689)、[676](../../original/25.pdf#page=700)、[771](../../original/25.pdf#page=795)
+有向图，[665](dm-9-6.md#b331)、[676](dm-10-1.md#b26)、[771](dm-10-review.md#b0)
 
 <a id="b160"></a>
 
-有向图中的回路或环，[629](../../original/25.pdf#page=653)、[665](../../original/25.pdf#page=689)、[688](../../original/25.pdf#page=712)
+有向图中的回路或环，[629](dm-9-4.md#b12)、[665](dm-9-6.md#b331)、[688](dm-10-2.md#b36)
 
 <a id="b161"></a>
 
-有向图中的连通性，[721](../../original/25.pdf#page=745)–[722](../../original/25.pdf#page=746)
+有向图中的连通性，[721](dm-10-4.md#b71)–[722](dm-10-4.md#b83)
 
 <a id="b162"></a>
 
-有向图的反向图，[702](../../original/25.pdf#page=726)
+有向图的反向图，[702](dm-10-2.md#b278)
 
 <a id="b163"></a>
 
-稠密有向图，[705](../../original/25.pdf#page=729)
+稠密有向图，[705](dm-10-3.md#b35)
 
 <a id="b164"></a>
 
-有向图中的深度优先搜索，[830](../../original/25.pdf#page=854)–[832](../../original/25.pdf#page=856)
+有向图中的深度优先搜索，[830](dm-11-4.md#b79)–[832](dm-11-4.md#b96)
 
 <a id="b165"></a>
 
-有向图的边，[625](../../original/25.pdf#page=649)、[687](../../original/25.pdf#page=711)–[688](../../original/25.pdf#page=712)
+有向图的边，[625](dm-9-3.md#b51)、[687](dm-10-2.md#b24)–[688](dm-10-2.md#b36)
 
 <a id="b166"></a>
 
-有向图的欧拉回路，[729](../../original/25.pdf#page=753)
+有向图的欧拉回路，[729](dm-10-5.md#b6)
 
 <a id="b167"></a>
 
-有向图中的自环，[625](../../original/25.pdf#page=649)、[665](../../original/25.pdf#page=689)
+有向图中的自环，[625](dm-9-3.md#b51)、[665](dm-9-6.md#b331)
 
 <a id="b168"></a>
 
-有向图中的路径，[629](../../original/25.pdf#page=653)–[630](../../original/25.pdf#page=654)、[665](../../original/25.pdf#page=689)
+有向图中的路径，[629](dm-9-4.md#b12)–[630](dm-9-4.md#b23)、[665](dm-9-6.md#b331)
 
 <a id="b169"></a>
 
-用有向图表示关系，[624](../../original/25.pdf#page=648)–[626](../../original/25.pdf#page=650)
+用有向图表示关系，[624](dm-9-3.md#b37)–[626](dm-9-3.md#b67)
 
 <a id="b170"></a>
 
-自反向图，[775](../../original/25.pdf#page=799)
+自反向图，[775](dm-10-review.md#b168)
 
 <a id="b171"></a>
 
-简单有向图，[675](../../original/25.pdf#page=699)
+简单有向图，[675](dm-10-1.md#b15)
 
 <a id="b172"></a>
 
-有向图的强连通分量，[721](../../original/25.pdf#page=745)–[722](../../original/25.pdf#page=746)、[772](../../original/25.pdf#page=796)
+有向图的强连通分量，[721](dm-10-4.md#b71)–[722](dm-10-4.md#b83)、[772](dm-10-review.md#b48)
 
 <a id="b173"></a>
 
-有向图的顶点，[625](../../original/25.pdf#page=649)
+有向图的顶点，[625](dm-9-3.md#b51)
 
 <a id="b174"></a>
 
-迪杰斯特拉，艾兹赫尔·维布，[744](../../original/25.pdf#page=768)、[746](../../original/25.pdf#page=770)
+迪杰斯特拉，艾兹赫尔·维布，[744](dm-10-6.md#b5)、[746](dm-10-6.md#b18)
 
 <a id="b175"></a>
 
-Dijkstra 算法，[744](../../original/25.pdf#page=768)–[749](../../original/25.pdf#page=773)、[772](../../original/25.pdf#page=796)
+Dijkstra 算法，[744](dm-10-6.md#b5)–[749](dm-10-6.md#b48)、[772](dm-10-review.md#b48)
 
 <a id="b176"></a>
 
-丢番图，[111](../../original/25.pdf#page=135)、[298](../../original/25.pdf#page=322)
+丢番图，[111](dm-1-8.md#b162)、[298](dm-4-4.md#b105)
 
 <a id="b177"></a>
 
-狄拉克，加布里埃尔·A.，[736](../../original/25.pdf#page=760)、[737](../../original/25.pdf#page=761)
+狄拉克，加布里埃尔·A.，[736](dm-10-5.md#b83)、[737](dm-10-5.md#b93)
 
 <a id="b178"></a>
 
-狄拉克定理，[736](../../original/25.pdf#page=760)
+狄拉克定理，[736](dm-10-5.md#b83)
 
 <a id="b179"></a>
 
-有向边，[675](../../original/25.pdf#page=699)、[687](../../original/25.pdf#page=711)–[688](../../original/25.pdf#page=712)、[771](../../original/25.pdf#page=795)
+有向边，[675](dm-10-1.md#b15)、[687](dm-10-2.md#b24)–[688](dm-10-2.md#b36)、[771](dm-10-review.md#b0)
 
 <a id="b180"></a>
 
@@ -728,91 +728,91 @@ Dijkstra 算法，[744](../../original/25.pdf#page=768)–[749](../../original/2
 
 <a id="b181"></a>
 
-有向多重图，[675](../../original/25.pdf#page=699)、[676](../../original/25.pdf#page=700)、[771](../../original/25.pdf#page=795)
+有向多重图，[675](dm-10-1.md#b15)、[676](dm-10-1.md#b26)、[771](dm-10-review.md#b0)
 
 <a id="b182"></a>
 
-可直接推导，[887](../../original/25.pdf#page=911)
+可直接推导，[887](dm-13-1.md#b24)
 
 <a id="b183"></a>
 
-直接证明，[86](../../original/25.pdf#page=110)–[87](../../original/25.pdf#page=111)、[116](../../original/25.pdf#page=140)
+直接证明，[86](dm-1-7.md#b12)–[87](dm-1-7.md#b21)、[116](dm-1-review.md#b33)
 
 <a id="b184"></a>
 
-G. 勒热纳·狄利克雷，[421](../../original/25.pdf#page=445)
+G. 勒热纳·狄利克雷，[421](dm-6-2.md#b5)
 
 <a id="b185"></a>
 
-狄利克雷抽屉原理，[421](../../original/25.pdf#page=445)
+狄利克雷抽屉原理，[421](dm-6-2.md#b5)
 
 <a id="b186"></a>
 
-离散对数，[300](../../original/25.pdf#page=324)、[324](../../original/25.pdf#page=348)
+离散对数，[300](dm-4-4.md#b133)、[324](dm-4-review.md#b0)
 
 <a id="b187"></a>
 
-离散对数问题，[300](../../original/25.pdf#page=324)
+离散对数问题，[300](dm-4-4.md#b133)
 
 <a id="b188"></a>
 
-离散概率，[469](../../original/25.pdf#page=493)–[517](../../original/25.pdf#page=541)
+离散概率，[469](dm-7-intro.md#b0)–[517](dm-7-4.md#b213)
 
 <a id="b189"></a>
 
-离散概率的分配，[478](../../original/25.pdf#page=502)–[480](../../original/25.pdf#page=504)
+离散概率的分配，[478](dm-7-2.md#b5)–[480](dm-7-2.md#b39)
 
 <a id="b190"></a>
 
-散列函数发生冲突的概率，[487](../../original/25.pdf#page=511)–[488](../../original/25.pdf#page=512)
+散列函数发生冲突的概率，[487](dm-7-2.md#b138)–[488](dm-7-2.md#b149)
 
 <a id="b191"></a>
 
-事件组合的概率，[473](../../original/25.pdf#page=497)–[474](../../original/25.pdf#page=498)、[480](../../original/25.pdf#page=504)–[481](../../original/25.pdf#page=505)
+事件组合的概率，[473](dm-7-1.md#b43)–[474](dm-7-1.md#b59)、[480](dm-7-2.md#b39)–[481](dm-7-2.md#b55)
 
 <a id="b192"></a>
 
-条件概率，[477](../../original/25.pdf#page=501)、[481](../../original/25.pdf#page=505)–[482](../../original/25.pdf#page=506)
+条件概率，[477](dm-7-1.md#b155)、[481](dm-7-2.md#b55)–[482](dm-7-2.md#b70)
 
 <a id="b193"></a>
 
-有限概率，[470](../../original/25.pdf#page=494)–[473](../../original/25.pdf#page=497)
+有限概率，[470](dm-7-1.md#b3)–[473](dm-7-1.md#b43)
 
 <a id="b194"></a>
 
-不相交集合，[134](../../original/25.pdf#page=158)
+不相交集合，[134](dm-2-2.md#b8)
 
 <a id="b195"></a>
 
-析取，[4](../../original/25.pdf#page=28)–[5](../../original/25.pdf#page=29)
+析取，[4](dm-1-1.md#b47)–[5](dm-1-1.md#b62)
 
 <a id="b196"></a>
 
-析取结合律，[30](../../original/25.pdf#page=54)
+析取结合律，[30](dm-1-3.md#b37)
 
 <a id="b197"></a>
 
-析取的定义，[4](../../original/25.pdf#page=28)、[115](../../original/25.pdf#page=139)
+析取的定义，[4](dm-1-1.md#b47)、[115](dm-1-8.md#b251)
 
 <a id="b198"></a>
 
-析取对合取的分配律，[28](../../original/25.pdf#page=52)
+析取对合取的分配律，[28](dm-1-3.md#b19)
 
 <a id="b199"></a>
 
-真值表，[4](../../original/25.pdf#page=28)
+真值表，[4](dm-1-1.md#b47)
 
 <a id="b200"></a>
 
-析取范式，[856](../../original/25.pdf#page=880)
+析取范式，[856](dm-12-2.md#b9)
 
 <a id="b201"></a>
 
-《算术研究》，[255](../../original/25.pdf#page=279)
+《算术研究》，[255](dm-4-1.md#b51)
 
 <a id="b202"></a>
 
-距离，[834](../../original/25.pdf#page=858)
+距离，[834](dm-11-4.md#b168)
 
 <a id="b203"></a>
 
@@ -820,11 +820,11 @@ G. 勒热纳·狄利克雷，[421](../../original/25.pdf#page=445)
 
 <a id="b204"></a>
 
-将可区分的物品放入可区分的盒子，[451](../../original/25.pdf#page=475)–[452](../../original/25.pdf#page=476)
+将可区分的物品放入可区分的盒子，[451](dm-6-5.md#b75)–[452](dm-6-5.md#b88)
 
 <a id="b205"></a>
 
-将不可区分的物品放入可区分的盒子，[452](../../original/25.pdf#page=476)
+将不可区分的物品放入可区分的盒子，[452](dm-6-5.md#b88)
 
 <a id="b206"></a>
 
@@ -832,47 +832,47 @@ G. 勒热纳·狄利克雷，[421](../../original/25.pdf#page=445)
 
 <a id="b207"></a>
 
-二项分布，[485](../../original/25.pdf#page=509)
+二项分布，[485](dm-7-2.md#b112)
 
 <a id="b208"></a>
 
-几何分布，[510](../../original/25.pdf#page=534)–[511](../../original/25.pdf#page=535)、[520](../../original/25.pdf#page=544)
+几何分布，[510](dm-7-4.md#b102)–[511](dm-7-4.md#b116)、[520](dm-7-4.md#b297)
 
 <a id="b209"></a>
 
-概率分布，[478](../../original/25.pdf#page=502)、[520](../../original/25.pdf#page=544)
+概率分布，[478](dm-7-2.md#b5)、[520](dm-7-4.md#b297)
 
 <a id="b210"></a>
 
-随机变量的分布，[486](../../original/25.pdf#page=510)、[520](../../original/25.pdf#page=544)
+随机变量的分布，[486](dm-7-2.md#b128)、[520](dm-7-4.md#b297)
 
 <a id="b211"></a>
 
-均匀分布，[479](../../original/25.pdf#page=503)、[520](../../original/25.pdf#page=544)
+均匀分布，[479](dm-7-2.md#b20)、[520](dm-7-4.md#b297)
 
 <a id="b212"></a>
 
-分配格，[669](../../original/25.pdf#page=693)、[853](../../original/25.pdf#page=877)
+分配格，[669](dm-9-review.md#b164)、[853](dm-12-1.md#b77)
 
 <a id="b213"></a>
 
-分配律，[851](../../original/25.pdf#page=875)–[852](../../original/25.pdf#page=876)
+分配律，[851](dm-12-1.md#b52)–[852](dm-12-1.md#b59)
 
 <a id="b214"></a>
 
-布尔代数的分配律，[851](../../original/25.pdf#page=875)
+布尔代数的分配律，[851](dm-12-1.md#b52)
 
 <a id="b215"></a>
 
-用于命题，[29](../../original/25.pdf#page=53)
+用于命题，[29](dm-1-3.md#b29)
 
 <a id="b216"></a>
 
-实数的分配律，[A–2](../../original/25.pdf#page=968)
+实数的分配律，[A–2](dm-app-1.md#b20)
 
 <a id="b217"></a>
 
-用于集合，[136](../../original/25.pdf#page=160)
+用于集合，[136](dm-2-2.md#b46)
 
 <a id="b218"></a>
 
@@ -880,27 +880,27 @@ G. 勒热纳·狄利克雷，[421](../../original/25.pdf#page=445)
 
 <a id="b219"></a>
 
-<strong>div</strong> 函数，[253](../../original/25.pdf#page=277)
+<strong>div</strong> 函数，[253](dm-4-1.md#b18)
 
 <a id="b220"></a>
 
-分治算法，[553](../../original/25.pdf#page=577)，[592](../../original/25.pdf#page=616)
+分治算法，[553](dm-8-2.md#b305)，[592](dm-8-6.md#b132)
 
 <a id="b221"></a>
 
-分治递推关系，[554](../../original/25.pdf#page=578)–[561](../../original/25.pdf#page=585)
+分治递推关系，[554](dm-8-3.md#b4)–[561](dm-8-3.md#b101)
 
 <a id="b222"></a>
 
-被除数，[253](../../original/25.pdf#page=277)
+被除数，[253](dm-4-1.md#b18)
 
 <a id="b223"></a>
 
-整除性结论，用数学归纳法证明，[342](../../original/25.pdf#page=366)–[344](../../original/25.pdf#page=368)
+整除性结论，用数学归纳法证明，[342](dm-5-1.md#b149)–[344](dm-5-1.md#b184)
 
 <a id="b224"></a>
 
-整除关系，[650](../../original/25.pdf#page=674)
+整除关系，[650](dm-9-5.md#b263)
 
 <a id="b225"></a>
 
@@ -908,75 +908,75 @@ G. 勒热纳·狄利克雷，[421](../../original/25.pdf#page=445)
 
 <a id="b226"></a>
 
-整数除法，[251](../../original/25.pdf#page=275)，[252](../../original/25.pdf#page=276)–[254](../../original/25.pdf#page=278)，[324](../../original/25.pdf#page=348)
+整数除法，[251](dm-4-intro.md#b0)，[252](dm-4-1.md#b2)–[254](dm-4-1.md#b37)，[324](dm-4-review.md#b0)
 
 <a id="b227"></a>
 
-试除法，[272](../../original/25.pdf#page=296)–[273](../../original/25.pdf#page=297)
+试除法，[272](dm-4-3.md#b9)–[273](dm-4-3.md#b20)
 
 <a id="b228"></a>
 
-带余除法定理，[253](../../original/25.pdf#page=277)–[254](../../original/25.pdf#page=278)，[324](../../original/25.pdf#page=348)
+带余除法定理，[253](dm-4-1.md#b18)–[254](dm-4-1.md#b37)，[324](dm-4-review.md#b0)
 
 <a id="b229"></a>
 
-除法法则，[414](../../original/25.pdf#page=438)–[415](../../original/25.pdf#page=439)，[462](../../original/25.pdf#page=486)
+除法法则，[414](dm-6-1.md#b103)–[415](dm-6-1.md#b115)，[462](dm-6-review.md#b15)
 
 <a id="b230"></a>
 
-除数，[252](../../original/25.pdf#page=276)，[253](../../original/25.pdf#page=277)
+除数，[252](dm-4-1.md#b2)，[253](dm-4-1.md#b18)
 
 <a id="b231"></a>
 
-最大公因数，[280](../../original/25.pdf#page=304)–[282](../../original/25.pdf#page=306)
+最大公因数，[280](dm-4-3.md#b92)–[282](dm-4-3.md#b119)
 
 <a id="b232"></a>
 
-DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
+DNA（脱氧核糖核酸），[409](dm-6-1.md#b45)
 
 <a id="b233"></a>
 
-十二面体骰子，[522](../../original/25.pdf#page=546)
+十二面体骰子，[522](dm-7-review.md#b65)
 
 <a id="b234"></a>
 
-查尔斯·勒特威奇·道奇森（刘易斯·卡罗尔），[54](../../original/25.pdf#page=78)
+查尔斯·勒特威奇·道奇森（刘易斯·卡罗尔），[54](dm-1-4.md#b206)
 
 <a id="b235"></a>
 
-部分函数的实际定义域，[161](../../original/25.pdf#page=185)
+部分函数的实际定义域，[161](dm-2-3.md#b176)
 
 <a id="b236"></a>
 
-论域，[44](../../original/25.pdf#page=68)，[46](../../original/25.pdf#page=70)
+论域，[44](dm-1-4.md#b53)，[46](dm-1-4.md#b86)
 
 <a id="b237"></a>
 
-论域，[44](../../original/25.pdf#page=68)，[115](../../original/25.pdf#page=139)
+论域，[44](dm-1-4.md#b53)，[115](dm-1-8.md#b251)
 
 <a id="b238"></a>
 
-有限论域，[47](../../original/25.pdf#page=71)–[56](../../original/25.pdf#page=80)
+有限论域，[47](dm-1-4.md#b102)–[56](dm-1-4.md#b244)
 
 <a id="b239"></a>
 
-函数的定义域，[147](../../original/25.pdf#page=171)，[196](../../original/25.pdf#page=220)
+函数的定义域，[147](dm-2-3.md#b0)，[196](dm-2-review.md#b18)
 
 <a id="b240"></a>
 
-<em>n</em> 元关系的域，[611](../../original/25.pdf#page=635)
+<em>n</em> 元关系的域，[611](dm-9-2.md#b0)
 
 <a id="b241"></a>
 
-部分函数的定义域，[161](../../original/25.pdf#page=185)
+部分函数的定义域，[161](dm-2-3.md#b176)
 
 <a id="b242"></a>
 
-论域受限的量词，[48](../../original/25.pdf#page=72)
+论域受限的量词，[48](dm-1-4.md#b119)
 
 <a id="b243"></a>
 
-顶点支配集，[775](../../original/25.pdf#page=799)
+顶点支配集，[775](dm-10-review.md#b168)
 
 <a id="b244"></a>
 
@@ -984,35 +984,35 @@ DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
 
 <a id="b245"></a>
 
-布尔代数的支配律，[851](../../original/25.pdf#page=875)
+布尔代数的支配律，[851](dm-12-1.md#b52)
 
 <a id="b246"></a>
 
-用于命题，[29](../../original/25.pdf#page=53)
+用于命题，[29](dm-1-3.md#b29)
 
 <a id="b247"></a>
 
-用于集合，[136](../../original/25.pdf#page=160)
+用于集合，[136](dm-2-2.md#b46)
 
 <a id="b248"></a>
 
-多米诺骨牌，[108](../../original/25.pdf#page=132)，[334](../../original/25.pdf#page=358)
+多米诺骨牌，[108](dm-1-8.md#b134)，[334](dm-5-1.md#b24)
 
 <a id="b249"></a>
 
-无关条件，[872](../../original/25.pdf#page=896)–[873](../../original/25.pdf#page=897)，[879](../../original/25.pdf#page=903)
+无关条件，[872](dm-12-4.md#b70)–[873](dm-12-4.md#b78)，[879](dm-12-4.md#b188)
 
 <a id="b250"></a>
 
-双计数证明，[433](../../original/25.pdf#page=457)
+双计数证明，[433](dm-6-3.md#b63)
 
 <a id="b251"></a>
 
-双重散列，[308](../../original/25.pdf#page=332)
+双重散列，[308](dm-4-5.md#b68)
 
 <a id="b252"></a>
 
-双重否定律，[29](../../original/25.pdf#page=53)
+双重否定律，[29](dm-1-3.md#b29)
 
 <a id="b253"></a>
 
@@ -1020,151 +1020,151 @@ DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
 
 <a id="b254"></a>
 
-布尔表达式的对偶式，[852](../../original/25.pdf#page=876)，[855](../../original/25.pdf#page=879)，[879](../../original/25.pdf#page=903)
+布尔表达式的对偶式，[852](dm-12-1.md#b59)，[855](dm-12-1.md#b164)，[879](dm-12-4.md#b188)
 
 <a id="b255"></a>
 
-偏序集的对偶，[662](../../original/25.pdf#page=686)
+偏序集的对偶，[662](dm-9-6.md#b145)
 
 <a id="b256"></a>
 
-对偶图，[762](../../original/25.pdf#page=786)
+对偶图，[762](dm-10-7.md#b151)
 
 <a id="b257"></a>
 
-对偶原理，[852](../../original/25.pdf#page=876)
+对偶原理，[852](dm-12-1.md#b59)
 
 <a id="b258"></a>
 
-亨利·杜德尼，[531](../../original/25.pdf#page=555)
+亨利·杜德尼，[531](dm-8-1.md#b39)
 
 <a id="b259"></a>
 
-动态规划，[533](../../original/25.pdf#page=557)，[592](../../original/25.pdf#page=616)
+动态规划，[533](dm-8-1.md#b64)，[592](dm-8-6.md#b132)
 
 <a id="b260"></a>
 
-动态规划实例，[534](../../original/25.pdf#page=558)–[536](../../original/25.pdf#page=560)
+动态规划实例，[534](dm-8-1.md#b72)–[536](dm-8-1.md#b91)
 
 <a id="b261"></a>
 
-耳，[364](../../original/25.pdf#page=388)
+耳，[364](dm-5-2.md#b127)
 
 <a id="b262"></a>
 
-顶点的离心率，[793](../../original/25.pdf#page=817)
+顶点的离心率，[793](dm-11-1.md#b180)
 
 <a id="b263"></a>
 
-边色数，[769](../../original/25.pdf#page=793)
+边色数，[769](dm-10-8.md#b93)
 
 <a id="b264"></a>
 
-边着色，[769](../../original/25.pdf#page=793)
+边着色，[769](dm-10-8.md#b93)
 
 <a id="b265"></a>
 
-边收缩，[697](../../original/25.pdf#page=721)–[698](../../original/25.pdf#page=722)
+边收缩，[697](dm-10-2.md#b134)–[698](dm-10-2.md#b151)
 
 <a id="b266"></a>
 
-边割集，[720](../../original/25.pdf#page=744)，[772](../../original/25.pdf#page=796)
+边割集，[720](dm-10-4.md#b57)，[772](dm-10-review.md#b48)
 
 <a id="b267"></a>
 
-边，[673](../../original/25.pdf#page=697)
+边，[673](dm-10-intro.md#b0)
 
 <a id="b268"></a>
 
-向图中添加边，[697](../../original/25.pdf#page=721)
+向图中添加边，[697](dm-10-2.md#b134)
 
 <a id="b269"></a>
 
-后向边，[825](../../original/25.pdf#page=849)，[834](../../original/25.pdf#page=858)
+后向边，[825](dm-11-4.md#b36)，[834](dm-11-4.md#b168)
 
 <a id="b270"></a>
 
-边连通度，[720](../../original/25.pdf#page=744)–[721](../../original/25.pdf#page=745)，[772](../../original/25.pdf#page=796)
+边连通度，[720](dm-10-4.md#b57)–[721](dm-10-4.md#b71)，[772](dm-10-review.md#b48)
 
 <a id="b271"></a>
 
-横向边，[834](../../original/25.pdf#page=858)
+横向边，[834](dm-11-4.md#b168)
 
 <a id="b272"></a>
 
-割边，[718](../../original/25.pdf#page=742)，[771](../../original/25.pdf#page=795)
+割边，[718](dm-10-4.md#b39)，[771](dm-10-review.md#b0)
 
 <a id="b273"></a>
 
-有向图的边，[625](../../original/25.pdf#page=649)，[687](../../original/25.pdf#page=711)–[688](../../original/25.pdf#page=712)
+有向图的边，[625](dm-9-3.md#b51)，[687](dm-10-2.md#b24)–[688](dm-10-2.md#b36)
 
 <a id="b274"></a>
 
-有向边，[675](../../original/25.pdf#page=699)，[771](../../original/25.pdf#page=795)
+有向边，[675](dm-10-1.md#b15)，[771](dm-10-review.md#b0)
 
 <a id="b275"></a>
 
-边的端点，[673](../../original/25.pdf#page=697)
+边的端点，[673](dm-10-intro.md#b0)
 
 <a id="b276"></a>
 
-前向边，[834](../../original/25.pdf#page=858)
+前向边，[834](dm-11-4.md#b168)
 
 <a id="b277"></a>
 
-关联边，[685](../../original/25.pdf#page=709)
+关联边，[685](dm-10-2.md#b0)
 
 <a id="b278"></a>
 
-匹配边，[693](../../original/25.pdf#page=717)
+匹配边，[693](dm-10-2.md#b91)
 
 <a id="b279"></a>
 
-多重图的边，[674](../../original/25.pdf#page=698)
+多重图的边，[674](dm-10-1.md#b5)
 
 <a id="b280"></a>
 
-多重边，[674](../../original/25.pdf#page=698)，[771](../../original/25.pdf#page=795)
+多重边，[674](dm-10-1.md#b5)，[771](dm-10-review.md#b0)
 
 <a id="b281"></a>
 
-多重有向边，[675](../../original/25.pdf#page=699)，[771](../../original/25.pdf#page=795)
+多重有向边，[675](dm-10-1.md#b15)，[771](dm-10-review.md#b0)
 
 <a id="b282"></a>
 
-有重数的边，[675](../../original/25.pdf#page=699)
+有重数的边，[675](dm-10-1.md#b15)
 
 <a id="b283"></a>
 
-非完全的，[688](../../original/25.pdf#page=712)
+非完全的，[688](dm-10-2.md#b36)
 
 <a id="b284"></a>
 
-从图中删除边，[697](../../original/25.pdf#page=721)
+从图中删除边，[697](dm-10-2.md#b134)
 
 <a id="b285"></a>
 
-树边，[825](../../original/25.pdf#page=849)
+树边，[825](dm-11-4.md#b36)
 
 <a id="b286"></a>
 
-无向边，[677](../../original/25.pdf#page=701)，[771](../../original/25.pdf#page=795)
+无向边，[677](dm-10-1.md#b39)，[771](dm-10-review.md#b0)
 
 <a id="b287"></a>
 
-未匹配边，[693](../../original/25.pdf#page=717)
+未匹配边，[693](dm-10-2.md#b91)
 
 <a id="b288"></a>
 
-算法的有效性，[203](../../original/25.pdf#page=227)
+算法的有效性，[203](dm-3-1.md#b18)
 
 <a id="b289"></a>
 
-埃及分数，[401](../../original/25.pdf#page=425)
+埃及分数，[401](dm-5-review.md#b95)
 
 <a id="b290"></a>
 
-初等细分，[758](../../original/25.pdf#page=782)，[772](../../original/25.pdf#page=796)
+初等细分，[758](dm-10-7.md#b57)，[772](dm-10-review.md#b48)
 
 <a id="b291"></a>
 
@@ -1172,19 +1172,19 @@ DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
 
 <a id="b292"></a>
 
-可比元素，[651](../../original/25.pdf#page=675)，[666](../../original/25.pdf#page=690)
+可比元素，[651](dm-9-6.md#b12)，[666](dm-9-review.md#b33)
 
 <a id="b293"></a>
 
-元素的补，[670](../../original/25.pdf#page=694)，[847](../../original/25.pdf#page=871)
+元素的补，[670](dm-9-review.md#b200)，[847](dm-12-intro.md#b0)
 
 <a id="b294"></a>
 
-等价元素，[639](../../original/25.pdf#page=663)
+等价元素，[639](dm-9-5.md#b3)
 
 <a id="b295"></a>
 
-固定元素，[520](../../original/25.pdf#page=544)
+固定元素，[520](dm-7-4.md#b297)
 
 <a id="b296"></a>
 
@@ -1192,27 +1192,27 @@ DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
 
 <a id="b297"></a>
 
-不可比元素，[651](../../original/25.pdf#page=675)，[666](../../original/25.pdf#page=690)
+不可比元素，[651](dm-9-6.md#b12)，[666](dm-9-review.md#b33)
 
 <a id="b298"></a>
 
-多数元素，[216](../../original/25.pdf#page=240)
+多数元素，[216](dm-3-1.md#b216)
 
 <a id="b299"></a>
 
-偏序集的极大元，[656](../../original/25.pdf#page=680)–[658](../../original/25.pdf#page=682)
+偏序集的极大元，[656](dm-9-6.md#b70)–[658](dm-9-6.md#b97)
 
 <a id="b300"></a>
 
-求有限序列的最大元，[203](../../original/25.pdf#page=227)
+求有限序列的最大元，[203](dm-3-1.md#b18)
 
 <a id="b301"></a>
 
-偏序集的极小元，[656](../../original/25.pdf#page=680)–[658](../../original/25.pdf#page=682)
+偏序集的极小元，[656](dm-9-6.md#b70)–[658](dm-9-6.md#b97)
 
 <a id="b302"></a>
 
-偏序集的元素，[650](../../original/25.pdf#page=674)
+偏序集的元素，[650](dm-9-5.md#b263)
 
 <a id="b303"></a>
 
@@ -1220,11 +1220,11 @@ DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
 
 <a id="b304"></a>
 
-集合的元素，[122](../../original/25.pdf#page=146)，[195](../../original/25.pdf#page=219)
+集合的元素，[122](dm-2-1.md#b2)，[195](dm-2-6.md#b148)
 
 <a id="b305"></a>
 
-《几何原本》，[283](../../original/25.pdf#page=307)
+《几何原本》，[283](dm-4-3.md#b134)
 
 <a id="b306"></a>
 
@@ -1232,39 +1232,39 @@ DNA（脱氧核糖核酸），[409](../../original/25.pdf#page=433)
 
 <a id="b307"></a>
 
-空集，[124](../../original/25.pdf#page=148)，[195](../../original/25.pdf#page=219)
+空集，[124](dm-2-1.md#b37)，[195](dm-2-6.md#b148)
 
 <a id="b308"></a>
 
-空串，[166](../../original/25.pdf#page=190)，[196](../../original/25.pdf#page=220)，[887](../../original/25.pdf#page=911)
+空串，[166](dm-2-4.md#b14)，[196](dm-2-review.md#b18)，[887](dm-13-1.md#b24)
 
 <a id="b309"></a>
 
-加密，[311](../../original/25.pdf#page=335)，[324](../../original/25.pdf#page=348)
+加密，[311](dm-4-6.md#b4)，[324](dm-4-review.md#b0)
 
 <a id="b310"></a>
 
-同态加密，[310](../../original/25.pdf#page=334)，[320](../../original/25.pdf#page=344)–[321](../../original/25.pdf#page=345)
+同态加密，[310](dm-4-5.md#b159)，[320](dm-4-6.md#b134)–[321](dm-4-6.md#b144)
 
 <a id="b311"></a>
 
-私钥加密，[324](../../original/25.pdf#page=348)
+私钥加密，[324](dm-4-review.md#b0)
 
 <a id="b312"></a>
 
-公钥加密，[324](../../original/25.pdf#page=348)
+公钥加密，[324](dm-4-review.md#b0)
 
 <a id="b313"></a>
 
-RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=341)
+RSA, [316](dm-4-6.md#b76)–[317](dm-4-6.md#b88)
 
 <a id="b314"></a>
 
-加密密钥，[304](../../original/25.pdf#page=328)，[324](../../original/25.pdf#page=348)
+加密密钥，[304](dm-4-5.md#b4)，[324](dm-4-review.md#b0)
 
 <a id="b315"></a>
 
-边的端点，[673](../../original/25.pdf#page=697)
+边的端点，[673](dm-10-intro.md#b0)
 
 <a id="b316"></a>
 
@@ -1272,7 +1272,7 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b317"></a>
 
-码字枚举，[532](../../original/25.pdf#page=556)–[533](../../original/25.pdf#page=557)
+码字枚举，[532](dm-8-1.md#b50)–[533](dm-8-1.md#b64)
 
 <a id="b318"></a>
 
@@ -1280,15 +1280,15 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b319"></a>
 
-函数相等，[148](../../original/25.pdf#page=172)
+函数相等，[148](dm-2-3.md#b10)
 
 <a id="b320"></a>
 
-集合相等，[123](../../original/25.pdf#page=147)，[195](../../original/25.pdf#page=219)
+集合相等，[123](dm-2-1.md#b22)，[195](dm-2-6.md#b148)
 
 <a id="b321"></a>
 
-相等的矩阵，[188](../../original/25.pdf#page=212)
+相等的矩阵，[188](dm-2-6.md#b0)
 
 <a id="b322"></a>
 
@@ -1296,11 +1296,11 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b323"></a>
 
-特征方程，[541](../../original/25.pdf#page=565)
+特征方程，[541](dm-8-2.md#b9)
 
 <a id="b324"></a>
 
-差分方程，[539](../../original/25.pdf#page=563)
+差分方程，[539](dm-8-1.md#b189)
 
 <a id="b325"></a>
 
@@ -1312,59 +1312,59 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b327"></a>
 
-等价性的证明，[92](../../original/25.pdf#page=116)–[93](../../original/25.pdf#page=117)
+等价性的证明，[92](dm-1-7.md#b81)–[93](dm-1-7.md#b99)
 
 <a id="b328"></a>
 
-等价类，[641](../../original/25.pdf#page=665)–[645](../../original/25.pdf#page=669)
+等价类，[641](dm-9-5.md#b30)–[645](dm-9-5.md#b85)
 
 <a id="b329"></a>
 
-等价类的定义，[641](../../original/25.pdf#page=665)，[666](../../original/25.pdf#page=690)
+等价类的定义，[641](dm-9-5.md#b30)，[666](dm-9-review.md#b33)
 
 <a id="b330"></a>
 
-等价类与划分，[643](../../original/25.pdf#page=667)–[646](../../original/25.pdf#page=670)
+等价类与划分，[643](dm-9-5.md#b55)–[646](dm-9-5.md#b97)
 
 <a id="b331"></a>
 
-等价类的代表元，[641](../../original/25.pdf#page=665)
+等价类的代表元，[641](dm-9-5.md#b30)
 
 <a id="b332"></a>
 
-等价关系，[638](../../original/25.pdf#page=662)–[646](../../original/25.pdf#page=670)，[665](../../original/25.pdf#page=689)
+等价关系，[638](dm-9-4.md#b153)–[646](dm-9-5.md#b97)，[665](dm-9-6.md#b331)
 
 <a id="b333"></a>
 
-\*-等价，[916](../../original/25.pdf#page=940)
+\*-等价，[916](dm-13-3.md#b207)
 
 <a id="b334"></a>
 
-等价，[665](../../original/25.pdf#page=689)
+等价，[665](dm-9-6.md#b331)
 
 <a id="b335"></a>
 
-等价的复合命题，[9](../../original/25.pdf#page=33)
+等价的复合命题，[9](dm-1-1.md#b125)
 
 <a id="b336"></a>
 
-等价的布尔表达式，[849](../../original/25.pdf#page=873)
+等价的布尔表达式，[849](dm-12-1.md#b24)
 
 <a id="b337"></a>
 
-等价元素，[639](../../original/25.pdf#page=663)
+等价元素，[639](dm-9-5.md#b3)
 
 <a id="b338"></a>
 
-埃拉托色尼，[273](../../original/25.pdf#page=297)
+埃拉托色尼，[273](dm-4-3.md#b20)
 
 <a id="b339"></a>
 
-保罗·埃尔德什，[668](../../original/25.pdf#page=692)
+保罗·埃尔德什，[668](dm-9-review.md#b138)
 
 <a id="b340"></a>
 
-埃尔德什数，[668](../../original/25.pdf#page=692)，[716](../../original/25.pdf#page=740)
+埃尔德什数，[668](dm-9-review.md#b138)，[716](dm-10-4.md#b17)
 
 <a id="b341"></a>
 
@@ -1372,91 +1372,91 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b342"></a>
 
-穷举证明中的错误，[100](../../original/25.pdf#page=124)–[101](../../original/25.pdf#page=125)
+穷举证明中的错误，[100](dm-1-8.md#b53)–[101](dm-1-8.md#b65)
 
 <a id="b343"></a>
 
-分情形证明中的错误，[100](../../original/25.pdf#page=124)–[101](../../original/25.pdf#page=125)
+分情形证明中的错误，[100](dm-1-8.md#b53)–[101](dm-1-8.md#b65)
 
 <a id="b344"></a>
 
-证明中的错误，[93](../../original/25.pdf#page=117)–[95](../../original/25.pdf#page=119)
+证明中的错误，[93](dm-1-7.md#b99)–[95](dm-1-7.md#b126)
 
 <a id="b345"></a>
 
-单个数字错误，[308](../../original/25.pdf#page=332)
+单个数字错误，[308](dm-4-5.md#b68)
 
 <a id="b346"></a>
 
-换位错误，[308](../../original/25.pdf#page=332)
+换位错误，[308](dm-4-5.md#b68)
 
 <a id="b347"></a>
 
-必要质蕴涵项，[868](../../original/25.pdf#page=892)，[879](../../original/25.pdf#page=903)
+必要质蕴涵项，[868](dm-12-4.md#b36)，[879](dm-12-4.md#b188)
 
 <a id="b348"></a>
 
-欧几里得，[283](../../original/25.pdf#page=307)
+欧几里得，[283](dm-4-3.md#b134)
 
 <a id="b349"></a>
 
-欧几里得算法，[282](../../original/25.pdf#page=306)–[285](../../original/25.pdf#page=309)，[324](../../original/25.pdf#page=348)，[368](../../original/25.pdf#page=392)–[369](../../original/25.pdf#page=393)
+欧几里得算法，[282](dm-4-3.md#b119)–[285](dm-4-3.md#b168)，[324](dm-4-review.md#b0)，[368](dm-5-3.md#b26)–[369](dm-5-3.md#b45)
 
 <a id="b350"></a>
 
-欧拉，莱昂哈德，[729](../../original/25.pdf#page=753)，[730](../../original/25.pdf#page=754)
+欧拉，莱昂哈德，[729](dm-10-5.md#b6)，[730](dm-10-5.md#b19)
 
 <a id="b351"></a>
 
-欧拉回路，[728](../../original/25.pdf#page=752)–[734](../../original/25.pdf#page=758)，[772](../../original/25.pdf#page=796)
+欧拉回路，[728](dm-10-4.md#b244)–[734](dm-10-5.md#b61)，[772](dm-10-review.md#b48)
 
 <a id="b352"></a>
 
-欧拉路径，[728](../../original/25.pdf#page=752)–[734](../../original/25.pdf#page=758)，[772](../../original/25.pdf#page=796)
+欧拉路径，[728](dm-10-4.md#b244)–[734](dm-10-5.md#b61)，[772](dm-10-review.md#b48)
 
 <a id="b353"></a>
 
-欧拉判别准则，[303](../../original/25.pdf#page=327)
+欧拉判别准则，[303](dm-4-4.md#b242)
 
 <a id="b354"></a>
 
-欧拉公式，[755](../../original/25.pdf#page=779)–[758](../../original/25.pdf#page=782)，[772](../../original/25.pdf#page=796)
+欧拉公式，[755](dm-10-7.md#b21)–[758](dm-10-7.md#b57)，[772](dm-10-review.md#b48)
 
 <a id="b355"></a>
 
-估值函数，[805](../../original/25.pdf#page=829)
+估值函数，[805](dm-11-2.md#b99)
 
 <a id="b356"></a>
 
-偶数，[86](../../original/25.pdf#page=110)
+偶数，[86](dm-1-7.md#b12)
 
 <a id="b357"></a>
 
-事件，[470](../../original/25.pdf#page=494)，[520](../../original/25.pdf#page=544)
+事件，[470](dm-7-1.md#b3)，[520](dm-7-4.md#b297)
 
 <a id="b358"></a>
 
-事件的组合，[473](../../original/25.pdf#page=497)–[474](../../original/25.pdf#page=498)，[480](../../original/25.pdf#page=504)–[481](../../original/25.pdf#page=505)
+事件的组合，[473](dm-7-1.md#b43)–[474](dm-7-1.md#b59)，[480](dm-7-2.md#b39)–[481](dm-7-2.md#b55)
 
 <a id="b359"></a>
 
-对立事件，[473](../../original/25.pdf#page=497)
+对立事件，[473](dm-7-1.md#b43)
 
 <a id="b360"></a>
 
-独立事件，[477](../../original/25.pdf#page=501)，[482](../../original/25.pdf#page=506)–[483](../../original/25.pdf#page=507)，[520](../../original/25.pdf#page=544)
+独立事件，[477](dm-7-1.md#b155)，[482](dm-7-2.md#b70)–[483](dm-7-2.md#b84)，[520](dm-7-4.md#b297)
 
 <a id="b361"></a>
 
-事件的概率，[470](../../original/25.pdf#page=494)，[520](../../original/25.pdf#page=544)
+事件的概率，[470](dm-7-1.md#b3)，[520](dm-7-4.md#b297)
 
 <a id="b362"></a>
 
-考试安排，[766](../../original/25.pdf#page=790)–[767](../../original/25.pdf#page=791)
+考试安排，[766](dm-10-8.md#b40)–[767](dm-10-8.md#b51)
 
 <a id="b363"></a>
 
-排除规则，[370](../../original/25.pdf#page=394)
+排除规则，[370](dm-5-3.md#b56)
 
 <a id="b364"></a>
 
@@ -1464,19 +1464,19 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b365"></a>
 
-异或的定义，[5](../../original/25.pdf#page=29)，[115](../../original/25.pdf#page=139)
+异或的定义，[5](dm-1-1.md#b62)，[115](dm-1-8.md#b251)
 
 <a id="b366"></a>
 
-真值表，[6](../../original/25.pdf#page=30)
+真值表，[6](dm-1-1.md#b74)
 
 <a id="b367"></a>
 
-穷举证明，[97](../../original/25.pdf#page=121)–[98](../../original/25.pdf#page=122)，[116](../../original/25.pdf#page=140)
+穷举证明，[97](dm-1-8.md#b3)–[98](dm-1-8.md#b17)，[116](dm-1-review.md#b33)
 
 <a id="b368"></a>
 
-穷举证明中的错误，[100](../../original/25.pdf#page=124)–[101](../../original/25.pdf#page=125)
+穷举证明中的错误，[100](dm-1-8.md#b53)–[101](dm-1-8.md#b65)
 
 <a id="b369"></a>
 
@@ -1484,31 +1484,31 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b370"></a>
 
-构造性存在证明，[101](../../original/25.pdf#page=125)，[116](../../original/25.pdf#page=140)
+构造性存在证明，[101](dm-1-8.md#b65)，[116](dm-1-review.md#b33)
 
 <a id="b371"></a>
 
-存在证明的定义，[101](../../original/25.pdf#page=125)
+存在证明的定义，[101](dm-1-8.md#b65)
 
 <a id="b372"></a>
 
-非构造性存在证明，[101](../../original/25.pdf#page=125)–[103](../../original/25.pdf#page=127)，[116](../../original/25.pdf#page=140)
+非构造性存在证明，[101](dm-1-8.md#b65)–[103](dm-1-8.md#b87)，[116](dm-1-review.md#b33)
 
 <a id="b373"></a>
 
-存在概括，[80](../../original/25.pdf#page=104)
+存在概括，[80](dm-1-6.md#b84)
 
 <a id="b374"></a>
 
-存在实例化，[80](../../original/25.pdf#page=104)
+存在实例化，[80](dm-1-6.md#b84)
 
 <a id="b375"></a>
 
-存在量化，[43](../../original/25.pdf#page=67)，[45](../../original/25.pdf#page=69)，[116](../../original/25.pdf#page=140)
+存在量化，[43](dm-1-4.md#b43)，[45](dm-1-4.md#b70)，[116](dm-1-review.md#b33)
 
 <a id="b376"></a>
 
-存在量词，[45](../../original/25.pdf#page=69)–[46](../../original/25.pdf#page=70)
+存在量词，[45](dm-1-4.md#b70)–[46](dm-1-4.md#b86)
 
 <a id="b377"></a>
 
@@ -1516,7 +1516,7 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b378"></a>
 
-平衡三进制展开式，[269](../../original/25.pdf#page=293)
+平衡三进制展开式，[269](dm-4-2.md#b143)
 
 <a id="b379"></a>
 
@@ -1524,67 +1524,67 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b380"></a>
 
-二进制展开式，[260](../../original/25.pdf#page=284)–[261](../../original/25.pdf#page=285)
+二进制展开式，[260](dm-4-2.md#b0)–[261](dm-4-2.md#b12)
 
 <a id="b381"></a>
 
-二进制编码的十进制展开式，[872](../../original/25.pdf#page=896)
+二进制编码的十进制展开式，[872](dm-12-4.md#b70)
 
 <a id="b382"></a>
 
-康托展开式，[270](../../original/25.pdf#page=294)
+康托展开式，[270](dm-4-2.md#b222)
 
 <a id="b383"></a>
 
-十进制展开式，[260](../../original/25.pdf#page=284)
+十进制展开式，[260](dm-4-2.md#b0)
 
 <a id="b384"></a>
 
-十六进制展开式，[261](../../original/25.pdf#page=285)
+十六进制展开式，[261](dm-4-2.md#b12)
 
 <a id="b385"></a>
 
-八进制展开式，[261](../../original/25.pdf#page=285)
+八进制展开式，[261](dm-4-2.md#b12)
 
 <a id="b386"></a>
 
-积之和展开式，[855](../../original/25.pdf#page=879)–[856](../../original/25.pdf#page=880)，[879](../../original/25.pdf#page=903)
+积之和展开式，[855](dm-12-1.md#b164)–[856](dm-12-2.md#b9)，[879](dm-12-4.md#b188)
 
 <a id="b387"></a>
 
-期望值，[503](../../original/25.pdf#page=527)–[506](../../original/25.pdf#page=530)，[520](../../original/25.pdf#page=544)
+期望值，[503](dm-7-3.md#b134)–[506](dm-7-4.md#b41)，[520](dm-7-4.md#b297)
 
 <a id="b388"></a>
 
-帽子寄存问题中的期望值，[507](../../original/25.pdf#page=531)
+帽子寄存问题中的期望值，[507](dm-7-4.md#b60)
 
 <a id="b389"></a>
 
-排列中逆序数的期望值，[507](../../original/25.pdf#page=531)–[508](../../original/25.pdf#page=532)
+排列中逆序数的期望值，[507](dm-7-4.md#b60)–[508](dm-7-4.md#b74)
 
 <a id="b390"></a>
 
-期望值的线性性，[506](../../original/25.pdf#page=530)–[508](../../original/25.pdf#page=532)，[521](../../original/25.pdf#page=545)
+期望值的线性性，[506](dm-7-4.md#b41)–[508](dm-7-4.md#b74)，[521](dm-7-review.md#b24)
 
 <a id="b391"></a>
 
-试验，[470](../../original/25.pdf#page=494)
+试验，[470](dm-7-1.md#b3)
 
 <a id="b392"></a>
 
-指数复杂度，[238](../../original/25.pdf#page=262)，[239](../../original/25.pdf#page=263)
+指数复杂度，[238](dm-3-3.md#b82)，[239](dm-3-3.md#b90)
 
 <a id="b393"></a>
 
-指数函数，[A–7](../../original/25.pdf#page=973)
+指数函数，[A–7](dm-app-2.md#b0)
 
 <a id="b394"></a>
 
-指数函数的大 <em>O</em> 估计，[224](../../original/25.pdf#page=248)
+指数函数的大 <em>O</em> 估计，[224](dm-3-2.md#b103)
 
 <a id="b395"></a>
 
-指数生成函数，[577](../../original/25.pdf#page=601)
+指数生成函数，[577](dm-8-4.md#b294)
 
 <a id="b396"></a>
 
@@ -1592,107 +1592,107 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b397"></a>
 
-布尔表达式，[848](../../original/25.pdf#page=872)–[850](../../original/25.pdf#page=874)，[879](../../original/25.pdf#page=903)
+布尔表达式，[848](dm-12-1.md#b10)–[850](dm-12-1.md#b40)，[879](dm-12-4.md#b188)
 
 <a id="b398"></a>
 
-表达式的中缀形式，[816](../../original/25.pdf#page=840)
+表达式的中缀形式，[816](dm-11-3.md#b65)
 
 <a id="b399"></a>
 
-逻辑等价的表达式，[116](../../original/25.pdf#page=140)
+逻辑等价的表达式，[116](dm-1-review.md#b33)
 
 <a id="b400"></a>
 
-表达式的前缀形式，[817](../../original/25.pdf#page=841)
+表达式的前缀形式，[817](dm-11-3.md#b73)
 
 <a id="b401"></a>
 
-正则表达式，[917](../../original/25.pdf#page=941)，[938](../../original/25.pdf#page=962)
+正则表达式，[917](dm-13-3.md#b239)，[938](dm-13-review.md#b0)
 
 <a id="b402"></a>
 
-扩展巴科斯–瑙尔范式（EBNF），[896](../../original/25.pdf#page=920)
+扩展巴科斯–瑙尔范式（EBNF），[896](dm-13-1.md#b206)
 
 <a id="b403"></a>
 
-扩展二叉树，[373](../../original/25.pdf#page=397)
+扩展二叉树，[373](dm-5-3.md#b97)
 
 <a id="b404"></a>
 
-广义二项式系数，[566](../../original/25.pdf#page=590)
+广义二项式系数，[566](dm-8-4.md#b40)
 
 <a id="b405"></a>
 
-广义二项式定理，[567](../../original/25.pdf#page=591)
+广义二项式定理，[567](dm-8-4.md#b57)
 
 <a id="b406"></a>
 
-扩展欧几里得算法，[286](../../original/25.pdf#page=310)
+扩展欧几里得算法，[286](dm-4-3.md#b181)
 
 <a id="b407"></a>
 
-关系的扩张，[612](../../original/25.pdf#page=636)
+关系的扩张，[612](dm-9-2.md#b10)
 
 <a id="b408"></a>
 
-简单多边形的外部，[359](../../original/25.pdf#page=383)
+简单多边形的外部，[359](dm-5-2.md#b54)
 
 <a id="b409"></a>
 
-因子，[252](../../original/25.pdf#page=276)
+因子，[252](dm-4-1.md#b2)
 
 <a id="b410"></a>
 
-阶乘复杂度，[238](../../original/25.pdf#page=262)，[239](../../original/25.pdf#page=263)
+阶乘复杂度，[238](dm-3-3.md#b82)，[239](dm-3-3.md#b90)
 
 <a id="b411"></a>
 
-阶乘函数，[160](../../original/25.pdf#page=184)
+阶乘函数，[160](dm-2-3.md#b168)
 
 <a id="b412"></a>
 
-事实，[85](../../original/25.pdf#page=109)
+事实，[85](dm-1-7.md#b3)
 
 <a id="b413"></a>
 
-伯努利试验中的失败，[484](../../original/25.pdf#page=508)
+伯努利试验中的失败，[484](dm-7-2.md#b98)
 
 <a id="b414"></a>
 
-谬误，[73](../../original/25.pdf#page=97)，[79](../../original/25.pdf#page=103)，[116](../../original/25.pdf#page=140)
+谬误，[73](dm-1-6.md#b0)，[79](dm-1-6.md#b70)，[116](dm-1-review.md#b33)
 
 <a id="b415"></a>
 
-肯定结论的谬误，[79](../../original/25.pdf#page=103)
+肯定结论的谬误，[79](dm-1-6.md#b70)
 
 <a id="b416"></a>
 
-否定假设的谬误，[79](../../original/25.pdf#page=103)
+否定假设的谬误，[79](dm-1-6.md#b70)
 
 <a id="b417"></a>
 
-家谱树，[781](../../original/25.pdf#page=805)
+家谱树，[781](dm-11-intro.md#b0)
 
 <a id="b418"></a>
 
-查尔斯·费弗曼，[278](../../original/25.pdf#page=302)
+查尔斯·费弗曼，[278](dm-4-3.md#b74)
 
 <a id="b419"></a>
 
-女性最劣匹配，[247](../../original/25.pdf#page=271)
+女性最劣匹配，[247](dm-3-review.md#b98)
 
 <a id="b420"></a>
 
-费马大定理，[111](../../original/25.pdf#page=135)–[112](../../original/25.pdf#page=136)，[219](../../original/25.pdf#page=243)
+费马大定理，[111](dm-1-8.md#b162)–[112](dm-1-8.md#b172)，[219](dm-3-2.md#b28)
 
 <a id="b421"></a>
 
-费马小定理，[297](../../original/25.pdf#page=321)–[298](../../original/25.pdf#page=322)，[325](../../original/25.pdf#page=349)
+费马小定理，[297](dm-4-4.md#b91)–[298](dm-4-4.md#b105)，[325](dm-4-review.md#b50)
 
 <a id="b422"></a>
 
-斐波那契，[369](../../original/25.pdf#page=393)
+斐波那契，[369](dm-5-3.md#b45)
 
 <a id="b423"></a>
 
@@ -1700,175 +1700,175 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b424"></a>
 
-计算公式，[543](../../original/25.pdf#page=567)–[544](../../original/25.pdf#page=568)
+计算公式，[543](dm-8-2.md#b45)–[544](dm-8-2.md#b61)
 
 <a id="b425"></a>
 
-迭代算法，[387](../../original/25.pdf#page=411)
+迭代算法，[387](dm-5-4.md#b71)
 
 <a id="b426"></a>
 
-与兔子问题，[528](../../original/25.pdf#page=552)–[529](../../original/25.pdf#page=553)
+与兔子问题，[528](dm-8-1.md#b3)–[529](dm-8-1.md#b11)
 
 <a id="b427"></a>
 
-递归算法，[386](../../original/25.pdf#page=410)
+递归算法，[386](dm-5-4.md#b55)
 
 <a id="b428"></a>
 
-斐波那契数列，[167](../../original/25.pdf#page=191)–[168](../../original/25.pdf#page=192)
+斐波那契数列，[167](dm-2-4.md#b34)–[168](dm-2-4.md#b47)
 
 <a id="b429"></a>
 
-域公理，[A–1](../../original/25.pdf#page=967)–[A–2](../../original/25.pdf#page=968)
+域公理，[A–1](dm-app-1.md#b0)–[A–2](dm-app-1.md#b20)
 
 <a id="b430"></a>
 
-数据库中的字段，[612](../../original/25.pdf#page=636)
+数据库中的字段，[612](dm-9-2.md#b10)
 
 <a id="b431"></a>
 
-最终断言，[393](../../original/25.pdf#page=417)，[399](../../original/25.pdf#page=423)
+最终断言，[393](dm-5-5.md#b0)，[399](dm-5-review.md#b6)
 
 <a id="b432"></a>
 
-期末考试安排，[766](../../original/25.pdf#page=790)–[767](../../original/25.pdf#page=791)
+期末考试安排，[766](dm-10-8.md#b40)–[767](dm-10-8.md#b51)
 
 <a id="b433"></a>
 
-有限状态自动机的终态，[905](../../original/25.pdf#page=929)
+有限状态自动机的终态，[905](dm-13-3.md#b12)
 
 <a id="b434"></a>
 
-终值，[A–14](../../original/25.pdf#page=980)
+终值，[A–14](dm-app-3.md#b49)
 
 <a id="b435"></a>
 
-有限论域上的量词，[47](../../original/25.pdf#page=71)–[56](../../original/25.pdf#page=80)
+有限论域上的量词，[47](dm-1-4.md#b102)–[56](dm-1-4.md#b244)
 
 <a id="b436"></a>
 
-有限图，[673](../../original/25.pdf#page=697)
+有限图，[673](dm-10-intro.md#b0)
 
 <a id="b437"></a>
 
-算法的有限性，[203](../../original/25.pdf#page=227)
+算法的有限性，[203](dm-3-1.md#b18)
 
 <a id="b438"></a>
 
-有限概率，[470](../../original/25.pdf#page=494)–[473](../../original/25.pdf#page=497)
+有限概率，[470](dm-7-1.md#b3)–[473](dm-7-1.md#b43)
 
 <a id="b439"></a>
 
-有限集，[127](../../original/25.pdf#page=151)，[195](../../original/25.pdf#page=219)
+有限集，[127](dm-2-1.md#b77)，[195](dm-2-6.md#b148)
 
 <a id="b440"></a>
 
-雅卡尔相似度，[146](../../original/25.pdf#page=170)
+雅卡尔相似度，[146](dm-2-2.md#b326)
 
 <a id="b441"></a>
 
-子集数，[344](../../original/25.pdf#page=368)–[346](../../original/25.pdf#page=370)，[408](../../original/25.pdf#page=432)
+子集数，[344](dm-5-1.md#b184)–[346](dm-5-1.md#b210)，[408](dm-6-1.md#b32)
 
 <a id="b442"></a>
 
-有限集的并，[579](../../original/25.pdf#page=603)
+有限集的并，[579](dm-8-4.md#b397)
 
 <a id="b443"></a>
 
-有限状态自动机，[905](../../original/25.pdf#page=929)–[910](../../original/25.pdf#page=934)
+有限状态自动机，[905](dm-13-3.md#b12)–[910](dm-13-3.md#b68)
 
 <a id="b444"></a>
 
-设计，[907](../../original/25.pdf#page=931)–[909](../../original/25.pdf#page=933)
+设计，[907](dm-13-3.md#b41)–[909](dm-13-3.md#b58)
 
 <a id="b445"></a>
 
-确定性有限状态自动机，[909](../../original/25.pdf#page=933)–[910](../../original/25.pdf#page=934)，[938](../../original/25.pdf#page=962)
+确定性有限状态自动机，[909](dm-13-3.md#b58)–[910](dm-13-3.md#b68)，[938](dm-13-review.md#b0)
 
 <a id="b446"></a>
 
-等价的有限状态自动机，[909](../../original/25.pdf#page=933)–[910](../../original/25.pdf#page=934)
+等价的有限状态自动机，[909](dm-13-3.md#b58)–[910](dm-13-3.md#b68)
 
 <a id="b447"></a>
 
-非确定性有限状态自动机，[910](../../original/25.pdf#page=934)–[914](../../original/25.pdf#page=938)，[938](../../original/25.pdf#page=962)
+非确定性有限状态自动机，[910](dm-13-3.md#b68)–[914](dm-13-3.md#b105)，[938](dm-13-review.md#b0)
 
 <a id="b448"></a>
 
-有限状态自动机不能识别的集合，[923](../../original/25.pdf#page=947)–[924](../../original/25.pdf#page=948)
+有限状态自动机不能识别的集合，[923](dm-13-4.md#b61)–[924](dm-13-4.md#b77)
 
 <a id="b449"></a>
 
-有限状态机，[885](../../original/25.pdf#page=909)，[897](../../original/25.pdf#page=921)–[902](../../original/25.pdf#page=926)，[938](../../original/25.pdf#page=962)
+有限状态机，[885](dm-13-intro.md#b0)，[897](dm-13-1.md#b240)–[902](dm-13-2.md#b57)，[938](dm-13-review.md#b0)
 
 <a id="b450"></a>
 
-用于加法的有限状态机，[900](../../original/25.pdf#page=924)–[901](../../original/25.pdf#page=925)
+用于加法的有限状态机，[900](dm-13-2.md#b34)–[901](dm-13-2.md#b46)
 
 <a id="b451"></a>
 
-用有限状态机识别语言，[906](../../original/25.pdf#page=930)–[910](../../original/25.pdf#page=934)
+用有限状态机识别语言，[906](dm-13-3.md#b22)–[910](dm-13-3.md#b68)
 
 <a id="b452"></a>
 
-无输出的有限状态机，[904](../../original/25.pdf#page=928)–[914](../../original/25.pdf#page=938)
+无输出的有限状态机，[904](dm-13-2.md#b111)–[914](dm-13-3.md#b105)
 
 <a id="b453"></a>
 
-有输出的有限状态机，[898](../../original/25.pdf#page=922)–[902](../../original/25.pdf#page=926)
+有输出的有限状态机，[898](dm-13-2.md#b9)–[902](dm-13-2.md#b57)
 
 <a id="b454"></a>
 
-类型，[902](../../original/25.pdf#page=926)
+类型，[902](dm-13-2.md#b57)
 
 <a id="b455"></a>
 
-一阶差分，[539](../../original/25.pdf#page=563)
+一阶差分，[539](dm-8-1.md#b189)
 
 <a id="b456"></a>
 
-一阶向前差分，[595](../../original/25.pdf#page=619)
+一阶向前差分，[595](dm-8-review.md#b109)
 
 <a id="b457"></a>
 
-固定元素，[520](../../original/25.pdf#page=544)
+固定元素，[520](dm-7-4.md#b297)
 
 <a id="b458"></a>
 
-弗勒里算法，[732](../../original/25.pdf#page=756)，[741](../../original/25.pdf#page=765)
+弗勒里算法，[732](dm-10-5.md#b40)，[741](dm-10-5.md#b179)
 
 <a id="b459"></a>
 
-向下取整函数，[157](../../original/25.pdf#page=181)–[160](../../original/25.pdf#page=184)，[196](../../original/25.pdf#page=220)
+向下取整函数，[157](dm-2-3.md#b135)–[160](dm-2-3.md#b168)，[196](dm-2-review.md#b18)
 
 <a id="b460"></a>
 
-向下取整函数的性质，[159](../../original/25.pdf#page=183)
+向下取整函数的性质，[159](dm-2-3.md#b158)
 
 <a id="b461"></a>
 
-弗洛伊德算法，[752](../../original/25.pdf#page=776)
+弗洛伊德算法，[752](dm-10-6.md#b98)
 
 <a id="b462"></a>
 
-森林，[792](../../original/25.pdf#page=816)，[841](../../original/25.pdf#page=865)
+森林，[792](dm-11-1.md#b124)，[841](dm-11-review.md#b0)
 
 <a id="b463"></a>
 
-最小生成森林，[840](../../original/25.pdf#page=864)
+最小生成森林，[840](dm-11-5.md#b59)
 
 <a id="b464"></a>
 
-生成森林，[834](../../original/25.pdf#page=858)
+生成森林，[834](dm-11-4.md#b168)
 
 <a id="b465"></a>
 
-形式语言，[886](../../original/25.pdf#page=910)
+形式语言，[886](dm-13-1.md#b3)
 
 <a id="b466"></a>
 
-形式幂级数，[564](../../original/25.pdf#page=588)
+形式幂级数，[564](dm-8-4.md#b5)
 
 <a id="b467"></a>
 
@@ -1876,139 +1876,139 @@ RSA, [316](../../original/25.pdf#page=340)–[317](../../original/25.pdf#page=34
 
 <a id="b468"></a>
 
-比耶内梅公式，[515](../../original/25.pdf#page=539)，[521](../../original/25.pdf#page=545)
+比耶内梅公式，[515](dm-7-4.md#b186)，[521](dm-7-review.md#b24)
 
 <a id="b469"></a>
 
-闭式公式，[168](../../original/25.pdf#page=192)
+闭式公式，[168](dm-2-4.md#b47)
 
 <a id="b470"></a>
 
-欧拉公式，[755](../../original/25.pdf#page=779)–[758](../../original/25.pdf#page=782)，[772](../../original/25.pdf#page=796)
+欧拉公式，[755](dm-10-7.md#b21)–[758](dm-10-7.md#b57)，[772](dm-10-review.md#b48)
 
 <a id="b471"></a>
 
-斐波那契数的公式，[543](../../original/25.pdf#page=567)–[544](../../original/25.pdf#page=568)
+斐波那契数的公式，[543](dm-8-2.md#b45)–[544](dm-8-2.md#b61)
 
 <a id="b472"></a>
 
-斯特林公式，[160](../../original/25.pdf#page=184)
+斯特林公式，[160](dm-2-3.md#b168)
 
 <a id="b473"></a>
 
-求和公式，[176](../../original/25.pdf#page=200)，[336](../../original/25.pdf#page=360)–[340](../../original/25.pdf#page=364)
+求和公式，[176](dm-2-4.md#b168)，[336](dm-5-1.md#b45)–[340](dm-5-1.md#b110)
 
 <a id="b474"></a>
 
-合式公式，[371](../../original/25.pdf#page=395)–[373](../../original/25.pdf#page=397)，[821](../../original/25.pdf#page=845)
+合式公式，[371](dm-5-3.md#b71)–[373](dm-5-3.md#b97)，[821](dm-11-3.md#b169)
 
 <a id="b475"></a>
 
-FORTRAN, [892](../../original/25.pdf#page=916)
+FORTRAN, [892](dm-13-1.md#b78)
 
 <a id="b476"></a>
 
-向前差分，[595](../../original/25.pdf#page=619)
+向前差分，[595](dm-8-review.md#b109)
 
 <a id="b477"></a>
 
-前向边，[834](../../original/25.pdf#page=858)
+前向边，[834](dm-11-4.md#b168)
 
 <a id="b478"></a>
 
-正向推理，[105](../../original/25.pdf#page=129)
+正向推理，[105](dm-1-8.md#b109)
 
 <a id="b479"></a>
 
-向前代入法，[169](../../original/25.pdf#page=193)
+向前代入法，[169](dm-2-4.md#b60)
 
 <a id="b480"></a>
 
-四色定理，[763](../../original/25.pdf#page=787)–[766](../../original/25.pdf#page=790)，[772](../../original/25.pdf#page=796)
+四色定理，[763](dm-10-8.md#b7)–[766](dm-10-8.md#b40)，[772](dm-10-review.md#b48)
 
 <a id="b481"></a>
 
-弗雷姆猜想，[539](../../original/25.pdf#page=563)
+弗雷姆猜想，[539](dm-8-1.md#b189)
 
 <a id="b482"></a>
 
-自由变量，[48](../../original/25.pdf#page=72)，[116](../../original/25.pdf#page=140)
+自由变量，[48](dm-1-4.md#b119)，[116](dm-1-review.md#b33)
 
 <a id="b483"></a>
 
-索菲娅·弗伦德，[31](../../original/25.pdf#page=55)
+索菲娅·弗伦德，[31](dm-1-3.md#b51)
 
 <a id="b484"></a>
 
-频率分配，[767](../../original/25.pdf#page=791)
+频率分配，[767](dm-10-8.md#b51)
 
 <a id="b485"></a>
 
-频繁，[617](../../original/25.pdf#page=641)
+频繁，[617](dm-9-2.md#b80)
 
 <a id="b486"></a>
 
-频繁项集，[617](../../original/25.pdf#page=641)，[665](../../original/25.pdf#page=689)
+频繁项集，[617](dm-9-2.md#b80)，[665](dm-9-6.md#b331)
 
 <a id="b487"></a>
 
-友谊图，[677](../../original/25.pdf#page=701)
+友谊图，[677](dm-10-1.md#b39)
 
 <a id="b488"></a>
 
-火箭推进式飞盘，[848](../../original/25.pdf#page=872)
+火箭推进式飞盘，[848](dm-12-1.md#b10)
 
 <a id="b489"></a>
 
-全加器，[862](../../original/25.pdf#page=886)，[863](../../original/25.pdf#page=887)，[879](../../original/25.pdf#page=903)
+全加器，[862](dm-12-3.md#b31)，[863](dm-12-3.md#b42)，[879](dm-12-4.md#b188)
 
 <a id="b490"></a>
 
-严格二叉树，[373](../../original/25.pdf#page=397)–[374](../../original/25.pdf#page=398)
+严格二叉树，[373](dm-5-3.md#b97)–[374](dm-5-3.md#b105)
 
 <a id="b491"></a>
 
-严格 <em>m</em> 叉树，[784](../../original/25.pdf#page=808)，[841](../../original/25.pdf#page=865)
+严格 <em>m</em> 叉树，[784](dm-11-1.md#b23)，[841](dm-11-review.md#b0)
 
 <a id="b492"></a>
 
-顶点计数，[788](../../original/25.pdf#page=812)–[789](../../original/25.pdf#page=813)
+顶点计数，[788](dm-11-1.md#b63)–[789](dm-11-1.md#b76)
 
 <a id="b493"></a>
 
-全减器，[864](../../original/25.pdf#page=888)
+全减器，[864](dm-12-3.md#b61)
 
 <a id="b494"></a>
 
-全同态密码系统，[321](../../original/25.pdf#page=345)，[324](../../original/25.pdf#page=348)
+全同态密码系统，[321](dm-4-6.md#b144)，[324](dm-4-review.md#b0)
 
 <a id="b495"></a>
 
-函数完备性，[857](../../original/25.pdf#page=881)，[879](../../original/25.pdf#page=903)
+函数完备性，[857](dm-12-2.md#b26)，[879](dm-12-4.md#b188)
 
 <a id="b496"></a>
 
-布尔函数的函数完备运算符集，[857](../../original/25.pdf#page=881)，[879](../../original/25.pdf#page=903)
+布尔函数的函数完备运算符集，[857](dm-12-2.md#b26)，[879](dm-12-4.md#b188)
 
 <a id="b497"></a>
 
-函数，[121](../../original/25.pdf#page=145)，[147](../../original/25.pdf#page=171)–[161](../../original/25.pdf#page=185)，[196](../../original/25.pdf#page=220)
+函数，[121](dm-2-intro.md#b0)，[147](dm-2-3.md#b0)–[161](dm-2-3.md#b176)，[196](dm-2-review.md#b18)
 
 <a id="b498"></a>
 
-阿克曼函数，[379](../../original/25.pdf#page=403)
+阿克曼函数，[379](dm-5-3.md#b204)
 
 <a id="b499"></a>
 
-渐近函数，[231](../../original/25.pdf#page=255)
+渐近函数，[231](dm-3-2.md#b305)
 
 <a id="b500"></a>
 
-函数的大 <em>O</em> 估计，[221](../../original/25.pdf#page=245)–[223](../../original/25.pdf#page=247)
+函数的大 <em>O</em> 估计，[221](dm-3-2.md#b55)–[223](dm-3-2.md#b89)
 
 <a id="b501"></a>
 
-双射，[152](../../original/25.pdf#page=176)，[196](../../original/25.pdf#page=220)
+双射，[152](dm-2-3.md#b66)，[196](dm-2-review.md#b18)
 
 <a id="b502"></a>
 
@@ -2016,39 +2016,39 @@ FORTRAN, [892](../../original/25.pdf#page=916)
 
 <a id="b503"></a>
 
-忙海狸函数，[934](../../original/25.pdf#page=958)
+忙海狸函数，[934](dm-13-5.md#b66)
 
 <a id="b504"></a>
 
-向上取整函数，[157](../../original/25.pdf#page=181)–[160](../../original/25.pdf#page=184)，[196](../../original/25.pdf#page=220)
+向上取整函数，[157](dm-2-3.md#b135)–[160](dm-2-3.md#b168)，[196](dm-2-review.md#b18)
 
 <a id="b505"></a>
 
-特征函数，[164](../../original/25.pdf#page=188)
+特征函数，[164](dm-2-3.md#b356)
 
 <a id="b506"></a>
 
-函数的陪域，[147](../../original/25.pdf#page=171)，[196](../../original/25.pdf#page=220)
+函数的陪域，[147](dm-2-3.md#b0)，[196](dm-2-review.md#b18)
 
 <a id="b507"></a>
 
-函数的复合，[153](../../original/25.pdf#page=177)–[156](../../original/25.pdf#page=180)，[196](../../original/25.pdf#page=220)
+函数的复合，[153](dm-2-3.md#b81)–[156](dm-2-3.md#b119)，[196](dm-2-review.md#b18)
 
 <a id="b508"></a>
 
-可计算函数，[185](../../original/25.pdf#page=209)，[196](../../original/25.pdf#page=220)，[938](../../original/25.pdf#page=962)
+可计算函数，[185](dm-2-5.md#b72)，[196](dm-2-review.md#b18)，[938](dm-13-review.md#b0)
 
 <a id="b509"></a>
 
-函数的计数，[407](../../original/25.pdf#page=431)
+函数的计数，[407](dm-6-1.md#b18)
 
 <a id="b510"></a>
 
-递减函数，[151](../../original/25.pdf#page=175)
+递减函数，[151](dm-2-3.md#b54)
 
 <a id="b511"></a>
 
-函数的定义，[147](../../original/25.pdf#page=171)
+函数的定义，[147](dm-2-3.md#b0)
 
 <a id="b512"></a>
 
@@ -2056,11 +2056,11 @@ FORTRAN, [892](../../original/25.pdf#page=916)
 
 <a id="b513"></a>
 
-函数的定义域，[147](../../original/25.pdf#page=171)，[196](../../original/25.pdf#page=220)
+函数的定义域，[147](dm-2-3.md#b0)，[196](dm-2-review.md#b18)
 
 <a id="b514"></a>
 
-函数相等，[148](../../original/25.pdf#page=172)
+函数相等，[148](dm-2-3.md#b10)
 
 <a id="b515"></a>
 
@@ -2068,19 +2068,19 @@ FORTRAN, [892](../../original/25.pdf#page=916)
 
 <a id="b516"></a>
 
-评价函数，[805](../../original/25.pdf#page=829)
+评价函数，[805](dm-11-2.md#b99)
 
 <a id="b517"></a>
 
-指数函数，[A–7](../../original/25.pdf#page=973)
+指数函数，[A–7](dm-app-2.md#b0)
 
 <a id="b518"></a>
 
-阶乘函数，[160](../../original/25.pdf#page=184)
+阶乘函数，[160](dm-2-3.md#b168)
 
 <a id="b519"></a>
 
-向下取整函数，[157](../../original/25.pdf#page=181)–[160](../../original/25.pdf#page=184)，[196](../../original/25.pdf#page=220)
+向下取整函数，[157](dm-2-3.md#b135)–[160](dm-2-3.md#b168)，[196](dm-2-review.md#b18)
 
 <a id="b520"></a>
 
@@ -2088,51 +2088,51 @@ FORTRAN, [892](../../original/25.pdf#page=916)
 
 <a id="b521"></a>
 
-函数的图像，[156](../../original/25.pdf#page=180)–[157](../../original/25.pdf#page=181)
+函数的图像，[156](dm-2-3.md#b119)–[157](dm-2-3.md#b135)
 
 <a id="b522"></a>
 
-最大整数函数，[157](../../original/25.pdf#page=181)
+最大整数函数，[157](dm-2-3.md#b135)
 
 <a id="b523"></a>
 
-函数的增长，[216](../../original/25.pdf#page=240)–[228](../../original/25.pdf#page=252)
+函数的增长，[216](dm-3-1.md#b216)–[228](dm-3-2.md#b167)
 
 <a id="b524"></a>
 
-散列函数，[304](../../original/25.pdf#page=328)–[305](../../original/25.pdf#page=329)
+散列函数，[304](dm-4-5.md#b4)–[305](dm-4-5.md#b21)
 
 <a id="b525"></a>
 
-递增函数，[151](../../original/25.pdf#page=175)
+递增函数，[151](dm-2-3.md#b54)
 
 <a id="b526"></a>
 
-整数值函数，[149](../../original/25.pdf#page=173)
+整数值函数，[149](dm-2-3.md#b21)
 
 <a id="b527"></a>
 
-反函数，[153](../../original/25.pdf#page=177)–[156](../../original/25.pdf#page=180)，[196](../../original/25.pdf#page=220)
+反函数，[153](dm-2-3.md#b81)–[156](dm-2-3.md#b119)，[196](dm-2-review.md#b18)
 
 <a id="b528"></a>
 
-可逆函数，[154](../../original/25.pdf#page=178)
+可逆函数，[154](dm-2-3.md#b96)
 
 <a id="b529"></a>
 
-迭代函数，[381](../../original/25.pdf#page=405)
+迭代函数，[381](dm-5-3.md#b308)
 
 <a id="b530"></a>
 
-线性探测，[305](../../original/25.pdf#page=329)
+线性探测，[305](dm-4-5.md#b21)
 
 <a id="b531"></a>
 
-对数函数，[A–7](../../original/25.pdf#page=973)–[A–9](../../original/25.pdf#page=975)
+对数函数，[A–7](dm-app-2.md#b0)–[A–9](dm-app-2.md#b39)
 
 <a id="b532"></a>
 
-麦卡锡 [91](../../original/25.pdf#page=115) 函数，[401](../../original/25.pdf#page=425)
+麦卡锡 [91](dm-1-7.md#b67) 函数，[401](dm-5-review.md#b95)
 
 <a id="b533"></a>
 
@@ -2140,151 +2140,151 @@ FORTRAN, [892](../../original/25.pdf#page=916)
 
 <a id="b534"></a>
 
-不可逆函数，[154](../../original/25.pdf#page=178)
+不可逆函数，[154](dm-2-3.md#b96)
 
 <a id="b535"></a>
 
-数论函数，[931](../../original/25.pdf#page=955)
+数论函数，[931](dm-13-5.md#b43)
 
 <a id="b536"></a>
 
-单射，[150](../../original/25.pdf#page=174)–[153](../../original/25.pdf#page=177)，[196](../../original/25.pdf#page=220)，[407](../../original/25.pdf#page=431)
+单射，[150](dm-2-3.md#b40)–[153](dm-2-3.md#b81)，[196](dm-2-review.md#b18)，[407](dm-6-1.md#b18)
 
 <a id="b537"></a>
 
-一一对应，[152](../../original/25.pdf#page=176)，[196](../../original/25.pdf#page=220)
+一一对应，[152](dm-2-3.md#b66)，[196](dm-2-review.md#b18)
 
 <a id="b538"></a>
 
-满射，[150](../../original/25.pdf#page=174)–[153](../../original/25.pdf#page=177)，[196](../../original/25.pdf#page=220)，[587](../../original/25.pdf#page=611)–[588](../../original/25.pdf#page=612)
+满射，[150](dm-2-3.md#b40)–[153](dm-2-3.md#b81)，[196](dm-2-review.md#b18)，[587](dm-8-6.md#b32)–[588](dm-8-6.md#b45)
 
 <a id="b539"></a>
 
-输出函数，[898](../../original/25.pdf#page=922)
+输出函数，[898](dm-13-2.md#b9)
 
 <a id="b540"></a>
 
-部分函数，[161](../../original/25.pdf#page=185)，[196](../../original/25.pdf#page=220)
+部分函数，[161](dm-2-3.md#b176)，[196](dm-2-review.md#b18)
 
 <a id="b541"></a>
 
-命题函数，[41](../../original/25.pdf#page=65)，[42](../../original/25.pdf#page=66)，[115](../../original/25.pdf#page=139)
+命题函数，[41](dm-1-4.md#b13)，[42](dm-1-4.md#b27)，[115](dm-1-8.md#b251)
 
 <a id="b542"></a>
 
-函数的值域，[147](../../original/25.pdf#page=171)，[196](../../original/25.pdf#page=220)
+函数的值域，[147](dm-2-3.md#b0)，[196](dm-2-review.md#b18)
 
 <a id="b543"></a>
 
-实值函数，[149](../../original/25.pdf#page=173)
+实值函数，[149](dm-2-3.md#b21)
 
 <a id="b544"></a>
 
-函数的递归定义或归纳定义，[366](../../original/25.pdf#page=390)–[370](../../original/25.pdf#page=394)，[399](../../original/25.pdf#page=423)
+函数的递归定义或归纳定义，[366](dm-5-3.md#b2)–[370](dm-5-3.md#b56)，[399](dm-5-review.md#b6)
 
 <a id="b545"></a>
 
-把函数看作关系，[600](../../original/25.pdf#page=624)–[601](../../original/25.pdf#page=625)
+把函数看作关系，[600](dm-9-1.md#b3)–[601](dm-9-1.md#b14)
 
 <a id="b546"></a>
 
-严格递减函数，[151](../../original/25.pdf#page=175)
+严格递减函数，[151](dm-2-3.md#b54)
 
 <a id="b547"></a>
 
-严格递增函数，[151](../../original/25.pdf#page=175)
+严格递增函数，[151](dm-2-3.md#b54)
 
 <a id="b548"></a>
 
-满射，[151](../../original/25.pdf#page=175)
+满射，[151](dm-2-3.md#b54)
 
 <a id="b549"></a>
 
-全函数，[161](../../original/25.pdf#page=185)
+全函数，[161](dm-2-3.md#b176)
 
 <a id="b550"></a>
 
-转移函数，[898](../../original/25.pdf#page=922)，[905](../../original/25.pdf#page=929)，[906](../../original/25.pdf#page=930)
+转移函数，[898](dm-13-2.md#b9)，[905](dm-13-3.md#b12)，[906](dm-13-3.md#b22)
 
 <a id="b551"></a>
 
-不可计算函数，[185](../../original/25.pdf#page=209)，[196](../../original/25.pdf#page=220)，[934](../../original/25.pdf#page=958)，[938](../../original/25.pdf#page=962)
+不可计算函数，[185](dm-2-5.md#b72)，[196](dm-2-review.md#b18)，[934](dm-13-5.md#b66)，[938](dm-13-review.md#b0)
 
 <a id="b552"></a>
 
-算术基本定理，[272](../../original/25.pdf#page=296)，[325](../../original/25.pdf#page=349)，[357](../../original/25.pdf#page=381)
+算术基本定理，[272](dm-4-3.md#b9)，[325](dm-4-review.md#b50)，[357](dm-5-2.md#b28)
 
 <a id="b553"></a>
 
-模糊集，[146](../../original/25.pdf#page=170)
+模糊集，[146](dm-2-2.md#b326)
 
 <a id="b554"></a>
 
-模糊集的补集，[146](../../original/25.pdf#page=170)
+模糊集的补集，[146](dm-2-2.md#b326)
 
 <a id="b555"></a>
 
-模糊集的交集，[146](../../original/25.pdf#page=170)
+模糊集的交集，[146](dm-2-2.md#b326)
 
 <a id="b556"></a>
 
-模糊集的并集，[146](../../original/25.pdf#page=170)
+模糊集的并集，[146](dm-2-2.md#b326)
 
 <a id="b557"></a>
 
-盖尔–沙普利算法，[216](../../original/25.pdf#page=240)
+盖尔–沙普利算法，[216](dm-3-1.md#b216)
 
 <a id="b558"></a>
 
-赌博，[469](../../original/25.pdf#page=493)
+赌博，[469](dm-7-intro.md#b0)
 
 <a id="b559"></a>
 
-博弈树，[800](../../original/25.pdf#page=824)–[805](../../original/25.pdf#page=829)，[841](../../original/25.pdf#page=865)
+博弈树，[800](dm-11-2.md#b57)–[805](dm-11-2.md#b99)，[841](dm-11-review.md#b0)
 
 <a id="b560"></a>
 
-逻辑门，[22](../../original/25.pdf#page=46)，[115](../../original/25.pdf#page=139)，[858](../../original/25.pdf#page=882)–[863](../../original/25.pdf#page=887)
+逻辑门，[22](dm-1-2.md#b52)，[115](dm-1-8.md#b251)，[858](dm-12-2.md#b38)–[863](dm-12-3.md#b42)
 
 <a id="b561"></a>
 
-AND, [22](../../original/25.pdf#page=46), [859](../../original/25.pdf#page=883), [879](../../original/25.pdf#page=903)
+AND, [22](dm-1-2.md#b52), [859](dm-12-3.md#b2), [879](dm-12-4.md#b188)
 
 <a id="b562"></a>
 
-NOT, [22](../../original/25.pdf#page=46)
+NOT, [22](dm-1-2.md#b52)
 
 <a id="b563"></a>
 
-OR, [22](../../original/25.pdf#page=46), [859](../../original/25.pdf#page=883), [879](../../original/25.pdf#page=903)
+OR, [22](dm-1-2.md#b52), [859](dm-12-3.md#b2), [879](dm-12-4.md#b188)
 
 <a id="b564"></a>
 
-阈值门，[881](../../original/25.pdf#page=905)
+阈值门，[881](dm-12-review.md#b86)
 
 <a id="b565"></a>
 
-XOR, [881](../../original/25.pdf#page=905)
+XOR, [881](dm-12-review.md#b86)
 
 <a id="b566"></a>
 
-逻辑门网络，[859](../../original/25.pdf#page=883)
+逻辑门网络，[859](dm-12-3.md#b2)
 
 <a id="b567"></a>
 
-门网络实例，[861](../../original/25.pdf#page=885)–[862](../../original/25.pdf#page=886)
+门网络实例，[861](dm-12-3.md#b19)–[862](dm-12-3.md#b31)
 
 <a id="b568"></a>
 
-卡尔·弗里德里希·高斯，[255](../../original/25.pdf#page=279)
+卡尔·弗里德里希·高斯，[255](dm-4-1.md#b51)
 
 <a id="b569"></a>
 
-基因，[409](../../original/25.pdf#page=433)
+基因，[409](dm-6-1.md#b45)
 
 <a id="b570"></a>
 
-算法的通用性，[204](../../original/25.pdf#page=228)
+算法的通用性，[204](dm-3-1.md#b33)
 
 <a id="b571"></a>
 
@@ -2292,123 +2292,123 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b572"></a>
 
-存在概括，[80](../../original/25.pdf#page=104)
+存在概括，[80](dm-1-6.md#b84)
 
 <a id="b573"></a>
 
-全称概括，[79](../../original/25.pdf#page=103)–[80](../../original/25.pdf#page=104)
+全称概括，[79](dm-1-6.md#b70)–[80](dm-1-6.md#b84)
 
 <a id="b574"></a>
 
-广义组合，[445](../../original/25.pdf#page=469)–[454](../../original/25.pdf#page=478)
+广义组合，[445](dm-6-4.md#b170)–[454](dm-6-5.md#b110)
 
 <a id="b575"></a>
 
-广义归纳法，[377](../../original/25.pdf#page=401)–[378](../../original/25.pdf#page=402)
+广义归纳法，[377](dm-5-3.md#b145)–[378](dm-5-3.md#b164)
 
 <a id="b576"></a>
 
-广义排列，[445](../../original/25.pdf#page=469)–[454](../../original/25.pdf#page=478)
+广义排列，[445](dm-6-4.md#b170)–[454](dm-6-5.md#b110)
 
 <a id="b577"></a>
 
-广义鸽巢原理，[422](../../original/25.pdf#page=446)–[424](../../original/25.pdf#page=448)，[462](../../original/25.pdf#page=486)
+广义鸽巢原理，[422](dm-6-2.md#b18)–[424](dm-6-2.md#b44)，[462](dm-6-review.md#b15)
 
 <a id="b578"></a>
 
-生成函数，[563](../../original/25.pdf#page=587)–[575](../../original/25.pdf#page=599)，[592](../../original/25.pdf#page=616)
+生成函数，[563](dm-8-3.md#b159)–[575](dm-8-4.md#b179)，[592](dm-8-6.md#b132)
 
 <a id="b579"></a>
 
-生成函数与计数问题，[569](../../original/25.pdf#page=593)–[572](../../original/25.pdf#page=596)
+生成函数与计数问题，[569](dm-8-4.md#b75)–[572](dm-8-4.md#b124)
 
 <a id="b580"></a>
 
-指数生成函数，[577](../../original/25.pdf#page=601)
+指数生成函数，[577](dm-8-4.md#b294)
 
 <a id="b581"></a>
 
-普通生成函数，[564](../../original/25.pdf#page=588)
+普通生成函数，[564](dm-8-4.md#b5)
 
 <a id="b582"></a>
 
-概率生成函数，[578](../../original/25.pdf#page=602)
+概率生成函数，[578](dm-8-4.md#b343)
 
 <a id="b583"></a>
 
-用生成函数证明恒等式，[574](../../original/25.pdf#page=598)–[575](../../original/25.pdf#page=599)
+用生成函数证明恒等式，[574](dm-8-4.md#b161)–[575](dm-8-4.md#b179)
 
 <a id="b584"></a>
 
-用于递推关系的生成函数，[572](../../original/25.pdf#page=596)–[574](../../original/25.pdf#page=598)
+用于递推关系的生成函数，[572](dm-8-4.md#b124)–[574](dm-8-4.md#b161)
 
 <a id="b585"></a>
 
-基因测序，[409](../../original/25.pdf#page=433)
+基因测序，[409](dm-6-1.md#b45)
 
 <a id="b586"></a>
 
-基因组，[409](../../original/25.pdf#page=433)
+基因组，[409](dm-6-1.md#b45)
 
 <a id="b587"></a>
 
-克雷格·B. 金特里，[321](../../original/25.pdf#page=345)
+克雷格·B. 金特里，[321](dm-4-6.md#b144)
 
 <a id="b588"></a>
 
-几何分布，[510](../../original/25.pdf#page=534)–[511](../../original/25.pdf#page=535)，[520](../../original/25.pdf#page=544)
+几何分布，[510](dm-7-4.md#b102)–[511](dm-7-4.md#b116)，[520](dm-7-4.md#b297)
 
 <a id="b589"></a>
 
-几何平均数，[105](../../original/25.pdf#page=129)，[353](../../original/25.pdf#page=377)
+几何平均数，[105](dm-1-8.md#b109)，[353](dm-5-1.md#b370)
 
 <a id="b590"></a>
 
-等比数列，[166](../../original/25.pdf#page=190)
+等比数列，[166](dm-2-4.md#b14)
 
 <a id="b591"></a>
 
-等比数列的定义，[196](../../original/25.pdf#page=220)，[398](../../original/25.pdf#page=422)
+等比数列的定义，[196](dm-2-review.md#b18)，[398](dm-5-5.md#b69)
 
 <a id="b592"></a>
 
-等比数列求和，[339](../../original/25.pdf#page=363)–[340](../../original/25.pdf#page=364)
+等比数列求和，[339](dm-5-1.md#b92)–[340](dm-5-1.md#b110)
 
 <a id="b593"></a>
 
-等比数列各项之和，[174](../../original/25.pdf#page=198)
+等比数列各项之和，[174](dm-2-4.md#b131)
 
 <a id="b594"></a>
 
-等比级数，[174](../../original/25.pdf#page=198)
+等比级数，[174](dm-2-4.md#b131)
 
 <a id="b595"></a>
 
-巨型强连通分量（GSCC），[722](../../original/25.pdf#page=746)
+巨型强连通分量（GSCC），[722](dm-10-4.md#b83)
 
 <a id="b596"></a>
 
-数独中的已知数，[35](../../original/25.pdf#page=59)
+数独中的已知数，[35](dm-1-3.md#b110)
 
 <a id="b597"></a>
 
-克里斯蒂安·哥德巴赫，[279](../../original/25.pdf#page=303)
+克里斯蒂安·哥德巴赫，[279](dm-4-3.md#b84)
 
 <a id="b598"></a>
 
-哥德巴赫猜想，[279](../../original/25.pdf#page=303)
+哥德巴赫猜想，[279](dm-4-3.md#b84)
 
 <a id="b599"></a>
 
-戈洛姆自生成数列，[403](../../original/25.pdf#page=427)
+戈洛姆自生成数列，[403](dm-5-review.md#b160)
 
 <a id="b600"></a>
 
-传闲话问题，[353](../../original/25.pdf#page=377)
+传闲话问题，[353](dm-5-1.md#b370)
 
 <a id="b601"></a>
 
-优美树，[844](../../original/25.pdf#page=868)
+优美树，[844](dm-11-review.md#b123)
 
 <a id="b602"></a>
 
@@ -2416,143 +2416,143 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b603"></a>
 
-二义文法，[940](../../original/25.pdf#page=964)
+二义文法，[940](dm-13-review.md#b86)
 
 <a id="b604"></a>
 
-巴科斯–瑙尔范式，[892](../../original/25.pdf#page=916)–[894](../../original/25.pdf#page=918)
+巴科斯–瑙尔范式，[892](dm-13-1.md#b78)–[894](dm-13-1.md#b113)
 
 <a id="b605"></a>
 
-上下文无关文法，[889](../../original/25.pdf#page=913)，[938](../../original/25.pdf#page=962)
+上下文无关文法，[889](dm-13-1.md#b45)，[938](dm-13-review.md#b0)
 
 <a id="b606"></a>
 
-上下文有关文法，[889](../../original/25.pdf#page=913)
+上下文有关文法，[889](dm-13-1.md#b45)
 
 <a id="b607"></a>
 
-文法生成的语言，[888](../../original/25.pdf#page=912)
+文法生成的语言，[888](dm-13-1.md#b32)
 
 <a id="b608"></a>
 
-单调文法，[890](../../original/25.pdf#page=914)
+单调文法，[890](dm-13-1.md#b56)
 
 <a id="b609"></a>
 
-非收缩文法，[890](../../original/25.pdf#page=914)
+非收缩文法，[890](dm-13-1.md#b56)
 
 <a id="b610"></a>
 
-短语结构文法，[886](../../original/25.pdf#page=910)–[890](../../original/25.pdf#page=914)
+短语结构文法，[886](dm-13-1.md#b3)–[890](dm-13-1.md#b56)
 
 <a id="b611"></a>
 
-文法的产生式，[887](../../original/25.pdf#page=911)
+文法的产生式，[887](dm-13-1.md#b24)
 
 <a id="b612"></a>
 
-正则文法，[889](../../original/25.pdf#page=913)，[921](../../original/25.pdf#page=945)–[923](../../original/25.pdf#page=947)，[938](../../original/25.pdf#page=962)
+正则文法，[889](dm-13-1.md#b45)，[921](dm-13-4.md#b49)–[923](dm-13-4.md#b61)，[938](dm-13-review.md#b0)
 
 <a id="b613"></a>
 
-0 型文法，[889](../../original/25.pdf#page=913)，[890](../../original/25.pdf#page=914)，[938](../../original/25.pdf#page=962)
+0 型文法，[889](dm-13-1.md#b45)，[890](dm-13-1.md#b56)，[938](dm-13-review.md#b0)
 
 <a id="b614"></a>
 
-[1](../../original/25.pdf#page=25) 型文法，[889](../../original/25.pdf#page=913)，[890](../../original/25.pdf#page=914)，[938](../../original/25.pdf#page=962)
+[1](dm-1-intro.md#b0) 型文法，[889](dm-13-1.md#b45)，[890](dm-13-1.md#b56)，[938](dm-13-review.md#b0)
 
 <a id="b615"></a>
 
-[2](../../original/25.pdf#page=26) 型文法，[889](../../original/25.pdf#page=913)，[890](../../original/25.pdf#page=914)，[938](../../original/25.pdf#page=962)
+[2](dm-1-1.md#b3) 型文法，[889](dm-13-1.md#b45)，[890](dm-13-1.md#b56)，[938](dm-13-review.md#b0)
 
 <a id="b616"></a>
 
-[3](../../original/25.pdf#page=27) 型文法，[889](../../original/25.pdf#page=913)，[890](../../original/25.pdf#page=914)，[938](../../original/25.pdf#page=962)
+[3](dm-1-1.md#b24) 型文法，[889](dm-13-1.md#b45)，[890](dm-13-1.md#b56)，[938](dm-13-review.md#b0)
 
 <a id="b617"></a>
 
-文法的用途，[886](../../original/25.pdf#page=910)
+文法的用途，[886](dm-13-1.md#b3)
 
 <a id="b618"></a>
 
-希尔伯特大饭店，[181](../../original/25.pdf#page=205)–[182](../../original/25.pdf#page=206)
+希尔伯特大饭店，[181](dm-2-5.md#b16)–[182](dm-2-5.md#b29)
 
 <a id="b619"></a>
 
-可图化序列，[701](../../original/25.pdf#page=725)
+可图化序列，[701](dm-10-2.md#b228)
 
 <a id="b620"></a>
 
-图，[673](../../original/25.pdf#page=697)–[772](../../original/25.pdf#page=796)
+图，[673](dm-10-intro.md#b0)–[772](dm-10-review.md#b48)
 
 <a id="b621"></a>
 
-学术合作图，[677](../../original/25.pdf#page=701)
+学术合作图，[677](dm-10-1.md#b39)
 
 <a id="b622"></a>
 
-相识图，[677](../../original/25.pdf#page=701)，[715](../../original/25.pdf#page=739)
+相识图，[677](dm-10-1.md#b39)，[715](dm-10-4.md#b8)
 
 <a id="b623"></a>
 
-航线图，[679](../../original/25.pdf#page=703)
+航线图，[679](dm-10-1.md#b57)
 
 <a id="b624"></a>
 
-图的带宽，[776](../../original/25.pdf#page=800)
+图的带宽，[776](dm-10-review.md#b207)
 
 <a id="b625"></a>
 
-双连通图，[719](../../original/25.pdf#page=743)
+双连通图，[719](dm-10-4.md#b51)
 
 <a id="b626"></a>
 
-二分图，[689](../../original/25.pdf#page=713)–[694](../../original/25.pdf#page=718)，[771](../../original/25.pdf#page=795)
+二分图，[689](dm-10-2.md#b49)–[694](dm-10-2.md#b103)，[771](dm-10-review.md#b0)
 
 <a id="b627"></a>
 
-通话图，[678](../../original/25.pdf#page=702)
+通话图，[678](dm-10-1.md#b46)
 
 <a id="b628"></a>
 
-<em>k</em> 色临界图，[769](../../original/25.pdf#page=793)
+<em>k</em> 色临界图，[769](dm-10-8.md#b93)
 
 <a id="b629"></a>
 
-图的色数，[763](../../original/25.pdf#page=787)
+图的色数，[763](dm-10-8.md#b7)
 
 <a id="b630"></a>
 
-图中的回路，[714](../../original/25.pdf#page=738)
+图中的回路，[714](dm-10-3.md#b271)
 
 <a id="b631"></a>
 
-引用图，[678](../../original/25.pdf#page=702)–[679](../../original/25.pdf#page=703)
+引用图，[678](dm-10-1.md#b46)–[679](dm-10-1.md#b57)
 
 <a id="b632"></a>
 
-合作图，[677](../../original/25.pdf#page=701)，[716](../../original/25.pdf#page=740)
+合作图，[677](dm-10-1.md#b39)，[716](dm-10-4.md#b17)
 
 <a id="b633"></a>
 
-图的着色，[762](../../original/25.pdf#page=786)–[767](../../original/25.pdf#page=791)，[772](../../original/25.pdf#page=796)，[828](../../original/25.pdf#page=852)–[829](../../original/25.pdf#page=853)
+图的着色，[762](dm-10-7.md#b151)–[767](dm-10-8.md#b51)，[772](dm-10-review.md#b48)，[828](dm-11-4.md#b63)–[829](dm-11-4.md#b71)
 
 <a id="b634"></a>
 
-补图，[702](../../original/25.pdf#page=726)
+补图，[702](dm-10-2.md#b278)
 
 <a id="b635"></a>
 
-完全图，[688](../../original/25.pdf#page=712)
+完全图，[688](dm-10-2.md#b36)
 
 <a id="b636"></a>
 
-完全 <em>m</em> 分图，[774](../../original/25.pdf#page=798)
+完全 <em>m</em> 分图，[774](dm-10-review.md#b132)
 
 <a id="b637"></a>
 
-图的连通分量，[717](../../original/25.pdf#page=741)–[718](../../original/25.pdf#page=742)
+图的连通分量，[717](dm-10-4.md#b26)–[718](dm-10-4.md#b39)
 
 <a id="b638"></a>
 
@@ -2560,23 +2560,23 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b639"></a>
 
-图的割集，[843](../../original/25.pdf#page=867)
+图的割集，[843](dm-11-review.md#b88)
 
 <a id="b640"></a>
 
-图的定义，[673](../../original/25.pdf#page=697)
+图的定义，[673](dm-10-intro.md#b0)
 
 <a id="b641"></a>
 
-图的度序列，[701](../../original/25.pdf#page=725)
+图的度序列，[701](dm-10-2.md#b228)
 
 <a id="b642"></a>
 
-带诊断线路的图，[674](../../original/25.pdf#page=698)
+带诊断线路的图，[674](dm-10-1.md#b5)
 
 <a id="b643"></a>
 
-图的直径，[777](../../original/25.pdf#page=801)
+图的直径，[777](dm-10-review.md#b242)
 
 <a id="b644"></a>
 
@@ -2584,7 +2584,7 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b645"></a>
 
-对偶图，[762](../../original/25.pdf#page=786)
+对偶图，[762](dm-10-7.md#b151)
 
 <a id="b646"></a>
 
@@ -2592,71 +2592,71 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b647"></a>
 
-图中的欧拉回路，[728](../../original/25.pdf#page=752)–[734](../../original/25.pdf#page=758)
+图中的欧拉回路，[728](dm-10-4.md#b244)–[734](dm-10-5.md#b61)
 
 <a id="b648"></a>
 
-图中的欧拉路径，[728](../../original/25.pdf#page=752)–[734](../../original/25.pdf#page=758)
+图中的欧拉路径，[728](dm-10-4.md#b244)–[734](dm-10-5.md#b61)
 
 <a id="b649"></a>
 
-有限图，[673](../../original/25.pdf#page=697)
+有限图，[673](dm-10-intro.md#b0)
 
 <a id="b650"></a>
 
-朋友关系图，[677](../../original/25.pdf#page=701)
+朋友关系图，[677](dm-10-1.md#b39)
 
 <a id="b651"></a>
 
-好莱坞图，[677](../../original/25.pdf#page=701)
+好莱坞图，[677](dm-10-1.md#b39)
 
 <a id="b652"></a>
 
-同胚图，[758](../../original/25.pdf#page=782)–[759](../../original/25.pdf#page=783)
+同胚图，[758](dm-10-7.md#b57)–[759](dm-10-7.md#b75)
 
 <a id="b653"></a>
 
-无限图，[673](../../original/25.pdf#page=697)
+无限图，[673](dm-10-intro.md#b0)
 
 <a id="b654"></a>
 
-影响图，[677](../../original/25.pdf#page=701)
+影响图，[677](dm-10-1.md#b39)
 
 <a id="b655"></a>
 
-相交图，[683](../../original/25.pdf#page=707)
+相交图，[683](dm-10-1.md#b96)
 
 <a id="b656"></a>
 
-同构图，[703](../../original/25.pdf#page=727)，[706](../../original/25.pdf#page=730)–[710](../../original/25.pdf#page=734)
+同构图，[703](dm-10-3.md#b0)，[706](dm-10-3.md#b51)–[710](dm-10-3.md#b103)
 
 <a id="b657"></a>
 
-<em>k</em> 连通图，[719](../../original/25.pdf#page=743)，[772](../../original/25.pdf#page=796)
+<em>k</em> 连通图，[719](dm-10-4.md#b51)，[772](dm-10-review.md#b48)
 
 <a id="b658"></a>
 
-<em>k</em> 重着色，[770](../../original/25.pdf#page=794)
+<em>k</em> 重着色，[770](dm-10-8.md#b117)
 
 <a id="b659"></a>
 
-混合图，[675](../../original/25.pdf#page=699)，[676](../../original/25.pdf#page=700)
+混合图，[675](dm-10-1.md#b15)，[676](dm-10-1.md#b26)
 
 <a id="b660"></a>
 
-图模型，[676](../../original/25.pdf#page=700)–[682](../../original/25.pdf#page=706)
+图模型，[676](dm-10-1.md#b26)–[682](dm-10-1.md#b84)
 
 <a id="b661"></a>
 
-模块依赖图，[679](../../original/25.pdf#page=703)
+模块依赖图，[679](dm-10-1.md#b57)
 
 <a id="b662"></a>
 
-图的单调递减性质，[777](../../original/25.pdf#page=801)
+图的单调递减性质，[777](dm-10-review.md#b242)
 
 <a id="b663"></a>
 
-图的单调递增性质，[777](../../original/25.pdf#page=801)
+图的单调递增性质，[777](dm-10-review.md#b242)
 
 <a id="b664"></a>
 
@@ -2664,67 +2664,67 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b665"></a>
 
-带多条线路的图，[674](../../original/25.pdf#page=698)
+带多条线路的图，[674](dm-10-1.md#b5)
 
 <a id="b666"></a>
 
-带多条单向线路的图，[675](../../original/25.pdf#page=699)
+带多条单向线路的图，[675](dm-10-1.md#b15)
 
 <a id="b667"></a>
 
-图中的邻点，[685](../../original/25.pdf#page=709)
+图中的邻点，[685](dm-10-2.md#b0)
 
 <a id="b668"></a>
 
-生态位重叠图，[680](../../original/25.pdf#page=704)，[681](../../original/25.pdf#page=705)
+生态位重叠图，[680](dm-10-1.md#b68)，[681](dm-10-1.md#b76)
 
 <a id="b669"></a>
 
-非同构图，[706](../../original/25.pdf#page=730)
+非同构图，[706](dm-10-3.md#b51)
 
 <a id="b670"></a>
 
-非平面图，[758](../../original/25.pdf#page=782)
+非平面图，[758](dm-10-7.md#b57)
 
 <a id="b671"></a>
 
-不可分图，[718](../../original/25.pdf#page=742)，[771](../../original/25.pdf#page=795)
+不可分图，[718](dm-10-4.md#b39)，[771](dm-10-review.md#b0)
 
 <a id="b672"></a>
 
-图中的路径，[714](../../original/25.pdf#page=738)–[716](../../original/25.pdf#page=740)
+图中的路径，[714](dm-10-3.md#b271)–[716](dm-10-4.md#b17)
 
 <a id="b673"></a>
 
-彼得森图，[741](../../original/25.pdf#page=765)
+彼得森图，[741](dm-10-5.md#b179)
 
 <a id="b674"></a>
 
-平面图，[753](../../original/25.pdf#page=777)–[760](../../original/25.pdf#page=784)，[772](../../original/25.pdf#page=796)
+平面图，[753](dm-10-6.md#b116)–[760](dm-10-7.md#b87)，[772](dm-10-review.md#b48)
 
 <a id="b675"></a>
 
-优先关系图，[679](../../original/25.pdf#page=703)
+优先关系图，[679](dm-10-1.md#b57)
 
 <a id="b676"></a>
 
-蛋白质相互作用图，[680](../../original/25.pdf#page=704)，[681](../../original/25.pdf#page=705)
+蛋白质相互作用图，[680](dm-10-1.md#b68)，[681](dm-10-1.md#b76)
 
 <a id="b677"></a>
 
-伪图，[675](../../original/25.pdf#page=699)，[676](../../original/25.pdf#page=700)，[771](../../original/25.pdf#page=795)
+伪图，[675](dm-10-1.md#b15)，[676](dm-10-1.md#b26)，[771](dm-10-review.md#b0)
 
 <a id="b678"></a>
 
-图的半径，[777](../../original/25.pdf#page=801)
+图的半径，[777](dm-10-review.md#b242)
 
 <a id="b679"></a>
 
-正则图，[702](../../original/25.pdf#page=726)，[771](../../original/25.pdf#page=795)
+正则图，[702](dm-10-2.md#b278)，[771](dm-10-review.md#b0)
 
 <a id="b680"></a>
 
-图的表示，[703](../../original/25.pdf#page=727)–[711](../../original/25.pdf#page=735)
+图的表示，[703](dm-10-3.md#b0)–[711](dm-10-3.md#b146)
 
 <a id="b681"></a>
 
@@ -2732,31 +2732,31 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b682"></a>
 
-简单有向图，[675](../../original/25.pdf#page=699)，[676](../../original/25.pdf#page=700)，[771](../../original/25.pdf#page=795)
+简单有向图，[675](dm-10-1.md#b15)，[676](dm-10-1.md#b26)，[771](dm-10-review.md#b0)
 
 <a id="b683"></a>
 
-图的生成森林，[834](../../original/25.pdf#page=858)
+图的生成森林，[834](dm-11-4.md#b168)
 
 <a id="b684"></a>
 
-稀疏图，[705](../../original/25.pdf#page=729)，[711](../../original/25.pdf#page=735)
+稀疏图，[705](dm-10-3.md#b35)，[711](dm-10-3.md#b146)
 
 <a id="b685"></a>
 
-强连通图，[721](../../original/25.pdf#page=745)
+强连通图，[721](dm-10-4.md#b71)
 
 <a id="b686"></a>
 
-图的子图，[697](../../original/25.pdf#page=721)，[771](../../original/25.pdf#page=795)
+图的子图，[697](dm-10-2.md#b134)，[771](dm-10-review.md#b0)
 
 <a id="b687"></a>
 
-图论术语，[676](../../original/25.pdf#page=700)，[685](../../original/25.pdf#page=709)–[688](../../original/25.pdf#page=712)
+图论术语，[676](dm-10-1.md#b26)，[685](dm-10-2.md#b0)–[688](dm-10-2.md#b36)
 
 <a id="b688"></a>
 
-底层无向图，[688](../../original/25.pdf#page=712)
+底层无向图，[688](dm-10-2.md#b36)
 
 <a id="b689"></a>
 
@@ -2764,7 +2764,7 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b690"></a>
 
-图的并，[698](../../original/25.pdf#page=722)–[699](../../original/25.pdf#page=723)，[771](../../original/25.pdf#page=795)
+图的并，[698](dm-10-2.md#b151)–[699](dm-10-2.md#b163)，[771](dm-10-review.md#b0)
 
 <a id="b691"></a>
 
@@ -2772,11 +2772,11 @@ XOR, [881](../../original/25.pdf#page=905)
 
 <a id="b692"></a>
 
-弱连通图，[721](../../original/25.pdf#page=745)
+弱连通图，[721](dm-10-4.md#b71)
 
 <a id="b693"></a>
 
-万维网图，[678](../../original/25.pdf#page=702)，[722](../../original/25.pdf#page=746)
+万维网图，[678](dm-10-1.md#b46)，[722](dm-10-4.md#b83)
 
 <a id="b694"></a>
 

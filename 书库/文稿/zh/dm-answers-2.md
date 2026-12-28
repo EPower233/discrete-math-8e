@@ -928,13 +928,13 @@
 
 <a id="b159"></a>
 
-<strong>15.</strong> 假设 <em>B</em> 可数。于是，
+<strong>15.</strong> 假设 <em>B</em> 可数。
 
 [原题](dm-2-5.md#b127)
 
 <a id="b160"></a>
 
-<em>B</em> 中的元素可以依次列为 <em>b</em><sub>1</sub><em>, b</em><sub>2</sub><em>, b</em><sub>3</sub>，…。因为 <em>A</em> 是 <em>B</em> 的子集，所以从 {<em>b</em><sub><em>n</em></sub>} 中取出所有属于 <em>A</em> 的项所组成的子序列，就能列出 <em>A</em> 的所有元素。由于 <em>A</em> 不可数，这是不可能的。
+于是，<em>B</em> 中的元素可以依次列为 <em>b</em><sub>1</sub><em>, b</em><sub>2</sub><em>, b</em><sub>3</sub>，…。因为 <em>A</em> 是 <em>B</em> 的子集，所以从 {<em>b</em><sub><em>n</em></sub>} 中取出所有属于 <em>A</em> 的项所组成的子序列，就能列出 <em>A</em> 的所有元素。由于 <em>A</em> 不可数，这是不可能的。
 
 <a id="b161"></a>
 

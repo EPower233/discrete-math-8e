@@ -4,55 +4,55 @@
 
 <a id="b0"></a>
 
-Self-converse directed graph, [775](../../original/25.pdf#page=799)
+Self-converse directed graph, [775](dm-10-review.md#b168)
 
 <a id="b1"></a>
 
-Self-dual Boolean function, [880](../../original/25.pdf#page=904)
+Self-dual Boolean function, [880](dm-12-review.md#b27)
 
 <a id="b2"></a>
 
-Self-generating sequences, [403](../../original/25.pdf#page=427)
+Self-generating sequences, [403](dm-5-review.md#b160)
 
 <a id="b3"></a>
 
-Semantic networks, [681](../../original/25.pdf#page=705)–[682](../../original/25.pdf#page=706)
+Semantic networks, [681](dm-10-1.md#b76)–[682](dm-10-1.md#b84)
 
 <a id="b4"></a>
 
-Semantic relation, [681](../../original/25.pdf#page=705)
+Semantic relation, [681](dm-10-1.md#b76)
 
 <a id="b5"></a>
 
-Semantics, [885](../../original/25.pdf#page=909)
+Semantics, [885](dm-13-intro.md#b0)
 
 <a id="b6"></a>
 
-Sentence, [886](../../original/25.pdf#page=910), [887](../../original/25.pdf#page=911)
+Sentence, [886](dm-13-1.md#b3), [887](dm-13-1.md#b24)
 
 <a id="b7"></a>
 
-Sentential variables, [2](../../original/25.pdf#page=26)
+Sentential variables, [2](dm-1-1.md#b3)
 
 <a id="b8"></a>
 
-Separating set, [718](../../original/25.pdf#page=742)
+Separating set, [718](dm-10-4.md#b39)
 
 <a id="b9"></a>
 
-Sequences, [121](../../original/25.pdf#page=145), [165](../../original/25.pdf#page=189)–[172](../../original/25.pdf#page=196), [398](../../original/25.pdf#page=422)
+Sequences, [121](dm-2-intro.md#b0), [165](dm-2-4.md#b0)–[172](dm-2-4.md#b100), [398](dm-5-5.md#b69)
 
 <a id="b10"></a>
 
-definition of, [165](../../original/25.pdf#page=189), [196](../../original/25.pdf#page=220)
+definition of, [165](dm-2-4.md#b0), [196](dm-2-review.md#b18)
 
 <a id="b11"></a>
 
-Fibonacci, [167](../../original/25.pdf#page=191)–[168](../../original/25.pdf#page=192)
+Fibonacci, [167](dm-2-4.md#b34)–[168](dm-2-4.md#b47)
 
 <a id="b12"></a>
 
-finding maximum and minimum of, [554](../../original/25.pdf#page=578)
+finding maximum and minimum of, [554](dm-8-3.md#b4)
 
 <a id="b13"></a>
 
@@ -60,23 +60,23 @@ generating functions for. <em>See</em> Generating functions
 
 <a id="b14"></a>
 
-Golomb’s self-generating, [403](../../original/25.pdf#page=427)
+Golomb’s self-generating, [403](dm-5-review.md#b160)
 
 <a id="b15"></a>
 
-graphic, [701](../../original/25.pdf#page=725)
+graphic, [701](dm-10-2.md#b228)
 
 <a id="b16"></a>
 
-integer, [170](../../original/25.pdf#page=194)–[172](../../original/25.pdf#page=196)
+integer, [170](dm-2-4.md#b74)–[172](dm-2-4.md#b100)
 
 <a id="b17"></a>
 
-Lucas, [171](../../original/25.pdf#page=195)
+Lucas, [171](dm-2-4.md#b92)
 
 <a id="b18"></a>
 
-notation, [165](../../original/25.pdf#page=189)
+notation, [165](dm-2-4.md#b0)
 
 <a id="b19"></a>
 
@@ -84,27 +84,27 @@ recurrence relations. <em>See</em> Recurrence relations
 
 <a id="b20"></a>
 
-self-generating, [403](../../original/25.pdf#page=427)
+self-generating, [403](dm-5-review.md#b160)
 
 <a id="b21"></a>
 
-strictly decreasing, [425](../../original/25.pdf#page=449)
+strictly decreasing, [425](dm-6-2.md#b53)
 
 <a id="b22"></a>
 
-strictly increasing, [424](../../original/25.pdf#page=448)
+strictly increasing, [424](dm-6-2.md#b44)
 
 <a id="b23"></a>
 
-unimodal, [595](../../original/25.pdf#page=619)
+unimodal, [595](dm-8-review.md#b109)
 
 <a id="b24"></a>
 
-Sequential search algorithm, [204](../../original/25.pdf#page=228)
+Sequential search algorithm, [204](dm-3-1.md#b33)
 
 <a id="b25"></a>
 
-Serial algorithms, [695](../../original/25.pdf#page=719)
+Serial algorithms, [695](dm-10-2.md#b116)
 
 <a id="b26"></a>
 
@@ -112,131 +112,131 @@ Series
 
 <a id="b27"></a>
 
-geometric, [174](../../original/25.pdf#page=198)
+geometric, [174](dm-2-4.md#b131)
 
 <a id="b28"></a>
 
-harmonic, [342](../../original/25.pdf#page=366)
+harmonic, [342](dm-5-1.md#b149)
 
 <a id="b29"></a>
 
-infinite, [176](../../original/25.pdf#page=200)–[177](../../original/25.pdf#page=201)
+infinite, [176](dm-2-4.md#b168)–[177](dm-2-4.md#b181)
 
 <a id="b30"></a>
 
-power, [564](../../original/25.pdf#page=588)–[567](../../original/25.pdf#page=591)
+power, [564](dm-8-4.md#b5)–[567](dm-8-4.md#b57)
 
 <a id="b31"></a>
 
-Set builder notation, [122](../../original/25.pdf#page=146), [195](../../original/25.pdf#page=219)
+Set builder notation, [122](dm-2-1.md#b2), [195](dm-2-6.md#b148)
 
 <a id="b32"></a>
 
-Set equality, [195](../../original/25.pdf#page=219)
+Set equality, [195](dm-2-6.md#b148)
 
 <a id="b33"></a>
 
-Set identities, [136](../../original/25.pdf#page=160)–[139](../../original/25.pdf#page=163)
+Set identities, [136](dm-2-2.md#b46)–[139](dm-2-2.md#b86)
 
 <a id="b34"></a>
 
-absorption laws for, [136](../../original/25.pdf#page=160)
+absorption laws for, [136](dm-2-2.md#b46)
 
 <a id="b35"></a>
 
-associative laws for, [136](../../original/25.pdf#page=160)
+associative laws for, [136](dm-2-2.md#b46)
 
 <a id="b36"></a>
 
-commutative laws for, [136](../../original/25.pdf#page=160)
+commutative laws for, [136](dm-2-2.md#b46)
 
 <a id="b37"></a>
 
-complementation law for, [136](../../original/25.pdf#page=160)
+complementation law for, [136](dm-2-2.md#b46)
 
 <a id="b38"></a>
 
-complement laws for, [136](../../original/25.pdf#page=160)
+complement laws for, [136](dm-2-2.md#b46)
 
 <a id="b39"></a>
 
-De Morgan’s laws for, [136](../../original/25.pdf#page=160)
+De Morgan’s laws for, [136](dm-2-2.md#b46)
 
 <a id="b40"></a>
 
-distributive laws for, [136](../../original/25.pdf#page=160)
+distributive laws for, [136](dm-2-2.md#b46)
 
 <a id="b41"></a>
 
-domination laws for, [136](../../original/25.pdf#page=160)
+domination laws for, [136](dm-2-2.md#b46)
 
 <a id="b42"></a>
 
-idempotent laws for, [136](../../original/25.pdf#page=160)
+idempotent laws for, [136](dm-2-2.md#b46)
 
 <a id="b43"></a>
 
-identity laws for, [136](../../original/25.pdf#page=160)
+identity laws for, [136](dm-2-2.md#b46)
 
 <a id="b44"></a>
 
-methods of proving, [139](../../original/25.pdf#page=163)
+methods of proving, [139](dm-2-2.md#b86)
 
 <a id="b45"></a>
 
-Sets, [121](../../original/25.pdf#page=145)–[131](../../original/25.pdf#page=155), [195](../../original/25.pdf#page=219)
+Sets, [121](dm-2-intro.md#b0)–[131](dm-2-1.md#b144), [195](dm-2-6.md#b148)
 
 <a id="b46"></a>
 
-atomic, [137](../../original/25.pdf#page=161)
+atomic, [137](dm-2-2.md#b54)
 
 <a id="b47"></a>
 
-cardinality of, [127](../../original/25.pdf#page=151), [179](../../original/25.pdf#page=203)–[186](../../original/25.pdf#page=210), [195](../../original/25.pdf#page=219)
+cardinality of, [127](dm-2-1.md#b77), [179](dm-2-4.md#b327)–[186](dm-2-5.md#b84), [195](dm-2-6.md#b148)
 
 <a id="b48"></a>
 
-Cartesian products of, [128](../../original/25.pdf#page=152)–[130](../../original/25.pdf#page=154)
+Cartesian products of, [128](dm-2-1.md#b95)–[130](dm-2-1.md#b127)
 
 <a id="b49"></a>
 
-complement of, [135](../../original/25.pdf#page=159), [136](../../original/25.pdf#page=160), [196](../../original/25.pdf#page=220)
+complement of, [135](dm-2-2.md#b25), [136](dm-2-2.md#b46), [196](dm-2-review.md#b18)
 
 <a id="b50"></a>
 
-of complex numbers, [123](../../original/25.pdf#page=147)
+of complex numbers, [123](dm-2-1.md#b22)
 
 <a id="b51"></a>
 
-computer representation of, [141](../../original/25.pdf#page=165)–[142](../../original/25.pdf#page=166)
+computer representation of, [141](dm-2-2.md#b119)–[142](dm-2-2.md#b133)
 
 <a id="b52"></a>
 
-countable, [180](../../original/25.pdf#page=204)–[183](../../original/25.pdf#page=207), [196](../../original/25.pdf#page=220)
+countable, [180](dm-2-5.md#b3)–[183](dm-2-5.md#b41), [196](dm-2-review.md#b18)
 
 <a id="b53"></a>
 
-definition of, [122](../../original/25.pdf#page=146)
+definition of, [122](dm-2-1.md#b2)
 
 <a id="b54"></a>
 
-difference of, [135](../../original/25.pdf#page=159), [136](../../original/25.pdf#page=160), [196](../../original/25.pdf#page=220)
+difference of, [135](dm-2-2.md#b25), [136](dm-2-2.md#b46), [196](dm-2-review.md#b18)
 
 <a id="b55"></a>
 
-disjoint, [134](../../original/25.pdf#page=158)
+disjoint, [134](dm-2-2.md#b8)
 
 <a id="b56"></a>
 
-elements/members of, [122](../../original/25.pdf#page=146)
+elements/members of, [122](dm-2-1.md#b2)
 
 <a id="b57"></a>
 
-empty, [124](../../original/25.pdf#page=148), [195](../../original/25.pdf#page=219)
+empty, [124](dm-2-1.md#b37), [195](dm-2-6.md#b148)
 
 <a id="b58"></a>
 
-equality of, [123](../../original/25.pdf#page=147), [195](../../original/25.pdf#page=219)
+equality of, [123](dm-2-1.md#b22), [195](dm-2-6.md#b148)
 
 <a id="b59"></a>
 
@@ -244,11 +244,11 @@ finite. <em>See</em> Finite sets
 
 <a id="b60"></a>
 
-fuzzy, [146](../../original/25.pdf#page=170)
+fuzzy, [146](dm-2-2.md#b326)
 
 <a id="b61"></a>
 
-guarding, [770](../../original/25.pdf#page=794)
+guarding, [770](dm-10-8.md#b117)
 
 <a id="b62"></a>
 
@@ -256,43 +256,43 @@ identities. <em>See</em> Set identities
 
 <a id="b63"></a>
 
-infinite, [121](../../original/25.pdf#page=145), [127](../../original/25.pdf#page=151), [195](../../original/25.pdf#page=219)
+infinite, [121](dm-2-intro.md#b0), [127](dm-2-1.md#b77), [195](dm-2-6.md#b148)
 
 <a id="b64"></a>
 
-of integers, [122](../../original/25.pdf#page=146)
+of integers, [122](dm-2-1.md#b2)
 
 <a id="b65"></a>
 
-intersection of, [134](../../original/25.pdf#page=158), [139](../../original/25.pdf#page=163)–[141](../../original/25.pdf#page=165), [196](../../original/25.pdf#page=220)
+intersection of, [134](dm-2-2.md#b8), [139](dm-2-2.md#b86)–[141](dm-2-2.md#b119), [196](dm-2-review.md#b18)
 
 <a id="b66"></a>
 
-language of, [121](../../original/25.pdf#page=145)–[122](../../original/25.pdf#page=146)
+language of, [121](dm-2-intro.md#b0)–[122](dm-2-1.md#b2)
 
 <a id="b67"></a>
 
-linearly ordered, [651](../../original/25.pdf#page=675)
+linearly ordered, [651](dm-9-6.md#b12)
 
 <a id="b68"></a>
 
-naive theory, [124](../../original/25.pdf#page=148)
+naive theory, [124](dm-2-1.md#b37)
 
 <a id="b69"></a>
 
-of natural numbers, [121](../../original/25.pdf#page=145)
+of natural numbers, [121](dm-2-intro.md#b0)
 
 <a id="b70"></a>
 
-not recognized by finite-state automaton, [923](../../original/25.pdf#page=947)–[924](../../original/25.pdf#page=948)
+not recognized by finite-state automaton, [923](dm-13-4.md#b61)–[924](dm-13-4.md#b77)
 
 <a id="b71"></a>
 
-null, [124](../../original/25.pdf#page=148), [195](../../original/25.pdf#page=219)
+null, [124](dm-2-1.md#b37), [195](dm-2-6.md#b148)
 
 <a id="b72"></a>
 
-operations, [133](../../original/25.pdf#page=157)–[144](../../original/25.pdf#page=168)
+operations, [133](dm-2-1.md#b277)–[144](dm-2-2.md#b165)
 
 <a id="b73"></a>
 
@@ -300,255 +300,255 @@ partially ordered. <em>See</em> Partially ordered set
 
 <a id="b74"></a>
 
-partition of, [643](../../original/25.pdf#page=667)–[646](../../original/25.pdf#page=670)
+partition of, [643](dm-9-5.md#b55)–[646](dm-9-5.md#b97)
 
 <a id="b75"></a>
 
-power, [128](../../original/25.pdf#page=152), [196](../../original/25.pdf#page=220)
+power, [128](dm-2-1.md#b95), [196](dm-2-review.md#b18)
 
 <a id="b76"></a>
 
-product rule for, [462](../../original/25.pdf#page=486)
+product rule for, [462](dm-6-review.md#b15)
 
 <a id="b77"></a>
 
-recognization, Turing machine and, [929](../../original/25.pdf#page=953)–[930](../../original/25.pdf#page=954)
+recognization, Turing machine and, [929](dm-13-5.md#b23)–[930](dm-13-5.md#b30)
 
 <a id="b78"></a>
 
-recursive/inductive definitions of, [370](../../original/25.pdf#page=394)–[374](../../original/25.pdf#page=398), [399](../../original/25.pdf#page=423)
+recursive/inductive definitions of, [370](dm-5-3.md#b56)–[374](dm-5-3.md#b105), [399](dm-5-review.md#b6)
 
 <a id="b79"></a>
 
-regular, [917](../../original/25.pdf#page=941), [918](../../original/25.pdf#page=942), [921](../../original/25.pdf#page=945)–[923](../../original/25.pdf#page=947), [938](../../original/25.pdf#page=962)
+regular, [917](dm-13-3.md#b239), [918](dm-13-4.md#b8), [921](dm-13-4.md#b49)–[923](dm-13-4.md#b61), [938](dm-13-review.md#b0)
 
 <a id="b80"></a>
 
-relation of, [130](../../original/25.pdf#page=154)
+relation of, [130](dm-2-1.md#b127)
 
 <a id="b81"></a>
 
-relation on, [601](../../original/25.pdf#page=625)–[602](../../original/25.pdf#page=626)
+relation on, [601](dm-9-1.md#b14)–[602](dm-9-1.md#b27)
 
 <a id="b82"></a>
 
-roster method, [122](../../original/25.pdf#page=146)
+roster method, [122](dm-2-1.md#b2)
 
 <a id="b83"></a>
 
-separating, [718](../../original/25.pdf#page=742)
+separating, [718](dm-10-4.md#b39)
 
 <a id="b84"></a>
 
-singleton, [124](../../original/25.pdf#page=148)
+singleton, [124](dm-2-1.md#b37)
 
 <a id="b85"></a>
 
-size of, [127](../../original/25.pdf#page=151)
+size of, [127](dm-2-1.md#b77)
 
 <a id="b86"></a>
 
-of strings, [904](../../original/25.pdf#page=928)–[905](../../original/25.pdf#page=929)
+of strings, [904](dm-13-2.md#b111)–[905](dm-13-3.md#b12)
 
 <a id="b87"></a>
 
-successor of, [146](../../original/25.pdf#page=170)
+successor of, [146](dm-2-2.md#b326)
 
 <a id="b88"></a>
 
-totally ordered, [651](../../original/25.pdf#page=675)
+totally ordered, [651](dm-9-6.md#b12)
 
 <a id="b89"></a>
 
-uncountable, [180](../../original/25.pdf#page=204), [183](../../original/25.pdf#page=207)–[186](../../original/25.pdf#page=210), [196](../../original/25.pdf#page=220)
+uncountable, [180](dm-2-5.md#b3), [183](dm-2-5.md#b41)–[186](dm-2-5.md#b84), [196](dm-2-review.md#b18)
 
 <a id="b90"></a>
 
-union of, [133](../../original/25.pdf#page=157)–[134](../../original/25.pdf#page=158), [139](../../original/25.pdf#page=163)–[141](../../original/25.pdf#page=165), [196](../../original/25.pdf#page=220)
+union of, [133](dm-2-1.md#b277)–[134](dm-2-2.md#b8), [139](dm-2-2.md#b86)–[141](dm-2-2.md#b119), [196](dm-2-review.md#b18)
 
 <a id="b91"></a>
 
-universal, [124](../../original/25.pdf#page=148), [195](../../original/25.pdf#page=219)
+universal, [124](dm-2-1.md#b37), [195](dm-2-6.md#b148)
 
 <a id="b92"></a>
 
-well-ordered, [402](../../original/25.pdf#page=426), [651](../../original/25.pdf#page=675), [666](../../original/25.pdf#page=690)
+well-ordered, [402](dm-5-review.md#b128), [651](dm-9-6.md#b12), [666](dm-9-review.md#b33)
 
 <a id="b93"></a>
 
-Shaker sort, [246](../../original/25.pdf#page=270)
+Shaker sort, [246](dm-3-review.md#b59)
 
 <a id="b94"></a>
 
-Shamir, Adi, [315](../../original/25.pdf#page=339)
+Shamir, Adi, [315](dm-4-6.md#b67)
 
 <a id="b95"></a>
 
-Shannon, Claude Elwood, [848](../../original/25.pdf#page=872)
+Shannon, Claude Elwood, [848](dm-12-1.md#b10)
 
 <a id="b96"></a>
 
-Sheffer, Henry Maurice, [37](../../original/25.pdf#page=61)
+Sheffer, Henry Maurice, [37](dm-1-3.md#b135)
 
 <a id="b97"></a>
 
-Sheffer stroke, [37](../../original/25.pdf#page=61)
+Sheffer stroke, [37](dm-1-3.md#b135)
 
 <a id="b98"></a>
 
-Shift ciphers, [311](../../original/25.pdf#page=335), [312](../../original/25.pdf#page=336), [313](../../original/25.pdf#page=337), [324](../../original/25.pdf#page=348)
+Shift ciphers, [311](dm-4-6.md#b4), [312](dm-4-6.md#b22), [313](dm-4-6.md#b41), [324](dm-4-review.md#b0)
 
 <a id="b99"></a>
 
-Shortest-path algorithm, [744](../../original/25.pdf#page=768)–[749](../../original/25.pdf#page=773)
+Shortest-path algorithm, [744](dm-10-6.md#b5)–[749](dm-10-6.md#b48)
 
 <a id="b100"></a>
 
-Shortest-path problems, [743](../../original/25.pdf#page=767)–[751](../../original/25.pdf#page=775), [772](../../original/25.pdf#page=796)
+Shortest-path problems, [743](dm-10-5.md#b229)–[751](dm-10-6.md#b63), [772](dm-10-review.md#b48)
 
 <a id="b101"></a>
 
-Siblings, of vertex, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+Siblings, of vertex, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b102"></a>
 
-Sides, of polygon, [359](../../original/25.pdf#page=383)
+Sides, of polygon, [359](dm-5-2.md#b54)
 
 <a id="b103"></a>
 
-Sieve of Eratosthenes, [273](../../original/25.pdf#page=297)–[278](../../original/25.pdf#page=302), [324](../../original/25.pdf#page=348), [586](../../original/25.pdf#page=610)–[587](../../original/25.pdf#page=611), [592](../../original/25.pdf#page=616)
+Sieve of Eratosthenes, [273](dm-4-3.md#b20)–[278](dm-4-3.md#b74), [324](dm-4-review.md#b0), [586](dm-8-6.md#b11)–[587](dm-8-6.md#b32), [592](dm-8-6.md#b132)
 
 <a id="b104"></a>
 
-Signatures, digital, [320](../../original/25.pdf#page=344), [324](../../original/25.pdf#page=348)
+Signatures, digital, [320](dm-4-6.md#b134), [324](dm-4-review.md#b0)
 
 <a id="b105"></a>
 
-Signed integer, [894](../../original/25.pdf#page=918)
+Signed integer, [894](dm-13-1.md#b113)
 
 <a id="b106"></a>
 
-Signless Stirling numbers of the first kind, [453](../../original/25.pdf#page=477), [465](../../original/25.pdf#page=489)
+Signless Stirling numbers of the first kind, [453](dm-6-5.md#b101), [465](dm-6-review.md#b148)
 
 <a id="b107"></a>
 
-Simple directed graph, [675](../../original/25.pdf#page=699), [676](../../original/25.pdf#page=700), [771](../../original/25.pdf#page=795)
+Simple directed graph, [675](dm-10-1.md#b15), [676](dm-10-1.md#b26), [771](dm-10-review.md#b0)
 
 <a id="b108"></a>
 
-Simple graphs, [674](../../original/25.pdf#page=698), [676](../../original/25.pdf#page=700), [688](../../original/25.pdf#page=712)–[689](../../original/25.pdf#page=713), [771](../../original/25.pdf#page=795)
+Simple graphs, [674](dm-10-1.md#b5), [676](dm-10-1.md#b26), [688](dm-10-2.md#b36)–[689](dm-10-2.md#b49), [771](dm-10-review.md#b0)
 
 <a id="b109"></a>
 
-coloring of, [763](../../original/25.pdf#page=787)
+coloring of, [763](dm-10-8.md#b7)
 
 <a id="b110"></a>
 
-crossing number of, [761](../../original/25.pdf#page=785)
+crossing number of, [761](dm-10-7.md#b111)
 
 <a id="b111"></a>
 
-dense, [705](../../original/25.pdf#page=729)
+dense, [705](dm-10-3.md#b35)
 
 <a id="b112"></a>
 
-isomorphic graphs, [706](../../original/25.pdf#page=730)–[710](../../original/25.pdf#page=734)
+isomorphic graphs, [706](dm-10-3.md#b51)–[710](dm-10-3.md#b103)
 
 <a id="b113"></a>
 
-orientation of, [776](../../original/25.pdf#page=800)
+orientation of, [776](dm-10-review.md#b207)
 
 <a id="b114"></a>
 
-paths in, [715](../../original/25.pdf#page=739)
+paths in, [715](dm-10-4.md#b8)
 
 <a id="b115"></a>
 
-self-complementary, [712](../../original/25.pdf#page=736)
+self-complementary, [712](dm-10-3.md#b204)
 
 <a id="b116"></a>
 
-with spanning trees, [821](../../original/25.pdf#page=845)–[823](../../original/25.pdf#page=847)
+with spanning trees, [821](dm-11-3.md#b169)–[823](dm-11-4.md#b17)
 
 <a id="b117"></a>
 
-sparse, [705](../../original/25.pdf#page=729), [711](../../original/25.pdf#page=735), [839](../../original/25.pdf#page=863)
+sparse, [705](dm-10-3.md#b35), [711](dm-10-3.md#b146), [839](dm-11-5.md#b42)
 
 <a id="b118"></a>
 
-thickness of, [762](../../original/25.pdf#page=786)
+thickness of, [762](dm-10-7.md#b151)
 
 <a id="b119"></a>
 
-union of, [698](../../original/25.pdf#page=722)–[699](../../original/25.pdf#page=723)
+union of, [698](dm-10-2.md#b151)–[699](dm-10-2.md#b163)
 
 <a id="b120"></a>
 
-vertices of, [698](../../original/25.pdf#page=722), [703](../../original/25.pdf#page=727)
+vertices of, [698](dm-10-2.md#b151), [703](dm-10-3.md#b0)
 
 <a id="b121"></a>
 
-Simple path, [714](../../original/25.pdf#page=738), [771](../../original/25.pdf#page=795)
+Simple path, [714](dm-10-3.md#b271), [771](dm-10-review.md#b0)
 
 <a id="b122"></a>
 
-Simple polygon, [359](../../original/25.pdf#page=383)
+Simple polygon, [359](dm-5-2.md#b54)
 
 <a id="b123"></a>
 
-Simplification (rules of inference), [76](../../original/25.pdf#page=100)
+Simplification (rules of inference), [76](dm-1-6.md#b38)
 
 <a id="b124"></a>
 
-Single-elimination tournament, [682](../../original/25.pdf#page=706)
+Single-elimination tournament, [682](dm-10-1.md#b84)
 
 <a id="b125"></a>
 
-Singleton set, [124](../../original/25.pdf#page=148)
+Singleton set, [124](dm-2-1.md#b37)
 
 <a id="b126"></a>
 
-Sink, [940](../../original/25.pdf#page=964)
+Sink, [940](dm-13-review.md#b86)
 
 <a id="b127"></a>
 
-Size, of sets, [127](../../original/25.pdf#page=151)
+Size, of sets, [127](dm-2-1.md#b77)
 
 <a id="b128"></a>
 
-S<sub>k</sub>-tree, [843](../../original/25.pdf#page=867)
+S<sub>k</sub>-tree, [843](dm-11-review.md#b88)
 
 <a id="b129"></a>
 
-Slackness, of job, [247](../../original/25.pdf#page=271)
+Slackness, of job, [247](dm-3-review.md#b98)
 
 <a id="b130"></a>
 
-Sloane, Neil, [171](../../original/25.pdf#page=195)
+Sloane, Neil, [171](dm-2-4.md#b92)
 
 <a id="b131"></a>
 
-Smullyan, Raymond, [20](../../original/25.pdf#page=44)–[21](../../original/25.pdf#page=45)
+Smullyan, Raymond, [20](dm-1-2.md#b31)–[21](dm-1-2.md#b42)
 
 <a id="b132"></a>
 
-Social networks, [676](../../original/25.pdf#page=700)
+Social networks, [676](dm-10-1.md#b26)
 
 <a id="b133"></a>
 
-Sollin’s algorithm, [840](../../original/25.pdf#page=864)
+Sollin’s algorithm, [840](dm-11-5.md#b59)
 
 <a id="b134"></a>
 
-Solution, [33](../../original/25.pdf#page=57)
+Solution, [33](dm-1-3.md#b85)
 
 <a id="b135"></a>
 
-of recurrence relations, [167](../../original/25.pdf#page=191), [527](../../original/25.pdf#page=551)
+of recurrence relations, [167](dm-2-4.md#b34), [527](dm-8-intro.md#b0)
 
 <a id="b136"></a>
 
-Solvable problem, [239](../../original/25.pdf#page=263), [245](../../original/25.pdf#page=269), [933](../../original/25.pdf#page=957)–[934](../../original/25.pdf#page=958), [938](../../original/25.pdf#page=962)
+Solvable problem, [239](dm-3-3.md#b90), [245](dm-3-review.md#b13), [933](dm-13-5.md#b58)–[934](dm-13-5.md#b66), [938](dm-13-review.md#b0)
 
 <a id="b137"></a>
 
@@ -556,159 +556,159 @@ Sorting
 
 <a id="b138"></a>
 
-definition of, [206](../../original/25.pdf#page=230), [244](../../original/25.pdf#page=268)
+definition of, [206](dm-3-1.md#b56), [244](dm-3-3.md#b210)
 
 <a id="b139"></a>
 
-topological, [659](../../original/25.pdf#page=683)–[661](../../original/25.pdf#page=685), [666](../../original/25.pdf#page=690)
+topological, [659](dm-9-6.md#b109)–[661](dm-9-6.md#b133), [666](dm-9-review.md#b33)
 
 <a id="b140"></a>
 
-Sorting algorithms, [206](../../original/25.pdf#page=230)–[208](../../original/25.pdf#page=232)
+Sorting algorithms, [206](dm-3-1.md#b56)–[208](dm-3-1.md#b74)
 
 <a id="b141"></a>
 
-bidirectional bubble sort, [246](../../original/25.pdf#page=270)
+bidirectional bubble sort, [246](dm-3-review.md#b59)
 
 <a id="b142"></a>
 
-bubble sort, [207](../../original/25.pdf#page=231)–[208](../../original/25.pdf#page=232), [245](../../original/25.pdf#page=269)
+bubble sort, [207](dm-3-1.md#b65)–[208](dm-3-1.md#b74), [245](dm-3-review.md#b13)
 
 <a id="b143"></a>
 
-insertion sort, [208](../../original/25.pdf#page=232), [245](../../original/25.pdf#page=269)
+insertion sort, [208](dm-3-1.md#b74), [245](dm-3-review.md#b13)
 
 <a id="b144"></a>
 
-merge sort, [388](../../original/25.pdf#page=412)–[391](../../original/25.pdf#page=415), [399](../../original/25.pdf#page=423), [554](../../original/25.pdf#page=578)–[555](../../original/25.pdf#page=579)
+merge sort, [388](dm-5-4.md#b79)–[391](dm-5-4.md#b110), [399](dm-5-review.md#b6), [554](dm-8-3.md#b4)–[555](dm-8-3.md#b17)
 
 <a id="b145"></a>
 
-quick sort, [392](../../original/25.pdf#page=416)
+quick sort, [392](dm-5-4.md#b133)
 
 <a id="b146"></a>
 
-selection sort, [215](../../original/25.pdf#page=239)
+selection sort, [215](dm-3-1.md#b167)
 
 <a id="b147"></a>
 
-shaker sort, [246](../../original/25.pdf#page=270)
+shaker sort, [246](dm-3-review.md#b59)
 
 <a id="b148"></a>
 
-Space complexity, [231](../../original/25.pdf#page=255), [245](../../original/25.pdf#page=269)
+Space complexity, [231](dm-3-2.md#b305), [245](dm-3-review.md#b13)
 
 <a id="b149"></a>
 
-Spam, [497](../../original/25.pdf#page=521)–[501](../../original/25.pdf#page=525)
+Spam, [497](dm-7-3.md#b39)–[501](dm-7-3.md#b85)
 
 <a id="b150"></a>
 
-Spanning forest, of graph, [834](../../original/25.pdf#page=858)
+Spanning forest, of graph, [834](dm-11-4.md#b168)
 
 <a id="b151"></a>
 
-Spanning trees, [821](../../original/25.pdf#page=845)–[832](../../original/25.pdf#page=856), [841](../../original/25.pdf#page=865)
+Spanning trees, [821](dm-11-3.md#b169)–[832](dm-11-4.md#b96), [841](dm-11-review.md#b0)
 
 <a id="b152"></a>
 
-breadth-first search and, [826](../../original/25.pdf#page=850)–[828](../../original/25.pdf#page=852)
+breadth-first search and, [826](dm-11-4.md#b45)–[828](dm-11-4.md#b63)
 
 <a id="b153"></a>
 
-definition of, [821](../../original/25.pdf#page=845)
+definition of, [821](dm-11-3.md#b169)
 
 <a id="b154"></a>
 
-degree-constrained, [844](../../original/25.pdf#page=868)
+degree-constrained, [844](dm-11-review.md#b123)
 
 <a id="b155"></a>
 
-depth-first search and, [823](../../original/25.pdf#page=847)–[826](../../original/25.pdf#page=850)
+depth-first search and, [823](dm-11-4.md#b17)–[826](dm-11-4.md#b45)
 
 <a id="b156"></a>
 
-in IP multicasting, [823](../../original/25.pdf#page=847)
+in IP multicasting, [823](dm-11-4.md#b17)
 
 <a id="b157"></a>
 
-maximum, [840](../../original/25.pdf#page=864)
+maximum, [840](dm-11-5.md#b59)
 
 <a id="b158"></a>
 
-minimum, [835](../../original/25.pdf#page=859)–[839](../../original/25.pdf#page=863), [841](../../original/25.pdf#page=865)
+minimum, [835](dm-11-5.md#b0)–[839](dm-11-5.md#b42), [841](dm-11-review.md#b0)
 
 <a id="b159"></a>
 
-rooted, [834](../../original/25.pdf#page=858)
+rooted, [834](dm-11-4.md#b168)
 
 <a id="b160"></a>
 
-Sparse graphs, [705](../../original/25.pdf#page=729), [711](../../original/25.pdf#page=735), [839](../../original/25.pdf#page=863)
+Sparse graphs, [705](dm-10-3.md#b35), [711](dm-10-3.md#b146), [839](dm-11-5.md#b42)
 
 <a id="b161"></a>
 
-Sparse matrix, [705](../../original/25.pdf#page=729)
+Sparse matrix, [705](dm-10-3.md#b35)
 
 <a id="b162"></a>
 
-Specifications system, [18](../../original/25.pdf#page=42)–[19](../../original/25.pdf#page=43)
+Specifications system, [18](dm-1-2.md#b5)–[19](dm-1-2.md#b23)
 
 <a id="b163"></a>
 
-SQL (Structured Query Language), [616](../../original/25.pdf#page=640)
+SQL (Structured Query Language), [616](dm-9-2.md#b64)
 
 <a id="b164"></a>
 
-Squarefree integer, [591](../../original/25.pdf#page=615)
+Squarefree integer, [591](dm-8-6.md#b95)
 
 <a id="b165"></a>
 
-Square matrix, [188](../../original/25.pdf#page=212), [191](../../original/25.pdf#page=215)
+Square matrix, [188](dm-2-6.md#b0), [191](dm-2-6.md#b41)
 
 <a id="b166"></a>
 
-Stable matching, [216](../../original/25.pdf#page=240)
+Stable matching, [216](dm-3-1.md#b216)
 
 <a id="b167"></a>
 
-Standard checkerboard, [108](../../original/25.pdf#page=132)
+Standard checkerboard, [108](dm-1-8.md#b134)
 
 <a id="b168"></a>
 
-Standard deviation, [513](../../original/25.pdf#page=537), [520](../../original/25.pdf#page=544)
+Standard deviation, [513](dm-7-4.md#b151), [520](dm-7-4.md#b297)
 
 <a id="b169"></a>
 
-Star height, [940](../../original/25.pdf#page=964)
+Star height, [940](dm-13-review.md#b86)
 
 <a id="b170"></a>
 
-Star topology, [695](../../original/25.pdf#page=719)
+Star topology, [695](dm-10-2.md#b116)
 
 <a id="b171"></a>
 
-Start state, [905](../../original/25.pdf#page=929)
+Start state, [905](dm-13-3.md#b12)
 
 <a id="b172"></a>
 
-State diagram, [899](../../original/25.pdf#page=923)
+State diagram, [899](dm-13-2.md#b19)
 
 <a id="b173"></a>
 
-Statements, [A–11](../../original/25.pdf#page=977)
+Statements, [A–11](dm-app-3.md#b0)
 
 <a id="b174"></a>
 
-assignment, [A–11](../../original/25.pdf#page=977)–[A–12](../../original/25.pdf#page=978)
+assignment, [A–11](dm-app-3.md#b0)–[A–12](dm-app-3.md#b11)
 
 <a id="b175"></a>
 
-biconditional, [10](../../original/25.pdf#page=34), [29](../../original/25.pdf#page=53), [115](../../original/25.pdf#page=139)
+biconditional, [10](dm-1-1.md#b146), [29](dm-1-3.md#b29), [115](dm-1-8.md#b251)
 
 <a id="b176"></a>
 
-block of, [A–14](../../original/25.pdf#page=980)–[A–15](../../original/25.pdf#page=981)
+block of, [A–14](dm-app-3.md#b49)–[A–15](dm-app-3.md#b71)
 
 <a id="b177"></a>
 
@@ -716,47 +716,47 @@ conditional. <em>See</em> Conditional statements
 
 <a id="b178"></a>
 
-<strong>if then,</strong> [42](../../original/25.pdf#page=66), [394](../../original/25.pdf#page=418)–[396](../../original/25.pdf#page=420), [A–12](../../original/25.pdf#page=978)–[A–13](../../original/25.pdf#page=979)
+<strong>if then,</strong> [42](dm-1-4.md#b27), [394](dm-5-5.md#b11)–[396](dm-5-5.md#b41), [A–12](dm-app-3.md#b11)–[A–13](dm-app-3.md#b28)
 
 <a id="b179"></a>
 
-involving nested quantifiers, [61](../../original/25.pdf#page=85)–[62](../../original/25.pdf#page=86)
+involving nested quantifiers, [61](dm-1-5.md#b3)–[62](dm-1-5.md#b22)
 
 <a id="b180"></a>
 
-procedure, [A–11](../../original/25.pdf#page=977)
+procedure, [A–11](dm-app-3.md#b0)
 
 <a id="b181"></a>
 
-<strong>return,</strong> [A–15](../../original/25.pdf#page=981)
+<strong>return,</strong> [A–15](dm-app-3.md#b71)
 
 <a id="b182"></a>
 
-States, [898](../../original/25.pdf#page=922), [905](../../original/25.pdf#page=929)
+States, [898](dm-13-2.md#b9), [905](dm-13-3.md#b12)
 
 <a id="b183"></a>
 
-State table, [898](../../original/25.pdf#page=922)
+State table, [898](dm-13-2.md#b9)
 
 <a id="b184"></a>
 
-Stirling, James, [160](../../original/25.pdf#page=184)
+Stirling, James, [160](dm-2-3.md#b168)
 
 <a id="b185"></a>
 
-Stirling numbers of the second kind, [453](../../original/25.pdf#page=477)
+Stirling numbers of the second kind, [453](dm-6-5.md#b101)
 
 <a id="b186"></a>
 
-Stirling’s formula, [160](../../original/25.pdf#page=184)
+Stirling’s formula, [160](dm-2-3.md#b168)
 
 <a id="b187"></a>
 
-St. Petersburg paradox, [523](../../original/25.pdf#page=547)
+St. Petersburg paradox, [523](dm-7-review.md#b116)
 
 <a id="b188"></a>
 
-Straight triomino, [110](../../original/25.pdf#page=134)
+Straight triomino, [110](dm-1-8.md#b153)
 
 <a id="b189"></a>
 
@@ -764,115 +764,115 @@ Strategy
 
 <a id="b190"></a>
 
-minmax, [803](../../original/25.pdf#page=827), [841](../../original/25.pdf#page=865)
+minmax, [803](dm-11-2.md#b81), [841](dm-11-review.md#b0)
 
 <a id="b191"></a>
 
-proofs, [89](../../original/25.pdf#page=113)–[90](../../original/25.pdf#page=114), [104](../../original/25.pdf#page=128)–[108](../../original/25.pdf#page=132)
+proofs, [89](dm-1-7.md#b42)–[90](dm-1-7.md#b56), [104](dm-1-8.md#b99)–[108](dm-1-8.md#b134)
 
 <a id="b192"></a>
 
-Strictly decreasing functions, [151](../../original/25.pdf#page=175)
+Strictly decreasing functions, [151](dm-2-3.md#b54)
 
 <a id="b193"></a>
 
-Strictly decreasing sequence, [425](../../original/25.pdf#page=449)
+Strictly decreasing sequence, [425](dm-6-2.md#b53)
 
 <a id="b194"></a>
 
-Strictly increasing functions, [151](../../original/25.pdf#page=175)
+Strictly increasing functions, [151](dm-2-3.md#b54)
 
 <a id="b195"></a>
 
-Strictly increasing sequence, [424](../../original/25.pdf#page=448)
+Strictly increasing sequence, [424](dm-6-2.md#b44)
 
 <a id="b196"></a>
 
-String matching, [209](../../original/25.pdf#page=233)–[210](../../original/25.pdf#page=234)
+String matching, [209](dm-3-1.md#b83)–[210](dm-3-1.md#b91)
 
 <a id="b197"></a>
 
-Strings, [166](../../original/25.pdf#page=190), [196](../../original/25.pdf#page=220)
+Strings, [166](dm-2-4.md#b14), [196](dm-2-review.md#b18)
 
 <a id="b198"></a>
 
-bit, [12](../../original/25.pdf#page=36)
+bit, [12](dm-1-1.md#b174)
 
 <a id="b199"></a>
 
-counting, [408](../../original/25.pdf#page=432)
+counting, [408](dm-6-1.md#b32)
 
 <a id="b200"></a>
 
-distinguishable, [927](../../original/25.pdf#page=951)
+distinguishable, [927](dm-13-4.md#b181)
 
 <a id="b201"></a>
 
-empty, [166](../../original/25.pdf#page=190), [196](../../original/25.pdf#page=220), [887](../../original/25.pdf#page=911)
+empty, [166](dm-2-4.md#b14), [196](dm-2-review.md#b18), [887](dm-13-1.md#b24)
 
 <a id="b202"></a>
 
-indistinguishable, [927](../../original/25.pdf#page=951)
+indistinguishable, [927](dm-13-4.md#b181)
 
 <a id="b203"></a>
 
-length of, [166](../../original/25.pdf#page=190), [371](../../original/25.pdf#page=395)
+length of, [166](dm-2-4.md#b14), [371](dm-5-3.md#b71)
 
 <a id="b204"></a>
 
-lexicographic ordering of, [652](../../original/25.pdf#page=676)
+lexicographic ordering of, [652](dm-9-6.md#b23)
 
 <a id="b205"></a>
 
-null, [887](../../original/25.pdf#page=911)
+null, [887](dm-13-1.md#b24)
 
 <a id="b206"></a>
 
-pattern, [209](../../original/25.pdf#page=233)
+pattern, [209](dm-3-1.md#b83)
 
 <a id="b207"></a>
 
-recognized/accepted, [906](../../original/25.pdf#page=930)
+recognized/accepted, [906](dm-13-3.md#b22)
 
 <a id="b208"></a>
 
-set of, [904](../../original/25.pdf#page=928)–[905](../../original/25.pdf#page=929)
+set of, [904](dm-13-2.md#b111)–[905](dm-13-3.md#b12)
 
 <a id="b209"></a>
 
-ternary, [537](../../original/25.pdf#page=561)
+ternary, [537](dm-8-1.md#b105)
 
 <a id="b210"></a>
 
-String searching, [244](../../original/25.pdf#page=268)
+String searching, [244](dm-3-3.md#b210)
 
 <a id="b211"></a>
 
-Stroke, Sheffer, [37](../../original/25.pdf#page=61)
+Stroke, Sheffer, [37](dm-1-3.md#b135)
 
 <a id="b212"></a>
 
-Strong association rules, [619](../../original/25.pdf#page=643)
+Strong association rules, [619](dm-9-2.md#b102)
 
 <a id="b213"></a>
 
-Strong induction, [354](../../original/25.pdf#page=378)–[361](../../original/25.pdf#page=385), [399](../../original/25.pdf#page=423)
+Strong induction, [354](dm-5-1.md#b403)–[361](dm-5-2.md#b75), [399](dm-5-review.md#b6)
 
 <a id="b214"></a>
 
-in computational geometry, [359](../../original/25.pdf#page=383)–[361](../../original/25.pdf#page=385)
+in computational geometry, [359](dm-5-2.md#b54)–[361](dm-5-2.md#b75)
 
 <a id="b215"></a>
 
-and infinite ladder, [355](../../original/25.pdf#page=379)–[356](../../original/25.pdf#page=380)
+and infinite ladder, [355](dm-5-2.md#b3)–[356](dm-5-2.md#b17)
 
 <a id="b216"></a>
 
-proofs using, [356](../../original/25.pdf#page=380)–[359](../../original/25.pdf#page=383)
+proofs using, [356](dm-5-2.md#b17)–[359](dm-5-2.md#b54)
 
 <a id="b217"></a>
 
-validity of, [354](../../original/25.pdf#page=378)–[355](../../original/25.pdf#page=379)
+validity of, [354](dm-5-1.md#b403)–[355](dm-5-2.md#b3)
 
 <a id="b218"></a>
 
@@ -880,15 +880,15 @@ Strongly connected components
 
 <a id="b219"></a>
 
-of directed graph, [721](../../original/25.pdf#page=745)–[722](../../original/25.pdf#page=746), [772](../../original/25.pdf#page=796)
+of directed graph, [721](dm-10-4.md#b71)–[722](dm-10-4.md#b83), [772](dm-10-review.md#b48)
 
 <a id="b220"></a>
 
-of web graph, [722](../../original/25.pdf#page=746)
+of web graph, [722](dm-10-4.md#b83)
 
 <a id="b221"></a>
 
-Strongly connected graphs, [721](../../original/25.pdf#page=745)
+Strongly connected graphs, [721](dm-10-4.md#b71)
 
 <a id="b222"></a>
 
@@ -896,59 +896,59 @@ Strong pseudoprime to base <em>b,</em> 302
 
 <a id="b223"></a>
 
-Structural induction, [366](../../original/25.pdf#page=390), [374](../../original/25.pdf#page=398)–[377](../../original/25.pdf#page=401), [399](../../original/25.pdf#page=423)
+Structural induction, [366](dm-5-3.md#b2), [374](dm-5-3.md#b105)–[377](dm-5-3.md#b145), [399](dm-5-review.md#b6)
 
 <a id="b224"></a>
 
-examples of proofs using, [375](../../original/25.pdf#page=399)–[377](../../original/25.pdf#page=401)
+examples of proofs using, [375](dm-5-3.md#b117)–[377](dm-5-3.md#b145)
 
 <a id="b225"></a>
 
-Structured Query Language (SQL), [616](../../original/25.pdf#page=640)
+Structured Query Language (SQL), [616](dm-9-2.md#b64)
 
 <a id="b226"></a>
 
-Structures, recursive/inductive definitions of, [370](../../original/25.pdf#page=394)–[374](../../original/25.pdf#page=398)
+Structures, recursive/inductive definitions of, [370](dm-5-3.md#b56)–[374](dm-5-3.md#b105)
 
 <a id="b227"></a>
 
-Subgraph, [697](../../original/25.pdf#page=721), [771](../../original/25.pdf#page=795)
+Subgraph, [697](dm-10-2.md#b134), [771](dm-10-review.md#b0)
 
 <a id="b228"></a>
 
-Subgraph induced, [697](../../original/25.pdf#page=721)
+Subgraph induced, [697](dm-10-2.md#b134)
 
 <a id="b229"></a>
 
-Subsequence, [424](../../original/25.pdf#page=448)
+Subsequence, [424](dm-6-2.md#b44)
 
 <a id="b230"></a>
 
-Subsets, [125](../../original/25.pdf#page=149)–[127](../../original/25.pdf#page=151), [195](../../original/25.pdf#page=219)
+Subsets, [125](dm-2-1.md#b48)–[127](dm-2-1.md#b77), [195](dm-2-6.md#b148)
 
 <a id="b231"></a>
 
-counting number, of finite set, [344](../../original/25.pdf#page=368)–[346](../../original/25.pdf#page=370), [408](../../original/25.pdf#page=432)
+counting number, of finite set, [344](dm-5-1.md#b184)–[346](dm-5-1.md#b210), [408](dm-6-1.md#b32)
 
 <a id="b232"></a>
 
-image of, [149](../../original/25.pdf#page=173)
+image of, [149](dm-2-3.md#b21)
 
 <a id="b233"></a>
 
-inverse image of, [163](../../original/25.pdf#page=187)
+inverse image of, [163](dm-2-3.md#b295)
 
 <a id="b234"></a>
 
-proper, [126](../../original/25.pdf#page=150), [195](../../original/25.pdf#page=219)
+proper, [126](dm-2-1.md#b63), [195](dm-2-6.md#b148)
 
 <a id="b235"></a>
 
-sums of, [829](../../original/25.pdf#page=853)–[830](../../original/25.pdf#page=854)
+sums of, [829](dm-11-4.md#b71)–[830](dm-11-4.md#b79)
 
 <a id="b236"></a>
 
-Subtraction rule, [412](../../original/25.pdf#page=436)–[414](../../original/25.pdf#page=438), [462](../../original/25.pdf#page=486)
+Subtraction rule, [412](dm-6-1.md#b77)–[414](dm-6-1.md#b103), [462](dm-6-review.md#b15)
 
 <a id="b237"></a>
 
@@ -956,67 +956,67 @@ Subtractors
 
 <a id="b238"></a>
 
-full, [864](../../original/25.pdf#page=888)
+full, [864](dm-12-3.md#b61)
 
 <a id="b239"></a>
 
-half, [864](../../original/25.pdf#page=888)
+half, [864](dm-12-3.md#b61)
 
 <a id="b240"></a>
 
-Subtree, [784](../../original/25.pdf#page=808), [841](../../original/25.pdf#page=865)
+Subtree, [784](dm-11-1.md#b23), [841](dm-11-review.md#b0)
 
 <a id="b241"></a>
 
-Success, Bernoulli trial, [484](../../original/25.pdf#page=508)
+Success, Bernoulli trial, [484](dm-7-2.md#b98)
 
 <a id="b242"></a>
 
-Successor, of sets, [146](../../original/25.pdf#page=170)
+Successor, of sets, [146](dm-2-2.md#b326)
 
 <a id="b243"></a>
 
-Sudoku, [35](../../original/25.pdf#page=59)–[37](../../original/25.pdf#page=61)
+Sudoku, [35](dm-1-3.md#b110)–[37](dm-1-3.md#b135)
 
 <a id="b244"></a>
 
-Suitees, [216](../../original/25.pdf#page=240)
+Suitees, [216](dm-3-1.md#b216)
 
 <a id="b245"></a>
 
-Suitors, [216](../../original/25.pdf#page=240)
+Suitors, [216](dm-3-1.md#b216)
 
 <a id="b246"></a>
 
-Summations, [172](../../original/25.pdf#page=196)–[177](../../original/25.pdf#page=201)
+Summations, [172](dm-2-4.md#b100)–[177](dm-2-4.md#b181)
 
 <a id="b247"></a>
 
-formulae, [176](../../original/25.pdf#page=200), [336](../../original/25.pdf#page=360)–[340](../../original/25.pdf#page=364)
+formulae, [176](dm-2-4.md#b168), [336](dm-5-1.md#b45)–[340](dm-5-1.md#b110)
 
 <a id="b248"></a>
 
-index of, [172](../../original/25.pdf#page=196)–[173](../../original/25.pdf#page=197)
+index of, [172](dm-2-4.md#b100)–[173](dm-2-4.md#b114)
 
 <a id="b249"></a>
 
-lower limit, [173](../../original/25.pdf#page=197)
+lower limit, [173](dm-2-4.md#b114)
 
 <a id="b250"></a>
 
-notation, [172](../../original/25.pdf#page=196)
+notation, [172](dm-2-4.md#b100)
 
 <a id="b251"></a>
 
-upper limit, [173](../../original/25.pdf#page=197)
+upper limit, [173](dm-2-4.md#b114)
 
 <a id="b252"></a>
 
-Sum-of-products expansions, [855](../../original/25.pdf#page=879)–[856](../../original/25.pdf#page=880), [879](../../original/25.pdf#page=903)
+Sum-of-products expansions, [855](dm-12-1.md#b164)–[856](dm-12-2.md#b9), [879](dm-12-4.md#b188)
 
 <a id="b253"></a>
 
-Sum rule, [406](../../original/25.pdf#page=430), [409](../../original/25.pdf#page=433), [462](../../original/25.pdf#page=486)
+Sum rule, [406](dm-6-1.md#b4), [409](dm-6-1.md#b45), [462](dm-6-review.md#b15)
 
 <a id="b254"></a>
 
@@ -1024,131 +1024,131 @@ Sums
 
 <a id="b255"></a>
 
-Boolean, [849](../../original/25.pdf#page=873), [879](../../original/25.pdf#page=903)
+Boolean, [849](dm-12-1.md#b24), [879](dm-12-4.md#b188)
 
 <a id="b256"></a>
 
-of geometric progressions, [339](../../original/25.pdf#page=363)–[340](../../original/25.pdf#page=364)
+of geometric progressions, [339](dm-5-1.md#b92)–[340](dm-5-1.md#b110)
 
 <a id="b257"></a>
 
-of matrices, [189](../../original/25.pdf#page=213)
+of matrices, [189](dm-2-6.md#b10)
 
 <a id="b258"></a>
 
-of multisets, [143](../../original/25.pdf#page=167)
+of multisets, [143](dm-2-2.md#b153)
 
 <a id="b259"></a>
 
-of subsets, [829](../../original/25.pdf#page=853)–[830](../../original/25.pdf#page=854)
+of subsets, [829](dm-11-4.md#b71)–[830](dm-11-4.md#b79)
 
 <a id="b260"></a>
 
-Sun-Tsu, [293](../../original/25.pdf#page=317)
+Sun-Tsu, [293](dm-4-4.md#b30)
 
 <a id="b261"></a>
 
-Superset, [125](../../original/25.pdf#page=149)
+Superset, [125](dm-2-1.md#b48)
 
 <a id="b262"></a>
 
-Support, [618](../../original/25.pdf#page=642), [665](../../original/25.pdf#page=689)
+Support, [618](dm-9-2.md#b92), [665](dm-9-6.md#b331)
 
 <a id="b263"></a>
 
-of association rule, [618](../../original/25.pdf#page=642)–[619](../../original/25.pdf#page=643), [665](../../original/25.pdf#page=689)
+of association rule, [618](dm-9-2.md#b92)–[619](dm-9-2.md#b102), [665](dm-9-6.md#b331)
 
 <a id="b264"></a>
 
-Surjection, [151](../../original/25.pdf#page=175), [196](../../original/25.pdf#page=220)
+Surjection, [151](dm-2-3.md#b54), [196](dm-2-review.md#b18)
 
 <a id="b265"></a>
 
-Surjective functions, [151](../../original/25.pdf#page=175)
+Surjective functions, [151](dm-2-3.md#b54)
 
 <a id="b266"></a>
 
-<em>Symbolic Logic,</em> [126](../../original/25.pdf#page=150)
+<em>Symbolic Logic,</em> [126](dm-2-1.md#b63)
 
 <a id="b267"></a>
 
-Symbols, [887](../../original/25.pdf#page=911)
+Symbols, [887](dm-13-1.md#b24)
 
 <a id="b268"></a>
 
-Symmetric closure, [629](../../original/25.pdf#page=653)
+Symmetric closure, [629](dm-9-4.md#b12)
 
 <a id="b269"></a>
 
-Symmetric difference, [145](../../original/25.pdf#page=169), [196](../../original/25.pdf#page=220)
+Symmetric difference, [145](dm-2-2.md#b242), [196](dm-2-review.md#b18)
 
 <a id="b270"></a>
 
-Symmetric matrix, [191](../../original/25.pdf#page=215), [196](../../original/25.pdf#page=220)
+Symmetric matrix, [191](dm-2-6.md#b41), [196](dm-2-review.md#b18)
 
 <a id="b271"></a>
 
-Symmetric relations, [603](../../original/25.pdf#page=627)–[604](../../original/25.pdf#page=628), [665](../../original/25.pdf#page=689)
+Symmetric relations, [603](dm-9-1.md#b42)–[604](dm-9-1.md#b54), [665](dm-9-6.md#b331)
 
 <a id="b272"></a>
 
-Syntax, [885](../../original/25.pdf#page=909)
+Syntax, [885](dm-13-intro.md#b0)
 
 <a id="b273"></a>
 
-Syracuse problem, [112](../../original/25.pdf#page=136)
+Syracuse problem, [112](dm-1-8.md#b172)
 
 <a id="b274"></a>
 
-System of distinct representatives (SDR), [774](../../original/25.pdf#page=798)
+System of distinct representatives (SDR), [774](dm-10-review.md#b132)
 
 <a id="b275"></a>
 
-System specifications, [18](../../original/25.pdf#page=42)–[19](../../original/25.pdf#page=43)
+System specifications, [18](dm-1-2.md#b5)–[19](dm-1-2.md#b23)
 
 <a id="b276"></a>
 
-quantifiers in, [53](../../original/25.pdf#page=77)
+quantifiers in, [53](dm-1-4.md#b190)
 
 <a id="b277"></a>
 
-Tables, [612](../../original/25.pdf#page=636)
+Tables, [612](dm-9-2.md#b10)
 
 <a id="b278"></a>
 
-state, [898](../../original/25.pdf#page=922)
+state, [898](dm-13-2.md#b9)
 
 <a id="b279"></a>
 
-Tao, Terence, [278](../../original/25.pdf#page=302)
+Tao, Terence, [278](dm-4-3.md#b74)
 
 <a id="b280"></a>
 
-Tautology, [26](../../original/25.pdf#page=50), [27](../../original/25.pdf#page=51), [37](../../original/25.pdf#page=61), [75](../../original/25.pdf#page=99), [115](../../original/25.pdf#page=139)
+Tautology, [26](dm-1-2.md#b146), [27](dm-1-3.md#b6), [37](dm-1-3.md#b135), [75](dm-1-6.md#b26), [115](dm-1-8.md#b251)
 
 <a id="b281"></a>
 
-Telephone calls, [678](../../original/25.pdf#page=702)
+Telephone calls, [678](dm-10-1.md#b46)
 
 <a id="b282"></a>
 
-Telephone numbering plan, [407](../../original/25.pdf#page=431)–[408](../../original/25.pdf#page=432)
+Telephone numbering plan, [407](dm-6-1.md#b18)–[408](dm-6-1.md#b32)
 
 <a id="b283"></a>
 
-Terminals, [887](../../original/25.pdf#page=911)
+Terminals, [887](dm-13-1.md#b24)
 
 <a id="b284"></a>
 
-Terminal vertex, [625](../../original/25.pdf#page=649)
+Terminal vertex, [625](dm-9-3.md#b51)
 
 <a id="b285"></a>
 
-Ternary search algorithm, [214](../../original/25.pdf#page=238)
+Ternary search algorithm, [214](dm-3-1.md#b133)
 
 <a id="b286"></a>
 
-Ternary string, [537](../../original/25.pdf#page=561)
+Ternary string, [537](dm-8-1.md#b105)
 
 <a id="b287"></a>
 
@@ -1156,15 +1156,15 @@ Test/testing
 
 <a id="b288"></a>
 
-Miller’s, [302](../../original/25.pdf#page=326)
+Miller’s, [302](dm-4-4.md#b193)
 
 <a id="b289"></a>
 
-probabilistic primality, [489](../../original/25.pdf#page=513)–[490](../../original/25.pdf#page=514)
+probabilistic primality, [489](dm-7-2.md#b160)–[490](dm-7-2.md#b166)
 
 <a id="b290"></a>
 
-Text, [209](../../original/25.pdf#page=233)
+Text, [209](dm-3-1.md#b83)
 
 <a id="b291"></a>
 
@@ -1172,151 +1172,151 @@ Theorems
 
 <a id="b292"></a>
 
-art gallery, [770](../../original/25.pdf#page=794)
+art gallery, [770](dm-10-8.md#b117)
 
 <a id="b293"></a>
 
-Bayes’, [494](../../original/25.pdf#page=518)–[501](../../original/25.pdf#page=525), [521](../../original/25.pdf#page=545)
+Bayes’, [494](dm-7-2.md#b288)–[501](dm-7-3.md#b85), [521](dm-7-review.md#b24)
 
 <a id="b294"></a>
 
-Bézout’s, [285](../../original/25.pdf#page=309)–[286](../../original/25.pdf#page=310), [324](../../original/25.pdf#page=348)
+Bézout’s, [285](dm-4-3.md#b168)–[286](dm-4-3.md#b181), [324](dm-4-review.md#b0)
 
 <a id="b295"></a>
 
-binomial, [437](../../original/25.pdf#page=461)–[440](../../original/25.pdf#page=464), [462](../../original/25.pdf#page=486)
+binomial, [437](dm-6-3.md#b219)–[440](dm-6-4.md#b48), [462](dm-6-review.md#b15)
 
 <a id="b296"></a>
 
-Chinese remainder, [293](../../original/25.pdf#page=317)–[295](../../original/25.pdf#page=319), [325](../../original/25.pdf#page=349)
+Chinese remainder, [293](dm-4-4.md#b30)–[295](dm-4-4.md#b62), [325](dm-4-review.md#b50)
 
 <a id="b297"></a>
 
-Cook-Levin, [240](../../original/25.pdf#page=264)
+Cook-Levin, [240](dm-3-3.md#b98)
 
 <a id="b298"></a>
 
-definition of, [85](../../original/25.pdf#page=109), [116](../../original/25.pdf#page=140)
+definition of, [85](dm-1-7.md#b3), [116](dm-1-review.md#b33)
 
 <a id="b299"></a>
 
-Dirac’s, [736](../../original/25.pdf#page=760)
+Dirac’s, [736](dm-10-5.md#b83)
 
 <a id="b300"></a>
 
-extended binomial, [567](../../original/25.pdf#page=591)
+extended binomial, [567](dm-8-4.md#b57)
 
 <a id="b301"></a>
 
-Fermat’s last, [111](../../original/25.pdf#page=135)–[112](../../original/25.pdf#page=136), [219](../../original/25.pdf#page=243)
+Fermat’s last, [111](dm-1-8.md#b162)–[112](dm-1-8.md#b172), [219](dm-3-2.md#b28)
 
 <a id="b302"></a>
 
-Fermat’s little, [297](../../original/25.pdf#page=321)–[298](../../original/25.pdf#page=322), [325](../../original/25.pdf#page=349)
+Fermat’s little, [297](dm-4-4.md#b91)–[298](dm-4-4.md#b105), [325](dm-4-review.md#b50)
 
 <a id="b303"></a>
 
-four color, [763](../../original/25.pdf#page=787)–[766](../../original/25.pdf#page=790), [772](../../original/25.pdf#page=796)
+four color, [763](dm-10-8.md#b7)–[766](dm-10-8.md#b40), [772](dm-10-review.md#b48)
 
 <a id="b304"></a>
 
-fundamental theorem of arithmetic, [272](../../original/25.pdf#page=296), [325](../../original/25.pdf#page=349), [357](../../original/25.pdf#page=381)
+fundamental theorem of arithmetic, [272](dm-4-3.md#b9), [325](dm-4-review.md#b50), [357](dm-5-2.md#b28)
 
 <a id="b305"></a>
 
-Hall’s marriage, [693](../../original/25.pdf#page=717)–[694](../../original/25.pdf#page=718), [772](../../original/25.pdf#page=796)
+Hall’s marriage, [693](dm-10-2.md#b91)–[694](dm-10-2.md#b103), [772](dm-10-review.md#b48)
 
 <a id="b306"></a>
 
-handshaking, [686](../../original/25.pdf#page=710)–[687](../../original/25.pdf#page=711), [772](../../original/25.pdf#page=796)
+handshaking, [686](dm-10-2.md#b12)–[687](dm-10-2.md#b24), [772](dm-10-review.md#b48)
 
 <a id="b307"></a>
 
-Kleene’s, [919](../../original/25.pdf#page=943)–[921](../../original/25.pdf#page=945), [939](../../original/25.pdf#page=963)
+Kleene’s, [919](dm-13-4.md#b28)–[921](dm-13-4.md#b49), [939](dm-13-review.md#b32)
 
 <a id="b308"></a>
 
-Kuratowski’s, [758](../../original/25.pdf#page=782)–[760](../../original/25.pdf#page=784), [772](../../original/25.pdf#page=796)
+Kuratowski’s, [758](dm-10-7.md#b57)–[760](dm-10-7.md#b87), [772](dm-10-review.md#b48)
 
 <a id="b309"></a>
 
-master, [558](../../original/25.pdf#page=582)
+master, [558](dm-8-3.md#b70)
 
 <a id="b310"></a>
 
-methods of proof, [86](../../original/25.pdf#page=110)
+methods of proof, [86](dm-1-7.md#b12)
 
 <a id="b311"></a>
 
-multinomial, [457](../../original/25.pdf#page=481)
+multinomial, [457](dm-6-5.md#b216)
 
 <a id="b312"></a>
 
-Ore’s, [736](../../original/25.pdf#page=760)
+Ore’s, [736](dm-10-5.md#b83)
 
 <a id="b313"></a>
 
-Pick’s, [363](../../original/25.pdf#page=387)
+Pick’s, [363](dm-5-2.md#b102)
 
 <a id="b314"></a>
 
-prime number, [276](../../original/25.pdf#page=300)–[277](../../original/25.pdf#page=301)
+prime number, [276](dm-4-3.md#b51)–[277](dm-4-3.md#b62)
 
 <a id="b315"></a>
 
-Schröder-Bernstein, [184](../../original/25.pdf#page=208)–[185](../../original/25.pdf#page=209)
+Schröder-Bernstein, [184](dm-2-5.md#b53)–[185](dm-2-5.md#b72)
 
 <a id="b316"></a>
 
-stating, [85](../../original/25.pdf#page=109)–[86](../../original/25.pdf#page=110)
+stating, [85](dm-1-7.md#b3)–[86](dm-1-7.md#b12)
 
 <a id="b317"></a>
 
-Wilson’s, [301](../../original/25.pdf#page=325)
+Wilson’s, [301](dm-4-4.md#b146)
 
 <a id="b318"></a>
 
-Thickness, of simple graphs, [762](../../original/25.pdf#page=786)
+Thickness, of simple graphs, [762](dm-10-7.md#b151)
 
 <a id="b319"></a>
 
-Threshold function, [881](../../original/25.pdf#page=905)
+Threshold function, [881](dm-12-review.md#b86)
 
 <a id="b320"></a>
 
-Threshold gate, [881](../../original/25.pdf#page=905)
+Threshold gate, [881](dm-12-review.md#b86)
 
 <a id="b321"></a>
 
-Threshold value, [881](../../original/25.pdf#page=905)
+Threshold value, [881](dm-12-review.md#b86)
 
 <a id="b322"></a>
 
-Tic-tac-toe, [802](../../original/25.pdf#page=826)–[803](../../original/25.pdf#page=827)
+Tic-tac-toe, [802](dm-11-2.md#b73)–[803](dm-11-2.md#b81)
 
 <a id="b323"></a>
 
-Tilings, of checkerboards, [108](../../original/25.pdf#page=132)–[111](../../original/25.pdf#page=135), [348](../../original/25.pdf#page=372)–[349](../../original/25.pdf#page=373)
+Tilings, of checkerboards, [108](dm-1-8.md#b134)–[111](dm-1-8.md#b162), [348](dm-5-1.md#b230)–[349](dm-5-1.md#b242)
 
 <a id="b324"></a>
 
-Time complexity, [231](../../original/25.pdf#page=255)–[235](../../original/25.pdf#page=259), [244](../../original/25.pdf#page=268)
+Time complexity, [231](dm-3-2.md#b305)–[235](dm-3-3.md#b45), [244](dm-3-3.md#b210)
 
 <a id="b325"></a>
 
-average-case, [233](../../original/25.pdf#page=257)–[234](../../original/25.pdf#page=258), [245](../../original/25.pdf#page=269)
+average-case, [233](dm-3-3.md#b19)–[234](dm-3-3.md#b33), [245](dm-3-review.md#b13)
 
 <a id="b326"></a>
 
-worst-case, [232](../../original/25.pdf#page=256)–[233](../../original/25.pdf#page=257), [245](../../original/25.pdf#page=269)
+worst-case, [232](dm-3-3.md#b8)–[233](dm-3-3.md#b19), [245](dm-3-review.md#b13)
 
 <a id="b327"></a>
 
-Top-down parsing, [891](../../original/25.pdf#page=915)
+Top-down parsing, [891](dm-13-1.md#b66)
 
 <a id="b328"></a>
 
-Topological sorting, [659](../../original/25.pdf#page=683)–[661](../../original/25.pdf#page=685), [666](../../original/25.pdf#page=690)
+Topological sorting, [659](dm-9-6.md#b109)–[661](dm-9-6.md#b133), [666](dm-9-review.md#b33)
 
 <a id="b329"></a>
 
@@ -1324,35 +1324,35 @@ Topology
 
 <a id="b330"></a>
 
-ring, [695](../../original/25.pdf#page=719)
+ring, [695](dm-10-2.md#b116)
 
 <a id="b331"></a>
 
-star, [695](../../original/25.pdf#page=719)
+star, [695](dm-10-2.md#b116)
 
 <a id="b332"></a>
 
-Total expectation, law of, [518](../../original/25.pdf#page=542)
+Total expectation, law of, [518](dm-7-4.md#b229)
 
 <a id="b333"></a>
 
-Total function, [161](../../original/25.pdf#page=185)
+Total function, [161](dm-2-3.md#b176)
 
 <a id="b334"></a>
 
-Total length field, [420](../../original/25.pdf#page=444)
+Total length field, [420](dm-6-1.md#b310)
 
 <a id="b335"></a>
 
-Totally ordered sets, [651](../../original/25.pdf#page=675), [666](../../original/25.pdf#page=690)
+Totally ordered sets, [651](dm-9-6.md#b12), [666](dm-9-review.md#b33)
 
 <a id="b336"></a>
 
-Total ordering, [651](../../original/25.pdf#page=675), [666](../../original/25.pdf#page=690)
+Total ordering, [651](dm-9-6.md#b12), [666](dm-9-review.md#b33)
 
 <a id="b337"></a>
 
-compatible, [660](../../original/25.pdf#page=684), [666](../../original/25.pdf#page=690)
+compatible, [660](dm-9-6.md#b121), [666](dm-9-review.md#b33)
 
 <a id="b338"></a>
 
@@ -1360,39 +1360,39 @@ Tournament
 
 <a id="b339"></a>
 
-round-robin, [362](../../original/25.pdf#page=386), [493](../../original/25.pdf#page=517), [682](../../original/25.pdf#page=706)
+round-robin, [362](dm-5-2.md#b84), [493](dm-7-2.md#b245), [682](dm-10-1.md#b84)
 
 <a id="b340"></a>
 
-single-elimination, [682](../../original/25.pdf#page=706)
+single-elimination, [682](dm-10-1.md#b84)
 
 <a id="b341"></a>
 
-Tournament sort, [806](../../original/25.pdf#page=830)
+Tournament sort, [806](dm-11-2.md#b123)
 
 <a id="b342"></a>
 
-Tower of Hanoi, [529](../../original/25.pdf#page=553)–[532](../../original/25.pdf#page=556)
+Tower of Hanoi, [529](dm-8-1.md#b11)–[532](dm-8-1.md#b50)
 
 <a id="b343"></a>
 
-Trace, algorithm, [203](../../original/25.pdf#page=227), [382](../../original/25.pdf#page=406)
+Trace, algorithm, [203](dm-3-1.md#b18), [382](dm-5-4.md#b4)
 
 <a id="b344"></a>
 
-Tractable problem, [239](../../original/25.pdf#page=263), [245](../../original/25.pdf#page=269)
+Tractable problem, [239](dm-3-3.md#b90), [245](dm-3-review.md#b13)
 
 <a id="b345"></a>
 
-Tractable problems, [936](../../original/25.pdf#page=960)
+Tractable problems, [936](dm-13-5.md#b87)
 
 <a id="b346"></a>
 
-Trail, [714](../../original/25.pdf#page=738)
+Trail, [714](dm-10-3.md#b271)
 
 <a id="b347"></a>
 
-Transaction, [617](../../original/25.pdf#page=641)
+Transaction, [617](dm-9-2.md#b80)
 
 <a id="b348"></a>
 
@@ -1400,31 +1400,31 @@ Transformations, 147. <em>See also</em> Functions
 
 <a id="b349"></a>
 
-affine, [312](../../original/25.pdf#page=336)
+affine, [312](dm-4-6.md#b22)
 
 <a id="b350"></a>
 
-Transition function, [898](../../original/25.pdf#page=922), [905](../../original/25.pdf#page=929), [906](../../original/25.pdf#page=930)
+Transition function, [898](dm-13-2.md#b9), [905](dm-13-3.md#b12), [906](dm-13-3.md#b22)
 
 <a id="b351"></a>
 
-Transition rules, [928](../../original/25.pdf#page=952)
+Transition rules, [928](dm-13-5.md#b8)
 
 <a id="b352"></a>
 
-Transitive closures, [628](../../original/25.pdf#page=652), [630](../../original/25.pdf#page=654)–[634](../../original/25.pdf#page=658)
+Transitive closures, [628](dm-9-4.md#b0), [630](dm-9-4.md#b23)–[634](dm-9-4.md#b75)
 
 <a id="b353"></a>
 
-computing procedure, [634](../../original/25.pdf#page=658)
+computing procedure, [634](dm-9-4.md#b75)
 
 <a id="b354"></a>
 
-Transitive relations, [604](../../original/25.pdf#page=628)–[605](../../original/25.pdf#page=629), [608](../../original/25.pdf#page=632), [665](../../original/25.pdf#page=689)
+Transitive relations, [604](dm-9-1.md#b54)–[605](dm-9-1.md#b65), [608](dm-9-1.md#b102), [665](dm-9-6.md#b331)
 
 <a id="b355"></a>
 
-Transitivity law, [A–2](../../original/25.pdf#page=968)
+Transitivity law, [A–2](dm-app-1.md#b20)
 
 <a id="b356"></a>
 
@@ -1432,31 +1432,31 @@ Translation
 
 <a id="b357"></a>
 
-English sentences to logical expressions, [17](../../original/25.pdf#page=41)–[18](../../original/25.pdf#page=42), [51](../../original/25.pdf#page=75)–[53](../../original/25.pdf#page=77), [66](../../original/25.pdf#page=90)–[67](../../original/25.pdf#page=91)
+English sentences to logical expressions, [17](dm-1-1.md#b464)–[18](dm-1-2.md#b5), [51](dm-1-4.md#b161)–[53](dm-1-4.md#b190), [66](dm-1-5.md#b86)–[67](dm-1-5.md#b103)
 
 <a id="b358"></a>
 
-mathematical statements to logical expressions, [64](../../original/25.pdf#page=88)–[65](../../original/25.pdf#page=89)
+mathematical statements to logical expressions, [64](dm-1-5.md#b54)–[65](dm-1-5.md#b67)
 
 <a id="b359"></a>
 
-nested quantifiers into English, [65](../../original/25.pdf#page=89)
+nested quantifiers into English, [65](dm-1-5.md#b67)
 
 <a id="b360"></a>
 
-Transpose, of matrix, [190](../../original/25.pdf#page=214)–[191](../../original/25.pdf#page=215), [196](../../original/25.pdf#page=220)
+Transpose, of matrix, [190](dm-2-6.md#b27)–[191](dm-2-6.md#b41), [196](dm-2-review.md#b18)
 
 <a id="b361"></a>
 
-Transposition cipher, [313](../../original/25.pdf#page=337)
+Transposition cipher, [313](dm-4-6.md#b41)
 
 <a id="b362"></a>
 
-Transposition error, [308](../../original/25.pdf#page=332)
+Transposition error, [308](dm-4-5.md#b68)
 
 <a id="b363"></a>
 
-Traveling salesperson problem (TSP), [737](../../original/25.pdf#page=761), [743](../../original/25.pdf#page=767), [749](../../original/25.pdf#page=773)–[751](../../original/25.pdf#page=775), [772](../../original/25.pdf#page=796)
+Traveling salesperson problem (TSP), [737](dm-10-5.md#b93), [743](dm-10-5.md#b229), [749](dm-10-6.md#b48)–[751](dm-10-6.md#b63), [772](dm-10-review.md#b48)
 
 <a id="b364"></a>
 
@@ -1464,23 +1464,23 @@ Traversal algorithms. <em>See</em> Tree traversal
 
 <a id="b365"></a>
 
-Tree-connected network, [787](../../original/25.pdf#page=811)–[788](../../original/25.pdf#page=812)
+Tree-connected network, [787](dm-11-1.md#b56)–[788](dm-11-1.md#b63)
 
 <a id="b366"></a>
 
-Tree diagrams, [415](../../original/25.pdf#page=439)–[416](../../original/25.pdf#page=440), [461](../../original/25.pdf#page=485)
+Tree diagrams, [415](dm-6-1.md#b115)–[416](dm-6-1.md#b129), [461](dm-6-6.md#b31)
 
 <a id="b367"></a>
 
-Tree edges, [825](../../original/25.pdf#page=849)
+Tree edges, [825](dm-11-4.md#b36)
 
 <a id="b368"></a>
 
-Trees, [781](../../original/25.pdf#page=805)–[839](../../original/25.pdf#page=863)
+Trees, [781](dm-11-intro.md#b0)–[839](dm-11-5.md#b42)
 
 <a id="b369"></a>
 
-applications of, [793](../../original/25.pdf#page=817)–[805](../../original/25.pdf#page=829)
+applications of, [793](dm-11-1.md#b180)–[805](dm-11-2.md#b99)
 
 <a id="b370"></a>
 
@@ -1488,51 +1488,51 @@ binary. <em>See</em> Binary trees
 
 <a id="b371"></a>
 
-binary search, [793](../../original/25.pdf#page=817)–[796](../../original/25.pdf#page=820), [841](../../original/25.pdf#page=865)
+binary search, [793](dm-11-1.md#b180)–[796](dm-11-2.md#b18), [841](dm-11-review.md#b0)
 
 <a id="b372"></a>
 
-caterpillar, [844](../../original/25.pdf#page=868)
+caterpillar, [844](dm-11-review.md#b123)
 
 <a id="b373"></a>
 
-decision, [796](../../original/25.pdf#page=820)–[798](../../original/25.pdf#page=822), [841](../../original/25.pdf#page=865)
+decision, [796](dm-11-2.md#b18)–[798](dm-11-2.md#b35), [841](dm-11-review.md#b0)
 
 <a id="b374"></a>
 
-definition of, [781](../../original/25.pdf#page=805), [782](../../original/25.pdf#page=806), [841](../../original/25.pdf#page=865)
+definition of, [781](dm-11-intro.md#b0), [782](dm-11-1.md#b3), [841](dm-11-review.md#b0)
 
 <a id="b375"></a>
 
-derivation/parse, [890](../../original/25.pdf#page=914)–[892](../../original/25.pdf#page=916), [938](../../original/25.pdf#page=962)
+derivation/parse, [890](dm-13-1.md#b56)–[892](dm-13-1.md#b78), [938](dm-13-review.md#b0)
 
 <a id="b376"></a>
 
-family, [781](../../original/25.pdf#page=805)
+family, [781](dm-11-intro.md#b0)
 
 <a id="b377"></a>
 
-game, [800](../../original/25.pdf#page=824)–[805](../../original/25.pdf#page=829), [841](../../original/25.pdf#page=865)
+game, [800](dm-11-2.md#b57)–[805](dm-11-2.md#b99), [841](dm-11-review.md#b0)
 
 <a id="b378"></a>
 
-graceful, [844](../../original/25.pdf#page=868)
+graceful, [844](dm-11-review.md#b123)
 
 <a id="b379"></a>
 
-labeled, [793](../../original/25.pdf#page=817)
+labeled, [793](dm-11-1.md#b180)
 
 <a id="b380"></a>
 
-<em>m</em>-ary, [784](../../original/25.pdf#page=808)
+<em>m</em>-ary, [784](dm-11-1.md#b23)
 
 <a id="b381"></a>
 
-as models, [785](../../original/25.pdf#page=809)–[788](../../original/25.pdf#page=812)
+as models, [785](dm-11-1.md#b35)–[788](dm-11-1.md#b63)
 
 <a id="b382"></a>
 
-properties of, [788](../../original/25.pdf#page=812)–[791](../../original/25.pdf#page=815)
+properties of, [788](dm-11-1.md#b63)–[791](dm-11-1.md#b105)
 
 <a id="b383"></a>
 
@@ -1540,7 +1540,7 @@ rooted. <em>See</em> Rooted trees
 
 <a id="b384"></a>
 
-rooted Fibonacci, [793](../../original/25.pdf#page=817)
+rooted Fibonacci, [793](dm-11-1.md#b180)
 
 <a id="b385"></a>
 
@@ -1548,47 +1548,47 @@ spanning. <em>See</em> Spanning trees
 
 <a id="b386"></a>
 
-terminology for, [783](../../original/25.pdf#page=807)
+terminology for, [783](dm-11-1.md#b14)
 
 <a id="b387"></a>
 
-value of, [803](../../original/25.pdf#page=827)
+value of, [803](dm-11-2.md#b81)
 
 <a id="b388"></a>
 
-Tree traversal, [841](../../original/25.pdf#page=865)
+Tree traversal, [841](dm-11-review.md#b0)
 
 <a id="b389"></a>
 
-inorder, [809](../../original/25.pdf#page=833), [811](../../original/25.pdf#page=835)–[812](../../original/25.pdf#page=836), [815](../../original/25.pdf#page=839)–[816](../../original/25.pdf#page=840), [841](../../original/25.pdf#page=865)
+inorder, [809](dm-11-3.md#b12), [811](dm-11-3.md#b27)–[812](dm-11-3.md#b38), [815](dm-11-3.md#b56)–[816](dm-11-3.md#b65), [841](dm-11-review.md#b0)
 
 <a id="b390"></a>
 
-postorder, [809](../../original/25.pdf#page=833), [812](../../original/25.pdf#page=836)–[814](../../original/25.pdf#page=838), [815](../../original/25.pdf#page=839)–[816](../../original/25.pdf#page=840), [841](../../original/25.pdf#page=865)
+postorder, [809](dm-11-3.md#b12), [812](dm-11-3.md#b38)–[814](dm-11-3.md#b48), [815](dm-11-3.md#b56)–[816](dm-11-3.md#b65), [841](dm-11-review.md#b0)
 
 <a id="b391"></a>
 
-preorder, [809](../../original/25.pdf#page=833)–[810](../../original/25.pdf#page=834), [814](../../original/25.pdf#page=838), [815](../../original/25.pdf#page=839)–[816](../../original/25.pdf#page=840), [841](../../original/25.pdf#page=865)
+preorder, [809](dm-11-3.md#b12)–[810](dm-11-3.md#b22), [814](dm-11-3.md#b48), [815](dm-11-3.md#b56)–[816](dm-11-3.md#b65), [841](dm-11-review.md#b0)
 
 <a id="b392"></a>
 
-universal address system, [808](../../original/25.pdf#page=832)–[809](../../original/25.pdf#page=833)
+universal address system, [808](dm-11-2.md#b185)–[809](dm-11-3.md#b12)
 
 <a id="b393"></a>
 
-Trial division, [272](../../original/25.pdf#page=296)–[273](../../original/25.pdf#page=297)
+Trial division, [272](dm-4-3.md#b9)–[273](dm-4-3.md#b20)
 
 <a id="b394"></a>
 
-Triangle inequality, [113](../../original/25.pdf#page=137), [146](../../original/25.pdf#page=170)
+Triangle inequality, [113](dm-1-8.md#b184), [146](dm-2-2.md#b326)
 
 <a id="b395"></a>
 
-Triangulations, of polygon, [360](../../original/25.pdf#page=384)
+Triangulations, of polygon, [360](dm-5-2.md#b64)
 
 <a id="b396"></a>
 
-Trichotomy law, [A–2](../../original/25.pdf#page=968)
+Trichotomy law, [A–2](dm-app-1.md#b20)
 
 <a id="b397"></a>
 
@@ -1596,19 +1596,19 @@ Triomino
 
 <a id="b398"></a>
 
-right, [110](../../original/25.pdf#page=134), [349](../../original/25.pdf#page=373)
+right, [110](dm-1-8.md#b153), [349](dm-5-1.md#b242)
 
 <a id="b399"></a>
 
-straight, [110](../../original/25.pdf#page=134)
+straight, [110](dm-1-8.md#b153)
 
 <a id="b400"></a>
 
-Trivial proof, [89](../../original/25.pdf#page=113), [116](../../original/25.pdf#page=140)
+Trivial proof, [89](dm-1-7.md#b42), [116](dm-1-review.md#b33)
 
 <a id="b401"></a>
 
-Truth set, of predicate, [131](../../original/25.pdf#page=155)
+Truth set, of predicate, [131](dm-2-1.md#b144)
 
 <a id="b402"></a>
 
@@ -1616,191 +1616,191 @@ Truth tables
 
 <a id="b403"></a>
 
-for biconditional statement, [10](../../original/25.pdf#page=34)
+for biconditional statement, [10](dm-1-1.md#b146)
 
 <a id="b404"></a>
 
-of compound propositions, [11](../../original/25.pdf#page=35)
+of compound propositions, [11](dm-1-1.md#b161)
 
 <a id="b405"></a>
 
-for conditional statements, [6](../../original/25.pdf#page=30)
+for conditional statements, [6](dm-1-1.md#b74)
 
 <a id="b406"></a>
 
-for conjunction, [4](../../original/25.pdf#page=28)
+for conjunction, [4](dm-1-1.md#b47)
 
 <a id="b407"></a>
 
-definition of, [115](../../original/25.pdf#page=139)
+definition of, [115](dm-1-8.md#b251)
 
 <a id="b408"></a>
 
-for disjunction, [4](../../original/25.pdf#page=28)
+for disjunction, [4](dm-1-1.md#b47)
 
 <a id="b409"></a>
 
-for exclusive or, [6](../../original/25.pdf#page=30)
+for exclusive or, [6](dm-1-1.md#b74)
 
 <a id="b410"></a>
 
-for negation, [4](../../original/25.pdf#page=28)
+for negation, [4](dm-1-1.md#b47)
 
 <a id="b411"></a>
 
-Truth value, [2](../../original/25.pdf#page=26), [3](../../original/25.pdf#page=27), [115](../../original/25.pdf#page=139)
+Truth value, [2](dm-1-1.md#b3), [3](dm-1-1.md#b24), [115](dm-1-8.md#b251)
 
 <a id="b412"></a>
 
-Tukey, John Wilder, [12](../../original/25.pdf#page=36)
+Tukey, John Wilder, [12](dm-1-1.md#b174)
 
 <a id="b413"></a>
 
-Turing, Alan Mathison, [924](../../original/25.pdf#page=948)
+Turing, Alan Mathison, [924](dm-13-4.md#b77)
 
 <a id="b414"></a>
 
-Turing machine, [885](../../original/25.pdf#page=909), [924](../../original/25.pdf#page=948), [925](../../original/25.pdf#page=949), [927](../../original/25.pdf#page=951)–[936](../../original/25.pdf#page=960), [938](../../original/25.pdf#page=962)
+Turing machine, [885](dm-13-intro.md#b0), [924](dm-13-4.md#b77), [925](dm-13-4.md#b87), [927](dm-13-4.md#b181)–[936](dm-13-5.md#b87), [938](dm-13-review.md#b0)
 
 <a id="b415"></a>
 
-computing functions with, [931](../../original/25.pdf#page=955)
+computing functions with, [931](dm-13-5.md#b43)
 
 <a id="b416"></a>
 
-definition of, [927](../../original/25.pdf#page=951)–[929](../../original/25.pdf#page=953)
+definition of, [927](dm-13-4.md#b181)–[929](dm-13-5.md#b23)
 
 <a id="b417"></a>
 
-nondeterministic, [931](../../original/25.pdf#page=955)–[932](../../original/25.pdf#page=956), [938](../../original/25.pdf#page=962)
+nondeterministic, [931](dm-13-5.md#b43)–[932](dm-13-5.md#b52), [938](dm-13-review.md#b0)
 
 <a id="b418"></a>
 
-representation of, [928](../../original/25.pdf#page=952)
+representation of, [928](dm-13-5.md#b8)
 
 <a id="b419"></a>
 
-and sets recognization, [929](../../original/25.pdf#page=953)–[930](../../original/25.pdf#page=954)
+and sets recognization, [929](dm-13-5.md#b23)–[930](dm-13-5.md#b30)
 
 <a id="b420"></a>
 
-transition rules, [928](../../original/25.pdf#page=952)
+transition rules, [928](dm-13-5.md#b8)
 
 <a id="b421"></a>
 
-types of, [931](../../original/25.pdf#page=955)–[932](../../original/25.pdf#page=956)
+types of, [931](dm-13-5.md#b43)–[932](dm-13-5.md#b52)
 
 <a id="b422"></a>
 
-universal, [932](../../original/25.pdf#page=956)
+universal, [932](dm-13-5.md#b52)
 
 <a id="b423"></a>
 
-Twin primes conjecture, [279](../../original/25.pdf#page=303)–[280](../../original/25.pdf#page=304)
+Twin primes conjecture, [279](dm-4-3.md#b84)–[280](dm-4-3.md#b92)
 
 <a id="b424"></a>
 
-Two children problem, [523](../../original/25.pdf#page=547)
+Two children problem, [523](dm-7-review.md#b116)
 
 <a id="b425"></a>
 
-Two’s complement, [270](../../original/25.pdf#page=294)
+Two’s complement, [270](dm-4-2.md#b222)
 
 <a id="b426"></a>
 
-Type (datatype), [123](../../original/25.pdf#page=147)
+Type (datatype), [123](dm-2-1.md#b22)
 
 <a id="b427"></a>
 
-Type 0 grammar, [889](../../original/25.pdf#page=913), [890](../../original/25.pdf#page=914), [938](../../original/25.pdf#page=962)
+Type 0 grammar, [889](dm-13-1.md#b45), [890](dm-13-1.md#b56), [938](dm-13-review.md#b0)
 
 <a id="b428"></a>
 
-Type 1 grammar, [889](../../original/25.pdf#page=913), [890](../../original/25.pdf#page=914), [938](../../original/25.pdf#page=962)
+Type 1 grammar, [889](dm-13-1.md#b45), [890](dm-13-1.md#b56), [938](dm-13-review.md#b0)
 
 <a id="b429"></a>
 
-Type 2 grammar, [889](../../original/25.pdf#page=913), [890](../../original/25.pdf#page=914), [938](../../original/25.pdf#page=962)
+Type 2 grammar, [889](dm-13-1.md#b45), [890](dm-13-1.md#b56), [938](dm-13-review.md#b0)
 
 <a id="b430"></a>
 
-Type 3 grammar, [889](../../original/25.pdf#page=913), [890](../../original/25.pdf#page=914), [938](../../original/25.pdf#page=962)
+Type 3 grammar, [889](dm-13-1.md#b45), [890](dm-13-1.md#b56), [938](dm-13-review.md#b0)
 
 <a id="b431"></a>
 
-Ulam numbers, [198](../../original/25.pdf#page=222)
+Ulam numbers, [198](dm-2-review.md#b133)
 
 <a id="b432"></a>
 
-Ulam’s problem, [112](../../original/25.pdf#page=136)
+Ulam’s problem, [112](dm-1-8.md#b172)
 
 <a id="b433"></a>
 
-Unary representations, of integers, [931](../../original/25.pdf#page=955)
+Unary representations, of integers, [931](dm-13-5.md#b43)
 
 <a id="b434"></a>
 
-Uncomputable functions, [185](../../original/25.pdf#page=209), [196](../../original/25.pdf#page=220), [934](../../original/25.pdf#page=958), [938](../../original/25.pdf#page=962)
+Uncomputable functions, [185](dm-2-5.md#b72), [196](dm-2-review.md#b18), [934](dm-13-5.md#b66), [938](dm-13-review.md#b0)
 
 <a id="b435"></a>
 
-Uncountable sets, [180](../../original/25.pdf#page=204), [183](../../original/25.pdf#page=207)–[186](../../original/25.pdf#page=210), [196](../../original/25.pdf#page=220)
+Uncountable sets, [180](dm-2-5.md#b3), [183](dm-2-5.md#b41)–[186](dm-2-5.md#b84), [196](dm-2-review.md#b18)
 
 <a id="b436"></a>
 
-Undecidable problem, [934](../../original/25.pdf#page=958)
+Undecidable problem, [934](dm-13-5.md#b66)
 
 <a id="b437"></a>
 
-Undefined values, of partial function, [161](../../original/25.pdf#page=185)
+Undefined values, of partial function, [161](dm-2-3.md#b176)
 
 <a id="b438"></a>
 
-Underlying undirected graph, [688](../../original/25.pdf#page=712)
+Underlying undirected graph, [688](dm-10-2.md#b36)
 
 <a id="b439"></a>
 
-Undirected edge, [677](../../original/25.pdf#page=701), [771](../../original/25.pdf#page=795)
+Undirected edge, [677](dm-10-1.md#b39), [771](dm-10-review.md#b0)
 
 <a id="b440"></a>
 
-Undirected graphs, [675](../../original/25.pdf#page=699), [676](../../original/25.pdf#page=700), [685](../../original/25.pdf#page=709), [687](../../original/25.pdf#page=711), [771](../../original/25.pdf#page=795)
+Undirected graphs, [675](dm-10-1.md#b15), [676](dm-10-1.md#b26), [685](dm-10-2.md#b0), [687](dm-10-2.md#b24), [771](dm-10-review.md#b0)
 
 <a id="b441"></a>
 
-connectedness in, [716](../../original/25.pdf#page=740)–[718](../../original/25.pdf#page=742)
+connectedness in, [716](dm-10-4.md#b17)–[718](dm-10-4.md#b39)
 
 <a id="b442"></a>
 
-density of, [711](../../original/25.pdf#page=735)
+density of, [711](dm-10-3.md#b146)
 
 <a id="b443"></a>
 
-Euler circuit of, [729](../../original/25.pdf#page=753)
+Euler circuit of, [729](dm-10-5.md#b6)
 
 <a id="b444"></a>
 
-orientation of, [776](../../original/25.pdf#page=800)
+orientation of, [776](dm-10-review.md#b207)
 
 <a id="b445"></a>
 
-underlying, [688](../../original/25.pdf#page=712)
+underlying, [688](dm-10-2.md#b36)
 
 <a id="b446"></a>
 
-Unicasting, [823](../../original/25.pdf#page=847)
+Unicasting, [823](dm-11-4.md#b17)
 
 <a id="b447"></a>
 
-Unicycle, [848](../../original/25.pdf#page=872)
+Unicycle, [848](dm-12-1.md#b10)
 
 <a id="b448"></a>
 
-Uniform distribution, [479](../../original/25.pdf#page=503), [520](../../original/25.pdf#page=544)
+Uniform distribution, [479](dm-7-2.md#b20), [520](dm-7-4.md#b297)
 
 <a id="b449"></a>
 
-Unimodal sequence, [595](../../original/25.pdf#page=619)
+Unimodal sequence, [595](dm-8-review.md#b109)
 
 <a id="b450"></a>
 
@@ -1808,155 +1808,155 @@ Union
 
 <a id="b451"></a>
 
-of finite sets, [579](../../original/25.pdf#page=603)
+of finite sets, [579](dm-8-4.md#b397)
 
 <a id="b452"></a>
 
-of fuzzy sets, [146](../../original/25.pdf#page=170)
+of fuzzy sets, [146](dm-2-2.md#b326)
 
 <a id="b453"></a>
 
-of graphs, [698](../../original/25.pdf#page=722)–[699](../../original/25.pdf#page=723), [771](../../original/25.pdf#page=795)
+of graphs, [698](dm-10-2.md#b151)–[699](dm-10-2.md#b163), [771](dm-10-review.md#b0)
 
 <a id="b454"></a>
 
-of multisets, [143](../../original/25.pdf#page=167)
+of multisets, [143](dm-2-2.md#b153)
 
 <a id="b455"></a>
 
-of sets, [133](../../original/25.pdf#page=157)–[134](../../original/25.pdf#page=158), [139](../../original/25.pdf#page=163)–[141](../../original/25.pdf#page=165), [196](../../original/25.pdf#page=220)
+of sets, [133](dm-2-1.md#b277)–[134](dm-2-2.md#b8), [139](dm-2-2.md#b86)–[141](dm-2-2.md#b119), [196](dm-2-review.md#b18)
 
 <a id="b456"></a>
 
-Uniqueness proof, [103](../../original/25.pdf#page=127)–[104](../../original/25.pdf#page=128), [116](../../original/25.pdf#page=140)
+Uniqueness proof, [103](dm-1-8.md#b87)–[104](dm-1-8.md#b99), [116](dm-1-review.md#b33)
 
 <a id="b457"></a>
 
-Unit-delay machine, [900](../../original/25.pdf#page=924)
+Unit-delay machine, [900](dm-13-2.md#b34)
 
 <a id="b458"></a>
 
-Unit (Egyptian) fraction, [401](../../original/25.pdf#page=425)
+Unit (Egyptian) fraction, [401](dm-5-review.md#b95)
 
 <a id="b459"></a>
 
-Unit property, in Boolean algebra, [851](../../original/25.pdf#page=875)
+Unit property, in Boolean algebra, [851](dm-12-1.md#b52)
 
 <a id="b460"></a>
 
-Universal address system, [808](../../original/25.pdf#page=832)–[809](../../original/25.pdf#page=833)
+Universal address system, [808](dm-11-2.md#b185)–[809](dm-11-3.md#b12)
 
 <a id="b461"></a>
 
-Universal generalization, [79](../../original/25.pdf#page=103)–[80](../../original/25.pdf#page=104)
+Universal generalization, [79](dm-1-6.md#b70)–[80](dm-1-6.md#b84)
 
 <a id="b462"></a>
 
-Universal instantiation, [79](../../original/25.pdf#page=103), [80](../../original/25.pdf#page=104)
+Universal instantiation, [79](dm-1-6.md#b70), [80](dm-1-6.md#b84)
 
 <a id="b463"></a>
 
-Universal modus ponens, [81](../../original/25.pdf#page=105)
+Universal modus ponens, [81](dm-1-6.md#b95)
 
 <a id="b464"></a>
 
-Universal modus tollens, [81](../../original/25.pdf#page=105)–[82](../../original/25.pdf#page=106)
+Universal modus tollens, [81](dm-1-6.md#b95)–[82](dm-1-6.md#b105)
 
 <a id="b465"></a>
 
-Universal Product Code (UPC), [306](../../original/25.pdf#page=330)–[307](../../original/25.pdf#page=331)
+Universal Product Code (UPC), [306](dm-4-5.md#b43)–[307](dm-4-5.md#b53)
 
 <a id="b466"></a>
 
-Universal quantification, [43](../../original/25.pdf#page=67), [44](../../original/25.pdf#page=68), [49](../../original/25.pdf#page=73)–[50](../../original/25.pdf#page=74), [116](../../original/25.pdf#page=140)
+Universal quantification, [43](dm-1-4.md#b43), [44](dm-1-4.md#b53), [49](dm-1-4.md#b133)–[50](dm-1-4.md#b147), [116](dm-1-review.md#b33)
 
 <a id="b467"></a>
 
-Universal quantifier, [44](../../original/25.pdf#page=68)–[45](../../original/25.pdf#page=69)
+Universal quantifier, [44](dm-1-4.md#b53)–[45](dm-1-4.md#b70)
 
 <a id="b468"></a>
 
-Universal set, [124](../../original/25.pdf#page=148), [195](../../original/25.pdf#page=219)
+Universal set, [124](dm-2-1.md#b37), [195](dm-2-6.md#b148)
 
 <a id="b469"></a>
 
-degree of membership, [146](../../original/25.pdf#page=170)
+degree of membership, [146](dm-2-2.md#b326)
 
 <a id="b470"></a>
 
-Universal transitivity, [84](../../original/25.pdf#page=108)
+Universal transitivity, [84](dm-1-6.md#b181)
 
 <a id="b471"></a>
 
-Universal Turing machine, [932](../../original/25.pdf#page=956)
+Universal Turing machine, [932](dm-13-5.md#b52)
 
 <a id="b472"></a>
 
-Universe of discourse, [44](../../original/25.pdf#page=68), [115](../../original/25.pdf#page=139)
+Universe of discourse, [44](dm-1-4.md#b53), [115](dm-1-8.md#b251)
 
 <a id="b473"></a>
 
-Unmatched edges, [693](../../original/25.pdf#page=717)
+Unmatched edges, [693](dm-10-2.md#b91)
 
 <a id="b474"></a>
 
-Unsatisfiable compound propositions, [33](../../original/25.pdf#page=57)
+Unsatisfiable compound propositions, [33](dm-1-3.md#b85)
 
 <a id="b475"></a>
 
-Unsolvable problem, [239](../../original/25.pdf#page=263), [245](../../original/25.pdf#page=269), [934](../../original/25.pdf#page=958), [938](../../original/25.pdf#page=962)
+Unsolvable problem, [239](dm-3-3.md#b90), [245](dm-3-review.md#b13), [934](dm-13-5.md#b66), [938](dm-13-review.md#b0)
 
 <a id="b476"></a>
 
-UPC check digit, [306](../../original/25.pdf#page=330)–[307](../../original/25.pdf#page=331)
+UPC check digit, [306](dm-4-5.md#b43)–[307](dm-4-5.md#b53)
 
 <a id="b477"></a>
 
-Upper bound, [666](../../original/25.pdf#page=690)
+Upper bound, [666](dm-9-review.md#b33)
 
 <a id="b478"></a>
 
-of lattice, [669](../../original/25.pdf#page=693)
+of lattice, [669](dm-9-review.md#b164)
 
 <a id="b479"></a>
 
-least, [657](../../original/25.pdf#page=681), [666](../../original/25.pdf#page=690), [A–2](../../original/25.pdf#page=968)
+least, [657](dm-9-6.md#b83), [666](dm-9-review.md#b33), [A–2](dm-app-1.md#b20)
 
 <a id="b480"></a>
 
-of partially ordered set, [657](../../original/25.pdf#page=681)
+of partially ordered set, [657](dm-9-6.md#b83)
 
 <a id="b481"></a>
 
-of real numbers, [A–2](../../original/25.pdf#page=968)
+of real numbers, [A–2](dm-app-1.md#b20)
 
 <a id="b482"></a>
 
-Upper limit, of summation, [173](../../original/25.pdf#page=197)
+Upper limit, of summation, [173](dm-2-4.md#b114)
 
 <a id="b483"></a>
 
-Upper triangular matrix, [244](../../original/25.pdf#page=268)
+Upper triangular matrix, [244](dm-3-3.md#b210)
 
 <a id="b484"></a>
 
-U.S. Coast Survey, [42](../../original/25.pdf#page=66)
+U.S. Coast Survey, [42](dm-1-4.md#b27)
 
 <a id="b485"></a>
 
-Vacuous proof, [88](../../original/25.pdf#page=112), [116](../../original/25.pdf#page=140)
+Vacuous proof, [88](dm-1-7.md#b30), [116](dm-1-review.md#b33)
 
 <a id="b486"></a>
 
-Valid argument, [73](../../original/25.pdf#page=97)–[74](../../original/25.pdf#page=98), [116](../../original/25.pdf#page=140)
+Valid argument, [73](dm-1-6.md#b0)–[74](dm-1-6.md#b15), [116](dm-1-review.md#b33)
 
 <a id="b487"></a>
 
-Valid argument form, [74](../../original/25.pdf#page=98), [116](../../original/25.pdf#page=140)
+Valid argument form, [74](dm-1-6.md#b15), [116](dm-1-review.md#b33)
 
 <a id="b488"></a>
 
-Valid partner, [247](../../original/25.pdf#page=271)
+Valid partner, [247](dm-3-review.md#b98)
 
 <a id="b489"></a>
 
@@ -1964,63 +1964,63 @@ Values
 
 <a id="b490"></a>
 
-of Boolean function, [849](../../original/25.pdf#page=873)
+of Boolean function, [849](dm-12-1.md#b24)
 
 <a id="b491"></a>
 
-expected, [503](../../original/25.pdf#page=527)–[506](../../original/25.pdf#page=530)
+expected, [503](dm-7-3.md#b134)–[506](dm-7-4.md#b41)
 
 <a id="b492"></a>
 
-final, [A–14](../../original/25.pdf#page=980)
+final, [A–14](dm-app-3.md#b49)
 
 <a id="b493"></a>
 
-initial, [A–14](../../original/25.pdf#page=980)
+initial, [A–14](dm-app-3.md#b49)
 
 <a id="b494"></a>
 
-threshold, [881](../../original/25.pdf#page=905)
+threshold, [881](dm-12-review.md#b86)
 
 <a id="b495"></a>
 
-of trees, [803](../../original/25.pdf#page=827)
+of trees, [803](dm-11-2.md#b81)
 
 <a id="b496"></a>
 
-truth, [2](../../original/25.pdf#page=26), [3](../../original/25.pdf#page=27), [115](../../original/25.pdf#page=139)
+truth, [2](dm-1-1.md#b3), [3](dm-1-1.md#b24), [115](dm-1-8.md#b251)
 
 <a id="b497"></a>
 
-of vertex in game tree, [803](../../original/25.pdf#page=827)–[805](../../original/25.pdf#page=829), [841](../../original/25.pdf#page=865)
+of vertex in game tree, [803](dm-11-2.md#b81)–[805](dm-11-2.md#b99), [841](dm-11-review.md#b0)
 
 <a id="b498"></a>
 
-Vandermonde, Alexandre-Théophile, [442](../../original/25.pdf#page=466)–[443](../../original/25.pdf#page=467)
+Vandermonde, Alexandre-Théophile, [442](dm-6-4.md#b74)–[443](dm-6-4.md#b86)
 
 <a id="b499"></a>
 
-Vandermonde’s identity, [442](../../original/25.pdf#page=466)–[443](../../original/25.pdf#page=467)
+Vandermonde’s identity, [442](dm-6-4.md#b74)–[443](dm-6-4.md#b86)
 
 <a id="b500"></a>
 
-Variables, [A–14](../../original/25.pdf#page=980)
+Variables, [A–14](dm-app-3.md#b49)
 
 <a id="b501"></a>
 
-binding, [48](../../original/25.pdf#page=72)–[49](../../original/25.pdf#page=73), [116](../../original/25.pdf#page=140)
+binding, [48](dm-1-4.md#b119)–[49](dm-1-4.md#b133), [116](dm-1-review.md#b33)
 
 <a id="b502"></a>
 
-Boolean, [12](../../original/25.pdf#page=36), [115](../../original/25.pdf#page=139), [848](../../original/25.pdf#page=872), [856](../../original/25.pdf#page=880), [879](../../original/25.pdf#page=903)
+Boolean, [12](dm-1-1.md#b174), [115](dm-1-8.md#b251), [848](dm-12-1.md#b10), [856](dm-12-2.md#b9), [879](dm-12-4.md#b188)
 
 <a id="b503"></a>
 
-free, [48](../../original/25.pdf#page=72), [116](../../original/25.pdf#page=140)
+free, [48](dm-1-4.md#b119), [116](dm-1-review.md#b33)
 
 <a id="b504"></a>
 
-propositional, [2](../../original/25.pdf#page=26), [115](../../original/25.pdf#page=139)
+propositional, [2](dm-1-1.md#b3), [115](dm-1-8.md#b251)
 
 <a id="b505"></a>
 
@@ -2028,315 +2028,315 @@ random. <em>See</em> Random variables
 
 <a id="b506"></a>
 
-sentential, [2](../../original/25.pdf#page=26)
+sentential, [2](dm-1-1.md#b3)
 
 <a id="b507"></a>
 
-Variance, [503](../../original/25.pdf#page=527), [513](../../original/25.pdf#page=537)–[516](../../original/25.pdf#page=540), [520](../../original/25.pdf#page=544)
+Variance, [503](dm-7-3.md#b134), [513](dm-7-4.md#b151)–[516](dm-7-4.md#b202), [520](dm-7-4.md#b297)
 
 <a id="b508"></a>
 
-Veitch, E. W., [866](../../original/25.pdf#page=890)
+Veitch, E. W., [866](dm-12-4.md#b13)
 
 <a id="b509"></a>
 
-Vending machine, [897](../../original/25.pdf#page=921)–[898](../../original/25.pdf#page=922)
+Vending machine, [897](dm-13-1.md#b240)–[898](dm-13-2.md#b9)
 
 <a id="b510"></a>
 
-Venn, John, [126](../../original/25.pdf#page=150)
+Venn, John, [126](dm-2-1.md#b63)
 
 <a id="b511"></a>
 
-Venn diagrams, [124](../../original/25.pdf#page=148)–[125](../../original/25.pdf#page=149), [195](../../original/25.pdf#page=219)
+Venn diagrams, [124](dm-2-1.md#b37)–[125](dm-2-1.md#b48), [195](dm-2-6.md#b148)
 
 <a id="b512"></a>
 
-complement of sets, [136](../../original/25.pdf#page=160)
+complement of sets, [136](dm-2-2.md#b46)
 
 <a id="b513"></a>
 
-difference of sets, [136](../../original/25.pdf#page=160)
+difference of sets, [136](dm-2-2.md#b46)
 
 <a id="b514"></a>
 
-intersection of sets, [134](../../original/25.pdf#page=158)
+intersection of sets, [134](dm-2-2.md#b8)
 
 <a id="b515"></a>
 
-union of sets, [134](../../original/25.pdf#page=158)
+union of sets, [134](dm-2-2.md#b8)
 
 <a id="b516"></a>
 
-Verb, [886](../../original/25.pdf#page=910), [887](../../original/25.pdf#page=911)
+Verb, [886](dm-13-1.md#b3), [887](dm-13-1.md#b24)
 
 <a id="b517"></a>
 
-Verb phrase, [886](../../original/25.pdf#page=910), [887](../../original/25.pdf#page=911)
+Verb phrase, [886](dm-13-1.md#b3), [887](dm-13-1.md#b24)
 
 <a id="b518"></a>
 
-Vertex (vertices), [625](../../original/25.pdf#page=649)
+Vertex (vertices), [625](dm-9-3.md#b51)
 
 <a id="b519"></a>
 
-adjacent, [685](../../original/25.pdf#page=709)
+adjacent, [685](dm-10-2.md#b0)
 
 <a id="b520"></a>
 
-ancestors of, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+ancestors of, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b521"></a>
 
-bipartition of, [689](../../original/25.pdf#page=713)
+bipartition of, [689](dm-10-2.md#b49)
 
 <a id="b522"></a>
 
-child of, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+child of, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b523"></a>
 
-in collaboration graph, [677](../../original/25.pdf#page=701)
+in collaboration graph, [677](dm-10-1.md#b39)
 
 <a id="b524"></a>
 
-connecting, [685](../../original/25.pdf#page=709)
+connecting, [685](dm-10-2.md#b0)
 
 <a id="b525"></a>
 
-connectivity, [718](../../original/25.pdf#page=742)–[719](../../original/25.pdf#page=743), [720](../../original/25.pdf#page=744)–[721](../../original/25.pdf#page=745)
+connectivity, [718](dm-10-4.md#b39)–[719](dm-10-4.md#b51), [720](dm-10-4.md#b57)–[721](dm-10-4.md#b71)
 
 <a id="b526"></a>
 
-counting in full <em>m</em> -ary trees, [788](../../original/25.pdf#page=812)–[789](../../original/25.pdf#page=813)
+counting in full <em>m</em> -ary trees, [788](dm-11-1.md#b63)–[789](dm-11-1.md#b76)
 
 <a id="b527"></a>
 
-counting paths between, [723](../../original/25.pdf#page=747)–[724](../../original/25.pdf#page=748)
+counting paths between, [723](dm-10-4.md#b93)–[724](dm-10-4.md#b106)
 
 <a id="b528"></a>
 
-cut, [718](../../original/25.pdf#page=742), [771](../../original/25.pdf#page=795)
+cut, [718](dm-10-4.md#b39), [771](dm-10-review.md#b0)
 
 <a id="b529"></a>
 
-degree, in undirected graph, [685](../../original/25.pdf#page=709)
+degree, in undirected graph, [685](dm-10-2.md#b0)
 
 <a id="b530"></a>
 
-descendants of, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+descendants of, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b531"></a>
 
-distance between, [777](../../original/25.pdf#page=801)
+distance between, [777](dm-10-review.md#b242)
 
 <a id="b532"></a>
 
-dominating set of, [775](../../original/25.pdf#page=799)
+dominating set of, [775](dm-10-review.md#b168)
 
 <a id="b533"></a>
 
-eccentricity of, [793](../../original/25.pdf#page=817)
+eccentricity of, [793](dm-11-1.md#b180)
 
 <a id="b534"></a>
 
-handle, [843](../../original/25.pdf#page=867)
+handle, [843](dm-11-review.md#b88)
 
 <a id="b535"></a>
 
-in-degree of, [687](../../original/25.pdf#page=711), [771](../../original/25.pdf#page=795)
+in-degree of, [687](dm-10-2.md#b24), [771](dm-10-review.md#b0)
 
 <a id="b536"></a>
 
-independent, [777](../../original/25.pdf#page=801)
+independent, [777](dm-10-review.md#b242)
 
 <a id="b537"></a>
 
-in influence graph, [677](../../original/25.pdf#page=701)
+in influence graph, [677](dm-10-1.md#b39)
 
 <a id="b538"></a>
 
-initial, [625](../../original/25.pdf#page=649)
+initial, [625](dm-9-3.md#b51)
 
 <a id="b539"></a>
 
-interior, [634](../../original/25.pdf#page=658)
+interior, [634](dm-9-4.md#b75)
 
 <a id="b540"></a>
 
-internal, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+internal, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b541"></a>
 
-isolated, [686](../../original/25.pdf#page=710), [771](../../original/25.pdf#page=795)
+isolated, [686](dm-10-2.md#b12), [771](dm-10-review.md#b0)
 
 <a id="b542"></a>
 
-left child, [785](../../original/25.pdf#page=809)
+left child, [785](dm-11-1.md#b35)
 
 <a id="b543"></a>
 
-left subtree, [785](../../original/25.pdf#page=809)
+left subtree, [785](dm-11-1.md#b35)
 
 <a id="b544"></a>
 
-level of, [789](../../original/25.pdf#page=813), [841](../../original/25.pdf#page=865)
+level of, [789](dm-11-1.md#b76), [841](dm-11-review.md#b0)
 
 <a id="b545"></a>
 
-level order of, [843](../../original/25.pdf#page=867)
+level order of, [843](dm-11-review.md#b88)
 
 <a id="b546"></a>
 
-mutually reachable, [726](../../original/25.pdf#page=750)
+mutually reachable, [726](dm-10-4.md#b155)
 
 <a id="b547"></a>
 
-out-degree of, [687](../../original/25.pdf#page=711), [771](../../original/25.pdf#page=795)
+out-degree of, [687](dm-10-2.md#b24), [771](dm-10-review.md#b0)
 
 <a id="b548"></a>
 
-parent of, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+parent of, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b549"></a>
 
-pendant, [686](../../original/25.pdf#page=710), [771](../../original/25.pdf#page=795)
+pendant, [686](dm-10-2.md#b12), [771](dm-10-review.md#b0)
 
 <a id="b550"></a>
 
-of polygon, [359](../../original/25.pdf#page=383)
+of polygon, [359](dm-5-2.md#b54)
 
 <a id="b551"></a>
 
-reachable, [726](../../original/25.pdf#page=750), [845](../../original/25.pdf#page=869)
+reachable, [726](dm-10-4.md#b155), [845](dm-11-review.md#b149)
 
 <a id="b552"></a>
 
-removing from graph, [698](../../original/25.pdf#page=722)
+removing from graph, [698](dm-10-2.md#b151)
 
 <a id="b553"></a>
 
-right child, [785](../../original/25.pdf#page=809)
+right child, [785](dm-11-1.md#b35)
 
 <a id="b554"></a>
 
-right subtree, [785](../../original/25.pdf#page=809)
+right subtree, [785](dm-11-1.md#b35)
 
 <a id="b555"></a>
 
-siblings of, [783](../../original/25.pdf#page=807), [841](../../original/25.pdf#page=865)
+siblings of, [783](dm-11-1.md#b14), [841](dm-11-review.md#b0)
 
 <a id="b556"></a>
 
-of simple graphs, [698](../../original/25.pdf#page=722), [703](../../original/25.pdf#page=727)
+of simple graphs, [698](dm-10-2.md#b151), [703](dm-10-3.md#b0)
 
 <a id="b557"></a>
 
-terminal, [625](../../original/25.pdf#page=649)
+terminal, [625](dm-9-3.md#b51)
 
 <a id="b558"></a>
 
-value in game tree, [803](../../original/25.pdf#page=827)–[805](../../original/25.pdf#page=829), [841](../../original/25.pdf#page=865)
+value in game tree, [803](dm-11-2.md#b81)–[805](dm-11-2.md#b99), [841](dm-11-review.md#b0)
 
 <a id="b559"></a>
 
-Vertex basis, [727](../../original/25.pdf#page=751)
+Vertex basis, [727](dm-10-4.md#b202)
 
 <a id="b560"></a>
 
-Vertex cut, [718](../../original/25.pdf#page=742)
+Vertex cut, [718](dm-10-4.md#b39)
 
 <a id="b561"></a>
 
-Vigenère cipher, [322](../../original/25.pdf#page=346)
+Vigenère cipher, [322](dm-4-6.md#b154)
 
 <a id="b562"></a>
 
-Vocabulary, [887](../../original/25.pdf#page=911), [938](../../original/25.pdf#page=962)
+Vocabulary, [887](dm-13-1.md#b24), [938](dm-13-review.md#b0)
 
 <a id="b563"></a>
 
-Walk, [714](../../original/25.pdf#page=738)
+Walk, [714](dm-10-3.md#b271)
 
 <a id="b564"></a>
 
-Warshall, Stephen, [634](../../original/25.pdf#page=658), [636](../../original/25.pdf#page=660)
+Warshall, Stephen, [634](dm-9-4.md#b75), [636](dm-9-4.md#b98)
 
 <a id="b565"></a>
 
-Warshall’s algorithm, [634](../../original/25.pdf#page=658)–[637](../../original/25.pdf#page=661)
+Warshall’s algorithm, [634](dm-9-4.md#b75)–[637](dm-9-4.md#b109)
 
 <a id="b566"></a>
 
-Weakly connected graphs, [721](../../original/25.pdf#page=745)
+Weakly connected graphs, [721](dm-10-4.md#b71)
 
 <a id="b567"></a>
 
-Web crawlers, [831](../../original/25.pdf#page=855)–[832](../../original/25.pdf#page=856)
+Web crawlers, [831](dm-11-4.md#b87)–[832](dm-11-4.md#b96)
 
 <a id="b568"></a>
 
-Web graphs, [678](../../original/25.pdf#page=702)
+Web graphs, [678](dm-10-1.md#b46)
 
 <a id="b569"></a>
 
-strongly connected components of, [722](../../original/25.pdf#page=746)
+strongly connected components of, [722](dm-10-4.md#b83)
 
 <a id="b570"></a>
 
-Web pages, searching, [19](../../original/25.pdf#page=43)–[20](../../original/25.pdf#page=44)
+Web pages, searching, [19](dm-1-2.md#b23)–[20](dm-1-2.md#b31)
 
 <a id="b571"></a>
 
-Weighted graphs, [772](../../original/25.pdf#page=796)
+Weighted graphs, [772](dm-10-review.md#b48)
 
 <a id="b572"></a>
 
-shortest path between, [743](../../original/25.pdf#page=767)–[751](../../original/25.pdf#page=775)
+shortest path between, [743](dm-10-5.md#b229)–[751](dm-10-6.md#b63)
 
 <a id="b573"></a>
 
-Weights, [881](../../original/25.pdf#page=905)
+Weights, [881](dm-12-review.md#b86)
 
 <a id="b574"></a>
 
-Well defined, [367](../../original/25.pdf#page=391)
+Well defined, [367](dm-5-3.md#b11)
 
 <a id="b575"></a>
 
-Well-formed formulae, [371](../../original/25.pdf#page=395)–[373](../../original/25.pdf#page=397), [821](../../original/25.pdf#page=845)
+Well-formed formulae, [371](dm-5-3.md#b71)–[373](dm-5-3.md#b97), [821](dm-11-3.md#b169)
 
 <a id="b576"></a>
 
-Well-founded partially ordered set, [664](../../original/25.pdf#page=688)
+Well-founded partially ordered set, [664](dm-9-6.md#b290)
 
 <a id="b577"></a>
 
-Well-ordered induction, principle of, [652](../../original/25.pdf#page=676)
+Well-ordered induction, principle of, [652](dm-9-6.md#b23)
 
 <a id="b578"></a>
 
-Well-ordered set, [402](../../original/25.pdf#page=426), [651](../../original/25.pdf#page=675), [666](../../original/25.pdf#page=690)
+Well-ordered set, [402](dm-5-review.md#b128), [651](dm-9-6.md#b12), [666](dm-9-review.md#b33)
 
 <a id="b579"></a>
 
-Well-ordering property, [361](../../original/25.pdf#page=385)–[362](../../original/25.pdf#page=386), [399](../../original/25.pdf#page=423), [A–5](../../original/25.pdf#page=971)
+Well-ordering property, [361](dm-5-2.md#b75)–[362](dm-5-2.md#b84), [399](dm-5-review.md#b6), [A–5](dm-app-1.md#b69)
 
 <a id="b580"></a>
 
-Wheels, [689](../../original/25.pdf#page=713), [771](../../original/25.pdf#page=795)
+Wheels, [689](dm-10-2.md#b49), [771](dm-10-review.md#b0)
 
 <a id="b581"></a>
 
-Wiles, Andrew, [112](../../original/25.pdf#page=136)
+Wiles, Andrew, [112](dm-1-8.md#b172)
 
 <a id="b582"></a>
 
-Wilson’s theorem, [301](../../original/25.pdf#page=325)
+Wilson’s theorem, [301](dm-4-4.md#b146)
 
 <a id="b583"></a>
 
-Without loss of generality (WLOG), [100](../../original/25.pdf#page=124), [116](../../original/25.pdf#page=140)
+Without loss of generality (WLOG), [100](dm-1-8.md#b53), [116](dm-1-review.md#b33)
 
 <a id="b584"></a>
 
@@ -2344,84 +2344,84 @@ Witnesses
 
 <a id="b585"></a>
 
-big-<em>O</em> notation, [217](../../original/25.pdf#page=241), [244](../../original/25.pdf#page=268)
+big-<em>O</em> notation, [217](dm-3-2.md#b2), [244](dm-3-3.md#b210)
 
 <a id="b586"></a>
 
-and existence proof, [101](../../original/25.pdf#page=125)
+and existence proof, [101](dm-1-8.md#b65)
 
 <a id="b587"></a>
 
-WLOG (without loss of generality), [100](../../original/25.pdf#page=124), [116](../../original/25.pdf#page=140)
+WLOG (without loss of generality), [100](dm-1-8.md#b53), [116](dm-1-review.md#b33)
 
 <a id="b588"></a>
 
-Word, [887](../../original/25.pdf#page=911)
+Word, [887](dm-13-1.md#b24)
 
 <a id="b589"></a>
 
-<em>Word and Object,</em> [875](../../original/25.pdf#page=899)
+<em>Word and Object,</em> [875](dm-12-4.md#b96)
 
 <a id="b590"></a>
 
-Worst-case complexity, [232](../../original/25.pdf#page=256)–[233](../../original/25.pdf#page=257), [245](../../original/25.pdf#page=269)
+Worst-case complexity, [232](dm-3-3.md#b8)–[233](dm-3-3.md#b19), [245](dm-3-review.md#b13)
 
 <a id="b591"></a>
 
-of binary search, [232](../../original/25.pdf#page=256)–[233](../../original/25.pdf#page=257)
+of binary search, [232](dm-3-3.md#b8)–[233](dm-3-3.md#b19)
 
 <a id="b592"></a>
 
-of bubble sort, [234](../../original/25.pdf#page=258)–[235](../../original/25.pdf#page=259)
+of bubble sort, [234](dm-3-3.md#b33)–[235](dm-3-3.md#b45)
 
 <a id="b593"></a>
 
-of insertion sort, [234](../../original/25.pdf#page=258)–[235](../../original/25.pdf#page=259)
+of insertion sort, [234](dm-3-3.md#b33)–[235](dm-3-3.md#b45)
 
 <a id="b594"></a>
 
-XOR gate, [881](../../original/25.pdf#page=905)
+XOR gate, [881](dm-12-review.md#b86)
 
 <a id="b595"></a>
 
-XOR operator, [13](../../original/25.pdf#page=37)
+XOR operator, [13](dm-1-1.md#b188)
 
 <a id="b596"></a>
 
-Zermelo-Fraenkel axioms, [186](../../original/25.pdf#page=210)
+Zermelo-Fraenkel axioms, [186](dm-2-5.md#b84)
 
 <a id="b597"></a>
 
-Zero–one matrix, [191](../../original/25.pdf#page=215)–[193](../../original/25.pdf#page=217), [196](../../original/25.pdf#page=220)
+Zero–one matrix, [191](dm-2-6.md#b41)–[193](dm-2-6.md#b72), [196](dm-2-review.md#b18)
 
 <a id="b598"></a>
 
-Boolean product of, [192](../../original/25.pdf#page=216)–[193](../../original/25.pdf#page=217), [196](../../original/25.pdf#page=220), [236](../../original/25.pdf#page=260)
+Boolean product of, [192](dm-2-6.md#b57)–[193](dm-2-6.md#b72), [196](dm-2-review.md#b18), [236](dm-3-3.md#b56)
 
 <a id="b599"></a>
 
-join of, [192](../../original/25.pdf#page=216), [196](../../original/25.pdf#page=220)
+join of, [192](dm-2-6.md#b57), [196](dm-2-review.md#b18)
 
 <a id="b600"></a>
 
-meet of, [192](../../original/25.pdf#page=216), [196](../../original/25.pdf#page=220)
+meet of, [192](dm-2-6.md#b57), [196](dm-2-review.md#b18)
 
 <a id="b601"></a>
 
-representing relations using, [621](../../original/25.pdf#page=645)–[624](../../original/25.pdf#page=648)
+representing relations using, [621](dm-9-2.md#b165)–[624](dm-9-3.md#b37)
 
 <a id="b602"></a>
 
-of transitive closure, [633](../../original/25.pdf#page=657)–[634](../../original/25.pdf#page=658)
+of transitive closure, [633](dm-9-4.md#b59)–[634](dm-9-4.md#b75)
 
 <a id="b603"></a>
 
-Warshall’s algorithm and, [634](../../original/25.pdf#page=658)–[636](../../original/25.pdf#page=660)
+Warshall’s algorithm and, [634](dm-9-4.md#b75)–[636](dm-9-4.md#b98)
 
 <a id="b604"></a>
 
-Zero property, in Boolean algebra, [851](../../original/25.pdf#page=875)
+Zero property, in Boolean algebra, [851](dm-12-1.md#b52)
 
 <a id="b605"></a>
 
-Zhang, Yitang, [280](../../original/25.pdf#page=304)
+Zhang, Yitang, [280](dm-4-3.md#b92)

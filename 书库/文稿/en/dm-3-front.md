@@ -2,7 +2,7 @@
 
 原版第 3–4 页 · [中文](../zh/dm-3-front.md) · [目录](../目录.md)
 
-[参校 · 中文第 8 版 · 版权页](../../references/dm.pdf#page=3)
+参校 · 中文第 8 版 · 版权页 · 第 3 页
 
 <a id="b0"></a>
 
@@ -66,4 +66,4 @@ mheducation.com/highered
 
 <a id="b15"></a>
 
-> [Students Wired · Join Here · PDF 4](../../original/25.pdf#page=4)
+> Students Wired · Join Here · PDF 4

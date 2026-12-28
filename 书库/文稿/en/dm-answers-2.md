@@ -928,13 +928,13 @@ Let <em>g</em>(<em>a</em>) = <em>b, f</em> (<em>b</em>) = <em>d</em>, and <em>f<
 
 <a id="b159"></a>
 
-<strong>15.</strong> Assume that <em>B</em> is countable. Then the elements of
+<strong>15.</strong> Assume that <em>B</em> is countable.
 
 [原题](dm-2-5.md#b127)
 
 <a id="b160"></a>
 
-<em>B</em> can be listed as <em>b</em><sub>1</sub><em>, b</em><sub>2</sub><em>, b</em><sub>3</sub><em>, .</em> … Because <em>A</em> is a subset of <em>B</em>, taking the subsequence of {<em>b</em><sub><em>n</em></sub>} that contains the terms that are in <em>A</em> gives a listing of the elements of <em>A</em>. Because <em>A</em> is uncountable, this is impossible.
+Then the elements of <em>B</em> can be listed as <em>b</em><sub>1</sub><em>, b</em><sub>2</sub><em>, b</em><sub>3</sub>, …. Because <em>A</em> is a subset of <em>B</em>, taking the subsequence of {<em>b</em><sub><em>n</em></sub>} that contains the terms that are in <em>A</em> gives a listing of the elements of <em>A</em>. Because <em>A</em> is uncountable, this is impossible.
 
 <a id="b161"></a>
 

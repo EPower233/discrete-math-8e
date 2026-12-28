@@ -3,7 +3,9 @@
 const by=id=>document.getElementById(id), $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s))
 const shelf=window.SHELF, routes=shelf.routes, doc=shelf.docs, table=new Map(routes.map((s,i)=>[s.id,Object.assign(s,{i})]))
 let menu,contents,toc,outline,modal,media,outlineHome
-const settingsName='epower:cs-library:1'
+// Separate project sites share their GitHub Pages origin. Keep both HTML
+// entry points in the same directory on one key and preserve offline data.
+const settingsName='epower:cs-library:1'+(location.protocol==='file:'?'':':'+new URL('.',location.href).pathname)
 const defaults={mode:'zh',size:16,leading:1.75,face:'sans',width:'standard',tone:'day',nav:true,margin:true,spots:{},recent:{},marks:{},last:null,zoom:1}
 let opts={...defaults}
 try {Object.assign(opts,JSON.parse(localStorage.getItem(settingsName)||'{}'))}catch(e){}
@@ -97,7 +99,7 @@ function head(s){
  const key=s?family(s.k):activeShelf
  const b=books[key]
  const t=by('vp-book-title')
- t.textContent=s?b.name+'（'+b.edition+'）':'双语书架'
+ t.textContent=s?b.name+'（'+b.edition+'）':solo?books[solo].name:'双语书架'
  t.parentElement.setAttribute('title','回到书架')
  t.parentElement.setAttribute('aria-label',s?b.name+' · 回到书架':'双语书架')
  by('vp-find').innerHTML=`<button class="find" data-act="search" title="搜索书架  Ctrl K" aria-label="搜索">${ic('search',16)}<span>搜索</span><kbd>Ctrl K</kbd></button>`
@@ -105,7 +107,7 @@ function head(s){
  ${s?`<div class="bilingual-switcher mode">${['zh','en','bi'].map((x,i)=>`<button type="button" data-act="mode:${x}" class="bilingual-btn ${opts.mode===x?'active chosen':''}" aria-pressed="${opts.mode===x}">${['中文','English','中英对照'][i]}</button>`).join('')}</div>
  ${shelf.noRaw?'':`<button class="original" title="打开当前原书页" data-act="source">${ic('file',16)}<span id="current-page">${s.p}</span></button>`}`:''}
  ${btn('marks','mark','书签与笔记','all-marks')}
- ${btn(s?'prefs':'about',s?'tune':'info',s?'阅读设置':'书架说明','open-settings')}
+ ${s?'<button type="button" class="ic open-settings reading-aa" data-act="prefs" title="阅读设置" aria-label="阅读设置">Aa</button>':btn('about','info','版本说明','open-settings')}
  </div>`
  const vp=$('.vp-doc,.shelf-doc')
  if(vp){vp.classList.toggle('vp-doc',!!s);vp.classList.toggle('shelf-doc',!s)}
@@ -114,7 +116,32 @@ function head(s){
 function markLogo(k){
  const b=books[k];return `<div class="jacket ${k}"><div class="cover"><img src="书库/covers/${b.d}.webp" alt="${b.name}封面"></div></div>`
 }
+const solo=Object.keys(books).length===1?Object.keys(books)[0]:null
+function bookHome(k){
+ const b=books[k],spot=opts.recent[k]||opts.spots[k],last=spot&&table.get(spot.sid)
+ document.title=b.name+' · '+b.edition+' · 中英双语'
+ head(null)
+ const vols=sub[k].filter(v=>sections[v]?.length)
+ contents.innerHTML=`<main class="book-home">
+ <div class="edition-intro">
+  <a class="edition-cover" href="#book/${k}" aria-label="打开目录">${markLogo(k)}</a>
+  <div class="edition-copy">
+   <div class="edition-meta">${b.edition} · 中英双语</div>
+   <h1>${b.name}${k==='net'?'<small>自顶向下方法</small>':''}</h1>
+   <p lang="en">${b.title}</p><div class="edition-author">${b.author}</div>
+   <div class="edition-links">
+    <a class="start" href="${last?jump(last.id,spot.i):jump(b.first)}">${last?'继续阅读':'开始阅读'} ${ic('go',16)}</a>
+    <a class="tocbtn" href="#book/${k}">${ic('list',16)} 全书目录</a>
+   </div>
+   ${last?`<a class="last-read" href="${jump(last.id,spot.i)}">上次读到 · ${safe(last.t)}</a>`:''}
+  </div>
+ </div>
+ <nav class="edition-volumes" aria-label="分册目录">${vols.map(v=>`<a href="#book/${k}/${v}"><strong>${parts[v][0]}</strong><span>${v===k?b.chapters+' 章 · ':''}${sections[v].length.toLocaleString('en-US')} 节</span>${ic('right',16)}</a>`).join('')}</nav>
+ <footer class="shelf-foot"><button data-act="marks">${ic('mark',16)} 书签与笔记</button><div class="record-nav"><button data-act="about">版本说明</button><a href="校对记录.html">校对记录 ${ic('right',14)}</a></div></footer>
+ </main>`
+}
 function shelfView(){
+ if(solo)return bookHome(solo)
  const last=opts.last&&table.get(opts.last.sid)
  document.title='双语书架';head(null)
  contents.innerHTML=`<div class="shelf-wrap">
@@ -150,7 +177,7 @@ function bookView(key,vol){
  const groups=grouped(sections[vol]),spot=opts.spots[vol],prev=spot&&table.get(spot.sid)
  document.title=b.name+' · 目录';head(null)
  contents.innerHTML=`<div class="book-view ${key}">
- <a href="#home" class="back">${ic('back',16)} 全部书籍</a>
+ <a href="#home" class="back">${ic('back',16)} ${solo?'返回首页':'全部书籍'}</a>
  <div class="book-intro">${markLogo(key)}
  <div class="intro-copy"><div class="kicker">${b.edition} &nbsp; / &nbsp; ${b.chapters} 章</div>
  <h1>${b.name}${key==='net'?'<small>自顶向下方法</small>':''}</h1><p>${b.title}</p>
@@ -180,22 +207,70 @@ function navPanel(s){
 function taskName(b,i){
  let n=(b.a||'').split('-')
  if(b.exercise&&b.a)return (opts.mode==='en'?'Ex. ':'习题 ')+n.at(-1)
- if(b.k==='exercise'||b.exercise)return (opts.mode==='en'?'Ex. ':'习题 ')+(plain(b.e).match(/^[★*\s]*([A-Za-z0-9.-]+[)]?)/)?.[1].replace(/\.$/,'')||n.slice(1).join('.'))
+ if(b.k==='exercise'||b.exercise)return (opts.mode==='en'?'Ex. ':'习题 ')+(plain(b.e).match(/^[★*☞◆●○✦⚙\s]*([A-Za-z0-9.-]+[)]?)/u)?.[1].replace(/\.$/,'')||n.slice(1).join('.'))
  if(b.k==='figure')return b.e.match(/alt="([^"]+)"/)?.[1]||'图'
  return plain((opts.mode==='en'?b.e:b.z)||b.e).slice(0,78)
 }
 function outlinePanel(s){
  const headings=[],ex=[]
- blocks.forEach((b,i)=>{
+ readingOrder(s,blocks).forEach(i=>{
+  const b=blocks[i]
   if(['h2','h3','h4'].includes(b.k))headings.push([i,taskName(b,i),b.k])
   if(b.k==='exercise'||b.exercise)ex.push([i,taskName(b,i)])
  })
  if(!headings.length)blocks.forEach((b,i)=>{if(['example','theorem','definition'].includes(b.k))headings.push([i,taskName(b,i),'h3'])})
  const pages=[...new Set(blocks.flatMap(b=>Array.from({length:1+(b.last||b.p)-b.p},(_,ix)=>b.p+ix)))].sort((a,b)=>a-b)
- outline.innerHTML=`<div class="ol-wrap"><div class="ol-caption">${opts.mode==='en'?'On this page':'本节导航'}</div>
+ outline.innerHTML=`<div class="ol-wrap"><div class="ol-caption">${opts.mode==='en'?'On this page':'本节目录'}${btn('outline','cross','关闭本节目录','guide-close')}</div>
+ ${headings.length?'':`<a class="jump" href="${jump(s.id)}">${safe(label(s))}</a>`}
  ${headings.map(([i,t,k])=>`<a data-heading="${i}" class="jump ${k}" href="${jump(s.id,i)}">${safe(t)}</a>`).join('')}
- ${ex.length?`<details class="ex-list" ${ex.length<12?'open':''}><summary>${ic('right',14)}${opts.mode==='en'?'Exercises':'习题'} · ${ex.length}</summary><div>${ex.map(([i,t])=>`<a data-ex="${i}" href="${jump(s.id,i)}">${safe(t.replace(/^(习题 |Ex. )/,''))}</a>`).join('')}</div></details>`:''}
+ ${ex.length?'<div class="exercise-guide"></div>':''}
  ${shelf.noRaw?'':`<div class="paper-jump"><strong>${opts.mode==='en'?'Source pages':'核对原页'}</strong><div>${pages.slice(0,50).map(p=>`<button data-act="page:${s.d}:${p}">${p}</button>`).join('')}</div></div>`}</div>`
+ if(ex.length)exerciseGuide(s,ex)
+}
+function exerciseGuide(s,items){
+ const host=$('.exercise-guide',outline),en=opts.mode==='en'
+ const exercises=items.map(([i,t])=>({i,n:t.replace(/^(习题 |Ex\. )/,'').trim()}))
+ const pageSize=25
+ let group=0,selected=-1
+ host.innerHTML=`<div class="guide-title">${en?'Exercises':'习题速查'}<small>${items.length}${en?'':' 题'}</small></div>
+ <form><input aria-label="题号" placeholder="${en?'Number':'输入题号'}" autocomplete="off"><button>${en?'Go':'跳转'}</button></form>
+ <div class="guide-msg" role="status"></div><div class="guide-grid"></div>
+ <div class="guide-pages" ${items.length<=pageSize?'hidden':''}>${btn('earlier','left','上一组')}<span></span>${btn('later','right','下一组')}</div>`
+ const grid=$('.guide-grid',host),input=$('input',host)
+ const prev=$('[data-act=earlier]',host),next=$('[data-act=later]',host)
+ function draw(){
+  const from=group*pageSize,part=exercises.slice(from,from+pageSize)
+  grid.innerHTML=part.map(({i,n},idx)=>`<a data-ex="${i}" href="${jump(s.id,i)}" title="${safe(n)}">${safe(n||'·'+(from+idx+1))}</a>`).join('')
+  $('.guide-pages span',host).textContent=(from+1)+' – '+(from+part.length)
+  prev.disabled=group===0;next.disabled=from+part.length>=items.length
+  mark()
+ }
+ function mark(){
+  for(const link of grid.children){
+   if(+link.dataset.ex===selected)link.setAttribute('aria-current','location')
+   else link.removeAttribute('aria-current')
+  }
+ }
+ prev.onclick=()=>{group--;draw()};next.onclick=()=>{group++;draw()}
+ $('form',host).onsubmit=event=>{
+  event.preventDefault()
+  const term=input.value.trim().toLowerCase()
+  let found=exercises.filter(x=>term&&x.n.toLowerCase()===term)
+  if(!found.length&&/^\d+$/.test(term))found=exercises.filter(x=>x.n.split('-').at(-1)===term)
+  $('.guide-msg',host).textContent=found.length>1?'请按下方列表选择同号题':found.length?'':'未找到该题号'
+  if(found.length===1){
+   group=Math.floor(exercises.indexOf(found[0])/pageSize);draw()
+   $(`[data-ex="${found[0].i}"]`,grid).click()
+  }
+ }
+ host.highlight=i=>{
+  if(selected===i)return
+  selected=i
+  const hit=exercises.findIndex(x=>x.i===i)
+  if(hit>=0&&Math.floor(hit/pageSize)!==group){group=Math.floor(hit/pageSize);draw()}
+  else mark()
+ }
+ draw()
 }
 const related=links=>links?.length?`<div class="related">${links.map(([name,id,i])=>`<a href="${jump(id,i)}" title="${safe(table.get(id)?.t)}">${safe(name)} ${ic('go',13)}</a>`).join('')}</div>`:''
 const renderKinds={h2:'h2',h3:'h3',h4:'h4',li:'div',code:'pre',caption:'div',math:'div',figure:'figure',table:'div',aside:'aside',footnote:'div',biblio:'div',exercise:'div',quote:'blockquote',proof:'div',example:'div',definition:'div',theorem:'div',note:'div',p:'p'}
@@ -278,6 +353,13 @@ function overflowHints(){
 }
 function prepFlow(){
  renderTypography(contents)
+ for(const el of $$('#flow .tex-display[data-tex],#flow .k-math [data-tex]')){
+  el.title='放大公式与复制 LaTeX';el.setAttribute('aria-label',el.title)
+ }
+ for(const tools of $$('#flow .k-table>.block-tools,#flow .diagram-tables>.block-tools')){
+  if(!tools.querySelector('[data-act="view-table"]'))
+   $('.push',tools).insertAdjacentHTML('afterend',`<button data-act="view-table">${ic('expand',14)} 放大</button>`)
+ }
  for(const x of $$('#flow img.long-formula')){
   if(x.closest('pre,.table-view,.eq-pan,.k-math'))continue
   const pane=document.createElement('span')
@@ -288,7 +370,7 @@ function prepFlow(){
   x.tabIndex=0;x.role='button'
   if(x.tagName==='IMG')x.setAttribute('aria-label','放大 '+(x.alt||'插图'))
   else{
-   const reason=x.classList.contains('gap')?'原件缺字，查看 PDF 第 '+parseInt(x.dataset.gap)+' 页':'查看校补依据'
+   const reason=x.classList.contains('gap')?(shelf.noRaw?'查看原件缺字说明':'原件缺字，查看 PDF 第 '+parseInt(x.dataset.gap)+' 页'):'查看校补依据'
    x.setAttribute('aria-label',(x.classList.contains('gap')?'':x.textContent+'，')+reason);x.title=reason
   }
  }
@@ -364,7 +446,8 @@ function sectionHTML(s,rows){
 }
 function savePosition(){
  if(!current||!ready||!blocks.length)return
- let spot={sid:current.id,i:lastBlock}
+ const node=by('b'+lastBlock)
+ const spot={sid:current.id,i:lastBlock,offset:node?Math.round(node.getBoundingClientRect().top):0}
  opts.recent[family(current.k)]=spot
  opts.spots[bucket(current.d)]=spot;opts.last=spot;save()
 }
@@ -386,19 +469,25 @@ function toBlock(i,flash=false,trace=''){
 }
 function hidePanel(){
  if(outline&&outlineHome&&outline.parentElement!==outlineHome)outlineHome.prepend(outline)
+ for(const el of $$('[data-act=outline][aria-controls]'))el.setAttribute('aria-expanded','false')
  document.body.classList.remove('show-nav','show-ol');if(by('veil'))by('veil').hidden=true
 }
 function togglePanel(which){
  const cls='show-'+which,open=document.body.classList.contains(cls)
  hidePanel()
  if(!open){
-  if(which==='ol')document.body.append(outline)
+  if(which==='ol'){
+   document.body.append(outline)
+   for(const el of $$('[data-act=outline][aria-controls]'))el.setAttribute('aria-expanded','true')
+   $('.guide-close',outline)?.focus({preventScroll:true})
+  }
   document.body.classList.add(cls);by('veil').hidden=false
  }
 }
 async function route(){
- const task=++epoch,hash=location.hash.slice(1)
+ const hash=location.hash.slice(1)
  if(hash==='content'||hash==='VPContent'){contents.focus();return}
+ const task=++epoch
  if(media.open)media.close()
  if(modal.open)modal.close()
  hidePanel();clearTimeout(clock)
@@ -422,9 +511,15 @@ async function route(){
    await document.fonts.ready
    if(task!==epoch)return
    overflowHints()
-   if(n!=null)toBlock(Number(n),true,trace)
+   const resume=opts.last
+   if(task===1&&n==null&&resume?.sid===s.id&&performance.getEntriesByType('navigation')[0]?.type==='reload'){
+    toBlock(resume.i)
+    const el=by('b'+resume.i)
+    if(el&&Number.isFinite(resume.offset))window.scrollBy(0,el.getBoundingClientRect().top-resume.offset)
+   }else if(n!=null)toBlock(Number(n),true,trace)
    ready=true;sync()
   }catch(e){
+   if(task!==epoch)return
    contents.innerHTML=`<div class="error"><h2>未能打开这节内容</h2><p>${safe(e.message)}</p><p>请把入口文件和“书库”文件夹放在一起。</p><a href="#home">回到书架</a></div>`
    console.error(e)
   }
@@ -442,19 +537,41 @@ function sync(){
  by('progress').style.transform='scaleX('+(full>0?Math.min(1,Math.max(0,top/full)):1)+')'
  const list=by('flow').children
  let lo=0,hi=list.length-1
- while(lo<hi){let mid=(lo+hi+1)>>1;if(list[mid].getBoundingClientRect().top<=139)lo=mid;else hi=mid-1}
+ const edge=innerWidth<960?75:100
+ while(lo<hi){let mid=(lo+hi+1)>>1;if(list[mid].getBoundingClientRect().top<=edge)lo=mid;else hi=mid-1}
+ // The last few exercises may be too close to the end to align at the top.
+ if(top>=full-2){
+  const anchor=location.hash.split('/')[2]
+  const target=anchor&&by('b'+anchor)
+  if(target&&target.getBoundingClientRect().top>=0&&target.getBoundingClientRect().top<innerHeight){
+   const index=Array.prototype.indexOf.call(list,target)
+   if(index>=0)lo=index
+  }
+ }
  lastBlock=+list[lo]?.dataset.i||0
  const b=blocks[lastBlock];if(!b)return
  const cp=by('current-page')
  if(cp&&cp.textContent!==String(b.p))cp.textContent=b.p
  let hl=null
- for(const a of $$('[data-heading]',outline)){if(+a.dataset.heading>lastBlock)break;hl=a}
+ for(const a of $$('[data-heading]',outline)){if(by('b'+a.dataset.heading)?.getBoundingClientRect().top>edge)break;hl=a}
+ const guide=$('.exercise-guide',outline)
+ if(guide){
+  let i=lo
+  while(i>=0){
+   const block=blocks[list[i].dataset.i]
+   if(block?.exercise||block?.k==='exercise')break
+   if(/^h[234]$/.test(block?.k)) {i=-1;break}
+   i--
+  }
+  guide.highlight(i<0?-1:+list[i].dataset.i)
+ }
  if(hl!==lastHead){lastHead?.classList.remove('now');hl?.classList.add('now');lastHead=hl}
  clearTimeout(clock);clock=setTimeout(savePosition,400)
 }
 let frame=false
 window.addEventListener('scroll',()=>{if(frame)return;frame=true;requestAnimationFrame(()=>{frame=false;sync()})},{passive:true})
 window.addEventListener('pagehide',savePosition)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)savePosition()})
 window.addEventListener('hashchange',route)
 
 
@@ -472,6 +589,7 @@ function showPrefs(){
  ${row('栏宽','width',['窄','标准','宽'],['narrow','standard','broad'])}
  ${row('纸色','tone',['白昼','暖纸','深色'],['day','cream','dark'])}
  ${row('边注','margin',['展开','折叠'],[true,false])}
+ <div class="tools-row"><button data-act="marks">${ic('mark',15)} 书签与笔记</button><button data-act="mark:${lastBlock}">标记当前段落</button></div>
  <div class="tools-row"><button data-act="reset">恢复默认</button><button data-act="about">版本与校对说明</button></div>
  <div class="tools-row"><button data-act="md">${ic('download',15)} 导出本节 Markdown</button><button data-act="print">打印本节</button></div>`,'settings')
 }
@@ -489,7 +607,7 @@ function about(){
  popup('版本与校对说明',`<div class="about">
  <div class="tools-row"><a class="start" href="校对记录.html" target="_blank" rel="noopener">按章节或页码查校对记录 ${ic('go',15)}</a></div>
  <h3>中英对读</h3><p>${safe(leadScope)}均取自英文原版底本。中文为本次新译，未经出版社审定。选择“中英对照”可逐段阅读，图形和纯公式共用一份。部分程序支持切换注释语言。图内文字、书目条目与部分程序保留原貌。${shelf.originalPassages?`另有 ${shelf.originalPassages} 段涉及密码破译等内容，仅呈现底本原文。`:''}</p>
- <p>${shelf.noRaw?'点击正文公式可复制 LaTeX 源码，点击图片可放大查看。章末习题的答案链接只指向实际收录的解答。':'页码按 PDF 文件顺序计数。点击段落旁的数字可核对原页，点击图片可放大。章末习题的答案链接只指向实际收录的解答。'}</p>
+ <p>${shelf.noRaw?'带源码的行内公式可点按复制 LaTeX。点按独立公式或插图可放大查看，表格上方也有放大入口。章末习题的答案链接只指向实际收录的解答。':'页码按 PDF 文件顺序计数。点击段落旁的数字可核对原页，点击图片可放大。章末习题的答案链接只指向实际收录的解答。'}</p>
  ${netBlock}
  ${verLinks||netCompare?`<h3>中文参校说明</h3>
  <p>中文译本仅用于比较术语、章节和排印差异。章节编号和习题随版本变化，阅读版始终依据英文原件。</p>${netCompare}
@@ -497,7 +615,7 @@ function about(){
  <h3>原页校注</h3><p>底本里的疑似误植保留原貌，正文旁给出校注，便于查对。发现并核对的问题可从这里定位。</p>
  <details><summary>查看 ${shelf.annotations?.length||0} 条校注</summary><ol class="advice-list">${(shelf.annotations||[]).filter(([id])=>table.has(id)).map(([id,i,p,body])=>`<li><a href="${jump(id,i)}">${safe(books[family(table.get(id).k)].name)} · ${safe(table.get(id).t)} · PDF ${p}</a><div>${safe(body)}</div></li>`).join('')}</ol></details>
  <h3>Markdown 文稿</h3><p>两种语言的分节文件位于“书库 / 文稿”，可从“目录.md”进入。普通表格可以复制为 Markdown，含跨行、跨列或颜色标记的表格保留 HTML。设置面板还可以导出当前阅读模式的整节内容。</p>
- <h3>离线保存</h3><p>阅读时不需要联网。书签、笔记与进度保存在当前浏览器。移动文件夹、更换浏览器或清除数据前，可先在书签面板导出备份。请将入口文件和“书库”文件夹一起保留。</p>
+ <h3>保存与备份</h3><p>书签、笔记与进度保存在当前浏览器。网页版和离线版的记录分开保存。更换浏览器或清除数据前，可在书签面板导出书签与笔记。离线使用时请将入口文件和“书库”文件夹一起保留。</p>
  <div class="hotkeys"><span><kbd>Ctrl K</kbd> 搜索</span><span><kbd>M</kbd> 标记当前段落</span><span><kbd>←</kbd> <kbd>→</kbd> 上下节</span><span><kbd>Esc</kbd> 关闭浮层</span></div>
  </div>`,'info-box')
 }
@@ -595,6 +713,13 @@ function download(name,value,type){
  a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)
 }
 function source(d,p,reason='',trace=''){
+ if(shelf.noRaw){
+  const n=Number(p)
+  const entries=routes.filter(s=>s.d===Number(d)&&s.p<=n&&n<=(s.z||s.p))
+  const links=entries.map(s=>`<a href="${jump(s.id)}">${safe(label(s))}</a>`).join('')
+  popup('原书页码',`<div class="about"><p>此阅读版未附原书扫描页。${Number.isInteger(n)?'原版第 '+n+' 页可作查阅标记。':''}</p>${links?'<div class="tools-row">'+links+'</div>':''}</div>`)
+  return
+ }
  d=Number(d);p=Math.max(1,Math.min(doc[d].pages,Number(p)||1))
  if(!Number.isInteger(p))p=Math.floor(p)
  const pages=doc[d].pages
@@ -619,16 +744,122 @@ function source(d,p,reason='',trace=''){
  by('pageno').onchange=e=>{if(+e.target.value!==p)source(d,e.target.value)}
  installZoom(true)
 }
+// Build the enlarged view from the currently displayed language and keep
+// the original, including its table structure and scroll position, in place.
+function openDetail(source){
+ const math=source.hasAttribute('data-tex')
+ media.className='reader-detail'
+ media.dataset.trace=''
+ media.setAttribute('aria-label',math?'公式查看器':'表格查看器')
+ media.innerHTML=`<div class="media-head">
+  <strong>${math?'公式':'表格'}</strong><div class="push"></div>
+  ${math?'<button class="detail-copy">复制 LaTeX</button>':''}
+  ${btn('zoom:-1','minus','缩小')}<output></output>${btn('zoom:1','plus','放大')}
+  <button data-act="fit" class="detail-fit">适宽</button>
+  ${btn('hide-media','cross','关闭')}</div>
+  <div class="detail-viewport" tabindex="0"><div class="detail-paper"></div></div>`
+ const pane=$('.detail-viewport',media),paper=$('.detail-paper',pane)
+ const baseSize=Math.max(16,opts.size)
+ if(math){
+  const wrapper=document.createElement('div')
+  wrapper.className='detail-math'
+  wrapper.dataset.tex=source.dataset.tex
+  wrapper.dataset.display='1'
+  paper.append(wrapper);renderTypography(paper)
+  const button=$('.detail-copy',media)
+  button.onclick=async()=>{if(await copyText(source.dataset.tex))button.textContent='已复制'}
+  wrapper.onclick=()=>button.click()
+  wrapper.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();button.click()}}
+ }else{
+  const cells=$$('.table-view',source).filter(el=>el.clientWidth)
+  for(const cell of cells){
+   const copy=cell.cloneNode(true)
+   copy.removeAttribute('tabindex')
+   for(const node of $$('[id]',copy))node.removeAttribute('id')
+   for(const node of $$('table',copy)){delete node.dataset.fit;node.style.removeProperty('--table-font')}
+   for(const node of $$('[data-tex]',copy)){
+    node.removeAttribute('tabindex');node.removeAttribute('role');node.removeAttribute('title')
+    node.removeAttribute('aria-label')
+   }
+   paper.append(copy)
+  }
+  const tables=$$('table',paper),grid=tables[0]
+  // A single, rectangular header maps unambiguously to a row-by-row view.
+  // Keep diagrams, grouped headers and merged cells in their native layout.
+  if(tables.length===1&&grid.parentElement.matches('.table-view')&&
+    grid.tHead?.rows.length===1&&grid.tBodies.length===1&&!grid.tFoot&&
+    !grid.querySelector('img,svg,[colspan],[rowspan]')&&
+    [...grid.tHead.rows[0].cells].every(c=>c.tagName==='TH'&&c.textContent.trim())&&
+    [...grid.rows].every(row=>row.cells.length===grid.rows[0].cells.length)){
+   const switcher=document.createElement('button')
+   switcher.className='detail-fit'
+   switcher.textContent='逐行'
+   switcher.setAttribute('aria-pressed','false')
+   $('.push',media).after(switcher)
+   switcher.onclick=()=>{
+    const on=!grid.hidden
+    if(on){
+     const stack=document.createElement('div')
+     stack.className='table-records'
+     stack.style.width=Math.max(190,Math.min(740,pane.clientWidth-80))+'px'
+     if(grid.caption)stack.append(grid.caption.cloneNode(true))
+     for(const row of grid.tBodies[0].rows){
+      const record=document.createElement('dl')
+      for(const cell of row.cells){
+       const term=document.createElement('dt'),value=document.createElement('dd')
+       term.innerHTML=grid.rows[0].cells[cell.cellIndex].innerHTML;value.innerHTML=cell.innerHTML
+       record.append(term,value)
+      }
+      stack.append(record)
+     }
+     grid.after(stack)
+    }else $('.table-records',paper)?.remove()
+    grid.hidden=on
+    switcher.textContent=on?'原表':'逐行'
+    switcher.setAttribute('aria-pressed',String(on))
+    scale=1;paper.style.zoom=1;$('output',media).value='100%'
+    pane.scrollTo(0,0)
+   }
+  }
+ }
+ media.showModal()
+ let scale=1
+ function change(dir){
+  const x=(pane.scrollLeft+pane.clientWidth/2)/pane.scrollWidth
+  const y=(pane.scrollTop+pane.clientHeight/2)/pane.scrollHeight
+  if(dir===0){
+   paper.style.zoom=1
+   scale=Math.min(1.6,Math.max(.35,(pane.clientWidth-34)/paper.offsetWidth))
+  }else scale=Math.min(4,Math.max(.35,scale*(dir>0?1.25:.8)))
+  paper.style.zoom=scale
+  $('output',media).value=Math.round(scale*100)+'%'
+  pane.scrollTo(pane.scrollWidth*x-pane.clientWidth/2,pane.scrollHeight*y-pane.clientHeight/2)
+ }
+ paper.style.fontSize=baseSize+'px'
+ media.changeScale=change
+ media.refit=()=>change(0)
+ $('output',media).value='100%'
+ if(math&&paper.offsetWidth<pane.clientWidth-34)change(0)
+ pane.scrollTo(0,0);pane.focus({preventScroll:true})
+}
 function largeImage(t){
  media.dataset.trace=''
  media.className='lightbox';media.dataset.doc='';media.dataset.page=t.closest('.row')?.dataset.p||''
  const src=t.getAttribute('src')
  const alt=t.getAttribute('alt')||'插图'
+ const figures=$$('#flow .k-figure img').filter(el=>el.getClientRects().length)
+ const pos=figures.indexOf(t)
+ const gallery=pos>=0&&figures.length>1
+ media.move=gallery?step=>{if(figures[pos+step])largeImage(figures[pos+step])}:null
+ media.setAttribute('aria-label',alt)
  media.innerHTML=`<div class="media-head"><span class="headline">${safe(alt)}</span><div class="push"></div>
+ ${gallery?`${btn('image:-1','left','上一幅','',pos?'':'disabled')}<small aria-live="polite">${pos+1} / ${figures.length}</small>${btn('image:1','right','下一幅','',pos===figures.length-1?'disabled':'')}`:''}
  ${shelf.noRaw?'':btn('source-img','file','核对原页')}${btn('zoom:-1','minus','缩小')}${btn('fit','expand','适应窗口或实际尺寸')}${btn('zoom:1','plus','放大')}${btn('hide-media','cross','关闭')}</div>
- <div class="media-body"><img id="viewer-img" draggable="false" src="${safe(src)}" alt="${safe(alt)}"></div>`
+ <div class="media-body"><img id="viewer-img" draggable="false" src="${safe(src)}" alt="${safe(alt)}"></div>
+ <p class="plate-caption">${safe(alt)}</p>`
  if(!media.open)media.showModal()
  installZoom(false)
+ $('[data-act="hide-media"]',media).focus({preventScroll:true})
 }
 let zoomFit=0,panning=false
 function locateGap(focus=false){
@@ -659,6 +890,7 @@ function installZoom(isPage){
   img.style.width=Math.round(width)+'px';wrap.scrollTop=wrap.scrollLeft=0
   locateGap(true)
  }
+ media.refit=fit
  img.onload=fit;if(img.complete)fit()
  wrap.onwheel=e=>{if(e.ctrlKey){e.preventDefault();zoomBy(e.deltaY>0?-1:1)}}
  let down
@@ -668,6 +900,7 @@ function installZoom(isPage){
  wrap.onpointercancel=()=>{down=null}
 }
 function zoomBy(dir){
+ if(media.classList.contains('reader-detail')){media.changeScale?.(dir);return}
  const img=by('viewer-img');if(!img)return
  const w=img.parentElement,was=img.width
  const width=dir===0?(Math.abs(was-zoomFit)<3?Math.max(was*1.3,img.naturalWidth):zoomFit):Math.min(6200,Math.max(70,was*(dir<0?.79:1.27)))
@@ -679,12 +912,13 @@ function zoomBy(dir){
 
 
 async function copyText(s){
- try{await navigator.clipboard.writeText(s);toast('已复制')}
+ try{await navigator.clipboard.writeText(s);toast('已复制');return true}
  catch{
-  const t=document.createElement('textarea');t.value=s;t.className='copy-data';document.body.appendChild(t);t.select()
+  const t=document.createElement('textarea');t.value=s;t.className='copy-data';(media.open?media:document.body).appendChild(t);t.select()
   const ok=document.execCommand('copy');t.remove()
-  if(ok)toast('已复制')
-  else{popup('复制内容','<textarea id="copy-val"></textarea>');by('copy-val').value=s;by('copy-val').select()}
+  if(ok){toast('已复制');return true}
+  if(media.open)media.close()
+  popup('复制内容','<textarea id="copy-val"></textarea>');by('copy-val').value=s;by('copy-val').select()
  }
 }
 function goSection(step){
@@ -716,6 +950,8 @@ function act(s,trigger){
   case 'prev-page':case 'next-page':source(+media.dataset.doc,+media.dataset.page+(op==='next-page'?1:-1));break
   case 'fit':zoomBy(0);break
   case 'zoom':zoomBy(+x);break
+  case 'image':media.move?.(+x);break
+  case 'view-table':openDetail(trigger.closest('.diagram-tables,.k-table'));break
   case 'expandGroups':{
    const dirs=$$('.directory details'),state=dirs.some(d=>!d.open)
    dirs.forEach(d=>d.open=state);trigger.textContent=state?'收起全部':'展开全部';break
@@ -748,7 +984,7 @@ function act(s,trigger){
    delete opts.marks[key];save();refreshRows();if(op==='delete')showMarks();else modal.close();break
   }
   case 'import':by('marksfile')?.click();break
-  case 'backup':download('双语书签.json',JSON.stringify(Object.values(opts.marks),null,2),'application/json');break
+  case 'backup':download((books[solo]?.name||'双语')+'书签.json',JSON.stringify(Object.values(opts.marks).filter(m=>table.has(m.sid)),null,2),'application/json');break
     case 'comment':{
    const row=by('b'+x),node=$('pre',row),cn=node.classList.contains('cn'),b=blocks[+x]
    node.className='cell '+(cn?'en':'cn');node.lang=cn?'en':'zh-Hans'
@@ -779,7 +1015,7 @@ document.addEventListener('click',e=>{
  if(bt){e.preventDefault();act(bt.dataset.act,bt);return}
  const anchor=t.closest('a')
  if(anchor){
-  if(anchor.dataset.page){
+  if(anchor.dataset.page&&!anchor.hash.startsWith('#read/')){
    e.preventDefault();const [d,p]=anchor.dataset.page.split(':');source(+d,+p);return
   }
   if(!anchor.hash||!anchor.hash.startsWith('#')||anchor.target==='_blank')return
@@ -788,11 +1024,21 @@ document.addEventListener('click',e=>{
   if(modal.open)modal.close();hidePanel();return
  }
  const qt=t.closest('#flow [data-tex]')
- if(qt&&!window.getSelection()?.toString()){copyText(qt.dataset.tex);return}
+ if(qt&&!window.getSelection()?.toString()){
+  if(qt.matches('.tex-display')||qt.closest('.k-math'))openDetail(qt)
+  else copyText(qt.dataset.tex)
+  return
+ }
  if(t.closest('#flow img')){largeImage(t.closest('img'));return}
  const gap=t.closest('#flow [data-gap]')
  if(gap){
-  const id=gap.dataset.gap,v=shelf.gaps[id],p=parseInt(id)
+  const id=gap.dataset.gap,v=shelf.gaps?.[id],p=parseInt(id)
+  if(shelf.noRaw){
+   const note=v?`<div class="restored-sample">${safe(gap.textContent)}</div><p>${safe(v[1])}</p>`:
+    '<p>底本此处留白或截断，未找到足以恢复内容的同册依据。阅读版保留缺口标记。</p>'
+   popup(v?'校补依据':'原件缺字说明',`<div class="evidence-box"><p>英文原版第 ${p} 页</p>${note}</div>`)
+   return
+  }
   if(v)popup('原书校补依据',`<div class="evidence-box"><div class="restored-sample">${gap.innerHTML}</div><p>${safe(v[1])}</p><div class="tools-row"><button data-act="page:26:${p}" data-trace="${id}">缺口原页 ${p}</button><button class="primary" data-act="page:26:${v[0]}">依据原页 ${v[0]}</button></div></div>`)
   else source(26,p,'本处在所提供的原文件中留白或截断，未找到足以恢复的同册依据。',id)
  }
@@ -802,6 +1048,7 @@ document.addEventListener('keydown',e=>{
  const tgt=e.target instanceof Element?e.target:null
  if(media.open){
   if(tgt?.tagName==='INPUT')return
+  if(media.move&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();media.move(e.key==='ArrowLeft'?-1:1)}
   if(['ArrowLeft','ArrowRight'].includes(e.key)&&media.classList.contains('source')){e.preventDefault();act(e.key==='ArrowLeft'?'prev-page':'next-page')}
   if(['+','=','-','0'].includes(e.key)&&!e.ctrlKey)zoomBy(e.key==='-'?-1:e.key==='0'?0:1)
   return
@@ -824,11 +1071,11 @@ document.addEventListener('keydown',e=>{
  }
  if(e.key==='/'&&document.activeElement?.tagName!=='BUTTON'){e.preventDefault();search();return}
  if((e.key==='Enter'||e.key===' ')&&tgt?.closest('#flow img,#flow [data-gap],#flow [data-tex]')){e.preventDefault();tgt.click();return}
- if(current&&!tgt?.closest('.k-table,.k-code,.k-math,.ex-list,.eq-pan,.production')){
+ if(current&&!tgt?.closest('.k-table,.k-code,.k-math,.exercise-guide,.eq-pan,.production')){
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();goSection(e.key==='ArrowLeft'?-1:1)}
  }
 })
-window.addEventListener('resize',()=>{if(innerWidth>=1280)hidePanel();overflowHints();sync();locateGap()})
+window.addEventListener('resize',()=>{if(innerWidth>=1280&&opts.mode!=='bi')hidePanel();overflowHints();sync();locateGap();if(media?.open)media.refit?.()})
 document.addEventListener('toggle',e=>{
  if(e.target instanceof Element&&e.target.matches('details')&&e.target.open&&e.target.closest('#flow'))overflowHints()
 },true)
@@ -838,11 +1085,16 @@ function boot(){
  menu=by('bar');contents=by('content');toc=by('toc');outline=by('outline');modal=by('modal');media=by('media')
  if(!menu||!contents||!toc||!outline)return
  booted=true
+ const mobile=$('.VPLocalNav .container')
+ if(mobile)mobile.querySelector('.menu')?.insertAdjacentHTML('afterend',`
+   <button class="mobile-guide" data-act="outline" aria-controls="outline" aria-expanded="false">本节目录 ${ic('down',13)}</button>
+   <button class="reading-aa" data-act="prefs" aria-label="阅读设置">Aa</button>
+   <button class="mobile-marks" data-act="marks" aria-label="书签与笔记">${ic('mark',17)}</button>`)
  outlineHome=outline.parentElement
  toc.addEventListener('click',ev=>{
   const t=ev.target instanceof Element?ev.target:null
   const el=t?.closest('[data-act]')
-  if(el){ev.preventDefault();act(el.dataset.act,el)}
+  if(el){ev.preventDefault();ev.stopPropagation();act(el.dataset.act,el)}
   if(innerWidth<960&&t?.closest('a')&&$('.VPSidebar.open'))$('.VPBackdrop')?.click()
  })
  const observer=new ResizeObserver(entries=>{
@@ -851,7 +1103,11 @@ function boot(){
  })
  observer.observe(contents)
  document.fonts.addEventListener('loadingdone',()=>{if(ready)overflowHints()})
- media.addEventListener('close',()=>{if(!media.open&&location.hash.startsWith('#source/'))history.replaceState(null,'','#home')})
+ media.addEventListener('close',()=>{
+  if(media.open)return
+  media.refit=null;media.move=null;media.changeScale=null;media.replaceChildren()
+  if(location.hash.startsWith('#source/'))history.replaceState(null,'','#home')
+ })
  if('scrollRestoration' in history)history.scrollRestoration='manual'
  route()
 }
