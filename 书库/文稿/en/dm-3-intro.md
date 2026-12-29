@@ -2,6 +2,8 @@
 
 原版第 225 页 · [中文](../zh/dm-3-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-3-1-q.md#b0) · [样卷 2](dm-sup-test-3-2-q.md#b0) · [题库](dm-sup-bank-3-q.md#b0) · [教学建议](dm-sup-teaching-3.md#b0)
+
 参校 · 中文第 8 版 · 第 3 章　算法 · 第 201 页
 
 <a id="b0"></a>

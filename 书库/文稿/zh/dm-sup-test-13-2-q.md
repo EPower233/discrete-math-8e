@@ -2,6 +2,8 @@
 
 原版第 52 页 · [English](../en/dm-sup-test-13-2-q.md) · [目录](../目录.md)
 
+[教材](dm-13-intro.md#b0) · [整卷答案](dm-sup-test-13-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 设文法的产生式为 S → SA, S → 0, A → 1A 和 A → 1，其中 S 是开始符号。这个文法生成什么语言？

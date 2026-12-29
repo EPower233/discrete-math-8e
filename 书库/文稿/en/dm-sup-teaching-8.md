@@ -2,6 +2,8 @@
 
 原版第 24–27 页 · [中文](../zh/dm-sup-teaching-8.md) · [目录](../目录.md)
 
+[教材](dm-8-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> We introduce several important counting techniques in this chapter. In particular, we show how to use recurrence relations to solve counting problems, and we show how to solve a variety of counting problems using the principle of inclusion–exclusion.

@@ -2,6 +2,8 @@
 
 原版第 23–30 页 · [English](../en/dm-sup-bank-2-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 第一个集合是第二个集合的子集，但第二个集合不是第一个集合的子集。
@@ -22,7 +24,7 @@
 
 <a id="b3"></a>
 
-<strong>4.</strong> 真，因为 <math><mi>A</mi><mo lspace=".1em" rspace=".1em">−</mo><mo stretchy="false">(</mo><mi>B</mi><mo lspace=".1em" rspace=".1em">∩</mo><mi>C</mi><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>B</mi><mo lspace=".1em" rspace=".1em">∩</mo><mi>C</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mo stretchy="false">(</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>B</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">∪</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>C</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>B</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">∪</mo><mo stretchy="false">(</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>C</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">−</mo><mi>B</mi><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">∪</mo><mo stretchy="false">(</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">−</mo><mi>C</mi><mo stretchy="false">)</mo></math>。
+<strong>4.</strong> 真，因为 $A-(B\cap C)$ $=A\cap \overline{B\cap C}$ $=A\cap (\overline{B}\cup \overline{C})$ $=(A\cap \overline{B})$ $\cup (A\cap \overline{C})$ $=(A-B)\cup (A-C)$。
 
 [原题](dm-sup-bank-2-q.md#b4)
 
@@ -40,7 +42,11 @@
 
 <a id="b6"></a>
 
-<strong>7.</strong> <math><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mi>B</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">{</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">|</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">∈</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mi>B</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">}</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">{</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">|</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">∉</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mi>B</mi><mo stretchy="false">}</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">{</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">|</mo><mo>¬</mo><mo stretchy="false">(</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">∈</mo><mi>A</mi><mo lspace=".1em" rspace=".1em">∩</mo><mi>B</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">{</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">|</mo><mo>¬</mo><mo stretchy="false">(</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">∈</mo><mi>A</mi></math> <math><mo lspace=".1em" rspace=".1em">∧</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">∈</mo><mi>B</mi><mo stretchy="false">)</mo><mo stretchy="false">}</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">{</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">|</mo><mo>¬</mo><mo stretchy="false">(</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">∈</mo></math> A) ∨ ¬(x ∈ B)} = {x | x ∉ A ∨ x ∉ B} = {x | x ∈ A̅ ∨ x ∈ B̅} = {x | x ∈ A̅ ∪ B̅} = A̅ ∪ B̅.
+<strong>7.</strong>
+
+$$
+{\overline{A\cap B}} {=\{x|x\in \overline{A\cap B}\}} {=\{x|x\notin A\cap B\}} {=\{x|\neg (x\in A\cap B)\}} {=\{x|\neg (x\in A} {\land x\in B)\}} {=\{x|\neg (x\in}\quad A) \lor \neg (x \in B)\} = \{ x | x \notin A \lor x \notin B\} = \{ x | x \in \bar{A} \lor x \in \bar{B}\} = \{ x | x \in \bar{A} \cup \bar{B}\} = \bar{A} \cup \bar{B}.
+$$
 
 [原题](dm-sup-bank-2-q.md#b7)
 
@@ -68,7 +74,11 @@
 
 <a id="b11"></a>
 
-<strong>11.</strong> A∩(B ∪C) = {x | x ∈ A∩(B ∪C)} = {x | x ∈ A ∧ x ∈ (B ∪C)} = {x | x ∈ A ∧ (x ∈ B ∨ x ∈ C)} = {x | (x ∈ A ∧ x ∈ B) ∨ (x ∈ A ∧ x ∈ C)} = {x | x ∈ A ∩ B ∨ x ∈ A ∩ C} = {x | x ∈ (A ∩ B) ∪ (A ∩ C)} = (A ∩ B) ∪ (A ∩ C).
+<strong>11.</strong>
+
+$$
+A\cap (B \cup C) = \{ x | x \in A\cap (B \cup C)\} = \{ x | x \in A \land x \in (B \cup C)\} = \{ x | x \in A \land (x \in B \lor x \in C)\} = \{ x |\quad (x \in A \land x \in B) \lor (x \in A \land x \in C)\} = \{ x | x \in A \cap B \lor x \in A \cap C\} = \{ x | x \in (A \cap B) \cup (A \cap C)\} = (A \cap B) \cup (A \cap C).
+$$
 
 [原题](dm-sup-bank-2-q.md#b11)
 
@@ -96,25 +106,41 @@
 
 <a id="b16"></a>
 
-<strong>15.</strong> =
+<strong>15.</strong>
+
+$$
+=
+$$
 
 [原题](dm-sup-bank-2-q.md#b16)
 
 <a id="b17"></a>
 
-<strong>16.</strong> ⊇
+<strong>16.</strong>
+
+$$
+\supseteq
+$$
 
 [原题](dm-sup-bank-2-q.md#b17)
 
 <a id="b18"></a>
 
-<strong>17.</strong> =
+<strong>17.</strong>
+
+$$
+=
+$$
 
 [原题](dm-sup-bank-2-q.md#b18)
 
 <a id="b19"></a>
 
-<strong>18.</strong> ⊆
+<strong>18.</strong>
+
+$$
+\subseteq
+$$
 
 [原题](dm-sup-bank-2-q.md#b19)
 
@@ -228,31 +254,51 @@
 
 <a id="b38"></a>
 
-<strong>37.</strong> \[−1, 1\]
+<strong>37.</strong>
+
+$$
+[-1, 1]
+$$
 
 [原题](dm-sup-bank-2-q.md#b41)
 
 <a id="b39"></a>
 
-<strong>38.</strong> ∅
+<strong>38.</strong>
+
+$$
+\emptyset
+$$
 
 [原题](dm-sup-bank-2-q.md#b42)
 
 <a id="b40"></a>
 
-<strong>39.</strong> {1}
+<strong>39.</strong>
+
+$$
+\{ 1\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b43)
 
 <a id="b41"></a>
 
-<strong>40.</strong> ∅
+<strong>40.</strong>
+
+$$
+\emptyset
+$$
 
 [原题](dm-sup-bank-2-q.md#b44)
 
 <a id="b42"></a>
 
-<strong>41.</strong> {4, 5, 6, 7}
+<strong>41.</strong>
+
+$$
+\{ 4, 5, 6, 7\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b45)
 
@@ -384,43 +430,71 @@
 
 <a id="b64"></a>
 
-<strong>63.</strong> {6 · a, 4 · b, 2 · c, 5 · d}
+<strong>63.</strong>
+
+$$
+\{ 6 \cdot a, 4 \cdot b, 2 \cdot c, 5 \cdot d\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b72)
 
 <a id="b65"></a>
 
-<strong>64.</strong> {2 · a, 3 · b, 2 · c}
+<strong>64.</strong>
+
+$$
+\{ 2 \cdot a, 3 \cdot b, 2 \cdot c\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b73)
 
 <a id="b66"></a>
 
-<strong>65.</strong> {4 · a, 5 · d}
+<strong>65.</strong>
+
+$$
+\{ 4 \cdot a, 5 \cdot d\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b74)
 
 <a id="b67"></a>
 
-<strong>66.</strong> {8 · a, 7 · b, 4 · c, 5 · d}
+<strong>66.</strong>
+
+$$
+\{ 8 \cdot a, 7 \cdot b, 4 \cdot c, 5 \cdot d\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b75)
 
 <a id="b68"></a>
 
-<strong>67.</strong> $\overline F=\{0.3\,\mathit{Ann},0.9\,\mathit{Bill},0.2\,\mathit{Fran},0.7\,\mathit{Olive},0.5\,\mathit{Tom}\}$, R̅ = {0.6 Ann, 0.1 Bill, 0.1 Fran, 0.4 Olive, 0.3 Tom}
+<strong>67.</strong>
+
+$$
+\overline F=\{0.3\,\mathit{Ann},0.9\,\mathit{Bill},0.2\,\mathit{Fran},0.7\,\mathit{Olive},0.5\,\mathit{Tom}\}, \bar{R} = \{ 0.6 \mathrm{Ann}, 0.1 \mathrm{Bill}, 0.1 \mathrm{Fran}, 0.4 \mathrm{Olive}, 0.3 \mathrm{Tom}\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b78)
 
 <a id="b69"></a>
 
-<strong>68.</strong> {0.7 Ann, 0.9 Bill, 0.9 Fran, 0.6 Olive, 0.7 Tom}
+<strong>68.</strong>
+
+$$
+\{ 0.7 \mathrm{Ann}, 0.9 \mathrm{Bill}, 0.9 \mathrm{Fran}, 0.6 \mathrm{Olive}, 0.7 \mathrm{Tom}\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b79)
 
 <a id="b70"></a>
 
-<strong>69.</strong> {0.4 Ann, 0.1 Bill, 0.8 Fran, 0.3 Olive, 0.5 Tom}
+<strong>69.</strong>
+
+$$
+\{ 0.4 \mathrm{Ann}, 0.1 \mathrm{Bill}, 0.8 \mathrm{Fran}, 0.3 \mathrm{Olive}, 0.5 \mathrm{Tom}\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b80)
 
@@ -486,7 +560,11 @@
 
 <a id="b81"></a>
 
-<strong>80.</strong> A<sup>2</sup> = {(1, 1), (1, a), (a, 1), (a, a)}
+<strong>80.</strong>
+
+$$
+A^{2} = \{ (1, 1), (1, a), (a, 1), (a, a)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b92)
 
@@ -676,13 +754,21 @@
 
 <a id="b113"></a>
 
-<strong>111.</strong> f(n) = 2n
+<strong>111.</strong>
+
+$$
+f(n) = 2n
+$$
 
 [原题](dm-sup-bank-2-q.md#b130)
 
 <a id="b114"></a>
 
-<strong>112.</strong> f(n) = ⌊n/2⌋
+<strong>112.</strong>
+
+$$
+f(n) = \left\lfloor \frac{n}{2}\right\rfloor
+$$
 
 [原题](dm-sup-bank-2-q.md#b131)
 
@@ -790,13 +876,21 @@ $$
 
 <a id="b133"></a>
 
-<strong>124.</strong> (a) {0, 1, 2, 3}
+<strong>124.</strong> (a)
+
+$$
+\{ 0, 1, 2, 3\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b144)
 
 <a id="b134"></a>
 
-(b) \[6, 12)
+(b)
+
+$$
+[6, 12)
+$$
 
 <a id="b135"></a>
 
@@ -818,21 +912,37 @@ $$
 
 <a id="b138"></a>
 
-<strong>128.</strong> (a) {−3, −1, 0, 2, 9}
+<strong>128.</strong> (a)
+
+$$
+\{ -3, -1, 0, 2, 9\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b149)
 
 <a id="b139"></a>
 
-(b) {0, 2, 9, 21, 41}
+(b)
+
+$$
+\{ 0, 2, 9, 21, 41\}
+$$
 
 <a id="b140"></a>
 
-(c) {0, 41, 114, 443}
+(c)
+
+$$
+\{ 0, 41, 114, 443\}
+$$
 
 <a id="b141"></a>
 
-(d) {2, 72, 333, 914}
+(d)
+
+$$
+\{ 2, 72, 333, 914\}
+$$
 
 <a id="b142"></a>
 
@@ -854,21 +964,37 @@ $$
 
 <a id="b146"></a>
 
-<strong>130.</strong> (a) {1, 2, 3, 4, 5, 6, 7}
+<strong>130.</strong> (a)
+
+$$
+\{ 1, 2, 3, 4, 5, 6, 7\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b153)
 
 <a id="b147"></a>
 
-(b) {5, 7, 9, 11, 13}
+(b)
+
+$$
+\{ 5, 7, 9, 11, 13\}
+$$
 
 <a id="b148"></a>
 
-(c) (−9/2, −7/2\]
+(c)
+
+$$
+\left(-\frac{9}{2}, -\frac{7}{2}\right]
+$$
 
 <a id="b149"></a>
 
-(d) ∅
+(d)
+
+$$
+\emptyset
+$$
 
 <a id="b150"></a>
 
@@ -890,13 +1016,21 @@ $$
 
 <a id="b154"></a>
 
-<strong>132.</strong> (a) {0, 1, 2}
+<strong>132.</strong> (a)
+
+$$
+\{ 0, 1, 2\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b158)
 
 <a id="b155"></a>
 
-(b) \[5, 7)
+(b)
+
+$$
+[5, 7)
+$$
 
 <a id="b156"></a>
 
@@ -918,55 +1052,91 @@ $$
 
 <a id="b159"></a>
 
-<strong>136.</strong> {(1, 7), (2, 10), (3, 10), (4, 7)}
+<strong>136.</strong>
+
+$$
+\{ (1, 7), (2, 10), (3, 10), (4, 7)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b163)
 
 <a id="b160"></a>
 
-<strong>137.</strong> {(2, c), (7, b), (10, a)}
+<strong>137.</strong>
+
+$$
+\{ (2, c), (7, b), (10, a)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b164)
 
 <a id="b161"></a>
 
-<strong>138.</strong> {(1, 2), (2, 3), (3, 3), (4, 2)}
+<strong>138.</strong>
+
+$$
+\{ (1, 2), (2, 3), (3, 3), (4, 2)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b166)
 
 <a id="b162"></a>
 
-<strong>139.</strong> {(1, 1), (2, 1), (3, 2), (4, 1)}
+<strong>139.</strong>
+
+$$
+\{ (1, 1), (2, 1), (3, 2), (4, 1)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b167)
 
 <a id="b163"></a>
 
-<strong>140.</strong> {(1, 2), (2, 4), (3, 4), (4, 1)}
+<strong>140.</strong>
+
+$$
+\{ (1, 2), (2, 4), (3, 4), (4, 1)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b168)
 
 <a id="b164"></a>
 
-<strong>141.</strong> {(1, 1), (2, 2), (3, 2), (4, 4)}
+<strong>141.</strong>
+
+$$
+\{ (1, 1), (2, 2), (3, 2), (4, 4)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b169)
 
 <a id="b165"></a>
 
-<strong>142.</strong> {(1, 10), (2, 8), (3, 10), (4, 8)}
+<strong>142.</strong>
+
+$$
+\{ (1, 10), (2, 8), (3, 10), (4, 8)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b171)
 
 <a id="b166"></a>
 
-<strong>143.</strong> {(2, c), (8, a), (10, b)}
+<strong>143.</strong>
+
+$$
+\{ (2, c), (8, a), (10, b)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b172)
 
 <a id="b167"></a>
 
-<strong>144.</strong> {(2, 2), (8, 8), (10, 10)}
+<strong>144.</strong>
+
+$$
+\{ (2, 2), (8, 8), (10, 10)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b173)
 
@@ -978,13 +1148,21 @@ $$
 
 <a id="b169"></a>
 
-<strong>146.</strong> {(a, 3), (b, 8), (c, 2), (d, 3)}
+<strong>146.</strong>
+
+$$
+\{ (a, 3), (b, 8), (c, 2), (d, 3)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b176)
 
 <a id="b170"></a>
 
-<strong>147.</strong> {(2, 3), (3, 2), (8, 1)}
+<strong>147.</strong>
+
+$$
+\{ (2, 3), (3, 2), (8, 1)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b177)
 
@@ -1002,13 +1180,21 @@ $$
 
 <a id="b173"></a>
 
-<strong>150.</strong> {(1, b), (2, a), (3, c)}
+<strong>150.</strong>
+
+$$
+\{ (1, b), (2, a), (3, c)\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b181)
 
 <a id="b174"></a>
 
-<strong>151.</strong> $\displaystyle f^{-1}(x)=\frac{5+x}3$
+<strong>151.</strong>
+
+$$
+f^{-1}(x)=\frac{5+x}3
+$$
 
 [原题](dm-sup-bank-2-q.md#b182)
 
@@ -1038,13 +1224,21 @@ $$
 
 <a id="b179"></a>
 
-<strong>156.</strong> f(x) = x + 5
+<strong>156.</strong>
+
+$$
+f(x) = x + 5
+$$
 
 [原题](dm-sup-bank-2-q.md#b188)
 
 <a id="b180"></a>
 
-<strong>157.</strong> <strong>Z</strong>, <strong>R</strong>, <strong>Z</strong> − {0}, {0}
+<strong>157.</strong>
+
+$$
+\mathbf{Z}, \mathbf{R}, \mathbf{Z} - \{ 0\} , \{ 0\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b190)
 
@@ -1056,7 +1250,11 @@ $$
 
 <a id="b182"></a>
 
-<strong>159.</strong> <strong>Z</strong> × <strong>Z</strong>, <strong>Q</strong>, <strong>Z</strong> × (<strong>Z</strong> − {0}), <strong>Z</strong> × {0}
+<strong>159.</strong>
+
+$$
+\mathbf{Z} \times \mathbf{Z}, \mathbf{Q}, \mathbf{Z} \times (\mathbf{Z} - \{ 0\} ), \mathbf{Z} \times \{ 0\}
+$$
 
 [原题](dm-sup-bank-2-q.md#b192)
 
@@ -1068,7 +1266,11 @@ $$
 
 <a id="b184"></a>
 
-<strong>161.</strong> <strong>Z</strong> × <strong>Z</strong>, <strong>Z</strong>, { (m, n) | m &gt; n }, { (m, n) | m ≤ n }
+<strong>161.</strong>
+
+$$
+\mathbf{Z} \times \mathbf{Z}, \mathbf{Z}, \{ (m, n) | m > n \} , \{ (m, n) | m \le n \}
+$$
 
 [原题](dm-sup-bank-2-q.md#b194)
 
@@ -1080,231 +1282,417 @@ $$
 
 <a id="b186"></a>
 
-<strong>163.</strong> (a) 6<sup>5</sup> = 7,776
+<strong>163.</strong> (a)
+
+$$
+6^{5} = 7, 776
+$$
 
 [原题](dm-sup-bank-2-q.md#b196)
 
 <a id="b187"></a>
 
-(b) 6 · 5 · 4 · 3 · 2 = 720
+(b)
+
+$$
+6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 = 720
+$$
 
 <a id="b188"></a>
 
-<strong>164.</strong> a<sub>n</sub> = 4n + 1
+<strong>164.</strong>
+
+$$
+a_{n} = 4n + 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b200)
 
 <a id="b189"></a>
 
-<strong>165.</strong> a<sub>n</sub> = 3
+<strong>165.</strong>
+
+$$
+a_{n} = 3
+$$
 
 [原题](dm-sup-bank-2-q.md#b201)
 
 <a id="b190"></a>
 
-<strong>166.</strong> a<sub>n</sub> = 5(n + 2)
+<strong>166.</strong>
+
+$$
+a_{n} = 5(n + 2)
+$$
 
 [原题](dm-sup-bank-2-q.md#b202)
 
 <a id="b191"></a>
 
-<strong>167.</strong> a<sub>n</sub> = 1 − (n − 1)/10
+<strong>167.</strong>
+
+$$
+a_{n} = 1 - \frac{n - 1}{10}
+$$
 
 [原题](dm-sup-bank-2-q.md#b203)
 
 <a id="b192"></a>
 
-<strong>168.</strong> a<sub>n</sub> = 1/(2n − 1)
+<strong>168.</strong>
+
+$$
+a_{n} = \frac{1}{2n - 1}
+$$
 
 [原题](dm-sup-bank-2-q.md#b204)
 
 <a id="b193"></a>
 
-<strong>169.</strong> a<sub>n</sub> = 1 + (−1)<sup>n+1</sup>
+<strong>169.</strong>
+
+$$
+a_{n} = 1 + (-1)^{n+1}
+$$
 
 [原题](dm-sup-bank-2-q.md#b205)
 
 <a id="b194"></a>
 
-<strong>170.</strong> a<sub>n</sub> = 1 + (−1)<sup>n</sup>
+<strong>170.</strong>
+
+$$
+a_{n} = 1 + (-1)^{n}
+$$
 
 [原题](dm-sup-bank-2-q.md#b206)
 
 <a id="b195"></a>
 
-<strong>171.</strong> a<sub>n</sub> = 5a<sub>n−1</sub>, a<sub>1</sub> = 5
+<strong>171.</strong>
+
+$$
+a_{n} = 5a_{n-1}, a_{1} = 5
+$$
 
 [原题](dm-sup-bank-2-q.md#b208)
 
 <a id="b196"></a>
 
-<strong>172.</strong> a<sub>n</sub> = a<sub>n−1</sub> + a<sub>n−2</sub>, a<sub>1</sub> = a<sub>2</sub> = 1
+<strong>172.</strong>
+
+$$
+a_{n} = a_{n-1} + a_{n-2}, a_{1} = a_{2} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b209)
 
 <a id="b197"></a>
 
-<strong>173.</strong> a<sub>n</sub> = a<sub>n−2</sub>, a<sub>1</sub> = 0, a<sub>2</sub> = 1
+<strong>173.</strong>
+
+$$
+a_{n} = a_{n-2}, a_{1} = 0, a_{2} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b210)
 
 <a id="b198"></a>
 
-<strong>174.</strong> a<sub>n</sub> = a<sub>n−1</sub> + n, a<sub>1</sub> = 1
+<strong>174.</strong>
+
+$$
+a_{n} = a_{n-1} + n, a_{1} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b211)
 
 <a id="b199"></a>
 
-<strong>175.</strong> a<sub>n</sub> = a<sub>n−1</sub> − 1, a<sub>1</sub> = 3
+<strong>175.</strong>
+
+$$
+a_{n} = a_{n-1} - 1, a_{1} = 3
+$$
 
 [原题](dm-sup-bank-2-q.md#b212)
 
 <a id="b200"></a>
 
-<strong>176.</strong> a<sub>n</sub> = na<sub>n−1</sub>, a<sub>1</sub> = 1
+<strong>176.</strong>
+
+$$
+a_{n} = na_{n-1}, a_{1} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b213)
 
 <a id="b201"></a>
 
-<strong>177.</strong> $\displaystyle a_n=\frac{a_{n-1}}{1+a_{n-1}},\ a_1=1/2$
+<strong>177.</strong>
+
+$$
+a_n=\frac{a_{n-1}}{1+a_{n-1}},\ a_1=\frac{1}{2}
+$$
 
 [原题](dm-sup-bank-2-q.md#b214)
 
 <a id="b202"></a>
 
-<strong>178.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 1/10<sup>n</sup>, a<sub>1</sub> = 0.1
+<strong>178.</strong>
+
+$$
+a_{n} = a_{n-1} + \frac{1}{10^{n}}, a_{1} = 0.1
+$$
 
 [原题](dm-sup-bank-2-q.md#b215)
 
 <a id="b203"></a>
 
-<strong>179.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 2n − 1, a<sub>1</sub> = 1
+<strong>179.</strong>
+
+$$
+a_{n} = a_{n-1} + 2n - 1, a_{1} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b216)
 
 <a id="b204"></a>
 
-<strong>180.</strong> a<sub>n</sub> = 100a<sub>n−1</sub> + 11
+<strong>180.</strong>
+
+$$
+a_{n} = 100a_{n-1} + 11
+$$
 
 [原题](dm-sup-bank-2-q.md#b217)
 
 <a id="b205"></a>
 
-<strong>181.</strong> a<sub>n</sub> = 2 · a<sub>n−1</sub>, a<sub>1</sub> = 2
+<strong>181.</strong>
+
+$$
+a_{n} = 2 \cdot a_{n-1}, a_{1} = 2
+$$
 
 [原题](dm-sup-bank-2-q.md#b218)
 
 <a id="b206"></a>
 
-<strong>182.</strong> a<sub>n</sub> = 100a<sub>n−1</sub> + 1, a<sub>1</sub> = 1
+<strong>182.</strong>
+
+$$
+a_{n} = 100a_{n-1} + 1, a_{1} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b219)
 
 <a id="b207"></a>
 
-<strong>183.</strong> 4 · 6 − 3 · 6 = 1 · 6 = 6
+<strong>183.</strong>
+
+$$
+4 \cdot 6 - 3 \cdot 6 = 1 \cdot 6 = 6
+$$
 
 [原题](dm-sup-bank-2-q.md#b220)
 
 <a id="b208"></a>
 
-<strong>184.</strong> 4 · 3<sup>n−1</sup> − 3 · 3<sup>n−2</sup> = 4 · 3<sup>n−1</sup> − 3<sup>n−1</sup> = 3 · 3<sup>n−1</sup> = 3<sup>n</sup>
+<strong>184.</strong>
+
+$$
+4 \cdot 3^{n-1} - 3 \cdot 3^{n-2} = 4 \cdot 3^{n-1} - 3^{n-1} = 3 \cdot 3^{n-1} = 3^{n}
+$$
 
 [原题](dm-sup-bank-2-q.md#b221)
 
 <a id="b209"></a>
 
-<strong>185.</strong> 4 · 3<sup>n+3</sup> − 3 · 3<sup>n+2</sup> = 4 · 3<sup>n+3</sup> − 3<sup>n+3</sup> = 3 · 3<sup>n+3</sup> = 3<sup>n+4</sup>
+<strong>185.</strong>
+
+$$
+4 \cdot 3^{n+3} - 3 \cdot 3^{n+2} = 4 \cdot 3^{n+3} - 3^{n+3} = 3 \cdot 3^{n+3} = 3^{n+4}
+$$
 
 [原题](dm-sup-bank-2-q.md#b222)
 
 <a id="b210"></a>
 
-<strong>186.</strong> 4(3<sup>n−1</sup> + 1) − 3(3<sup>n−2</sup> + 1) = 4 · 3<sup>n−1</sup> − 3<sup>n−1</sup> + 4 − 3 = 3<sup>n−1</sup>(4 − 1) + 1 = 3<sup>n</sup> + 1
+<strong>186.</strong>
+
+$$
+4(3^{n-1} + 1) - 3(3^{n-2} + 1) = 4 \cdot 3^{n-1} - 3^{n-1} + 4 - 3 = 3^{n-1}(4 - 1) + 1 = 3^{n} + 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b223)
 
 <a id="b211"></a>
 
-<strong>187.</strong> 4(7 · 3<sup>n−1</sup> − π) − 3(7 · 3<sup>n−2</sup> − π) = 28 · 3<sup>n−1</sup> − 7 · 3<sup>n−1</sup> − 4π + 3π = 7 · 3<sup>n</sup> − π
+<strong>187.</strong>
+
+$$
+4(7 \cdot 3^{n-1} - \pi ) - 3(7 \cdot 3^{n-2} - \pi ) = 28 \cdot 3^{n-1} - 7 \cdot 3^{n-1} - 4\pi + 3\pi = 7 \cdot 3^{n} - \pi
+$$
 
 [原题](dm-sup-bank-2-q.md#b224)
 
 <a id="b212"></a>
 
-<strong>188.</strong> a<sub>n</sub> = 2a<sub>n−1</sub>, a<sub>0</sub> = 1
+<strong>188.</strong>
+
+$$
+a_{n} = 2a_{n-1}, a_{0} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b226)
 
 <a id="b213"></a>
 
-<strong>189.</strong> a<sub>n</sub> = 2a<sub>n−1</sub> − 1, a<sub>0</sub> = 2
+<strong>189.</strong>
+
+$$
+a_{n} = 2a_{n-1} - 1, a_{0} = 2
+$$
 
 [原题](dm-sup-bank-2-q.md#b227)
 
 <a id="b214"></a>
 
-<strong>190.</strong> a<sub>n</sub> = −a<sub>n−1</sub>, a<sub>0</sub> = 1
+<strong>190.</strong>
+
+$$
+a_{n} = -a_{n-1}, a_{0} = 1
+$$
 
 [原题](dm-sup-bank-2-q.md#b228)
 
 <a id="b215"></a>
 
-<strong>191.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 3, a<sub>0</sub> = −1
+<strong>191.</strong>
+
+$$
+a_{n} = a_{n-1} + 3, a_{0} = -1
+$$
 
 [原题](dm-sup-bank-2-q.md#b229)
 
 <a id="b216"></a>
 
-<strong>192.</strong> $a_n=a_{n-1},\ a_0=\sqrt 2$
+<strong>192.</strong>
+
+$$
+a_n=a_{n-1},\ a_0=\sqrt 2
+$$
 
 [原题](dm-sup-bank-2-q.md#b230)
 
 <a id="b217"></a>
 
-<strong>193.</strong> (a) 25, 000 · 1.03<sup>n</sup> (b) 25, 000 · 1.05<sup>n</sup> (c) $25{,}000\cdot 1.02^n+1{,}000\bigl(\frac{1.02^n-1}{0.02}\bigr)$
+<strong>193.</strong> (a)
+
+$$
+25, 000 \cdot 1.03^{n}
+$$
+
+(b)
+
+$$
+25, 000 \cdot 1.05^{n}
+$$
+
+(c)
+
+$$
+25{,}000\cdot 1.02^n+1{,}000\bigl(\frac{1.02^n-1}{0.02}\bigr)
+$$
 
 [原题](dm-sup-bank-2-q.md#b231)
 
 <a id="b218"></a>
 
-<strong>194.</strong> (a) a<sub>n</sub> = a<sub>n−1</sub>/1.03 (b) a<sub>20</sub> = 1/1.03<sup>20</sup> ≈ 0.55 (c) a<sub>80</sub> = 1/1.03<sup>80</sup> ≈ 0.09 (d) 1/1.1<sup>20</sup> ≈ 0.15
+<strong>194.</strong> (a)
+
+$$
+a_{n} = \frac{a_{n-1}}{1.03}
+$$
+
+(b)
+
+$$
+a_{20} = \frac{1}{1.03^{20}} \approx 0.55
+$$
+
+(c)
+
+$$
+a_{80} = \frac{1}{1.03^{80}} \approx 0.09
+$$
+
+(d)
+
+$$
+\frac{1}{1.1^{20}} \approx 0.15
+$$
 
 [原题](dm-sup-bank-2-q.md#b235)
 
 <a id="b219"></a>
 
-(e) 1/1.1<sup>80</sup> ≈ 0.00
+(e)
+
+$$
+\frac{1}{1.1^{80}} \approx 0.00
+$$
 
 <a id="b220"></a>
 
-<strong>195.</strong> 1/2
+<strong>195.</strong>
+
+$$
+\frac{1}{2}
+$$
 
 [原题](dm-sup-bank-2-q.md#b241)
 
 <a id="b221"></a>
 
-<strong>196.</strong> 2<sup>29</sup> − 2
+<strong>196.</strong>
+
+$$
+2^{29} - 2
+$$
 
 [原题](dm-sup-bank-2-q.md#b242)
 
 <a id="b222"></a>
 
-<strong>197.</strong> $\frac23+\frac23(2^{29})$
+<strong>197.</strong>
+
+$$
+\frac23+\frac23(2^{29})
+$$
 
 [原题](dm-sup-bank-2-q.md#b243)
 
 <a id="b223"></a>
 
-<strong>198.</strong> 2/3
+<strong>198.</strong>
+
+$$
+\frac{2}{3}
+$$
 
 [原题](dm-sup-bank-2-q.md#b244)
 
 <a id="b224"></a>
 
-<strong>199.</strong> 8/3
+<strong>199.</strong>
+
+$$
+\frac{8}{3}
+$$
 
 [原题](dm-sup-bank-2-q.md#b245)
 
@@ -1316,7 +1704,11 @@ $$
 
 <a id="b226"></a>
 
-<strong>201.</strong> −84
+<strong>201.</strong>
+
+$$
+-84
+$$
 
 [原题](dm-sup-bank-2-q.md#b247)
 
@@ -1328,13 +1720,17 @@ $$
 
 <a id="b228"></a>
 
-<strong>203.</strong> $\displaystyle\sum _{i=0}^7((i-3)^2+1)$
+<strong>203.</strong>
+
+$$
+\sum _{i=0}^7((i-3)^2+1)
+$$
 
 [原题](dm-sup-bank-2-q.md#b249)
 
 <a id="b229"></a>
 
-<strong>204.</strong> 形如 $\begin{pmatrix}-2a&a\\-4a&2a\end{pmatrix}$ 的矩阵，其中 a ≠ 0
+<strong>204.</strong> 形如 $\begin{bmatrix}-2a&a\\-4a&2a\end{bmatrix}$ 的矩阵，其中 a ≠ 0
 
 [原题](dm-sup-bank-2-q.md#b250)
 
@@ -1353,7 +1749,7 @@ $$
 <a id="b232"></a>
 
 $$
-\mathbf A^n=\begin{pmatrix}1&mn\\0&1\end{pmatrix}
+\mathbf A^n=\begin{bmatrix}1&mn\\0&1\end{bmatrix}
 $$
 
 <a id="b233"></a>
@@ -1364,7 +1760,9 @@ $$
 
 <a id="b234"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-030-006" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>13</mn></mrow></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>2</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.716em 0.330em 1.120em"><mn>8</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}4&-13\\-2&8\end{bmatrix}
+$$
 
 <a id="b235"></a>
 
@@ -1375,7 +1773,7 @@ $$
 <a id="b236"></a>
 
 $$
-\begin{pmatrix}3&-7/2\\-6&9\end{pmatrix}
+\begin{bmatrix}3&-\frac{7}{2}\\-6&9\end{bmatrix}
 $$
 
 <a id="b237"></a>
@@ -1434,15 +1832,27 @@ $$
 
 <a id="b246"></a>
 
-(a) <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-030-701" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>
+(a)
+
+$$
+\begin{bmatrix}1&1&1\\0&1&1\\1&1&0\end{bmatrix}
+$$
 
 <a id="b247"></a>
 
-(b) <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-030-702" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>
+(b)
+
+$$
+\begin{bmatrix}0&0&0\\0&1&1\\1&0&0\end{bmatrix}
+$$
 
 <a id="b248"></a>
 
-(c) <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-030-703" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>
+(c)
+
+$$
+\begin{bmatrix}1&1&0\\1&1&1\\0&1&1\end{bmatrix}
+$$
 
 <a id="b249"></a>
 
@@ -1453,5 +1863,5 @@ $$
 <a id="b250"></a>
 
 $$
-\begin{pmatrix}a&0\\0&a\end{pmatrix}
+\begin{bmatrix}a&0\\0&a\end{bmatrix}
 $$

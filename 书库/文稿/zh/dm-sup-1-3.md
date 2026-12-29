@@ -89,7 +89,11 @@
 
 <a id="b13"></a>
 
-<strong>a)</strong> ¬p → ¬q ≡ p ∨ ¬q
+<strong>a)</strong>
+
+$$
+\neg p \to \neg q \equiv p \lor \neg q
+$$
 
 <a id="b14"></a>
 
@@ -219,7 +223,11 @@
 
 <a id="b34"></a>
 
-<strong>b)</strong> \[(p → q) ∧ (q → r)\] → (p → r)
+<strong>b)</strong>
+
+$$
+[(p \to q) \land (q \to r)] \to (p \to r)
+$$
 
 <a id="b35"></a>
 
@@ -251,7 +259,11 @@
 
 <a id="b38"></a>
 
-<strong>d)</strong> \[(p ∨ q) ∧ (p → r) ∧ (q → r)\] → r
+<strong>d)</strong>
+
+$$
+[(p \lor q) \land (p \to r) \land (q \to r)] \to r
+$$
 
 <a id="b39"></a>
 
@@ -335,7 +347,23 @@
 
 <a id="b51"></a>
 
-<strong>a)</strong> p ∧ ¬q <strong>b)</strong> p ∨ (q ∧ (r ∨ <strong>F</strong>)) <strong>c)</strong> (p ∨ ¬q) ∧ (q ∨ <strong>T</strong>)
+<strong>a)</strong>
+
+$$
+p \land \neg q
+$$
+
+<strong>b)</strong>
+
+$$
+p \lor (q \land (r \lor \mathbf{F}))
+$$
+
+<strong>c)</strong>
+
+$$
+(p \lor \neg q) \land (q \lor \mathbf{T})
+$$
 
 <a id="b52"></a>
 

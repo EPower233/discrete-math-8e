@@ -22,7 +22,7 @@
 
 <a id="b3"></a>
 
-<strong>8.</strong> In this directed multigraph there are 4 vertices and 8 edges. The degrees are deg<sup>−</sup>(a) = 2, deg<sup>+</sup>(a) = 2, deg<sup>−</sup>(b) = 3, deg<sup>+</sup>(b) = 4, deg<sup>−</sup>(c) = 2, deg<sup>+</sup>(c) = 1, deg<sup>−</sup>(d) = 1, and deg<sup>+</sup>(d) = 1.
+<strong>8.</strong> In this directed multigraph there are 4 vertices and 8 edges. The degrees are $\deg^{-}(a) = 2$, $\deg^{+}(a) = 2$, $\deg^{-}(b) = 3$, $\deg^{+}(b) = 4$, $\deg^{-}(c) = 2$, $\deg^{+}(c) = 1$, $\deg^{-}(d) = 1$, and $\deg^{+}(d) = 1$.
 
 [原题](dm-10-2.md#b182)
 

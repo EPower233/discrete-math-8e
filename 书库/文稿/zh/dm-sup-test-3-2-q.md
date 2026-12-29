@@ -2,6 +2,8 @@
 
 原版第 12 页 · [English](../en/dm-sup-test-3-2-q.md) · [目录](../目录.md)
 
+[教材](dm-3-intro.md#b0) · [整卷答案](dm-sup-test-3-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) 描述一个算法，找出由互不相同的整数组成的序列中第二大的整数。

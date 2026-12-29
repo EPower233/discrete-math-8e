@@ -260,7 +260,7 @@ Instructors using this book can adjust the level of difficulty of their course b
 
 <a id="b60"></a>
 
-![Chapter dependencies](../../assets/dm/p0015-fig01.svg)
+![Chapter dependencies. Asterisks denote chapters for which only selected sections are prerequisites.](../../assets/dm/drawings/p0015-fig01-en.svg)
 
 <a id="b61"></a>
 

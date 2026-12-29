@@ -74,13 +74,21 @@
 
 <a id="b12"></a>
 
-<strong>23.</strong> ∀<em>a</em>∀<em>b</em> \[(<em>a, b</em>) ∈ <em>R</em> → (<em>b, a</em>) ∉ <em>R</em>\]
+<strong>23.</strong>
+
+$$
+\forall a\forall b [(a, b)\quad \in\quad R\quad \to (b, a)\quad \notin\quad R]
+$$
 
 [原题](dm-9-1.md#b172)
 
 <a id="b13"></a>
 
-<strong>25.</strong> 2<sup><em>mn</em></sup>
+<strong>25.</strong>
+
+$$
+2^{mn}
+$$
 
 [原题](dm-9-1.md#b174)
 
@@ -110,13 +118,105 @@
 
 <a id="b18"></a>
 
-<strong>35.</strong> <strong>a)</strong> <strong>R</strong><sup>2</sup> <strong>b)</strong> <em>R</em><sub>6</sub> <strong>c)</strong> <em>R</em><sub>3</sub> <strong>d)</strong> <em>R</em><sub>3</sub> <strong>e)</strong> ∅ <strong>f)</strong> <em>R</em><sub>1</sub> <strong>g)</strong> <em>R</em><sub>4</sub> <strong>h)</strong> <em>R</em><sub>4</sub>
+<strong>35.</strong> <strong>a)</strong>
+
+$$
+\mathbf{R}^{2}
+$$
+
+<strong>b)</strong>
+
+$$
+R_{6}
+$$
+
+<strong>c)</strong>
+
+$$
+R_{3}
+$$
+
+<strong>d)</strong>
+
+$$
+R_{3}
+$$
+
+<strong>e)</strong>
+
+$$
+\emptyset
+$$
+
+<strong>f)</strong>
+
+$$
+R_{1}
+$$
+
+<strong>g)</strong>
+
+$$
+R_{4}
+$$
+
+<strong>h)</strong>
+
+$$
+R_{4}
+$$
 
 [原题](dm-9-1.md#b216)
 
 <a id="b19"></a>
 
-<strong>37.</strong> <strong>a)</strong> <em>R</em><sub>1</sub> <strong>b)</strong> <em>R</em><sub>2</sub> <strong>c)</strong> <em>R</em><sub>3</sub> <strong>d)</strong> <strong>R</strong><sup>2</sup> <strong>e)</strong> <em>R</em><sub>3</sub> <strong>f)</strong> <strong>R</strong><sup>2</sup> <strong>g)</strong> <strong>R</strong><sup>2</sup> <strong>h)</strong> <strong>R</strong><sup>2</sup>
+<strong>37.</strong> <strong>a)</strong>
+
+$$
+R_{1}
+$$
+
+<strong>b)</strong>
+
+$$
+R_{2}
+$$
+
+<strong>c)</strong>
+
+$$
+R_{3}
+$$
+
+<strong>d)</strong>
+
+$$
+\mathbf{R}^{2}
+$$
+
+<strong>e)</strong>
+
+$$
+R_{3}
+$$
+
+<strong>f)</strong>
+
+$$
+\mathbf{R}^{2}
+$$
+
+<strong>g)</strong>
+
+$$
+\mathbf{R}^{2}
+$$
+
+<strong>h)</strong>
+
+$$
+\mathbf{R}^{2}
+$$
 
 [原题](dm-9-1.md#b234)
 
@@ -152,7 +252,41 @@
 
 <a id="b25"></a>
 
-<strong>49.</strong> <strong>a)</strong> 2<sup><em>n</em></sup><sup>(</sup><sup><em>n</em></sup><sup>+1)∕2</sup> <strong>b)</strong> 2<sup><em>n</em></sup>3<sup><em>n</em></sup><sup>(</sup><sup><em>n</em></sup><sup>−1)∕2</sup> <strong>c)</strong> 3<sup><em>n</em></sup><sup>(</sup><sup><em>n</em></sup><sup>−1)∕2</sup> <strong>d)</strong> 2<sup><em>n</em></sup><sup>(</sup><sup><em>n</em></sup><sup>−1)</sup> <strong>e)</strong> 2<sup><em>n</em></sup><sup>(</sup><sup><em>n</em></sup><sup>−1)∕2</sup> <strong>f)</strong> $2^{n^{2}}-2\cdot2^{n(n-1)}$
+<strong>49.</strong> <strong>a)</strong>
+
+$$
+2^{\frac{n(n+1)}{2}}
+$$
+
+<strong>b)</strong>
+
+$$
+2^{n}3^{\frac{n(n-1)}{2}}
+$$
+
+<strong>c)</strong>
+
+$$
+3^{\frac{n(n-1)}{2}}
+$$
+
+<strong>d)</strong>
+
+$$
+2^{n(n-1)}
+$$
+
+<strong>e)</strong>
+
+$$
+2^{\frac{n(n-1)}{2}}
+$$
+
+<strong>f)</strong>
+
+$$
+2^{n^{2}}-2\cdot2^{n(n-1)}
+$$
 
 [原题](dm-9-1.md#b283)
 
@@ -184,7 +318,9 @@
 
 <a id="b30"></a>
 
-(<em>a, b</em>) ∈ <em>R</em><sup><em>n</em></sup><sup>+1</sup>.
+$$
+(a, b) \in R^{n+1}.
+$$
 
 <a id="b31"></a>
 
@@ -204,7 +340,11 @@
 
 <a id="b34"></a>
 
-<strong>1.</strong> {(1, 2, 3), (1, 2, 4), (1, 3, 4), (2, 3, 4)}
+<strong>1.</strong>
+
+$$
+\{ (1, 2, 3), (1, 2, 4), (1, 3, 4), (2, 3, 4)\}
+$$
 
 [原题](dm-9-2.md#b108)
 
@@ -246,7 +386,11 @@
 
 <a id="b41"></a>
 
-<strong>15.</strong> <em>P</em><sub>3</sub><sub>.</sub><sub>5</sub><sub>.</sub><sub>6</sub>
+<strong>15.</strong>
+
+$$
+P_{3.5.6}
+$$
 
 [原题](dm-9-2.md#b135)
 
@@ -422,7 +566,11 @@ $$
 
 <a id="b69"></a>
 
-<strong>17.</strong> <em>n</em><sup>2</sup> − <em>k</em>
+<strong>17.</strong>
+
+$$
+n^{2} - k
+$$
 
 [原题](dm-9-3.md#b134)
 
@@ -448,19 +596,31 @@ $$
 
 <a id="b74"></a>
 
-<strong>23.</strong> {(<em>a, b</em>), (<em>a, c</em>), (<em>b, c</em>), (<em>c, b</em>)}
+<strong>23.</strong>
+
+$$
+\{ (a, b), (a, c), (b, c), (c, b)\}
+$$
 
 [原题](dm-9-3.md#b141)
 
 <a id="b75"></a>
 
-<strong>25.</strong> (<em>a, c</em>), (<em>b, a</em>), (<em>c, d</em>), (<em>d, b</em>)
+<strong>25.</strong>
+
+$$
+(a, c), (b, a), (c, d), (d, b)
+$$
 
 [原题](dm-9-3.md#b145)
 
 <a id="b76"></a>
 
-<strong>27.</strong> {(<em>a, a</em>), (<em>a, b</em>), (<em>a, c</em>), (<em>b, a</em>), (<em>b, b</em>), (<em>b, c</em>), (<em>c, a</em>), (<em>c, b</em>), (<em>d, d</em>)}
+<strong>27.</strong>
+
+$$
+\{ (a, a), (a, b), (a, c), (b, a), (b, b), (b, c), (c, a), (c, b), (d, d)\}
+$$
 
 [原题](dm-9-3.md#b149)
 
@@ -500,7 +660,17 @@ $$
 
 <a id="b83"></a>
 
-<strong>1.</strong> <strong>a)</strong> {(0, 0), (0, 1), (1, 1), (1, 2), (2, 0), (2, 2), (3, 0), (3, 3)} <strong>b)</strong> {(0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2), (3, 0)}
+<strong>1.</strong> <strong>a)</strong>
+
+$$
+\{ (0, 0), (0, 1), (1, 1), (1, 2), (2, 0), (2, 2), (3, 0), (3, 3)\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ (0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2), (3, 0)\}
+$$
 
 [原题](dm-9-4.md#b113)
 
@@ -780,7 +950,11 @@ $$
 
 <a id="b131"></a>
 
-<strong>49.</strong> \[0\]<sub>6</sub> ⊆ \[0\]<sub>3</sub>, \[1\]<sub>6</sub> ⊆ \[1\]<sub>3</sub>, \[2\]<sub>6</sub> ⊆ \[2\]<sub>3</sub>, \[3\]<sub>6</sub> ⊆ \[0\]<sub>3</sub>, \[4\]<sub>6</sub> ⊆ \[1\]<sub>3</sub>, \[5\]<sub>6</sub> ⊆ \[2\]<sub>3</sub>
+<strong>49.</strong>
+
+$$
+[0]_{6} \subseteq [0]_{3}, [1]_{6} \subseteq [1]_{3}, [2]_{6} \subseteq [2]_{3}, [3]_{6} \subseteq [0]_{3}, [4]_{6} \subseteq [1]_{3}, [5]_{6} \subseteq [2]_{3}
+$$
 
 [原题](dm-9-5.md#b231)
 
@@ -798,13 +972,27 @@ $$
 
 <a id="b134"></a>
 
-<strong>55.</strong> {(<em>a, a</em>), (<em>a, b</em>), (<em>a, c</em>), (<em>b, a</em>), (<em>b, b</em>), (<em>b, c</em>), (<em>c, a</em>), (<em>c, b</em>), (<em>c, c</em>), (<em>d, d</em>), (<em>d, e</em>), (<em>e, d</em>), (<em>e, e</em>)}
+<strong>55.</strong>
+
+$$
+\{ (a, a), (a, b), (a, c), (b, a), (b, b), (b, c), (c, a), (c, b), (c, c), (d, d), (d, e), (e, d), (e, e)\}
+$$
 
 [原题](dm-9-5.md#b238)
 
 <a id="b135"></a>
 
-<strong>57.</strong> <strong>a)</strong> <strong>Z</strong> <strong>b)</strong> $\{n+\frac{1}{2}\mid n\in\mathbf{Z}\}$
+<strong>57.</strong> <strong>a)</strong>
+
+$$
+\mathbf{Z}
+$$
+
+<strong>b)</strong>
+
+$$
+\{n+\frac{1}{2}\mid n\in\mathbf{Z}\}
+$$
 
 [原题](dm-9-5.md#b243)
 
@@ -828,7 +1016,11 @@ $$
 
 <a id="b139"></a>
 
-<strong>65.</strong> <em>R</em>
+<strong>65.</strong>
+
+$$
+R
+$$
 
 [原题](dm-9-5.md#b260)
 
@@ -904,7 +1096,11 @@ $$
 
 <a id="b152"></a>
 
-<strong>19.</strong> 0 <em>&lt;</em> 0001 <em>&lt;</em> 001 <em>&lt;</em> 01 <em>&lt;</em> 010 <em>&lt;</em> 0101 <em>&lt;</em> 011 <em>&lt;</em> 11
+<strong>19.</strong>
+
+$$
+0 < 0001 < 001 < 01 < 010 < 0101 < 011 < 11
+$$
 
 [原题](dm-9-6.md#b215)
 
@@ -930,7 +1126,11 @@ $$
 
 <a id="b157"></a>
 
-<strong>25.</strong> (<em>a, b</em>), (<em>a, c</em>), (<em>a, d</em>), (<em>b, c</em>), (<em>b, d</em>), (<em>a, a</em>), (<em>b, b</em>), (<em>c, c</em>), (<em>d, d</em>)
+<strong>25.</strong>
+
+$$
+(a, b), (a, c), (a, d), (b, c), (b, d), (a, a), (b, b), (c, c), (d, d)
+$$
 
 [原题](dm-9-6.md#b230)
 
@@ -1042,7 +1242,11 @@ $$
 
 <a id="b176"></a>
 
-<strong>61.</strong> <em>a ≺</em><sub><em>t</em></sub> <em>b ≺</em><sub><em>t</em></sub> <em>c ≺</em><sub><em>t</em></sub> <em>d ≺</em><sub><em>t</em></sub> <em>e ≺</em><sub><em>t</em></sub> <em>f ≺</em><sub><em>t</em></sub> <em>g ≺</em><sub><em>t</em></sub> <em>h ≺</em><sub><em>t</em></sub> <em>i ≺</em><sub><em>t</em></sub> <em>j ≺</em><sub><em>t</em></sub> <em>k ≺</em><sub><em>t</em></sub> <em>l ≺</em><sub><em>t</em></sub> <em>m</em>
+<strong>61.</strong>
+
+$$
+a \prec _{t} b \prec _{t} c \prec _{t} d \prec _{t} e \prec _{t} f \prec _{t} g \prec _{t} h \prec _{t} i \prec _{t} j \prec _{t} k \prec _{t} l \prec _{t} m
+$$
 
 [原题](dm-9-6.md#b326)
 
@@ -1106,7 +1310,11 @@ $$
 
 <a id="b187"></a>
 
-<strong>13.</strong> (Δ ∪ <em>R</em>)<sup>−1</sup> = Δ<sup>−1</sup> ∪ <em>R</em><sup>−1</sup> = Δ ∪ <em>R</em><sup>−1</sup>
+<strong>13.</strong>
+
+$$
+(\Delta \cup R)^{-1} = \Delta ^{-1} \cup R^{-1} = \Delta \cup R^{-1}
+$$
 
 [原题](dm-9-review.md#b140)
 

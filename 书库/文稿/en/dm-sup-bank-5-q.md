@@ -2,6 +2,8 @@
 
 原版第 44–46 页 · [中文](../zh/dm-sup-bank-5-q.md) · [目录](../目录.md)
 
+[教材](dm-5-intro.md#b0) · [题库答案](dm-sup-bank-5-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Suppose you wish to prove that the following is true for all positive integers n by using mathematical induction: 1 + 3 + 5 + · · · + (2n − 1) = n<sup>2</sup>.
@@ -230,7 +232,11 @@ In questions 25–33 give a recursive definition with initial condition(s).
 
 <a id="b41"></a>
 
-<strong>32.</strong> The set {1, 1/3, 1/9, 1/27, . . .}
+<strong>32.</strong> The set
+
+$$
+\left\{1,\frac{1}{3},\frac{1}{9},\frac{1}{27},\ldots\right\}
+$$
 
 [答案](dm-sup-bank-5-a.md#b44)
 
@@ -260,37 +266,61 @@ In questions 35–40 give a recursive definition (with initial condition(s)) of 
 
 <a id="b47"></a>
 
-<strong>35.</strong> a<sub>n</sub> = 2<sup>n</sup>
+<strong>35.</strong>
+
+$$
+a_{n} = 2^{n}
+$$
 
 [答案](dm-sup-bank-5-a.md#b48)
 
 <a id="b48"></a>
 
-<strong>36.</strong> a<sub>n</sub> = 3n − 5
+<strong>36.</strong>
+
+$$
+a_{n} = 3n - 5
+$$
 
 [答案](dm-sup-bank-5-a.md#b49)
 
 <a id="b49"></a>
 
-<strong>37.</strong> a<sub>n</sub> = (n + 1)/3
+<strong>37.</strong>
+
+$$
+a_{n} = \frac{n + 1}{3}
+$$
 
 [答案](dm-sup-bank-5-a.md#b50)
 
 <a id="b50"></a>
 
-<strong>38.</strong> $a_n=\sqrt 2$
+<strong>38.</strong>
+
+$$
+a_n=\sqrt 2
+$$
 
 [答案](dm-sup-bank-5-a.md#b51)
 
 <a id="b51"></a>
 
-<strong>39.</strong> $a_n=2^{1/2^n}$
+<strong>39.</strong>
+
+$$
+a_n=2^{\frac{1}{2^n}}
+$$
 
 [答案](dm-sup-bank-5-a.md#b52)
 
 <a id="b52"></a>
 
-<strong>40.</strong> a<sub>n</sub> = n<sup>2</sup> + n
+<strong>40.</strong>
+
+$$
+a_{n} = n^{2} + n
+$$
 
 [答案](dm-sup-bank-5-a.md#b53)
 
@@ -300,7 +330,11 @@ In questions 41–45, give a recursive definition with initial condition(s) of t
 
 <a id="b54"></a>
 
-<strong>41.</strong> {3, 7, 11, 15, 19, 23, . . .}
+<strong>41.</strong>
+
+$$
+\{ 3, 7, 11, 15, 19, 23, . . .\}
+$$
 
 [答案](dm-sup-bank-5-a.md#b54)
 
@@ -312,13 +346,21 @@ In questions 41–45, give a recursive definition with initial condition(s) of t
 
 <a id="b56"></a>
 
-<strong>43.</strong> {. . . , −5, −3, −1, 1, 3, 5, . . .}
+<strong>43.</strong>
+
+$$
+\{ . . . , -5, -3, -1, 1, 3, 5, . . .\}
+$$
 
 [答案](dm-sup-bank-5-a.md#b56)
 
 <a id="b57"></a>
 
-<strong>44.</strong> {0.1, 0.01, 0.001, 0.0001}
+<strong>44.</strong>
+
+$$
+\{ 0.1, 0.01, 0.001, 0.0001\}
+$$
 
 [答案](dm-sup-bank-5-a.md#b57)
 

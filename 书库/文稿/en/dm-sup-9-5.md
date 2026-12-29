@@ -180,11 +180,31 @@ If we want an explicit proof, we can argue as follows. For reflexivity, ((a, b),
 
 <a id="b35"></a>
 
-<strong>a)</strong> { 4 + 2n | n ∈ <strong>Z</strong> } = {. . . , −2, 0, 2, 4, . . .} <strong>b)</strong> { 4 + 3n | n ∈ <strong>Z</strong> } = {. . . , −2, 1, 4, 7, . . .}
+<strong>a)</strong>
+
+$$
+\{ 4 + 2n | n \in \mathbf{Z} \} = \{ . . . , -2, 0, 2, 4, . . .\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 4 + 3n | n \in \mathbf{Z} \} = \{ . . . , -2, 1, 4, 7, . . .\}
+$$
 
 <a id="b36"></a>
 
-<strong>c)</strong> { 4 + 6n | n ∈ <strong>Z</strong> } = {. . . , −2, 4, 10, 16, . . .} <strong>d)</strong> { 4 + 8n | n ∈ <strong>Z</strong> } = {. . . , −4, 4, 12, 20, . . .}
+<strong>c)</strong>
+
+$$
+\{ 4 + 6n | n \in \mathbf{Z} \} = \{ . . . , -2, 4, 10, 16, . . .\}
+$$
+
+<strong>d)</strong>
+
+$$
+\{ 4 + 8n | n \in \mathbf{Z} \} = \{ . . . , -4, 4, 12, 20, . . .\}
+$$
 
 <a id="b37"></a>
 
@@ -284,19 +304,35 @@ If we want an explicit proof, we can argue as follows. For reflexivity, ((a, b),
 
 <a id="b58"></a>
 
-<strong>a)</strong> {(a, a), (a, b), (b, a), (b, b), (c, c), (c, d), (d, c), (d, d), (e, e), (e, f), (e, g), (f, e), (f, f), (f, g), (g, e), (g, f), (g, g)}
+<strong>a)</strong>
+
+$$
+\{ (a, a), (a, b), (b, a), (b, b), (c, c), (c, d), (d, c), (d, d), (e, e), (e, f), (e, g), (f, e), (f, f), (f, g), (g, e), (g, f), (g, g)\}
+$$
 
 <a id="b59"></a>
 
-<strong>b)</strong> {(a, a), (b, b), (c, c), (c, d), (d, c), (d, d), (e, e), (e, f), (f, e), (f, f), (g, g)}
+<strong>b)</strong>
+
+$$
+\{ (a, a), (b, b), (c, c), (c, d), (d, c), (d, d), (e, e), (e, f), (f, e), (f, f), (g, g)\}
+$$
 
 <a id="b60"></a>
 
-<strong>c)</strong> {(a, a), (a, b), (a, c), (a, d), (b, a), (b, b), (b, c), (b, d), (c, a), (c, b), (c, c), (c, d), (d, a), (d, b), (d, c), (d, d), (e, e), (e, f), (e, g), (f, e), (f, f), (f, g), (g, e), (g, f), (g, g)}
+<strong>c)</strong>
+
+$$
+\{ (a, a), (a, b), (a, c), (a, d), (b, a), (b, b), (b, c), (b, d), (c, a), (c, b), (c, c), (c, d), (d, a), (d, b), (d, c), (d, d), (e, e), (e, f), (e, g), (f, e), (f, f), (f, g), (g, e), (g, f), (g, g)\}
+$$
 
 <a id="b61"></a>
 
-<strong>d)</strong> {(a, a), (a, c), (a, e), (a, g), (c, a), (c, c), (c, e), (c, g), (e, a), (e, c), (e, e), (e, g), (g, a), (g, c), (g, e), (g, g), (b, b), (b, d), (d, b), (d, d), (f, f)}
+<strong>d)</strong>
+
+$$
+\{ (a, a), (a, c), (a, e), (a, g), (c, a), (c, c), (c, e), (c, g), (e, a), (e, c), (e, e), (e, g), (g, a), (g, c), (g, e), (g, g), (b, b), (b, d), (d, b), (d, d), (f, f)\}
+$$
 
 <a id="b62"></a>
 

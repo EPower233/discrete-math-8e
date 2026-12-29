@@ -2,6 +2,8 @@
 
 原版第 39 页 · [English](../en/dm-sup-test-10-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-10-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) K<sub>5</sub> 有五个顶点和 C(5, 2) = 10 条边。

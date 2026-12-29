@@ -14,7 +14,11 @@
 
 <a id="b2"></a>
 
-<strong>d)</strong> C(6 + 10 − 1, 10) = C(15, 10) = C(15, 5) = 3003
+<strong>d)</strong>
+
+$$
+C(6 + 10 - 1, 10) = C(15, 10) = C(15, 5) = 3003
+$$
 
 <a id="b3"></a>
 
@@ -24,7 +28,11 @@
 
 <a id="b4"></a>
 
-<strong>6.</strong> 9 · 10 · 10 · 10 · 10 = 90,000
+<strong>6.</strong>
+
+$$
+9 \cdot 10 \cdot 10 \cdot 10 \cdot 10 = 90, 000
+$$
 
 [原题](dm-6-review.md#b88)
 

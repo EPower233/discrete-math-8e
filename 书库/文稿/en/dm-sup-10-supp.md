@@ -198,11 +198,19 @@
 
 <a id="b37"></a>
 
-<strong>a)</strong> κ(C<sub>n</sub>) = λ(C<sub>n</sub>) = δ(C<sub>n</sub>) = 2
+<strong>a)</strong>
+
+$$
+\kappa (C_{n}) = \lambda (C_{n}) = \delta (C_{n}) = 2
+$$
 
 <a id="b38"></a>
 
-<strong>b)</strong> κ(K<sub>n</sub>) = λ(K<sub>n</sub>) = δ(K<sub>n</sub>) = n − 1
+<strong>b)</strong>
+
+$$
+\kappa (K_{n}) = \lambda (K_{n}) = \delta (K_{n}) = n - 1
+$$
 
 <a id="b39"></a>
 

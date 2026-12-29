@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 4 章 · 数论与密码学 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-teaching-4.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-teaching-4"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-teaching-4">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/dm-sup-teaching-4.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2><a href="dm-sup-teaching.html">教学建议</a></h2><a href="dm-sup-teaching-1.html">第 1 章 · 基础知识——逻辑与证明</a>
+<a href="dm-sup-teaching-2.html">第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a>
+<a href="dm-sup-teaching-3.html">第 3 章 · 算法</a>
+<a href="dm-sup-teaching-4.html" aria-current="page">第 4 章 · 数论与密码学</a>
+<a href="dm-sup-teaching-5.html">第 5 章 · 归纳与递归</a>
+<a href="dm-sup-teaching-6.html">第 6 章 · 计数</a>
+<a href="dm-sup-teaching-7.html">第 7 章 · 离散概率</a>
+<a href="dm-sup-teaching-8.html">第 8 章 · 高级计数技巧</a>
+<a href="dm-sup-teaching-9.html">第 9 章 · 关系</a>
+<a href="dm-sup-teaching-10.html">第 10 章 · 图</a>
+<a href="dm-sup-teaching-11.html">第 11 章 · 树</a>
+<a href="dm-sup-teaching-12.html">第 12 章 · 布尔代数</a>
+<a href="dm-sup-teaching-13.html">第 13 章 · 计算建模</a>
+<a href="dm-sup-teaching-a.html">附录</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b1">4.1 整除性与模运算</a>
+<a class="depth-h3" href="#b8">4.2 整数的表示与相关算法</a>
+<a class="depth-h3" href="#b13">4.3 素数与最大公因数</a>
+<a class="depth-h3" href="#b20">4.4 求解同余方程</a>
+<a class="depth-h3" href="#b26">4.5 同余的应用</a>
+<a class="depth-h3" href="#b33">4.6 密码学</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-teaching-4">← 返回交互阅读版</a>
+<div class="meta">教学建议 · 原版第 11–14 页</div>
+<h1>第 4 章 · 数论与密码学</h1>
+<nav class="related"><a href="dm-4-intro.html#b0">教材 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">【概述】<a href="dm-4-1.html">第 4.1 节</a>介绍数论的一些基本概念，包括整数的整除性和同余式。<a href="dm-4-2.html">第 4.2 节</a>介绍整数的 <span class="math">b</span> 进制表示（包括二进制、八进制和十六进制），并给出整数算术运算的算法。<a href="dm-4-3.html">第 4.3 节</a>讨论素数，包括关于素数的猜想。<a href="dm-4-3.html">第 4.3 节</a>还介绍最大公因数和欧几里得算法，以及算术基本定理。<a href="dm-4-4.html">第 4.4 节</a>介绍如何求解线性同余方程，以及如何用中国剩余定理求解线性同余方程组。<a href="dm-4-5.html">第 4.5 节</a>介绍同余的几个重要应用，即伪随机数生成、散列和校验位。最后，<a href="dm-4-6.html">第 4.6 节</a>简要介绍密码学的基本思想，既研究古典密码体制，也研究现代密码体制，还讨论公钥密码学和两种重要的密码协议，即密钥交换和消息签名。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b0" lang="en">English</a></div>
+<div class="row k-h3" id="b1" data-a="teaching-section4-1"><h3 class="cell">4.1 整除性与模运算</h3><a class="pair" href="../en/dm-sup-teaching-4.html#b1" lang="en">English</a><nav class="related"><a href="dm-4-1.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b2"><p class="cell">【目标】介绍数论的一些基本概念，包括带余除法定理、同余式和模算术的运算规则。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>和<a href="dm-2-intro.html">第 2 章</a>。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">【教学建议】务必指出，所谓的“除法算法”（带余除法定理）实际上并非算法，因为这个名称很容易令人困惑。（<a href="dm-4-2.html">第 4.2 节</a>将给出求商和余数的算法。）</p><a class="pair" href="../en/dm-sup-teaching-4.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">讲解同余记号与 <span class="math"><strong>mod</strong></span> 函数的区别。介绍同余式的基本性质，<a href="dm-9-intro.html">第 9 章</a>把模 <span class="math">m</span> 同余作为等价关系讨论时会用到这些内容。务必指出，同余式的运算与等式的运算类似，但将同余式两边同除以一个整数所得的同余式未必成立。若计划讲授<a href="dm-5-4.html">第 5.4 节</a>的递归算法，务必讲解推论 2，它将用于设计高效的模幂运算递归算法。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">可以考虑讲解 <span class="math"><strong>Z</strong><sub>m</sub></span> 上的算术运算的概念。这些内容将有助于学生日后学习抽象代数。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">【练习】练习 21–22 建立同余记号与 <span class="math"><strong>mod</strong></span> 函数之间的联系。练习 40–42 要求证明某些有关同余式的结论。这些练习能让学生练习运用同余的概念。练习 48–50 要求证明 <span class="math"><strong>Z</strong><sub>m</sub></span> 中加法和乘法的有关性质。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b7" lang="en">English</a></div>
+<div class="row k-h3" id="b8" data-a="teaching-section4-2"><h3 class="cell">4.2 整数的表示与相关算法</h3><a class="pair" href="../en/dm-sup-teaching-4.html#b8" lang="en">English</a><nav class="related"><a href="dm-4-2.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b9"><p class="cell">【目标】研究整数在不同进制下的表示，包括二进制、八进制和十六进制表示，并介绍基于这些表示的整数算法。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">【预备知识】第 1–3 章和<a href="dm-4-1.html">第 4.1 节</a>。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">【教学建议】若学生缺乏用不同进制表示整数的经验，就花些时间讲解本节关于这些表示法的内容。向学生展示如何在不同进制之间进行转换（见算法 1）。整数的加法、减法和乘法算法是最早被称为算法的过程。要理解计算机如何进行算术运算，学生需要学习这类算法。（注意，<a href="dm-8-3.html">第 8.3 节</a>将介绍一种效率更高的乘法算法。）模幂运算在密码学中很重要，这里用算法 5 给出。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">【练习】本组练习介绍整数的其他表示方法，其中包括在计算机算术中很重要的表示方法。具体来说，练习 30 介绍平衡三进制展开，练习 40 前的说明定义反码表示，练习 46 前的说明定义补码表示，练习 53 讨论二进制编码的十进制展开，练习 54 前的说明介绍康托展开。练习 5–19 的主题是二进制、八进制和十六进制记法之间的简单转换。练习 64 的主题是模幂运算的复杂度。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b12" lang="en">English</a></div>
+<div class="row k-h3" id="b13" data-a="teaching-section4-3"><h3 class="cell">4.3 素数与最大公因数</h3><a class="pair" href="../en/dm-sup-teaching-4.html#b13" lang="en">English</a><nav class="related"><a href="dm-4-3.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b14"><p class="cell">【目标】介绍数论的一些基本概念，包括素性、素因数分解和最大公因数。介绍关于素数的一些重要猜想。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">【预备知识】第 1–2 章和第 3.1、4.1 节。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">【教学建议】学生往往没有意识到，分解一个整数时，只需用小于或等于该整数平方根的整数试除。例 3 强调了这一点。展示如何用埃拉托斯特尼筛法找出小于某个正整数的所有素数。务必证明素数有无穷多个（定理 3），这是数学中最优美、最著名的证明之一。简要介绍等差数列中的素数，谈及狄利克雷定理以及格林和陶哲轩关于素数等差数列的结果。务必提及孪生素数猜想、近来对有界间隙猜想的证明以及对张益唐所给上界的改进。这些例子表明，新的成果仍在不断涌现，也说明一个未解决问题如何能启发人们去探索类似的结果或部分结果。讨论寻找新的梅森素数的工作（可在网上跟踪其进展）也能说明数论是一个活跃的领域。简要讨论关于素数的猜想和一些著名的未解决问题，例如哥德巴赫猜想。关于素数的新发现经常见诸大众媒体，也是许多网站关注的焦点。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">介绍两个整数的最大公约数和最小公倍数。要讲清楚，已知两个数的素因数分解时，利用这些分解求最大公约数很容易，但对整数作因数分解非常耗时。接着介绍欧几里得算法。它是人类发明的最古老的算法之一，也是说明算法概念的极好例子。我们将在<a href="dm-5-3.html">第 5.3 节</a>研究欧几里得算法的复杂度。（把复杂度分析放到那一节，是因为我们需要估计斐波那契数的大小，而这一估计将在那里给出。）</p><a class="pair" href="../en/dm-sup-teaching-4.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">证明两个正整数的最大公约数可以表示成这两个整数的线性组合之后，就可以证明整数的素因数分解具有唯一性（不计因子的排列顺序）。每个正整数都有素因数分解这一事实将在<a href="dm-5-2.html">第 5.2 节</a>证明。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell">【练习】练习 11 要求证明 <span class="math">log<sub>2</sub> 3</span> 是无理数。这道题可以由算术基本定理推出，题目简单却颇具挑战性。练习 21 前的说明介绍了欧拉 <span class="math">φ</span> 函数。练习 41–45 讨论扩展欧几里得算法。练习 54 和 55 要求学生改编正文中关于素数有无穷多个的证明，分别证明形如 <span class="math">3k + 2</span> 和 <span class="math">4k + 3</span> 的素数都有无穷多个。练习 56 和 57 给学生提出挑战，要求运用本节知识，用两种不同的方法证明正有理数集可数。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b19" lang="en">English</a></div>
+<div class="row k-h3" id="b20" data-a="teaching-section4-4"><h3 class="cell">4.4 求解同余方程</h3><a class="pair" href="../en/dm-sup-teaching-4.html#b20" lang="en">English</a><nav class="related"><a href="dm-4-4.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b21"><p class="cell">【目标】学习如何求解线性同余方程和线性同余方程组。介绍费马小定理、伪素数、原根和离散对数。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>和<a href="dm-2-intro.html">第 2 章</a>，以及<a href="dm-4-1.html">第 4.1 节</a>和<a href="dm-4-3.html">第 4.3 节</a>。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">【教学建议】介绍线性同余方程的概念。解释什么是模 <span class="math">m</span> 的逆元，以及如何利用逆元求解线性同余方程。说明如何用欧几里得算法求模逆元。然后用孙子算经中的问题引出线性同余方程组。介绍中国剩余定理，并讲解定理中断言方程组有公共解的那部分的证明。除利用定理证明中的构造来求解外，还可以演示如何通过回代法求解线性方程组。也可以举例说明如何利用中国剩余定理进行大整数运算。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">讲授费马小定理并举例说明它在计算中的应用。介绍伪素数的概念，讨论伪素数对于寻找大素数的重要性。不妨也讨论一下卡迈克尔数。介绍原根的概念。讨论离散对数，尤其是打算讲授<a href="dm-4-6.html">第 4.6 节</a>中密码协议的内容时。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">【练习】练习 19 概述了费马小定理的一种证明。练习 30 证明中国剩余定理中关于唯一性的部分。练习 37 利用费马小定理说明 341 是以 2 为底的伪素数。练习 44 前的说明介绍了米勒检验和强伪素数的概念。练习 58 前的说明引入二次剩余，练习 58–64 对此展开讨论。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b25" lang="en">English</a></div>
+<div class="row k-h3" id="b26" data-a="teaching-section4-5"><h3 class="cell">4.5 同余的应用</h3><a class="pair" href="../en/dm-sup-teaching-4.html#b26" lang="en">English</a><nav class="related"><a href="dm-4-5.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b27"><p class="cell">【目标】介绍同余的三项重要应用。这些应用既说明了数论的用处，本身也很重要。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b27" lang="en">English</a></div>
+<div class="row k-p" id="b28"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>和<a href="dm-2-intro.html">第 2 章</a>，以及第 4.1、4.3 和 4.4 节。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">【教学建议】解释什么是散列函数，以及如何用 <span class="math">h(k) = k <strong>mod</strong> m</span> 进行散列。说明什么是冲突，以及如何使用线性探测函数解决冲突。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b29" lang="en">English</a></div>
+<div class="row k-p" id="b30"><p class="cell">解释什么是伪随机数，以及它与真正的随机数有何区别。介绍生成伪随机数的线性同余法和纯乘法生成器。说明使用这些伪随机数生成器时涉及的问题。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b30" lang="en">English</a></div>
+<div class="row k-p" id="b31"><p class="cell">解释什么是数字串的校验位。介绍奇偶校验位。接着讨论通用产品代码和国际标准书号（ISBN）的校验位。讨论数字串中可能出现的错误类型，并解释 ISBN-10 的校验位如何检测单个数字错误和换位错误。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b31" lang="en">English</a></div>
+<div class="row k-p" id="b32"><p class="cell">【练习】练习 4 前的说明介绍了解决冲突的一种方法，即双重散列。练习 9 前的说明介绍了生成伪随机数的平方取中法，练习 11 前的说明介绍了幂生成器。练习 18 前的说明解释了美国邮政署汇票的校验位是如何确定的，练习 18–23 涉及这些汇票的校验位的使用。练习 32 前的说明介绍了国际标准连续出版物号（ISSN）的校验位，这也是练习 32–35 的主题。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b32" lang="en">English</a></div>
+<div class="row k-h3" id="b33" data-a="teaching-section4-6"><h3 class="cell">4.6 密码学</h3><a class="pair" href="../en/dm-sup-teaching-4.html#b33" lang="en">English</a><nav class="related"><a href="dm-4-6.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b34"><p class="cell">【目标】介绍密码学和密码协议的基本概念。讲解古典和现代加密方法，包括 RSA 公钥密码体制。介绍密钥交换和数字签名这两种重要的密码协议。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b34" lang="en">English</a></div>
+<div class="row k-p" id="b35"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>和<a href="dm-2-intro.html">第 2 章</a>，以及第 4.1–4.4 节。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b35" lang="en">English</a></div>
+<div class="row k-p" id="b36"><span class="original">此段保留英文原文</span><p class="cell" lang="en"><strong>Advice:</strong> Introduce the Caesar cipher, shift ciphers and affine ciphers and explain the terminology of cryptography as you introduce these ciphers. Introduce the notion of cryptanalysis and explain how frequencies of letters can help with the cryptanalysis of message enciphered using shift and affine ciphers. Explain the difference between monoalphabetic ciphers and block ciphers and introduce transposition ciphers as an example of a block cipher. Introduce the notion of a cryptosystem and how the shift cipher serves as an example of a cryptosystem.</p><a class="pair" href="../en/dm-sup-teaching-4.html#b36" lang="en">English</a></div>
+<div class="row k-p" id="b37"><p class="cell">介绍公钥密码学的概念及其与私钥密码学的区别。通过讲解 RSA 密码体制如何生成密钥、加密和解密，说明其工作原理。（不妨提及，最早发明 RSA 密码体制的是在英国从事保密工作的克利福德·科克斯。）解释 RSA 为什么能用作公钥密码体制。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b37" lang="en">English</a></div>
+<div class="row k-p" id="b38"><p class="cell">介绍密码协议的概念。解释交换秘密密钥为何重要，并讨论迪菲–赫尔曼密钥协商协议的工作原理。说明数字签名为何重要，并解释如何用 RSA 密码体制构造数字签名。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b38" lang="en">English</a></div>
+<div class="row k-p" id="b39"><p class="cell">学生可能觉得同态加密的细节不易理解，这一小节可以作为选学内容。不过，这一课题有重大的实用价值，也是一个研究活跃的领域。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b39" lang="en">English</a></div>
+<div class="row k-p" id="b40"><p class="cell">【练习】练习 18 前的说明介绍了维吉尼亚密码，练习 18–22 围绕这种密码展开。练习 33 描述了一种基本的密钥交换协议，利用私钥密码技术和可信第三方来交换密钥。练习 34 前的说明介绍了帕耶密码体制。</p><a class="pair" href="../en/dm-sup-teaching-4.html#b40" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-teaching-3.html" rel="prev"><small>← 上一节</small>第 3 章 · 算法</a><a href="dm-sup-teaching-5.html" rel="next"><small>下一节 →</small>第 5 章 · 归纳与递归</a></nav>
+<footer><a href="../index.html#dm-sup-teaching-4">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

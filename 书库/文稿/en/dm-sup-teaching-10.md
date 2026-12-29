@@ -2,6 +2,8 @@
 
 原版第 30–34 页 · [中文](../zh/dm-sup-teaching-10.md) · [目录](../目录.md)
 
+[教材](dm-10-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> This chapter provides an introduction to graph theory and its applications. [Sections 10.1](dm-10-1.md)–[10.4](dm-10-4.md) cover the basics of the subject, including graph terminology, how graphs are represented, isomorphism, and connectivity. The remaining sections cover particular topics that are treated independently. These topics are Euler and Hamilton paths and circuits, shortest-path problems in weighted graphs, planarity, and coloring. Cover any or all of these as time permits.

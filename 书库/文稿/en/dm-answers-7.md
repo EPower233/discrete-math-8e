@@ -8,109 +8,247 @@
 
 <a id="b1"></a>
 
-<strong>1.</strong> 1∕13
+<strong>1.</strong>
+
+$$
+\frac{1}{13}
+$$
 
 [原题](dm-7-1.md#b77)
 
 <a id="b2"></a>
 
-<strong>3.</strong> 1∕2
+<strong>3.</strong>
+
+$$
+\frac{1}{2}
+$$
 
 [原题](dm-7-1.md#b79)
 
 <a id="b3"></a>
 
-<strong>5.</strong> 1∕2
+<strong>5.</strong>
+
+$$
+\frac{1}{2}
+$$
 
 [原题](dm-7-1.md#b81)
 
 <a id="b4"></a>
 
-<strong>7.</strong> 1∕64
+<strong>7.</strong>
+
+$$
+\frac{1}{64}
+$$
 
 [原题](dm-7-1.md#b83)
 
 <a id="b5"></a>
 
-<strong>9.</strong> 47∕52
+<strong>9.</strong>
+
+$$
+\frac{47}{52}
+$$
 
 [原题](dm-7-1.md#b85)
 
 <a id="b6"></a>
 
-<strong>11.</strong> 1∕<em>C</em>(52, 5)
+<strong>11.</strong>
+
+$$
+\frac{1}{C(52, 5)}
+$$
 
 [原题](dm-7-1.md#b87)
 
 <a id="b7"></a>
 
-<strong>13.</strong> 1 − \[<em>C</em>(48, 5)∕<em>C</em>(52, 5)\]
+<strong>13.</strong>
+
+$$
+1 - \left[\frac{C(48, 5)}{C(52, 5)}\right]
+$$
 
 [原题](dm-7-1.md#b89)
 
 <a id="b8"></a>
 
-<strong>15.</strong> <em>C</em>(13, 2)<em>C</em>(4, 2)<em>C</em>(4, 2) <em>C</em>(44, 1)∕<em>C</em>(52, 5)
+<strong>15.</strong>
+
+$$
+C(13, 2)C(4, 2)C(4, 2)\quad \frac{C(44, 1)}{C(52, 5)}
+$$
 
 [原题](dm-7-1.md#b91)
 
 <a id="b9"></a>
 
-<strong>17.</strong> 10,240∕<em>C</em>(52, 5)
+<strong>17.</strong>
+
+$$
+\frac{10{,}240}{C(52, 5)}
+$$
 
 [原题](dm-7-1.md#b93)
 
 <a id="b10"></a>
 
-<strong>19.</strong> 1,302,540∕ <em>C</em>(52, 5)
+<strong>19.</strong>
+
+$$
+\frac{1{,}302{,}540}{C(52, 5)}
+$$
 
 [原题](dm-7-1.md#b95)
 
 <a id="b11"></a>
 
-<strong>21.</strong> 1∕64
+<strong>21.</strong>
+
+$$
+\frac{1}{64}
+$$
 
 [原题](dm-7-1.md#b97)
 
 <a id="b12"></a>
 
-<strong>23.</strong> 8∕25
+<strong>23.</strong>
+
+$$
+\frac{8}{25}
+$$
 
 [原题](dm-7-1.md#b99)
 
 <a id="b13"></a>
 
-<strong>25.</strong> <strong>a)</strong> 1∕<em>C</em>(50, 6) = 1∕15,890,700 <strong>b)</strong> 1∕<em>C</em>(52, 6) = 1∕20,358,520 <strong>c)</strong> 1∕<em>C</em>(56, 6) = 1∕32,468,436 <strong>d)</strong> 1∕<em>C</em>(60, 6) = 1∕50,063,860
+<strong>25.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{C(50, 6)} = \frac{1}{15{,}890{,}700}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{C(52, 6)} = \frac{1}{20{,}358{,}520}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{1}{C(56, 6)} = \frac{1}{32{,}468{,}436}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{1}{C(60, 6)} = \frac{1}{50{,}063{,}860}
+$$
 
 [原题](dm-7-1.md#b105)
 
 <a id="b14"></a>
 
-<strong>27.</strong> <strong>a)</strong> 139,128∕319,865 <strong>b)</strong> 212,667∕511,313 <strong>c)</strong> 151,340∕386,529 <strong>d)</strong> 163,647∕446,276
+<strong>27.</strong> <strong>a)</strong>
+
+$$
+\frac{139{,}128}{319{,}865}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{212{,}667}{511{,}313}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{151{,}340}{386{,}529}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{163{,}647}{446{,}276}
+$$
 
 [原题](dm-7-1.md#b115)
 
 <a id="b15"></a>
 
-<strong>29.</strong> 1∕<em>C</em>(100, 8)
+<strong>29.</strong>
+
+$$
+\frac{1}{C(100, 8)}
+$$
 
 [原题](dm-7-1.md#b121)
 
 <a id="b16"></a>
 
-<strong>31.</strong> 3∕100
+<strong>31.</strong>
+
+$$
+\frac{3}{100}
+$$
 
 [原题](dm-7-1.md#b123)
 
 <a id="b17"></a>
 
-<strong>33.</strong> <strong>a)</strong> 1∕7,880,400 <strong>b)</strong> 1∕8,000,000
+<strong>33.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{7{,}880{,}400}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{8{,}000{,}000}
+$$
 
 [原题](dm-7-1.md#b125)
 
 <a id="b18"></a>
 
-<strong>35.</strong> <strong>a)</strong> 9∕19 <strong>b)</strong> 81∕361 <strong>c)</strong> 1∕19 <strong>d)</strong> 1,889,568∕2,476,099 <strong>e)</strong> 48∕361
+<strong>35.</strong> <strong>a)</strong>
+
+$$
+\frac{9}{19}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{81}{361}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{1}{19}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{1{,}889{,}568}{2{,}476{,}099}
+$$
+
+<strong>e)</strong>
+
+$$
+\frac{48}{361}
+$$
 
 [原题](dm-7-1.md#b131)
 
@@ -122,17 +260,59 @@
 
 <a id="b20"></a>
 
-<strong>39.</strong> <strong>a)</strong> 4∕756,438,375 <strong>b)</strong> 13∕30,257,535
+<strong>39.</strong> <strong>a)</strong>
+
+$$
+\frac{4}{756{,}438{,}375}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{13}{30{,}257{,}535}
+$$
 
 [原题](dm-7-1.md#b144)
 
 <a id="b21"></a>
 
-<strong>c)</strong> 4888∕2,750,685 <strong>d)</strong> 90,272∕9,823,875
+<strong>c)</strong>
+
+$$
+\frac{4888}{2{,}750{,}685}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{90{,}272}{9{,}823{,}875}
+$$
 
 <a id="b22"></a>
 
-<strong>41.</strong> <strong>a)</strong> 25∕ 292<em>,</em>201<em>,</em>338 <strong>b)</strong> 25∕292,201,338 <strong>c)</strong> 1280∕571,120,797 <strong>d)</strong> 7564∕661,089
+<strong>41.</strong> <strong>a)</strong>
+
+$$
+\frac{25}{292{,}201{,}338}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{25}{292{,}201{,}338}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{1280}{571{,}120{,}797}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{7564}{661{,}089}
+$$
 
 [原题](dm-7-1.md#b154)
 
@@ -154,13 +334,21 @@
 
 <a id="b26"></a>
 
-<strong>1.</strong> <em>p</em>(<em>T</em>) = 1∕4<em>, p</em>(<em>H</em>) = 3∕4
+<strong>1.</strong>
+
+$$
+p(T) = \frac{1}{4}, p(H) = \frac{3}{4}
+$$
 
 [原题](dm-7-2.md#b187)
 
 <a id="b27"></a>
 
-<strong>3.</strong> <em>p</em>(1) = <em>p</em>(3) = <em>p</em>(5) = <em>p</em>(6) = 1∕16; <em>p</em>(2) = <em>p</em>(4) = 3∕8
+<strong>3.</strong>
+
+$$
+p(1) = p(3) = p(5) = p(6) = \frac{1}{16};\quad p(2) = p(4) = \frac{3}{8}
+$$
 
 > 校注　第 7.2 节第 3 题的答案与题干中的 3 倍不符。原页给出的 3/8 是 1/16 的 6 倍。若将“掷出 2 点或 4 点”视为一个事件，则 2、4 两点各有 3/14 的概率，其余各点均为 1/7。若理解为 2、4 各自的概率均为其余每种点数的 3 倍，则两者各为 3/10，其余各点均为 1/10。
 
@@ -168,25 +356,91 @@
 
 <a id="b28"></a>
 
-<strong>5.</strong> 9∕49
+<strong>5.</strong>
+
+$$
+\frac{9}{49}
+$$
 
 [原题](dm-7-2.md#b191)
 
 <a id="b29"></a>
 
-<strong>7.</strong> <strong>a)</strong> 1∕2 <strong>b)</strong> 1∕2 <strong>c)</strong> 1∕3 <strong>d)</strong> 1∕4 <strong>e)</strong> 1∕4
+<strong>7.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{2}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{2}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{1}{3}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{1}{4}
+$$
+
+<strong>e)</strong>
+
+$$
+\frac{1}{4}
+$$
 
 [原题](dm-7-2.md#b196)
 
 <a id="b30"></a>
 
-<strong>9.</strong> <strong>a)</strong> 1∕26! <strong>b)</strong> 1∕26 <strong>c)</strong> 1∕2 <strong>d)</strong> 1∕26 <strong>e)</strong> 1∕650 <strong>f)</strong> 1∕15,600
+<strong>9.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{26!}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{26}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{1}{2}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{1}{26}
+$$
+
+<strong>e)</strong>
+
+$$
+\frac{1}{650}
+$$
+
+<strong>f)</strong>
+
+$$
+\frac{1}{15{,}600}
+$$
 
 [原题](dm-7-2.md#b208)
 
 <a id="b31"></a>
 
-<strong>11.</strong> Clearly, <em>p</em>(<em>E</em> ∪ <em>F</em>) ≥ <em>p</em>(<em>E</em>) = 0<em>.</em>7. Also, <em>p</em>(<em>E</em> ∪ <em>F</em>) ≤ 1. If we apply [Theorem 2](dm-7-1.md#b57) from [Section 7.1](dm-7-1.md), we can rewrite this as <em>p</em>(<em>E</em>)+<em>p</em>(<em>F</em>)−<em>p</em>(<em>E</em> ∩<em>F</em>) ≤ 1, or 0<em>.</em>7 + 0<em>.</em>5 − <em>p</em>(<em>E</em> ∩ <em>F</em>) ≤ 1. Solving for <em>p</em>(<em>E</em> ∩ <em>F</em>) gives <em>p</em>(<em>E</em>∩<em>F</em>) ≥ 0<em>.</em>2.
+<strong>11.</strong> Clearly, <em>p</em>(<em>E</em> ∪ <em>F</em>) ≥ <em>p</em>(<em>E</em>) = 0.7. Also, <em>p</em>(<em>E</em> ∪ <em>F</em>) ≤ 1. If we apply [Theorem 2](dm-7-1.md#b57) from [Section 7.1](dm-7-1.md), we can rewrite this as <em>p</em>(<em>E</em>)+<em>p</em>(<em>F</em>)−<em>p</em>(<em>E</em> ∩<em>F</em>) ≤ 1, or 0.7 + 0.5 − <em>p</em>(<em>E</em> ∩ <em>F</em>) ≤ 1. Solving for <em>p</em>(<em>E</em> ∩ <em>F</em>) gives <em>p</em>(<em>E</em>∩<em>F</em>) ≥ 0.2.
 
 [原题](dm-7-2.md#b222)
 
@@ -210,7 +464,23 @@
 
 <a id="b35"></a>
 
-<strong>19.</strong> <strong>a)</strong> 1∕12 <strong>b)</strong> $1-\frac{11}{12}\cdot\frac{10}{12}\cdot\cdots\cdot\frac{13-n}{12}$ <strong>c)</strong> 5
+<strong>19.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{12}
+$$
+
+<strong>b)</strong>
+
+$$
+1-\frac{11}{12}\cdot\frac{10}{12}\cdot\cdots\cdot\frac{13-n}{12}
+$$
+
+<strong>c)</strong>
+
+$$
+5
+$$
 
 [原题](dm-7-2.md#b235)
 
@@ -222,13 +492,21 @@
 
 <a id="b37"></a>
 
-<strong>23.</strong> 1∕4
+<strong>23.</strong>
+
+$$
+\frac{1}{4}
+$$
 
 [原题](dm-7-2.md#b243)
 
 <a id="b38"></a>
 
-<strong>25.</strong> 3∕8
+<strong>25.</strong>
+
+$$
+\frac{3}{8}
+$$
 
 [原题](dm-7-2.md#b245)
 
@@ -240,25 +518,83 @@
 
 <a id="b40"></a>
 
-<strong>29.</strong> 3∕16
+<strong>29.</strong>
+
+$$
+\frac{3}{16}
+$$
 
 [原题](dm-7-2.md#b256)
 
 <a id="b41"></a>
 
-<strong>31.</strong> <strong>a)</strong> 1∕32 = 0<em>.</em>03125 <strong>b)</strong> 0<em>.</em>49<sup>5</sup> ≈ 0<em>.</em>02825 <strong>c)</strong> 0.03795012
+<strong>31.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{32}=0.03125
+$$
+
+<strong>b)</strong>
+
+$$
+0.49^5\approx0.02825
+$$
+
+<strong>c)</strong>
+
+$$
+0.03795012
+$$
 
 [原题](dm-7-2.md#b261)
 
 <a id="b42"></a>
 
-<strong>33.</strong> <strong>a)</strong> 5∕8 <strong>b)</strong> 0.627649 <strong>c)</strong> 0.6431
+<strong>33.</strong> <strong>a)</strong>
+
+$$
+\frac{5}{8}
+$$
+
+<strong>b)</strong>
+
+$$
+0.627649
+$$
+
+<strong>c)</strong>
+
+$$
+0.6431
+$$
 
 [原题](dm-7-2.md#b266)
 
 <a id="b43"></a>
 
-<strong>35.</strong> <strong>a)</strong> <em>p</em><sup><em>n</em></sup> <strong>b)</strong> 1 − <em>p</em><sup><em>n</em></sup> <strong>c)</strong> <em>p</em><sup><em>n</em></sup> + <em>n</em> ⋅ <em>p</em><sup><em>n</em></sup><sup>−1</sup> ⋅ (1 − <em>p</em>) <strong>d)</strong> 1 − \[<em>p</em><sup><em>n</em></sup> + <em>n</em> ⋅ <em>p</em><sup><em>n</em></sup><sup>−1</sup> ⋅ (1 − <em>p</em>)\]
+<strong>35.</strong> <strong>a)</strong>
+
+$$
+p^{n}
+$$
+
+<strong>b)</strong>
+
+$$
+1 - p^{n}
+$$
+
+<strong>c)</strong>
+
+$$
+p^{n} + n \cdot p^{n-1} \cdot (1 - p)
+$$
+
+<strong>d)</strong>
+
+$$
+1 - [p^{n} + n \cdot p^{n-1} \cdot (1 - p)]
+$$
 
 [原题](dm-7-2.md#b272)
 
@@ -276,7 +612,9 @@
 
 <a id="b46"></a>
 
-<strong>a)</strong> $\overline{E}=\bigcup_{j=1}^{\binom{m}{k}}F_j$,
+$$
+\ \text{a)}\ \overline{E}=\bigcup_{j=1}^{\binom{m}{k}}F_j,
+$$
 
 <a id="b47"></a>
 
@@ -313,13 +651,21 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b52"></a>
 
-<strong>1.</strong> 3∕5
+<strong>1.</strong>
+
+$$
+\frac{3}{5}
+$$
 
 [原题](dm-7-3.md#b86)
 
 <a id="b53"></a>
 
-<strong>3.</strong> 3∕4
+<strong>3.</strong>
+
+$$
+\frac{3}{4}
+$$
 
 [原题](dm-7-3.md#b88)
 
@@ -349,7 +695,11 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b58"></a>
 
-<strong>13.</strong> 3∕17
+<strong>13.</strong>
+
+$$
+\frac{3}{17}
+$$
 
 [原题](dm-7-3.md#b112)
 
@@ -379,7 +729,7 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b63"></a>
 
-<strong>23.</strong> By Bayes’ theorem, <em>p</em>(<em>S</em> ∣ <em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub>) = <em>p</em>(<em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub> ∣ $S)p(S)/[p(E_1\cap E_2\mid S)p(S)+p(E_1\cap E_2\mid\overline S)p(\overline S)]$. Because we are assuming no prior knowledge about whether a message is or is not spam, we set $p(S)=p(\overline{S})=0$<em>.</em>5, and so the equation above simplifies to <em>p</em>(<em>S</em> ∣ <em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub>) = <em>p</em>(<em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub> ∣ <em>S</em>)∕\[<em>p</em>(<em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub> ∣ $S)+p(E_{1}\cap E_{2}\mid\overline{S})]$. Because of the assumed independence of <em>E</em><sub>1</sub>, <em>E</em><sub>2</sub>, and <em>S</em>, we have <em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∣ <em>S</em>) = <em>p</em>(<em>E</em><sub>1</sub> ∣ <em>S</em>) ⋅ <em>p</em>(<em>E</em><sub>2</sub> ∣ <em>S</em>), and similarly for $\overline{S}$.
+<strong>23.</strong> By Bayes’ theorem, <em>p</em>(<em>S</em> ∣ <em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub>) = <em>p</em>(<em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub> ∣ $S)p(S)/[p(E_1\cap E_2\mid S)p(S)+p(E_1\cap E_2\mid\overline S)p(\overline S)]$. Because we are assuming no prior knowledge about whether a message is or is not spam, we set $p(S)=p(\overline{S})=0.5$, and so the equation above simplifies to <em>p</em>(<em>S</em> ∣ <em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub>) = <em>p</em>(<em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub> ∣ <em>S</em>)∕\[<em>p</em>(<em>E</em><sub>1</sub> ∩<em>E</em><sub>2</sub> ∣ $S)+p(E_{1}\cap E_{2}\mid\overline{S})]$. Because of the assumed independence of <em>E</em><sub>1</sub>, <em>E</em><sub>2</sub>, and <em>S</em>, we have <em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∣ <em>S</em>) = <em>p</em>(<em>E</em><sub>1</sub> ∣ <em>S</em>) ⋅ <em>p</em>(<em>E</em><sub>2</sub> ∣ <em>S</em>), and similarly for $\overline{S}$.
 
 [原题](dm-7-3.md#b135)
 
@@ -395,13 +745,21 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b66"></a>
 
-<strong>3.</strong> 5∕3
+<strong>3.</strong>
+
+$$
+\frac{5}{3}
+$$
 
 [原题](dm-7-4.md#b232)
 
 <a id="b67"></a>
 
-<strong>5.</strong> 336∕49
+<strong>5.</strong>
+
+$$
+\frac{336}{49}
+$$
 
 [原题](dm-7-4.md#b234)
 
@@ -413,13 +771,21 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b69"></a>
 
-<strong>9.</strong> (4<em>n</em> + 6)∕3
+<strong>9.</strong>
+
+$$
+\frac{4n+6}{3}
+$$
 
 [原题](dm-7-4.md#b238)
 
 <a id="b70"></a>
 
-<strong>11.</strong> 50,700,551∕10,077,696 ≈ 5<em>.</em>03
+<strong>11.</strong>
+
+$$
+\frac{50{,}700{,}551}{10{,}077{,}696}\approx5.03
+$$
 
 [原题](dm-7-4.md#b240)
 
@@ -431,7 +797,11 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b72"></a>
 
-<strong>15.</strong> <em>p</em>(<em>X</em> ≥ <em>j</em>) = $\sum\nolimits_{k=j}^\infty p(X=k)=\sum\nolimits_{k=j}^\infty(1-p)^{k-1}p=p(1-p)^{j-1}\sum\nolimits_{k=0}^\infty(1-p)^k=$ <em>p</em>(1 − <em>p</em>)<sup><em>j</em></sup><sup>−1</sup>∕(1 − (1 − <em>p</em>)) = (1 − <em>p</em>)<sup><em>j</em></sup><sup>−1</sup>
+<strong>15.</strong>
+
+$$
+p(X \ge j) = \sum\nolimits_{k=j}^\infty p(X=k)=\sum\nolimits_{k=j}^\infty(1-p)^{k-1}p=p(1-p)^{j-1}\sum\nolimits_{k=0}^\infty(1-p)^k= \frac{p(1 - p)^{j-1}}{1 - (1 - p)} = (1 - p)^{j-1}
+$$
 
 [原题](dm-7-4.md#b246)
 
@@ -443,7 +813,11 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b74"></a>
 
-<strong>19.</strong> (7∕2) ⋅ 7 ≠ 329∕12
+<strong>19.</strong>
+
+$$
+\left(\frac{7}{2}\right) \cdot 7\quad \ne \frac{329}{12}
+$$
 
 [原题](dm-7-4.md#b250)
 
@@ -461,13 +835,21 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b77"></a>
 
-<strong>25.</strong> <em>p</em> + (<em>n</em> − 1)<em>p</em>(1 − <em>p</em>)
+<strong>25.</strong>
+
+$$
+p + (n - 1)p(1 - p)
+$$
 
 [原题](dm-7-4.md#b258)
 
 <a id="b78"></a>
 
-<strong>27.</strong> 5∕2
+<strong>27.</strong>
+
+$$
+\frac{5}{2}
+$$
 
 [原题](dm-7-4.md#b260)
 
@@ -479,7 +861,7 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b80"></a>
 
-<strong>31.</strong> This is not true. For example, let <em>X</em> be the number of heads in one flip of a fair coin, and let <em>Y</em> be the number of heads in one flip of a second fair coin. Then <em>A</em>(<em>X</em>) + <em>A</em>(<em>Y</em>) = 1 but <em>A</em>(<em>X</em> + <em>Y</em>) = 0<em>.</em>5.
+<strong>31.</strong> This is not true. For example, let <em>X</em> be the number of heads in one flip of a fair coin, and let <em>Y</em> be the number of heads in one flip of a second fair coin. Then <em>A</em>(<em>X</em>) + <em>A</em>(<em>Y</em>) = 1 but <em>A</em>(<em>X</em> + <em>Y</em>) = 0.5.
 
 [原题](dm-7-4.md#b266)
 
@@ -491,19 +873,37 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b82"></a>
 
-<strong>35.</strong> 1∕100
+<strong>35.</strong>
+
+$$
+\frac{1}{100}
+$$
 
 [原题](dm-7-4.md#b273)
 
 <a id="b83"></a>
 
-<strong>37.</strong> $E(X)/a=\sum\nolimits_r(r/a)\cdot p(X=r)\ge\sum\nolimits_{r\ge a}1\cdot p(X=$ <em>r</em>) = <em>p</em>(<em>X</em> ≥ <em>a</em>)
+<strong>37.</strong>
+
+$$
+\frac{E(X)}{a}=\sum_r\left(\frac{r}{a}\right)\cdot p(X=r)\ge\sum_{r\ge a}1\cdot p(X=r)=p(X\ge a)
+$$
 
 [原题](dm-7-4.md#b275)
 
 <a id="b84"></a>
 
-<strong>39.</strong> <strong>a)</strong> 10∕11 <strong>b)</strong> 0.9999
+<strong>39.</strong> <strong>a)</strong>
+
+$$
+\frac{10}{11}
+$$
+
+<strong>b)</strong>
+
+$$
+0.9999
+$$
 
 [原题](dm-7-4.md#b279)
 
@@ -527,13 +927,21 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b88"></a>
 
-<strong>47.</strong> \[(<em>n</em> − 1)∕<em>n</em>\]<sup><em>m</em></sup>
+<strong>47.</strong>
+
+$$
+\left[\frac{n - 1}{n}\right]^{m}
+$$
 
 [原题](dm-7-4.md#b306)
 
 <a id="b89"></a>
 
-<strong>49.</strong> (<em>n</em> − 1)<sup><em>m</em></sup>∕<em>n</em><sup><em>m</em></sup><sup>−1</sup>
+<strong>49.</strong>
+
+$$
+\frac{(n - 1)^{m}}{n^{m-1}}
+$$
 
 [原题](dm-7-4.md#b308)
 
@@ -543,37 +951,115 @@ NOTE: In the answers for [Section 7.3](dm-7-3.md), all probabilities given in de
 
 <a id="b91"></a>
 
-<strong>1.</strong> 1∕109,668
+<strong>1.</strong>
+
+$$
+\frac{1}{109{,}668}
+$$
 
 [原题](dm-7-review.md#b62)
 
 <a id="b92"></a>
 
-<strong>3.</strong> <strong>a)</strong> 1∕195,249,054 <strong>b)</strong> 1∕5,138,133 <strong>c)</strong> 45∕357,599 <strong>d)</strong> 18,285∕18,821
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{195{,}249{,}054}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{5{,}138{,}133}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{45}{357{,}599}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{18{,}285}{18{,}821}
+$$
 
 [原题](dm-7-review.md#b68)
 
 <a id="b93"></a>
 
-<strong>5.</strong> <strong>a)</strong> 1∕<em>C</em>(52, 13) <strong>b)</strong> 4∕<em>C</em>(52, 13) <strong>c)</strong> 2,944,656∕<em>C</em>(52, 13) <strong>d)</strong> 35,335,872∕ <em>C</em>(52, 13)
+<strong>5.</strong> <strong>a)</strong>
+
+$$
+\frac{1}{C(52, 13)}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{4}{C(52, 13)}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{2{,}944{,}656}{C(52, 13)}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{35{,}335{,}872}{C(52, 13)}
+$$
 
 [原题](dm-7-review.md#b74)
 
 <a id="b94"></a>
 
-<strong>7.</strong> <strong>a)</strong> 9∕2 <strong>b)</strong> 21∕4
+<strong>7.</strong> <strong>a)</strong>
+
+$$
+\frac{9}{2}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{21}{4}
+$$
 
 [原题](dm-7-review.md#b91)
 
 <a id="b95"></a>
 
-<strong>9.</strong> <strong>a)</strong> 9 <strong>b)</strong> 21∕2
+<strong>9.</strong> <strong>a)</strong>
+
+$$
+9
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{21}{2}
+$$
 
 [原题](dm-7-review.md#b96)
 
 <a id="b96"></a>
 
-<strong>11.</strong> <strong>a)</strong> 8 <strong>b)</strong> 49∕6
+<strong>11.</strong> <strong>a)</strong>
+
+$$
+8
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{49}{6}
+$$
 
 [原题](dm-7-review.md#b102)
 
@@ -597,13 +1083,27 @@ $$
 
 <a id="b100"></a>
 
-<strong>17.</strong> <strong>a)</strong> 2∕3 <strong>b)</strong> 2∕3
+<strong>17.</strong> <strong>a)</strong>
+
+$$
+\frac{2}{3}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{2}{3}
+$$
 
 [原题](dm-7-review.md#b116)
 
 <a id="b101"></a>
 
-<strong>19.</strong> 1∕32
+<strong>19.</strong>
+
+$$
+\frac{1}{32}
+$$
 
 [原题](dm-7-review.md#b120)
 
@@ -621,7 +1121,9 @@ $$
 
 <a id="b104"></a>
 
-= {1, 2, 3, 4}
+$$
+= \{ 1, 2, 3, 4\}
+$$
 
 <a id="b105"></a>
 
@@ -655,6 +1157,10 @@ $$
 
 <a id="b110"></a>
 
-<strong>35.</strong> 24 ⋅ 13<sup>4</sup>∕(52 ⋅ 51 ⋅ 50 ⋅ 49)
+<strong>35.</strong>
+
+$$
+\frac{24 \cdot 13^{4}}{52 \cdot 51 \cdot 50 \cdot 49}
+$$
 
 [原题](dm-7-review.md#b164)

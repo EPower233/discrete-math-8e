@@ -2,6 +2,8 @@
 
 原版第 1–10 页 · [English](../en/dm-sup-bank-1-q.md) · [目录](../目录.md)
 
+[教材](dm-1-intro.md#b0) · [题库答案](dm-sup-bank-1-a.md#b0)
+
 <a id="b0"></a>
 
 第 1–4 题中的命题的否定分别是什么？
@@ -26,7 +28,11 @@
 
 <a id="b4"></a>
 
-<strong>4.</strong> 4.5 + 2.5 = 6
+<strong>4.</strong>
+
+$$
+4.5 + 2.5 = 6
+$$
 
 [答案](dm-sup-bank-1-a.md#b3)
 
@@ -128,13 +134,21 @@
 
 <a id="b21"></a>
 
-<strong>16.</strong> ¬p → q
+<strong>16.</strong>
+
+$$
+\neg p \to q
+$$
 
 [答案](dm-sup-bank-1-a.md#b16)
 
 <a id="b22"></a>
 
-<strong>17.</strong> p → (p ∧ q)
+<strong>17.</strong>
+
+$$
+p \to (p \land q)
+$$
 
 [答案](dm-sup-bank-1-a.md#b17)
 
@@ -446,13 +460,21 @@
 
 <a id="b78"></a>
 
-<strong>61.</strong> (¬p ∧ ¬q) ∨ (p ∧ ¬r)
+<strong>61.</strong>
+
+$$
+(\neg p \land \neg q) \lor (p \land \neg r)
+$$
 
 [答案](dm-sup-bank-1-a.md#b62)
 
 <a id="b79"></a>
 
-<strong>62.</strong> ((p ∨ ¬q) ∧ r) ∧ ((¬p ∧ ¬q) ∨ r)
+<strong>62.</strong>
+
+$$
+((p \lor \neg q) \land r) \land ((\neg p \land \neg q) \lor r)
+$$
 
 [答案](dm-sup-bank-1-a.md#b64)
 
@@ -462,13 +484,21 @@
 
 <a id="b81"></a>
 
-<strong>63.</strong> (¬p ∨ ¬q) ∧ (p → q)
+<strong>63.</strong>
+
+$$
+(\neg p \lor \neg q) \land (p \to q)
+$$
 
 [答案](dm-sup-bank-1-a.md#b66)
 
 <a id="b82"></a>
 
-<strong>64.</strong> (p → q) ∧ (q → ¬p) ∧ (p ∨ q)
+<strong>64.</strong>
+
+$$
+(p \to q) \land (q \to \neg p) \land (p \lor q)
+$$
 
 [答案](dm-sup-bank-1-a.md#b67)
 
@@ -478,19 +508,31 @@
 
 <a id="b84"></a>
 
-<strong>65.</strong> Q(2)
+<strong>65.</strong>
+
+$$
+Q(2)
+$$
 
 [答案](dm-sup-bank-1-a.md#b68)
 
 <a id="b85"></a>
 
-<strong>66.</strong> ∀x Q(x)
+<strong>66.</strong>
+
+$$
+\forall x Q(x)
+$$
 
 [答案](dm-sup-bank-1-a.md#b69)
 
 <a id="b86"></a>
 
-<strong>67.</strong> ∃x Q(x)
+<strong>67.</strong>
+
+$$
+\exists x Q(x)
+$$
 
 [答案](dm-sup-bank-1-a.md#b70)
 
@@ -500,49 +542,81 @@
 
 <a id="b88"></a>
 
-<strong>68.</strong> P(1, −1)
+<strong>68.</strong>
+
+$$
+P(1, -1)
+$$
 
 [答案](dm-sup-bank-1-a.md#b71)
 
 <a id="b89"></a>
 
-<strong>69.</strong> P(0, 0)
+<strong>69.</strong>
+
+$$
+P(0, 0)
+$$
 
 [答案](dm-sup-bank-1-a.md#b72)
 
 <a id="b90"></a>
 
-<strong>70.</strong> ∃y P(3, y)
+<strong>70.</strong>
+
+$$
+\exists y P(3, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b73)
 
 <a id="b91"></a>
 
-<strong>71.</strong> ∀x∃y P(x, y)
+<strong>71.</strong>
+
+$$
+\forall x\exists y P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b74)
 
 <a id="b92"></a>
 
-<strong>72.</strong> ∃x∀y P(x, y)
+<strong>72.</strong>
+
+$$
+\exists x\forall y P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b75)
 
 <a id="b93"></a>
 
-<strong>73.</strong> ∀y∃x P(x, y)
+<strong>73.</strong>
+
+$$
+\forall y\exists x P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b76)
 
 <a id="b94"></a>
 
-<strong>74.</strong> ∃y∀x P(x, y)
+<strong>74.</strong>
+
+$$
+\exists y\forall x P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b77)
 
 <a id="b95"></a>
 
-<strong>75.</strong> ¬∀x∃y ¬P(x, y)
+<strong>75.</strong>
+
+$$
+\neg \forall x\exists y \neg P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b78)
 
@@ -552,13 +626,21 @@
 
 <a id="b97"></a>
 
-<strong>76.</strong> ∀x((x &gt; −1) ∨ (x &lt; 1))
+<strong>76.</strong>
+
+$$
+\forall x((x > -1) \lor (x < 1))
+$$
 
 [答案](dm-sup-bank-1-a.md#b79)
 
 <a id="b98"></a>
 
-<strong>77.</strong> ∃x(3 &lt; x ≤ 7)
+<strong>77.</strong>
+
+$$
+\exists x(3 < x \le 7)
+$$
 
 [答案](dm-sup-bank-1-a.md#b80)
 
@@ -568,13 +650,21 @@
 
 <a id="b100"></a>
 
-<strong>78.</strong> ∀x∃y P(x, y)
+<strong>78.</strong>
+
+$$
+\forall x\exists y P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b81)
 
 <a id="b101"></a>
 
-<strong>79.</strong> ∃x∀y P(x, y)
+<strong>79.</strong>
+
+$$
+\exists x\forall y P(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b82)
 
@@ -584,19 +674,31 @@
 
 <a id="b103"></a>
 
-<strong>80.</strong> ∀n P(0, n)
+<strong>80.</strong>
+
+$$
+\forall n P(0, n)
+$$
 
 [答案](dm-sup-bank-1-a.md#b83)
 
 <a id="b104"></a>
 
-<strong>81.</strong> ∃n∀m P(m, n)
+<strong>81.</strong>
+
+$$
+\exists n\forall m P(m, n)
+$$
 
 [答案](dm-sup-bank-1-a.md#b84)
 
 <a id="b105"></a>
 
-<strong>82.</strong> ∀m∃n P(m, n)
+<strong>82.</strong>
+
+$$
+\forall m\exists n P(m, n)
+$$
 
 [答案](dm-sup-bank-1-a.md#b85)
 
@@ -606,37 +708,63 @@
 
 <a id="b107"></a>
 
-<strong>83.</strong> ∀x∃yP(x, y)
+<strong>83.</strong>
+
+$$
+\forall x\exists yP(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b86)
 
 <a id="b108"></a>
 
-<strong>84.</strong> ∃x∀yP(x, y)
+<strong>84.</strong>
+
+$$
+\exists x\forall yP(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b87)
 
 <a id="b109"></a>
 
-<strong>85.</strong> ¬∃x∃y (P(x, y) ∧ ¬P(y, x))
+<strong>85.</strong>
+
+$$
+\neg \exists x\exists y (P(x, y) \land \neg P(y, x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b88)
 
 <a id="b110"></a>
 
-<strong>86.</strong> ∀y∃x (P(x, y) → P(y, x))
+<strong>86.</strong>
+
+$$
+\forall y\exists x (P(x, y) \to P(y, x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b89)
 
 <a id="b111"></a>
 
-<strong>87.</strong> ∀x∀y (x ≠ y → (P(x, y) ∨ P(y, x))
+<strong>87.</strong>
+
+$$
+\forall x\forall y (x \ne y \to (P(x, y) \lor P(y, x))
+$$
+
+> 校注　题库第 466 页第 87 题的外层左圆括号在式末没有对应的右圆括号。此处保留原式。
 
 [答案](dm-sup-bank-1-a.md#b90)
 
 <a id="b112"></a>
 
-<strong>88.</strong> ∀y∃x (x ≤ y ∧ P(x, y))
+<strong>88.</strong>
+
+$$
+\forall y\exists x (x \le y \land P(x, y))
+$$
 
 [答案](dm-sup-bank-1-a.md#b91)
 
@@ -732,7 +860,11 @@ F(x): x 是大一学生。A(x): x 是非全日制学生。T(x, y): x 正在修�
 
 <a id="b131"></a>
 
-<strong>98.</strong> ∃x (A(x) ∧ ¬F(x))
+<strong>98.</strong>
+
+$$
+\exists x (A(x) \land \neg F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b101)
 
@@ -750,19 +882,31 @@ M(y): y 是一门数学课。F(x): x 是大一学生。<br> B(x): x 是全日制
 
 <a id="b135"></a>
 
-<strong>99.</strong> ∀x∃y T(x, y)
+<strong>99.</strong>
+
+$$
+\forall x\exists y T(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b102)
 
 <a id="b136"></a>
 
-<strong>100.</strong> ∃x∀y T(x, y)
+<strong>100.</strong>
+
+$$
+\exists x\forall y T(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b103)
 
 <a id="b137"></a>
 
-<strong>101.</strong> ∀x∃y \[(B(x) ∧ F(x)) → (M(y) ∧ T(x, y))\]
+<strong>101.</strong>
+
+$$
+\forall x\exists y [(B(x) \land F(x)) \to (M(y) \land T(x, y))]
+$$
 
 [答案](dm-sup-bank-1-a.md#b104)
 
@@ -780,19 +924,31 @@ L(x, y) : x &lt; y G(x) : x &gt; 0 P(x) : x 是素数。
 
 <a id="b141"></a>
 
-<strong>102.</strong> L(7, 3)
+<strong>102.</strong>
+
+$$
+L(7, 3)
+$$
 
 [答案](dm-sup-bank-1-a.md#b105)
 
 <a id="b142"></a>
 
-<strong>103.</strong> ∀x∃y L(x, y)
+<strong>103.</strong>
+
+$$
+\forall x\exists y L(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b106)
 
 <a id="b143"></a>
 
-<strong>104.</strong> ∀x∃y \[G(x) → (P(y) ∧ L(x, y))\]
+<strong>104.</strong>
+
+$$
+\forall x\exists y [G(x) \to (P(y) \land L(x, y))]
+$$
 
 [答案](dm-sup-bank-1-a.md#b107)
 
@@ -924,7 +1080,11 @@ F(x): x 很友善。T(x): x 个子高。A(x): x 正在生气。
 
 <a id="b170"></a>
 
-<strong>116.</strong> ¬∃x (A(x) ∧ T(x))
+<strong>116.</strong>
+
+$$
+\neg \exists x (A(x) \land T(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b119)
 
@@ -1004,13 +1164,21 @@ T(x, y): x 正在修读 y P(x, y): x 通过了 y。
 
 <a id="b186"></a>
 
-<strong>124.</strong> ∃y∀x T(x, y)
+<strong>124.</strong>
+
+$$
+\exists y\forall x T(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b127)
 
 <a id="b187"></a>
 
-<strong>125.</strong> ∀x∃y T(x, y)
+<strong>125.</strong>
+
+$$
+\forall x\exists y T(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b128)
 
@@ -1072,13 +1240,21 @@ S(x, y): x 看过 y L(x, y): x 喜欢 y。
 
 <a id="b199"></a>
 
-<strong>132.</strong> ∃y∀x L(x, y)
+<strong>132.</strong>
+
+$$
+\exists y\forall x L(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b135)
 
 <a id="b200"></a>
 
-<strong>133.</strong> ∀x∃y L(x, y)
+<strong>133.</strong>
+
+$$
+\forall x\exists y L(x, y)
+$$
 
 [答案](dm-sup-bank-1-a.md#b136)
 
@@ -1088,51 +1264,99 @@ S(x, y): x 看过 y L(x, y): x 喜欢 y。
 
 <a id="b202"></a>
 
-1\. ∃x∀y T(x, y)
+1\.
+
+$$
+\exists x\forall y T(x, y)
+$$
 
 <a id="b203"></a>
 
-2\. ∃y∀x T(x, y)
+2\.
+
+$$
+\exists y\forall x T(x, y)
+$$
 
 <a id="b204"></a>
 
-3\. ∀x∃y T(x, y)
+3\.
+
+$$
+\forall x\exists y T(x, y)
+$$
 
 <a id="b205"></a>
 
-4\. ¬∃x∃y T(x, y)
+4\.
+
+$$
+\neg \exists x\exists y T(x, y)
+$$
 
 <a id="b206"></a>
 
-5\. ∃x∀y ¬T(x, y)
+5\.
+
+$$
+\exists x\forall y \neg T(x, y)
+$$
 
 <a id="b207"></a>
 
-6\. ∀y∃x T(x, y)
+6\.
+
+$$
+\forall y\exists x T(x, y)
+$$
 
 <a id="b208"></a>
 
-7\. ∃y∀x ¬T(x, y)
+7\.
+
+$$
+\exists y\forall x \neg T(x, y)
+$$
 
 <a id="b209"></a>
 
-8\. ¬∀x∃y T(x, y)
+8\.
+
+$$
+\neg \forall x\exists y T(x, y)
+$$
 
 <a id="b210"></a>
 
-9\. ¬∃y∀x T(x, y)
+9\.
+
+$$
+\neg \exists y\forall x T(x, y)
+$$
 
 <a id="b211"></a>
 
-10\. ¬∀x∃y ¬T(x, y)
+10\.
+
+$$
+\neg \forall x\exists y \neg T(x, y)
+$$
 
 <a id="b212"></a>
 
-11\. ¬∀x¬∀y ¬T(x, y)
+11\.
+
+$$
+\neg \forall x\neg \forall y \neg T(x, y)
+$$
 
 <a id="b213"></a>
 
-12\. ∀x∃y ¬T(x, y)
+12\.
+
+$$
+\forall x\exists y \neg T(x, y)
+$$
 
 <a id="b214"></a>
 
@@ -1204,67 +1428,111 @@ S(x, y): x 看过 y L(x, y): x 喜欢 y。
 
 <a id="b226"></a>
 
-<strong>144.</strong> ∀x (M(x) → ¬F(x))
+<strong>144.</strong>
+
+$$
+\forall x (M(x) \to \neg F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b147)
 
 <a id="b227"></a>
 
-<strong>145.</strong> ¬∃x (M(x) ∧ ¬F(x))
+<strong>145.</strong>
+
+$$
+\neg \exists x (M(x) \land \neg F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b148)
 
 <a id="b228"></a>
 
-<strong>146.</strong> ∀x (F(x) → ¬M(x))
+<strong>146.</strong>
+
+$$
+\forall x (F(x) \to \neg M(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b149)
 
 <a id="b229"></a>
 
-<strong>147.</strong> ∀x (M(x) → F(x))
+<strong>147.</strong>
+
+$$
+\forall x (M(x) \to F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b150)
 
 <a id="b230"></a>
 
-<strong>148.</strong> ∃x (F(x) ∧ M(x))
+<strong>148.</strong>
+
+$$
+\exists x (F(x) \land M(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b151)
 
 <a id="b231"></a>
 
-<strong>149.</strong> ¬∀x (¬F(x) ∨ ¬M(x))
+<strong>149.</strong>
+
+$$
+\neg \forall x (\neg F(x) \lor \neg M(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b152)
 
 <a id="b232"></a>
 
-<strong>150.</strong> ∀x (¬(M(x) ∧ ¬F(x)))
+<strong>150.</strong>
+
+$$
+\forall x (\neg (M(x) \land \neg F(x)))
+$$
 
 [答案](dm-sup-bank-1-a.md#b153)
 
 <a id="b233"></a>
 
-<strong>151.</strong> ∀x (¬M(x) ∨ ¬F(x))
+<strong>151.</strong>
+
+$$
+\forall x (\neg M(x) \lor \neg F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b154)
 
 <a id="b234"></a>
 
-<strong>152.</strong> ¬∃x (M(x) ∧ ¬F(x))
+<strong>152.</strong>
+
+$$
+\neg \exists x (M(x) \land \neg F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b155)
 
 <a id="b235"></a>
 
-<strong>153.</strong> ¬∃x (M(x) ∧ F(x))
+<strong>153.</strong>
+
+$$
+\neg \exists x (M(x) \land F(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b156)
 
 <a id="b236"></a>
 
-<strong>154.</strong> ¬∀x (F(x) → ¬M(x))
+<strong>154.</strong>
+
+$$
+\neg \forall x (F(x) \to \neg M(x))
+$$
 
 [答案](dm-sup-bank-1-a.md#b157)
 

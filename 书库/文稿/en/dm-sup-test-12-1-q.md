@@ -2,6 +2,8 @@
 
 原版第 46 页 · [中文](../zh/dm-sup-test-12-1-q.md) · [目录](../目录.md)
 
+[教材](dm-12-intro.md#b0) · [整卷答案](dm-sup-test-12-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> What is the value of the Boolean function f(x, y, z) = (x̅ + y̅)z + x y z when x = 1, y = 0 and z = 1?

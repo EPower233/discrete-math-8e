@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1312 509" width="1312" height="509" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Chomp: a poisoned cookie and three possible moves</title>
+<desc id="desc">Both panels contain four rows of five cookies. The blue top-left cookie is poisoned. Crosses in panel b mark row 1 column 4, row 3 column 2, and row 4 column 5. Each boundary includes the chosen cookie and all cookies below and to its right.</desc>
+<style>
+svg { --ink:#292824; --accent:#087eb4; --muted:#726e67; --tint:#a5dcef; --light:#e8e4db; --paper:#fbf8f2; fill:var(--ink) }
+@media (prefers-color-scheme: dark) {
+ svg { --ink:#e9e7df; --accent:#64c9fc; --muted:#b5afa6; --tint:#195779; --light:#454441; --paper:#242423 }
+}
+text { text-anchor:middle; font:30px 'Times New Roman', 'Liberation Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.var { font-style:italic }
+.zh { font:24px 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.edges { fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round }
+.fare { fill:var(--accent) }
+
+</style>
+<defs>
+<g id="biscuit">
+ <path stroke="var(--muted)" stroke-width="4" stroke-linejoin="round" d="M-45-6 Q-44-22-32-30 Q-26-40-16-40 Q-9-45 3-44 Q15-45 22-38 Q35-36 38-23 Q46-16 44-4 Q49 9 40 21 Q38 30 28 34 Q18 46 5 44 Q-7 48-18 40 Q-32 38-37 26 Q-46 16-44 6Z"/>
+ <g fill="var(--muted)">
+  <path d="M-28-18 Q-33-24-25-26 L-19-24 Q-16-22-19-18Z M-2-31 Q10-36 8-26 Q7-20-1-22Z M19-15 Q24-23 28-16 L31-8 Q27-4 22-7Z M-9-4 Q-4-10 5-5 L10 2 Q8 6 1 4 L-7 4Z M-30 6 Q-26 1-22 7 L-19 12 Q-20 17-28 15Z M13 20 Q11 14 18 13 L26 13 Q30 19 24 24 L17 24Z M-8 28 Q-7 23-1 24 L4 31 Q-2 36-7 32Z"/>
+  <circle cx="-35" cy="-7" r="1.9"/><circle cx="-17" cy="-11" r="1.25"/><circle cx="12" cy="-14" r="1.9"/><circle cx="1" cy="12" r="1.25"/><circle cx="-14" cy="20" r="1.9"/><circle cx="35" cy="5" r="1.25"/><circle cx="8" cy="28" r="1.9"/><circle cx="-13" cy="-32" r="1.25"/><circle cx="-17" cy="2" r="1.9"/><circle cx="17" cy="3" r="1.25"/><circle cx="18" cy="-27" r="1.9"/>
+ </g>
+ <path d="M-38-9 Q-35-22-28-26 M-19-34 Q-12-39-4-38 M14-35 Q25-33 31-26 M-35 18 Q-31 28-20 32 M12 37 Q29 34 34 18 M-11 14 L-7 17 L-2 16 M10-3 L18 1 L21 6" fill="none" stroke="var(--muted)" stroke-linecap="round" stroke-width="1.7"/>
+</g>
+<path id="cross" d="M-36-33 L36 33 M-36 33 L36-33" fill="none" stroke="var(--accent)" stroke-width="6" stroke-linecap="round"/>
+</defs><g transform="translate(102 81) scale(1)">
+<use xlink:href="#biscuit" x="0" y="0" fill="var(--tint)"/>
+<use xlink:href="#biscuit" x="116" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="0" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="116" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="0" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="116" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="0" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="116" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="348" fill="var(--paper)"/>
+</g><g transform="translate(774 81) scale(1)">
+<use xlink:href="#biscuit" x="0" y="0" fill="var(--tint)"/>
+<use xlink:href="#biscuit" x="116" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="0" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="0" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="116" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="116" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="0" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="116" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="232" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="0" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="116" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="232" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="348" y="348" fill="var(--paper)"/>
+<use xlink:href="#biscuit" x="464" y="348" fill="var(--paper)"/><use xlink:href="#cross" x="348" y="0" /><use xlink:href="#cross" x="116" y="232" /><use xlink:href="#cross" x="464" y="348" /><g class="edges">
+<path d="M290 395 V-58 H515" stroke-width="6" stroke-dasharray=".1 14"/><path d="M58 395 V174 H515" stroke-width="4.5" stroke-linecap="butt"/><path d="M406 395 V290 H515" stroke-width="5" stroke-linecap="butt" stroke-dasharray="19 13"/>
+</g>
+</g><text x="31" y="480">(a)</text><text x="703" y="480">(b)</text>
+</svg>

@@ -2,31 +2,57 @@
 
 原版第 46–49 页 · [English](../en/dm-sup-bank-5-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-5-q.md#b0)
+
 <a id="b0"></a>
 
-<strong>1.</strong> (a) 1 = 1<sup>2</sup>
+<strong>1.</strong> (a)
+
+$$
+1 = 1^{2}
+$$
 
 [原题](dm-sup-bank-5-q.md#b0)
 
 <a id="b1"></a>
 
-(b) 1 + 3 + 5 + · · · + 143 = 72<sup>2</sup>
+(b)
+
+$$
+1 + 3 + 5 + \cdot \cdot \cdot + 143 = 72^{2}
+$$
 
 <a id="b2"></a>
 
-(c) 1 + 3 + 5 + · · · + 145 = 73<sup>2</sup>
+(c)
+
+$$
+1 + 3 + 5 + \cdot \cdot \cdot + 145 = 73^{2}
+$$
 
 <a id="b3"></a>
 
-(d) 1 + 3 + 5 + · · · + 145 = (1 + 3 + 5 + · · · + 143) + 145 = 72<sup>2</sup> + 145 = 72<sup>2</sup> + 2 · 72 + 1 = (72 + 1)<sup>2</sup> = 73<sup>2</sup>
+(d)
+
+$$
+1 + 3 + 5 + \cdot \cdot \cdot + 145 = (1 + 3 + 5 + \cdot \cdot \cdot + 143) + 145 = 72^{2} + 145 = 72^{2} + 2 \cdot 72 + 1 = (72 + 1)^{2} = 73^{2}
+$$
 
 <a id="b4"></a>
 
-(e) 1 + 3 + · · · + (2k − 1) = k<sup>2</sup>
+(e)
+
+$$
+1 + 3 + \cdot \cdot \cdot + (2k - 1) = k^{2}
+$$
 
 <a id="b5"></a>
 
-(f) 1 + 3 + · · · + (2k + 1) = (k + 1)<sup>2</sup>
+(f)
+
+$$
+1 + 3 + \cdot \cdot \cdot + (2k + 1) = (k + 1)^{2}
+$$
 
 <a id="b6"></a>
 
@@ -34,21 +60,37 @@
 
 <a id="b7"></a>
 
-<strong>2.</strong> (a) 1 · 1! = 2! − 1
+<strong>2.</strong> (a)
+
+$$
+1 \cdot 1! = 2! - 1
+$$
 
 [原题](dm-sup-bank-5-q.md#b5)
 
 <a id="b8"></a>
 
-(b) 1 · 1! + 2 · 2! + · · · + 5 · 5! = 6! − 1
+(b)
+
+$$
+1 \cdot 1! + 2 \cdot 2! + \cdot \cdot \cdot + 5 \cdot 5! = 6! - 1
+$$
 
 <a id="b9"></a>
 
-(c) 1 · 1! + 2 · 2! + · · · + k · k! = (k + 1)! − 1
+(c)
+
+$$
+1 \cdot 1! + 2 \cdot 2! + \cdot \cdot \cdot + k \cdot k! = (k + 1)! - 1
+$$
 
 <a id="b10"></a>
 
-(d) 1 · 1! + 2 · 2! + · · · + (k + 1)(k + 1)! = (k + 2)! − 1
+(d)
+
+$$
+1 \cdot 1! + 2 \cdot 2! + \cdot \cdot \cdot + (k + 1)(k + 1)! = (k + 2)! - 1
+$$
 
 <a id="b11"></a>
 
@@ -56,7 +98,7 @@
 
 <a id="b12"></a>
 
-<strong>3.</strong> <math style="padding-block:.18em"><mi>P</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>:</mo></math> <math style="padding-block:.18em"><mn>1</mn><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mn>2</mn></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>3</mn></mfrac></math>，该式成立，因为两边都等于 −1. P(k) → P(k + 1): 1 − 2 + 2<sup>2</sup> + <math style="padding-block:.18em"><mo>⋯</mo><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mi>k</mi></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>3</mn></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">[</mo><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mi>k</mi></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo stretchy="false">]</mo><mo>/</mo><mn>3</mn></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">[</mo><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mi>k</mi></msup></math> <math style="padding-block:.18em"><mo stretchy="false">(</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">]</mo><mo>/</mo><mn>3</mn></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mi>k</mi></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>3</mn></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn></mrow></msup><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>3</mn></mfrac></math>。
+<strong>3.</strong> $P(1):$ $1-2=\frac{2^{2}(-1)+1}{3}$，该式成立，因为两边都等于 −1. P(k) → P(k + 1): 1 − 2 + 2<sup>2</sup> + $\cdots +(-1)^{k+1}2^{k+1}$ $=\frac{2^{k+1}(-1)^{k}+1}{3}$ $+(-1)^{k+1}2^{k+1}$ $=[2^{k+1}(-1)^{k}+1$ $+3(-1)^{k+1}2^{k+1}]/3$ $=[2^{k+1}(-1)^{k}$ $(1+3(-1))+1]/3$ $=\frac{2^{k+1}(-1)^{k}(-2)+1}{3}$ $=\frac{2^{k+2}(-1)^{k+1}+1}{3}$。
 
 [原题](dm-sup-bank-5-q.md#b10)
 
@@ -86,7 +128,7 @@
 
 <a id="b17"></a>
 
-<strong>8.</strong> <math style="padding-block:.18em"><mi>P</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>:</mo></math> <math style="padding-block:.18em"><mn>1</mn><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><mn>1</mn><mo lspace=".1em" rspace=".1em">·</mo><mn>2</mn></mrow><mn>2</mn></mfrac></math> 成立，因为 <math style="padding-block:.18em"><mn>1</mn><mo lspace=".1em" rspace=".1em">=</mo><mn>1</mn><mo>.</mo></math> <math style="padding-block:.18em"><mi>P</mi><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">→</mo><mi>P</mi><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>:</mo></math> <math style="padding-block:.18em"><mn>1</mn><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>3</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn><mo stretchy="false">)</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><mi>k</mi><mo stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></mfrac><mo lspace=".1em" rspace=".1em">+</mo></math> <math style="padding-block:.18em"><mo stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><mi>k</mi><mo stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn><mo stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><mn>3</mn><msup><mi>k</mi><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>5</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn></mrow><mn>2</mn></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><mo stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>3</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></mfrac></math>。
+<strong>8.</strong> $P(1):$ $1=\frac{1\cdot 2}{2}$ 成立，因为 $1=1.$ $P(k)\to P(k+1):$ $1+4+\cdots$ $+(3(k+1)-2)$ $=\frac{k(3k-1)}{2}+$ $(3k+1)$ $=\frac{k(3k-1)+2(3k+1)}{2}$ $=\frac{3k^{2}+5k+2}{2}$ $=\frac{(3k+2)(k+1)}{2}$ $=\frac{(k+1)(3(k+1)-1)}{2}$。
 
 [原题](dm-sup-bank-5-q.md#b15)
 
@@ -134,7 +176,7 @@
 
 <a id="b25"></a>
 
-由此得 <math><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msubsup><mo stretchy="false">(</mo><mn>2</mn><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mi>k</mi></mrow><mrow><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msubsup><mo stretchy="false">(</mo><mn>2</mn><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">−</mo><mo stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msup><mi>k</mi><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>6</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></math>。
+由此得 $\sum_{j=k+1}^{2(k+1)-1}(2j+1)$ $=\sum_{j=k}^{2k-1}(2j+1)$ $-(2k+1)$ $+(4k+1)$ $+(4k+3)$ $=3k^{2}+6k+3$ $=3(k+1)^{2}$。
 
 <a id="b26"></a>
 
@@ -190,7 +232,9 @@
 
 <a id="b35"></a>
 
-<math style="padding-block:.18em"><mfrac><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn><mo lspace=".1em" rspace=".1em">−</mo><mi>k</mi></mrow><mrow><msup><mn>2</mn><mi>k</mi></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mfrac><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn></mrow></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn></mrow></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>3</mn><mo lspace=".1em" rspace=".1em">−</mo><mi>k</mi></mrow><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn></mrow></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn><mo lspace=".1em" rspace=".1em">−</mo><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mrow><msup><mn>2</mn><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msup></mrow></mfrac><mo>.</mo></math>
+$$
+\frac{k+1}{2^{k+1}}\quad =\frac{2^{k+1}-2-k}{2^{k}}\quad +\frac{k+1}{2^{k+1}}\quad =\frac{2^{k+2}-4-2k+k+1}{2^{k+1}}\quad =\frac{2^{k+2}-3-k}{2^{k+1}}\quad =\frac{2^{k+2}-2-(k+1)}{2^{k+1}}.
+$$
 
 <a id="b36"></a>
 
@@ -200,55 +244,91 @@
 
 <a id="b37"></a>
 
-<strong>25.</strong> f(n) = 2f(n − 1), f(1) = 2
+<strong>25.</strong>
+
+$$
+f(n) = 2f(n - 1), f(1) = 2
+$$
 
 [原题](dm-sup-bank-5-q.md#b34)
 
 <a id="b38"></a>
 
-<strong>26.</strong> f(n) = nf(n − 1), f(0) = 1
+<strong>26.</strong>
+
+$$
+f(n) = nf(n - 1), f(0) = 1
+$$
 
 [原题](dm-sup-bank-5-q.md#b35)
 
 <a id="b39"></a>
 
-<strong>27.</strong> f(n) = f(n − 1) + 5, f(1) = 7
+<strong>27.</strong>
+
+$$
+f(n) = f(n - 1) + 5, f(1) = 7
+$$
 
 [原题](dm-sup-bank-5-q.md#b36)
 
 <a id="b40"></a>
 
-<strong>28.</strong> a<sub>n</sub> = a<sub>n−1</sub> − 3, a<sub>1</sub> = 16
+<strong>28.</strong>
+
+$$
+a_{n} = a_{n-1} - 3, a_{1} = 16
+$$
 
 [原题](dm-sup-bank-5-q.md#b37)
 
 <a id="b41"></a>
 
-<strong>29.</strong> a<sub>n</sub> = a<sub>n−1</sub> + a<sub>n−2</sub>, a<sub>1</sub> = 1, a<sub>2</sub> = 1
+<strong>29.</strong>
+
+$$
+a_{n} = a_{n-1} + a_{n-2}, a_{1} = 1, a_{2} = 1
+$$
 
 [原题](dm-sup-bank-5-q.md#b38)
 
 <a id="b42"></a>
 
-<strong>30.</strong> 0 ∈ S; x ∈ S → x + 3 ∈ S
+<strong>30.</strong>
+
+$$
+0 \in S;\quad x \in S \to x + 3 \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b39)
 
 <a id="b43"></a>
 
-<strong>31.</strong> 1 ∈ S; x ∈ S → x + 4 ∈ S
+<strong>31.</strong>
+
+$$
+1 \in S;\quad x \in S \to x + 4 \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b40)
 
 <a id="b44"></a>
 
-<strong>32.</strong> 1 ∈ S; x ∈ S → x/3 ∈ S
+<strong>32.</strong>
+
+$$
+1 \in S;\quad x \in S \to \frac{x}{3} \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b41)
 
 <a id="b45"></a>
 
-<strong>33.</strong> 0 ∈ S; x ∈ S → x ± 2 ∈ S
+<strong>33.</strong>
+
+$$
+0 \in S;\quad x \in S \to x ± 2 \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b42)
 
@@ -264,61 +344,101 @@
 
 <a id="b48"></a>
 
-<strong>35.</strong> a<sub>n</sub> = 2a<sub>n−1</sub>, a<sub>1</sub> = 2
+<strong>35.</strong>
+
+$$
+a_{n} = 2a_{n-1}, a_{1} = 2
+$$
 
 [原题](dm-sup-bank-5-q.md#b47)
 
 <a id="b49"></a>
 
-<strong>36.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 3, a<sub>1</sub> = −2
+<strong>36.</strong>
+
+$$
+a_{n} = a_{n-1} + 3, a_{1} = -2
+$$
 
 [原题](dm-sup-bank-5-q.md#b48)
 
 <a id="b50"></a>
 
-<strong>37.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 1/3, a<sub>1</sub> = 2/3
+<strong>37.</strong>
+
+$$
+a_{n} = a_{n-1} + \frac{1}{3}, a_{1} = \frac{2}{3}
+$$
 
 [原题](dm-sup-bank-5-q.md#b49)
 
 <a id="b51"></a>
 
-<strong>38.</strong> $a_n=a_{n-1},\ a_1=\sqrt 2$
+<strong>38.</strong>
+
+$$
+a_n=a_{n-1},\ a_1=\sqrt 2
+$$
 
 [原题](dm-sup-bank-5-q.md#b50)
 
 <a id="b52"></a>
 
-<strong>39.</strong> $a_n=\sqrt {a_{n-1}},\ a_1=\sqrt 2$
+<strong>39.</strong>
+
+$$
+a_n=\sqrt {a_{n-1}},\ a_1=\sqrt 2
+$$
 
 [原题](dm-sup-bank-5-q.md#b51)
 
 <a id="b53"></a>
 
-<strong>40.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 2n, a<sub>1</sub> = 2
+<strong>40.</strong>
+
+$$
+a_{n} = a_{n-1} + 2n, a_{1} = 2
+$$
 
 [原题](dm-sup-bank-5-q.md#b52)
 
 <a id="b54"></a>
 
-<strong>41.</strong> 3 ∈ S; x ∈ S → x + 4 ∈ S
+<strong>41.</strong>
+
+$$
+3 \in S;\quad x \in S \to x + 4 \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b54)
 
 <a id="b55"></a>
 
-<strong>42.</strong> 5 ∈ S; x ∈ S → x + 5 ∈ S
+<strong>42.</strong>
+
+$$
+5 \in S;\quad x \in S \to x + 5 \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b55)
 
 <a id="b56"></a>
 
-<strong>43.</strong> 1 ∈ S; x ∈ S → x ± 2 ∈ S
+<strong>43.</strong>
+
+$$
+1 \in S;\quad x \in S \to x ± 2 \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b56)
 
 <a id="b57"></a>
 
-<strong>44.</strong> 0.1 ∈ S; x ∈ S → x/10 ∈ S
+<strong>44.</strong>
+
+$$
+0.1 \in S;\quad x \in S \to \frac{x}{10} \in S
+$$
 
 [原题](dm-sup-bank-5-q.md#b57)
 
@@ -330,19 +450,31 @@
 
 <a id="b59"></a>
 
-<strong>46.</strong> f(2) = 30, f(3) = 66
+<strong>46.</strong>
+
+$$
+f(2) = 30, f(3) = 66
+$$
 
 [原题](dm-sup-bank-5-q.md#b59)
 
 <a id="b60"></a>
 
-<strong>47.</strong> f(2) = 5, f(3) = 21
+<strong>47.</strong>
+
+$$
+f(2) = 5, f(3) = 21
+$$
 
 [原题](dm-sup-bank-5-q.md#b60)
 
 <a id="b61"></a>
 
-<strong>48.</strong> f(2) = 5/2, f(3) = 1/2
+<strong>48.</strong>
+
+$$
+f(2) = \frac{5}{2}, f(3) = \frac{1}{2}
+$$
 
 [原题](dm-sup-bank-5-q.md#b61)
 

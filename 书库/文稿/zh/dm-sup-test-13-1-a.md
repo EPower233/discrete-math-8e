@@ -2,6 +2,8 @@
 
 原版第 51 页 · [English](../en/dm-sup-test-13-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-13-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 首先应用产生式 S → S1。然后再次应用这条产生式，得到 S11。接着应用产生式 S → 0A，得到 0A11。再应用产生式 A → 1，得到 0111。
@@ -23,6 +25,8 @@
 <a id="b3"></a>
 
 ![Diagram · Chapter 13 · Test 1 Solutions · p. 51](../../assets/dm-sup/19-051-001.svg)
+
+$b$ 表示按钮，$n$ 表示无输出，$OJ$ 表示橙汁。
 
 <a id="b4"></a>
 

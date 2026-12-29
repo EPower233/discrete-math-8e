@@ -2,6 +2,8 @@
 
 原版第 58–59 页 · [English](../en/dm-sup-final-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-final-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 这个集合等式有多种不同的证明方法。一种方法是利用已知成立的集合恒等式。可得 $\overline{(A-B)}=\overline{(A\cap\overline B)}=\overline A\cup\overline{(\overline B)}=\overline A\cup B$，这里使用了德摩根律和双重取补律。

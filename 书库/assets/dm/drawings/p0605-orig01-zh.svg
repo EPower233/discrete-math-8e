@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1368" height="569" viewBox="0 0 1368 569" role="img" xml:lang="zh" aria-labelledby="p0605-orig01-zh-title p0605-orig01-zh-desc">
+  <title id="p0605-orig01-zh-title">推导三个集合的容斥公式</title>
+  <desc id="p0605-orig01-zh-desc">从左到右，三重交集中的每个元素依次被计数 3 次、0 次和 1 次。最后每个元素恰好被计数一次。</desc>
+  <style>
+    svg { --ink:#292824; --accent:#087eb4; --hatch:#46ace1; --gray:#898e92 }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e9e7df; --accent:#64c9fc; --hatch:#529ac4; --gray:#a2a7aa }
+    }
+    text { text-anchor:middle; font-family:"Times New Roman","Liberation Serif","Noto Serif CJK SC","Songti SC","SimSun",serif; fill:var(--ink) }
+    .var { font-style:italic }
+    .edge { fill:none; stroke:var(--ink); stroke-width:2.1; stroke-linejoin:round }
+    .lead { stroke-width:1.85; stroke-linecap:round }
+    .set { fill:var(--accent); font-style:italic }
+  </style>
+  <defs>
+    <pattern id="v605-zh-0-rise" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M5.75 -1V12.5" stroke="var(--hatch)" stroke-width="1.65"/>
+    </pattern>
+    <pattern id="v605-zh-0-fall" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <path d="M5.75 -1V12.5" stroke="var(--gray)" stroke-width="2.05"/>
+    </pattern>
+    <pattern id="v605-zh-0-upright" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <path d="M5.75 -1V12.5" stroke="var(--accent)" stroke-width="1.65"/>
+    </pattern>
+    <mask id="v605-zh-0-gaps" maskUnits="userSpaceOnUse" x="-260" y="-225" width="1200" height="1000">
+      <rect x="-260" y="-225" width="1200" height="1000" fill="white"/>
+      <rect x="-164" y="-35" width="30" height="28" rx="4" fill="black"/>
+      <rect x="144" y="-35" width="30" height="28" rx="4" fill="black"/>
+      <rect x="-15" y="201" width="30" height="28" rx="4" fill="black"/>
+      <rect x="-115.5" y="-95" width="21" height="28" rx="4" fill="black"/>
+      <rect x="96.5" y="-95" width="21" height="28" rx="4" fill="black"/>
+      <rect x="-11" y="-67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-11" y="33" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-93" y="67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="71" y="67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-10.5" y="149" width="21" height="28" rx="4" fill="black"/>
+    </mask>
+    <pattern id="v605-zh-1-rise" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M5.75 -1V12.5" stroke="var(--hatch)" stroke-width="1.65"/>
+    </pattern>
+    <pattern id="v605-zh-1-fall" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <path d="M5.75 -1V12.5" stroke="var(--gray)" stroke-width="2.05"/>
+    </pattern>
+    <pattern id="v605-zh-1-upright" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <path d="M5.75 -1V12.5" stroke="var(--accent)" stroke-width="1.65"/>
+    </pattern>
+    <mask id="v605-zh-1-gaps" maskUnits="userSpaceOnUse" x="-260" y="-225" width="1200" height="1000">
+      <rect x="-260" y="-225" width="1200" height="1000" fill="white"/>
+      <rect x="-164" y="-35" width="30" height="28" rx="4" fill="black"/>
+      <rect x="144" y="-35" width="30" height="28" rx="4" fill="black"/>
+      <rect x="-15" y="201" width="30" height="28" rx="4" fill="black"/>
+      <rect x="-115.5" y="-95" width="21" height="28" rx="4" fill="black"/>
+      <rect x="96.5" y="-95" width="21" height="28" rx="4" fill="black"/>
+      <rect x="-11" y="-67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-11" y="33" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-93" y="67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="71" y="67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-10.5" y="149" width="21" height="28" rx="4" fill="black"/>
+    </mask>
+    <pattern id="v605-zh-2-rise" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M5.75 -1V12.5" stroke="var(--hatch)" stroke-width="1.65"/>
+    </pattern>
+    <pattern id="v605-zh-2-fall" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <path d="M5.75 -1V12.5" stroke="var(--gray)" stroke-width="2.05"/>
+    </pattern>
+    <pattern id="v605-zh-2-upright" width="11.5" height="11.5" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <path d="M5.75 -1V12.5" stroke="var(--accent)" stroke-width="1.65"/>
+    </pattern>
+    <mask id="v605-zh-2-gaps" maskUnits="userSpaceOnUse" x="-260" y="-225" width="1200" height="1000">
+      <rect x="-260" y="-225" width="1200" height="1000" fill="white"/>
+      <rect x="-164" y="-35" width="30" height="28" rx="4" fill="black"/>
+      <rect x="144" y="-35" width="30" height="28" rx="4" fill="black"/>
+      <rect x="-15" y="201" width="30" height="28" rx="4" fill="black"/>
+      <rect x="-115.5" y="-95" width="21" height="28" rx="4" fill="black"/>
+      <rect x="96.5" y="-95" width="21" height="28" rx="4" fill="black"/>
+      <rect x="-11" y="-67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-11" y="33" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-93" y="67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="71" y="67" width="22" height="28" rx="4" fill="black"/>
+      <rect x="-10.5" y="149" width="21" height="28" rx="4" fill="black"/>
+    </mask>
+  </defs>
+  <g transform="translate(228 151)">
+    <g mask="url(#v605-zh-0-gaps)">
+      <circle cx="-75" cy="0" r="136" fill="url(#v605-zh-0-rise)"/>
+      <circle cx="75" cy="0" r="136" fill="url(#v605-zh-0-fall)"/>
+      <circle cx="0" cy="120" r="136" fill="url(#v605-zh-0-upright)"/>
+    </g>
+    <g class="edge">
+      <circle cx="-75" cy="0" r="136"/>
+      <circle cx="75" cy="0" r="136"/>
+      <circle cx="0" cy="120" r="136"/>
+    </g>
+    <text x="-149" y="-12" font-size="29"><tspan class="var">A</tspan></text>
+    <text x="159" y="-12" font-size="29"><tspan class="var">B</tspan></text>
+    <text x="0" y="224" font-size="29"><tspan class="var">C</tspan></text>
+    <text x="-105" y="-72" font-size="29">1</text>
+    <text x="107" y="-72" font-size="29">1</text>
+    <text x="0" y="-44" font-size="29">2</text>
+    <text x="0" y="56" font-size="29">3</text>
+    <text x="-82" y="90" font-size="29">2</text>
+    <text x="82" y="90" font-size="29">2</text>
+    <text x="0" y="172" font-size="29">1</text>
+    <text x="0" y="312" font-size="26">(a) 各元素在下式中被计数的次数</text>
+    <text x="0" y="353" font-size="29">|<tspan class="var">A</tspan>| + |<tspan class="var">B</tspan>| + |<tspan class="var">C</tspan>|</text>
+  </g>
+  <g transform="translate(684 151)">
+    <g mask="url(#v605-zh-1-gaps)">
+      <circle cx="-75" cy="0" r="136" fill="url(#v605-zh-1-rise)"/>
+      <circle cx="75" cy="0" r="136" fill="url(#v605-zh-1-fall)"/>
+      <circle cx="0" cy="120" r="136" fill="url(#v605-zh-1-upright)"/>
+    </g>
+    <g class="edge">
+      <circle cx="-75" cy="0" r="136"/>
+      <circle cx="75" cy="0" r="136"/>
+      <circle cx="0" cy="120" r="136"/>
+    </g>
+    <text x="-149" y="-12" font-size="29"><tspan class="var">A</tspan></text>
+    <text x="159" y="-12" font-size="29"><tspan class="var">B</tspan></text>
+    <text x="0" y="224" font-size="29"><tspan class="var">C</tspan></text>
+    <text x="-105" y="-72" font-size="29">1</text>
+    <text x="107" y="-72" font-size="29">1</text>
+    <text x="0" y="-44" font-size="29">1</text>
+    <text x="0" y="56" font-size="29">0</text>
+    <text x="-82" y="90" font-size="29">1</text>
+    <text x="82" y="90" font-size="29">1</text>
+    <text x="0" y="172" font-size="29">1</text>
+    <text x="0" y="312" font-size="26">(b) 各元素在下式中被计数的次数</text>
+    <text x="0" y="353" font-size="29">|<tspan class="var">A</tspan>| + |<tspan class="var">B</tspan>| + |<tspan class="var">C</tspan>| − |<tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan>| −</text>
+    <text x="0" y="393" font-size="29">|<tspan class="var">A</tspan> ∩ <tspan class="var">C</tspan>| − |<tspan class="var">B</tspan> ∩ <tspan class="var">C</tspan>|</text>
+  </g>
+  <g transform="translate(1140 151)">
+    <g mask="url(#v605-zh-2-gaps)">
+      <circle cx="-75" cy="0" r="136" fill="url(#v605-zh-2-rise)"/>
+      <circle cx="75" cy="0" r="136" fill="url(#v605-zh-2-fall)"/>
+      <circle cx="0" cy="120" r="136" fill="url(#v605-zh-2-upright)"/>
+    </g>
+    <g class="edge">
+      <circle cx="-75" cy="0" r="136"/>
+      <circle cx="75" cy="0" r="136"/>
+      <circle cx="0" cy="120" r="136"/>
+    </g>
+    <text x="-149" y="-12" font-size="29"><tspan class="var">A</tspan></text>
+    <text x="159" y="-12" font-size="29"><tspan class="var">B</tspan></text>
+    <text x="0" y="224" font-size="29"><tspan class="var">C</tspan></text>
+    <text x="-105" y="-72" font-size="29">1</text>
+    <text x="107" y="-72" font-size="29">1</text>
+    <text x="0" y="-44" font-size="29">1</text>
+    <text x="0" y="56" font-size="29">1</text>
+    <text x="-82" y="90" font-size="29">1</text>
+    <text x="82" y="90" font-size="29">1</text>
+    <text x="0" y="172" font-size="29">1</text>
+    <text x="0" y="312" font-size="26">(c) 各元素在下式中被计数的次数</text>
+    <text x="0" y="353" font-size="29">|<tspan class="var">A</tspan>| + |<tspan class="var">B</tspan>| + |<tspan class="var">C</tspan>| − |<tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan>| −</text>
+    <text x="0" y="393" font-size="29">|<tspan class="var">A</tspan> ∩ <tspan class="var">C</tspan>| − |<tspan class="var">B</tspan> ∩ <tspan class="var">C</tspan>| + |<tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan> ∩ <tspan class="var">C</tspan>|</text>
+  </g>
+</svg>

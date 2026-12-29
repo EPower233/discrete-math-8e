@@ -2,6 +2,8 @@
 
 原版第 11 页 · [English](../en/dm-sup-test-3-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-3-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 设序列的各项为 a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>。首先赋值 min := a<sub>1</sub>。然后对 i = 2, 3, . . . , n，依次将 a<sub>i</sub> 与 min 比较，若 a<sub>i</sub> &lt; min，就将 a<sub>i</sub> 的值赋给 min。检查完所有项后，min 的值就是序列中最小的整数。

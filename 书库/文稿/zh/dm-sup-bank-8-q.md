@@ -2,6 +2,8 @@
 
 原版第 63–68 页 · [English](../en/dm-sup-bank-8-q.md) · [目录](../目录.md)
 
+[教材](dm-8-intro.md#b0) · [题库答案](dm-sup-bank-8-a.md#b0)
+
 <a id="b0"></a>
 
 第 1–4 题中，递归地描述每个序列。给出初始条件，并假设各序列都以 a<sub>1</sub> 为首项。
@@ -36,37 +38,61 @@
 
 <a id="b6"></a>
 
-<strong>5.</strong> a<sub>n</sub> = 0.7a<sub>n−1</sub> − 0.3a<sub>n−2</sub>
+<strong>5.</strong>
+
+$$
+a_{n} = 0.7a_{n-1} - 0.3a_{n-2}
+$$
 
 [答案](dm-sup-bank-8-a.md#b4)
 
 <a id="b7"></a>
 
-<strong>6.</strong> a<sub>n</sub> = na<sub>n−1</sub>
+<strong>6.</strong>
+
+$$
+a_{n} = na_{n-1}
+$$
 
 [答案](dm-sup-bank-8-a.md#b5)
 
 <a id="b8"></a>
 
-<strong>7.</strong> $a_n=5a_{n-1}^2-3a_{n-2}^2$
+<strong>7.</strong>
+
+$$
+a_n=5a_{n-1}^2-3a_{n-2}^2
+$$
 
 [答案](dm-sup-bank-8-a.md#b6)
 
 <a id="b9"></a>
 
-<strong>8.</strong> a<sub>n</sub> = a<sub>n−3</sub>
+<strong>8.</strong>
+
+$$
+a_{n} = a_{n-3}
+$$
 
 [答案](dm-sup-bank-8-a.md#b7)
 
 <a id="b10"></a>
 
-<strong>9.</strong> a<sub>n</sub> − 7a<sub>n−2</sub> + a<sub>n−5</sub> = 0
+<strong>9.</strong>
+
+$$
+a_{n} - 7a_{n-2} + a_{n-5} = 0
+$$
 
 [答案](dm-sup-bank-8-a.md#b8)
 
 <a id="b11"></a>
 
-<strong>10.</strong> a<sub>n</sub> + a<sub>n−1</sub> = 1
+<strong>10.</strong>
+
+$$
+a_{n} + a_{n-1} = 1
+$$
 
 [答案](dm-sup-bank-8-a.md#b9)
 
@@ -96,55 +122,91 @@
 
 <a id="b17"></a>
 
-<strong>13.</strong> a<sub>n</sub> = 5a<sub>n−1</sub> − 4a<sub>n−2</sub>, a<sub>0</sub> = 1, a<sub>1</sub> = 0
+<strong>13.</strong>
+
+$$
+a_{n} = 5a_{n-1} - 4a_{n-2}, a_{0} = 1, a_{1} = 0
+$$
 
 [答案](dm-sup-bank-8-a.md#b13)
 
 <a id="b18"></a>
 
-<strong>14.</strong> a<sub>n</sub> = 5a<sub>n−1</sub> − 4a<sub>n−2</sub>, a<sub>0</sub> = 0, a<sub>1</sub> = 1
+<strong>14.</strong>
+
+$$
+a_{n} = 5a_{n-1} - 4a_{n-2}, a_{0} = 0, a_{1} = 1
+$$
 
 [答案](dm-sup-bank-8-a.md#b14)
 
 <a id="b19"></a>
 
-<strong>15.</strong> a<sub>n</sub> = −10a<sub>n−1</sub> − 21a<sub>n−2</sub>, a<sub>0</sub> = 2, a<sub>1</sub> = 1
+<strong>15.</strong>
+
+$$
+a_{n} = -10a_{n-1} - 21a_{n-2}, a_{0} = 2, a_{1} = 1
+$$
 
 [答案](dm-sup-bank-8-a.md#b15)
 
 <a id="b20"></a>
 
-<strong>16.</strong> a<sub>n</sub> = a<sub>n−2</sub>, a<sub>0</sub> = 2, a<sub>1</sub> = −1
+<strong>16.</strong>
+
+$$
+a_{n} = a_{n-2}, a_{0} = 2, a_{1} = -1
+$$
 
 [答案](dm-sup-bank-8-a.md#b16)
 
 <a id="b21"></a>
 
-<strong>17.</strong> a<sub>n</sub> = 2a<sub>n−1</sub> + 2a<sub>n−2</sub>, a<sub>0</sub> = 0, a<sub>1</sub> = 1
+<strong>17.</strong>
+
+$$
+a_{n} = 2a_{n-1} + 2a_{n-2}, a_{0} = 0, a_{1} = 1
+$$
 
 [答案](dm-sup-bank-8-a.md#b17)
 
 <a id="b22"></a>
 
-<strong>18.</strong> a<sub>n</sub> = 3na<sub>n−1</sub>, a<sub>0</sub> = 2
+<strong>18.</strong>
+
+$$
+a_{n} = 3na_{n-1}, a_{0} = 2
+$$
 
 [答案](dm-sup-bank-8-a.md#b18)
 
 <a id="b23"></a>
 
-<strong>19.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 3n, a<sub>0</sub> = 5
+<strong>19.</strong>
+
+$$
+a_{n} = a_{n-1} + 3n, a_{0} = 5
+$$
 
 [答案](dm-sup-bank-8-a.md#b19)
 
 <a id="b24"></a>
 
-<strong>20.</strong> a<sub>n</sub> = 2a<sub>n−1</sub> + 5, a<sub>0</sub> = 3
+<strong>20.</strong>
+
+$$
+a_{n} = 2a_{n-1} + 5, a_{0} = 3
+$$
 
 [答案](dm-sup-bank-8-a.md#b20)
 
 <a id="b25"></a>
 
-<strong>21.</strong> a<sub>n</sub> = a<sub>n−1</sub> + 2n + 1, a<sub>0</sub> = 5
+<strong>21.</strong>
+
+$$
+a_{n} = a_{n-1} + 2n + 1, a_{0} = 5
+$$
 
 [答案](dm-sup-bank-8-a.md#b21)
 
@@ -156,15 +218,57 @@
 
 <a id="b27"></a>
 
-(a) a<sub>n</sub> = 3<sup>n+1</sup> + (−6)<sup>n</sup> (b) a<sub>n</sub> = 5(−6)<sup>n</sup> (c) a<sub>n</sub> = 3c − 6d
+(a)
+
+$$
+a_{n} = 3^{n+1} + (-6)^{n}
+$$
+
+(b)
+
+$$
+a_{n} = 5(-6)^{n}
+$$
+
+(c)
+
+$$
+a_{n} = 3c - 6d
+$$
 
 <a id="b28"></a>
 
-(d) a<sub>n</sub> = 3<sup>n−2</sup> (e) a<sub>n</sub> = π(3<sup>n</sup> + (−6)<sup>n</sup>) (f) a<sub>n</sub> = −3<sup>n</sup>
+(d)
+
+$$
+a_{n} = 3^{n-2}
+$$
+
+(e)
+
+$$
+a_{n} = \pi (3^{n} + (-6)^{n})
+$$
+
+(f)
+
+$$
+a_{n} = -3^{n}
+$$
 
 <a id="b29"></a>
 
-(g) a<sub>n</sub> = 3<sup>n</sup>(1 + (−2)<sup>n</sup>) (h) a<sub>n</sub> = 3<sup>n</sup> + 6<sup>n</sup>
+(g)
+
+$$
+a_{n} = 3^{n}(1 + (-2)^{n})
+$$
+
+(h)
+
+$$
+a_{n} = 3^{n} + 6^{n}
+$$
 
 <a id="b30"></a>
 
@@ -380,37 +484,61 @@
 
 <a id="b73"></a>
 
-<strong>43.</strong> (x + 3)<sup>2</sup>
+<strong>43.</strong>
+
+$$
+(x + 3)^{2}
+$$
 
 [答案](dm-sup-bank-8-a.md#b46)
 
 <a id="b74"></a>
 
-<strong>44.</strong> (1 + x)<sup>5</sup>
+<strong>44.</strong>
+
+$$
+(1 + x)^{5}
+$$
 
 [答案](dm-sup-bank-8-a.md#b47)
 
 <a id="b75"></a>
 
-<strong>45.</strong> (1 + x)<sup>9</sup>
+<strong>45.</strong>
+
+$$
+(1 + x)^{9}
+$$
 
 [答案](dm-sup-bank-8-a.md#b48)
 
 <a id="b76"></a>
 
-<strong>46.</strong> 1/(1 − 3x)
+<strong>46.</strong>
+
+$$
+\frac{1}{1 - 3x}
+$$
 
 [答案](dm-sup-bank-8-a.md#b49)
 
 <a id="b77"></a>
 
-<strong>47.</strong> x<sup>2</sup>/(1 − x)
+<strong>47.</strong>
+
+$$
+\frac{x^{2}}{1 - x}
+$$
 
 [答案](dm-sup-bank-8-a.md#b50)
 
 <a id="b78"></a>
 
-<strong>48.</strong> (1 + x)/(1 − x)
+<strong>48.</strong>
+
+$$
+\frac{1 + x}{1 - x}
+$$
 
 [答案](dm-sup-bank-8-a.md#b51)
 
@@ -422,19 +550,31 @@
 
 <a id="b80"></a>
 
-<strong>50.</strong> e<sup>x</sup> + e<sup>−x</sup>
+<strong>50.</strong>
+
+$$
+e^{x} + e^{-x}
+$$
 
 [答案](dm-sup-bank-8-a.md#b53)
 
 <a id="b81"></a>
 
-<strong>51.</strong> cos x
+<strong>51.</strong>
+
+$$
+\cos x
+$$
 
 [答案](dm-sup-bank-8-a.md#b54)
 
 <a id="b82"></a>
 
-<strong>52.</strong> $\frac1{1-x}-x^2-x^3$
+<strong>52.</strong>
+
+$$
+\frac1{1-x}-x^2-x^3
+$$
 
 [答案](dm-sup-bank-8-a.md#b55)
 
@@ -444,67 +584,111 @@
 
 <a id="b84"></a>
 
-<strong>53.</strong> (1 + x<sup>2</sup> + x<sup>4</sup>)<sup>3</sup>
+<strong>53.</strong>
+
+$$
+(1 + x^{2} + x^{4})^{3}
+$$
 
 [答案](dm-sup-bank-8-a.md#b56)
 
 <a id="b85"></a>
 
-<strong>54.</strong> (1 + x<sup>2</sup> + x<sup>4</sup> + x<sup>6</sup>)<sup>3</sup>
+<strong>54.</strong>
+
+$$
+(1 + x^{2} + x^{4} + x^{6})^{3}
+$$
 
 [答案](dm-sup-bank-8-a.md#b57)
 
 <a id="b86"></a>
 
-<strong>55.</strong> (1 + x<sup>2</sup> + x<sup>4</sup> + x<sup>6</sup> + x<sup>8</sup>)<sup>3</sup>
+<strong>55.</strong>
+
+$$
+(1 + x^{2} + x^{4} + x^{6} + x^{8})^{3}
+$$
 
 [答案](dm-sup-bank-8-a.md#b58)
 
 <a id="b87"></a>
 
-<strong>56.</strong> (1 + x<sup>2</sup> + x<sup>4</sup> + x<sup>6</sup> + x<sup>8</sup> + x<sup>10</sup>)<sup>3</sup>
+<strong>56.</strong>
+
+$$
+(1 + x^{2} + x^{4} + x^{6} + x^{8} + x^{10})^{3}
+$$
 
 [答案](dm-sup-bank-8-a.md#b59)
 
 <a id="b88"></a>
 
-<strong>57.</strong> (1 + x<sup>3</sup>)<sup>12</sup>
+<strong>57.</strong>
+
+$$
+(1 + x^{3})^{12}
+$$
 
 [答案](dm-sup-bank-8-a.md#b60)
 
 <a id="b89"></a>
 
-<strong>58.</strong> (1 + x)(1 + x<sup>2</sup>)(1 + x<sup>3</sup>)(1 + x<sup>4</sup>)(1 + x<sup>5</sup>)
+<strong>58.</strong>
+
+$$
+(1 + x)(1 + x^{2})(1 + x^{3})(1 + x^{4})(1 + x^{5})
+$$
 
 [答案](dm-sup-bank-8-a.md#b61)
 
 <a id="b90"></a>
 
-<strong>59.</strong> 1/(1 − 2x)
+<strong>59.</strong>
+
+$$
+\frac{1}{1 - 2x}
+$$
 
 [答案](dm-sup-bank-8-a.md#b62)
 
 <a id="b91"></a>
 
-<strong>60.</strong> x<sup>3</sup>/(1 − 3x)
+<strong>60.</strong>
+
+$$
+\frac{x^{3}}{1 - 3x}
+$$
 
 [答案](dm-sup-bank-8-a.md#b63)
 
 <a id="b92"></a>
 
-<strong>61.</strong> 1/(1 − x)<sup>2</sup>
+<strong>61.</strong>
+
+$$
+\frac{1}{(1 - x)^{2}}
+$$
 
 [答案](dm-sup-bank-8-a.md#b64)
 
 <a id="b93"></a>
 
-<strong>62.</strong> x<sup>2</sup>/(1 + 2x)<sup>2</sup>
+<strong>62.</strong>
+
+$$
+\frac{x^{2}}{(1 + 2x)^{2}}
+$$
 
 [答案](dm-sup-bank-8-a.md#b65)
 
 <a id="b94"></a>
 
-<strong>63.</strong> 1/(1 − 3x<sup>2</sup>)
+<strong>63.</strong>
+
+$$
+\frac{1}{1 - 3x^{2}}
+$$
 
 [答案](dm-sup-bank-8-a.md#b66)
 
@@ -514,79 +698,131 @@
 
 <a id="b96"></a>
 
-<strong>64.</strong> 4, 8, 16, 32, 64, . . .
+<strong>64.</strong>
+
+$$
+4, 8, 16, 32, 64, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b67)
 
 <a id="b97"></a>
 
-<strong>65.</strong> 1, 0, 1, 0, 1, 0, 1, 0, . . .
+<strong>65.</strong>
+
+$$
+1, 0, 1, 0, 1, 0, 1, 0, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b68)
 
 <a id="b98"></a>
 
-<strong>66.</strong> 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, . . .
+<strong>66.</strong>
+
+$$
+2, 0, 0, 2, 0, 0, 2, 0, 0, 2, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b69)
 
 <a id="b99"></a>
 
-<strong>67.</strong> 2, 4, 6, 8, 10, 12, . . .
+<strong>67.</strong>
+
+$$
+2, 4, 6, 8, 10, 12, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b70)
 
 <a id="b100"></a>
 
-<strong>68.</strong> 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, . . .
+<strong>68.</strong>
+
+$$
+0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b71)
 
 <a id="b101"></a>
 
-<strong>69.</strong> 2, 3, 4, 5, 6, 7, . . .
+<strong>69.</strong>
+
+$$
+2, 3, 4, 5, 6, 7, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b72)
 
 <a id="b102"></a>
 
-<strong>70.</strong> 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1 . . .
+<strong>70.</strong>
+
+$$
+0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1 . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b73)
 
 <a id="b103"></a>
 
-<strong>71.</strong> $1,-1,\frac1{2!},-\frac1{3!},\frac1{4!},-\frac1{5!},\ldots$
+<strong>71.</strong>
+
+$$
+1,-1,\frac1{2!},-\frac1{3!},\frac1{4!},-\frac1{5!},\ldots
+$$
 
 [答案](dm-sup-bank-8-a.md#b74)
 
 <a id="b104"></a>
 
-<strong>72.</strong> $1,\frac1{2!},\frac1{4!},\frac1{6!},\frac1{8!}\ldots$
+<strong>72.</strong>
+
+$$
+1,\frac1{2!},\frac1{4!},\frac1{6!},\frac1{8!}\ldots
+$$
 
 [答案](dm-sup-bank-8-a.md#b75)
 
 <a id="b105"></a>
 
-<strong>73.</strong> 1, −1, 1, −1, 1, −1, 1, −1, . . .
+<strong>73.</strong>
+
+$$
+1, -1, 1, -1, 1, -1, 1, -1, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b76)
 
 <a id="b106"></a>
 
-<strong>74.</strong> 1, 0, −1, 0, 1, 0, −1, 0, 1, 0, −1, . . .
+<strong>74.</strong>
+
+$$
+1, 0, -1, 0, 1, 0, -1, 0, 1, 0, -1, . . .
+$$
 
 [答案](dm-sup-bank-8-a.md#b77)
 
 <a id="b107"></a>
 
-<strong>75.</strong> $\binom{50}{50},\binom{50}{49},\binom{50}{48},\ldots,\binom{50}1,\binom{50}0,0,0,0,\ldots$
+<strong>75.</strong>
+
+$$
+\binom{50}{50},\binom{50}{49},\binom{50}{48},\ldots,\binom{50}1,\binom{50}0,0,0,0,\ldots
+$$
 
 [答案](dm-sup-bank-8-a.md#b78)
 
 <a id="b108"></a>
 
-<strong>76.</strong> $\binom{50}1,2\binom{50}2,3\binom{50}3,\ldots,50\binom{50}{50},0,0,0,\ldots$
+<strong>76.</strong>
+
+$$
+\binom{50}1,2\binom{50}2,3\binom{50}3,\ldots,50\binom{50}{50},0,0,0,\ldots
+$$
 
 [答案](dm-sup-bank-8-a.md#b79)
 

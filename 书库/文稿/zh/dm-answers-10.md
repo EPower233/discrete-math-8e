@@ -268,7 +268,17 @@
 
 <a id="b48"></a>
 
-<strong>35.</strong> <strong>a)</strong> ({<em>a, b, c, f</em> }, {{<em>a, b</em>}, {<em>a, f</em> }, {<em>b, c</em>}, {<em>b, f</em> }}) <strong>b)</strong> ({<em>a, x, c, f</em> }, {{<em>a, x</em>}, {<em>c, x</em>}, {<em>e, x</em>}})
+<strong>35.</strong> <strong>a)</strong>
+
+$$
+(\{ a, b, c, f \} , \{ \{ a, b\} , \{ a, f \} , \{ b, c\} , \{ b, f \} \} )
+$$
+
+<strong>b)</strong>
+
+$$
+(\{ a, x, c, f \} , \{ \{ a, x\} , \{ c, x\} , \{ e, x\} \} )
+$$
 
 [原题](dm-10-2.md#b237)
 
@@ -368,13 +378,21 @@
 
 <a id="b66"></a>
 
-<strong>63.</strong> <em>v</em>(<em>v</em> − 1)∕2 − <em>e</em>
+<strong>63.</strong>
+
+$$
+\frac{v(v - 1)}{2} - e
+$$
 
 [原题](dm-10-2.md#b308)
 
 <a id="b67"></a>
 
-<strong>65.</strong> <em>n</em>−1−<em>d</em><sub><em>n</em></sub>, <em>n</em>−1−<em>d</em><sub><em>n</em></sub><sub>−1</sub>,..., <em>n</em>−1−<em>d</em><sub>2</sub>, <em>n</em>−1−<em>d</em><sub>1</sub>
+<strong>65.</strong>
+
+$$
+n-1-d_{n}, n-1-d_{n-1},..., n-1-d_{2}, n-1-d_{1}
+$$
 
 [原题](dm-10-2.md#b310)
 
@@ -466,7 +484,9 @@
 
 <a id="b83"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1052-eq01" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.065em 0.248em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.248em 0.065em 0.248em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.248em 0.065em 0.248em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.572em 0.248em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.248em 0.065em 0.248em 0.572em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}0&1&1&1\\1&0&0&1\\1&0&0&1\\1&1&1&0\end{bmatrix}
+$$
 
 <a id="b84"></a>
 
@@ -476,7 +496,9 @@
 
 <a id="b85"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1052-eq02" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}1&1&1&1\\0&0&0&1\\1&1&0&0\\0&1&1&1\end{bmatrix}
+$$
 
 <a id="b86"></a>
 
@@ -514,7 +536,9 @@ $$
 
 <a id="b92"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1053-eq02" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>2</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>2</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}0&0&1&0\\0&0&1&2\\1&1&0&1\\0&2&1&0\end{bmatrix}
+$$
 
 <a id="b93"></a>
 
@@ -524,7 +548,9 @@ $$
 
 <a id="b94"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1053-eq03" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>2</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>2</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>2</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>2</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}1&0&2&1\\0&1&1&2\\2&1&1&0\\1&2&0&1\end{bmatrix}
+$$
 
 <a id="b95"></a>
 
@@ -544,7 +570,9 @@ $$
 
 <a id="b98"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1053-eq04" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}0&1&0&0\\0&1&1&0\\0&1&1&1\\1&0&0&0\end{bmatrix}
+$$
 
 <a id="b99"></a>
 
@@ -554,7 +582,9 @@ $$
 
 <a id="b100"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1053-eq05" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>2</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>2</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>2</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+$$
+\begin{bmatrix}1&1&2&1\\1&0&0&2\\1&0&1&1\\0&2&1&0\end{bmatrix}
+$$
 
 <a id="b101"></a>
 
@@ -568,7 +598,23 @@ $$
 
 <a id="b103"></a>
 
-<strong>25.</strong> <strong>a)</strong> 3∕7 <strong>b)</strong> 5∕24 <strong>c)</strong> 19∕36
+<strong>25.</strong> <strong>a)</strong>
+
+$$
+\frac{3}{7}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{5}{24}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{19}{36}
+$$
 
 [原题](dm-10-3.md#b163)
 
@@ -592,7 +638,23 @@ $$
 
 <a id="b107"></a>
 
-练习 13：<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1053-eq06-13" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math> <br> 练习 14：<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1053-eq06-14" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:min(.96em,5.2vw);margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.572em 0.249em 0.572em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.572em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math> <br> 练习 15：$\begin{bmatrix}1&1&1&1&0&0&0&0&0&0\\0&0&0&0&1&1&1&1&0&0\\0&1&1&0&0&1&0&0&1&0\\0&0&0&1&0&0&1&1&0&1\end{bmatrix}$
+练习 13：
+
+$$
+\begin{bmatrix}1&0&0&0&0\\0&1&1&1&0\\1&1&0&0&1\\0&0&1&1&1\end{bmatrix}
+$$
+
+练习 14：
+
+$$
+\begin{bmatrix}1&1&1&1&0&0&0&0\\1&1&1&0&1&0&0&0\\0&0&0&0&1&1&1&1\\0&0&0&1&0&1&1&1\end{bmatrix}
+$$
+
+练习 15：
+
+$$
+\begin{bmatrix}1&1&1&1&0&0&0&0&0&0\\0&0&0&0&1&1&1&1&0&0\\0&1&1&0&0&1&0&0&1&0\\0&0&0&1&0&0&1&1&0&1\end{bmatrix}
+$$
 
 <a id="b108"></a>
 
@@ -620,7 +682,23 @@ $$
 
 <a id="b112"></a>
 
-<strong>b)</strong> $\begin{bmatrix}1&0&\cdots&0&1\\1&1&\cdots&0&0\\0&1&\cdots&0&0\\\vdots&\vdots&&\vdots&\vdots\\0&0&\cdots&1&0\\0&0&\cdots&1&1\end{bmatrix}$ <br> c) $\begin{bmatrix}0&0&\cdots&0&1&1&\cdots&1\\&&&&1&0&\cdots&0\\&&\mathbf B&&0&1&\cdots&0\\&&&&\vdots&\vdots&&\vdots\\&&&&0&0&\cdots&1\end{bmatrix}$ <br> 其中 <strong>B</strong> 是 (b) 的答案。<br> d) $\begin{bmatrix}1&1&\cdots&1&0&\cdots&0\\0&0&\cdots&0&1&\cdots&0\\\vdots&\vdots&&\vdots&\vdots&&\vdots\\0&0&\cdots&0&0&\cdots&1\\1&0&\cdots&0&1&\cdots&0\\0&1&\cdots&0&0&\cdots&1\\\vdots&\vdots&&\vdots&\vdots&&\vdots\\0&0&\cdots&1&0&\cdots&0\end{bmatrix}$
+<strong>b)</strong>
+
+$$
+\begin{bmatrix}1&0&\cdots&0&1\\1&1&\cdots&0&0\\0&1&\cdots&0&0\\\vdots&\vdots&&\vdots&\vdots\\0&0&\cdots&1&0\\0&0&\cdots&1&1\end{bmatrix}
+$$
+
+<strong>c)</strong>
+
+$$
+\begin{bmatrix}0&0&\cdots&0&1&1&\cdots&1\\&&&&1&0&\cdots&0\\&&\mathbf B&&0&1&\cdots&0\\&&&&\vdots&\vdots&&\vdots\\&&&&0&0&\cdots&1\end{bmatrix}
+$$
+
+其中 <strong>B</strong> 是 (b) 的答案。<strong>d)</strong>
+
+$$
+\begin{bmatrix}1&1&\cdots&1&0&\cdots&0\\0&0&\cdots&0&1&\cdots&0\\\vdots&\vdots&&\vdots&\vdots&&\vdots\\0&0&\cdots&0&0&\cdots&1\\1&0&\cdots&0&1&\cdots&0\\0&1&\cdots&0&0&\cdots&1\\\vdots&\vdots&&\vdots&\vdots&&\vdots\\0&0&\cdots&1&0&\cdots&0\end{bmatrix}
+$$
 
 <a id="b113"></a>
 
@@ -672,7 +750,11 @@ $$
 
 <a id="b121"></a>
 
-<strong>55.</strong> <em>C</em><sub>5</sub>
+<strong>55.</strong>
+
+$$
+C_{5}
+$$
 
 [原题](dm-10-3.md#b230)
 
@@ -790,7 +872,23 @@ $$
 
 <a id="b141"></a>
 
-<strong>15.</strong> <strong>a)</strong> {<em>a, b, f</em> }, {<em>c, d, e</em>} <strong>b)</strong> {<em>a, b, c, d, e, h</em>}, {<em>f</em> }, {<em>g</em>} <strong>c)</strong> {<em>a, b, d, e, f, g, h, i</em>}, {<em>c</em>}
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+\{ a, b, f \} , \{ c, d, e\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ a, b, c, d, e, h\} , \{ f \} , \{ g\}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ a, b, d, e, f, g, h, i\} , \{ c\}
+$$
 
 [原题](dm-10-4.md#b153)
 
@@ -838,13 +936,21 @@ $$
 
 <a id="b149"></a>
 
-<strong>31.</strong> <em>c</em>
+<strong>31.</strong>
+
+$$
+c
+$$
 
 [原题](dm-10-4.md#b192)
 
 <a id="b150"></a>
 
-<strong>33.</strong> <em>b, c, e, i</em>
+<strong>33.</strong>
+
+$$
+b, c, e, i
+$$
 
 [原题](dm-10-4.md#b196)
 
@@ -940,7 +1046,11 @@ $$
 
 <a id="b166"></a>
 
-<strong>65.</strong> (<em>H</em><sub>1</sub><em>W</em><sub>1</sub><em>H</em><sub>2</sub><em>W</em><sub>2</sub>⟨船⟩, ∅) → (<em>H</em><sub>2</sub><em>W</em><sub>2</sub><em>, H</em><sub>1</sub><em>W</em><sub>1</sub>⟨船⟩) → (<em>H</em><sub>1</sub><em>H</em><sub>2</sub><em>W</em><sub>2</sub>⟨船⟩<em>, W</em><sub>1</sub>) → (<em>W</em><sub>2</sub><em>, H</em><sub>1</sub><em>W</em><sub>1</sub><em>H</em><sub>2</sub>⟨船⟩) → (<em>H</em><sub>2</sub><em>W</em><sub>2</sub>⟨船⟩<em>, H</em><sub>1</sub><em>W</em><sub>1</sub>) → (∅<em>, H</em><sub>1</sub><em>W</em><sub>1</sub><em>H</em><sub>2</sub><em>W</em><sub>2</sub>⟨船⟩)
+<strong>65.</strong>
+
+$$
+(H_{1}W_{1}H_{2}W_{2}\langle\text{船}\rangle, \emptyset) \to  (H_{2}W_{2}, H_{1}W_{1}\langle\text{船}\rangle) \to  (H_{1}H_{2}W_{2}\langle\text{船}\rangle, W_{1}) \to  (W_{2}, H_{1}W_{1}H_{2}\langle\text{船}\rangle) \to  (H_{2}W_{2}\langle\text{船}\rangle, H_{1}W_{1}) \to  (\emptyset, H_{1}W_{1}H_{2}W_{2}\langle\text{船}\rangle)
+$$
 
 [原题](dm-10-4.md#b253)
 
@@ -962,13 +1072,21 @@ $$
 
 <a id="b170"></a>
 
-<strong>5.</strong> <em>a, b, c, d, c, e, d, b, e, a, e, a</em>
+<strong>5.</strong>
+
+$$
+a, b, c, d, c, e, d, b, e, a, e, a
+$$
 
 [原题](dm-10-5.md#b123)
 
 <a id="b171"></a>
 
-<strong>7.</strong> <em>a, i, h, g, d, e, f, g, c, e, h, d</em><em>,</em> <em>c, a, b, i, c, b, h, a</em>
+<strong>7.</strong>
+
+$$
+a, i, h, g, d, e, f, g, c, e, h, d, c, a, b, i, c, b, h, a
+$$
 
 [原题](dm-10-5.md#b127)
 
@@ -1082,7 +1200,11 @@ $$
 
 <a id="b190"></a>
 
-<strong>45.</strong> <em>m</em> = <em>n</em> ≥ 2
+<strong>45.</strong>
+
+$$
+m = n \ge 2
+$$
 
 [原题](dm-10-5.md#b193)
 
@@ -1286,7 +1408,11 @@ H := G
 
 <a id="b221"></a>
 
-<strong>23.</strong> <em>O</em>(<em>n</em><sup>3</sup>)
+<strong>23.</strong>
+
+$$
+O(n^{3})
+$$
 
 [原题](dm-10-6.md#b110)
 
@@ -1740,7 +1866,11 @@ H := G
 
 <a id="b301"></a>
 
-<strong>41.</strong> <em>n</em> − 1
+<strong>41.</strong>
+
+$$
+n - 1
+$$
 
 [原题](dm-10-review.md#b219)
 
@@ -1782,13 +1912,21 @@ H := G
 
 <a id="b308"></a>
 
-<strong>55.</strong> <em>a, b, e, z</em>
+<strong>55.</strong>
+
+$$
+a, b, e, z
+$$
 
 [原题](dm-10-review.md#b250)
 
 <a id="b309"></a>
 
-<strong>57.</strong> <em>a, c, d, f, g, z</em>
+<strong>57.</strong>
+
+$$
+a, c, d, f, g, z
+$$
 
 [原题](dm-10-review.md#b252)
 

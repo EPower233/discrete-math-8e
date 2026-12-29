@@ -2,6 +2,8 @@
 
 原版第 49–55 页 · [中文](../zh/dm-sup-bank-6-q.md) · [目录](../目录.md)
 
+[教材](dm-6-intro.md#b0) · [题库答案](dm-sup-bank-6-a.md#b0)
+
 <a id="b0"></a>
 
 In questions 1–12 suppose that a “word” is any string of seven letters of the alphabet, with repeated letters allowed.
@@ -792,7 +794,9 @@ In questions 69–72 suppose you have a class with 30 students—10 freshmen, 12
 
 <a id="b138"></a>
 
-<math style="padding-block:.18em"><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>0</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>4</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>6</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>98</mn></mrow></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>1</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>3</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>5</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>97</mn></mrow></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>99</mn></mrow></mfrac><mo>)</mo></mrow></math>
+$$
+\binom{100}{0}\quad +\binom{100}{2}\quad +\binom{100}{4}\quad +\binom{100}{6}\quad +\cdots\quad +\binom{100}{98}\quad +\binom{100}{100}\quad =\binom{100}{1}\quad +\binom{100}{3}\quad +\binom{100}{5}\quad +\cdots\quad +\binom{100}{97}\quad +\binom{100}{99}
+$$
 
 <a id="b139"></a>
 
@@ -802,7 +806,9 @@ In questions 69–72 suppose you have a class with 30 students—10 freshmen, 12
 
 <a id="b140"></a>
 
-<math style="padding-block:.18em"><msup><mn>3</mn><mrow><mn>100</mn></mrow></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>0</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>1</mn></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><mn>2</mn></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>2</mn></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mn>2</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>3</mn></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mn>3</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>99</mn></mrow></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mrow><mn>99</mn></mrow></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mrow><mn>100</mn></mrow></msup></math>
+$$
+3^{100}\quad =\binom{100}{0}\quad +\binom{100}{1}\cdot 2\quad +\binom{100}{2}\cdot 2^{2}\quad +\binom{100}{3}\cdot 2^{3}\quad +\cdots\quad +\binom{100}{99}\cdot 2^{99}\quad +\binom{100}{100}\cdot 2^{100}
+$$
 
 <a id="b141"></a>
 

@@ -2,51 +2,85 @@
 
 原版第 106–109 页 · [中文](../zh/dm-sup-bank-12-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-12-q.md#b0)
+
 <a id="b0"></a>
 
-<strong>1.</strong> x + x = x, x · x = x
+<strong>1.</strong>
+
+$$
+x + x = x, x \cdot x = x
+$$
 
 [原题](dm-sup-bank-12-q.md#b1)
 
 <a id="b1"></a>
 
-<strong>2.</strong> 2<sup>4</sup>
+<strong>2.</strong>
+
+$$
+2^{4}
+$$
 
 [原题](dm-sup-bank-12-q.md#b2)
 
 <a id="b2"></a>
 
-<strong>3.</strong> 2<sup>8</sup>
+<strong>3.</strong>
+
+$$
+2^{8}
+$$
 
 [原题](dm-sup-bank-12-q.md#b3)
 
 <a id="b3"></a>
 
-<strong>4.</strong> 2<sup>16</sup>
+<strong>4.</strong>
+
+$$
+2^{16}
+$$
 
 [原题](dm-sup-bank-12-q.md#b4)
 
 <a id="b4"></a>
 
-<strong>5.</strong> x + y
+<strong>5.</strong>
+
+$$
+x + y
+$$
 
 [原题](dm-sup-bank-12-q.md#b5)
 
 <a id="b5"></a>
 
-<strong>6.</strong> x y
+<strong>6.</strong>
+
+$$
+x y
+$$
 
 [原题](dm-sup-bank-12-q.md#b6)
 
 <a id="b6"></a>
 
-<strong>7.</strong> x y + x y̅ + x̅ y
+<strong>7.</strong>
+
+$$
+x y + x \bar{y} + \bar{x} y
+$$
 
 [原题](dm-sup-bank-12-q.md#b7)
 
 <a id="b7"></a>
 
-<strong>8.</strong> (x + y + z)(x + y̅ + z)(x + y + z̅)(x̅ + y + z)(x̅ + y̅ + z)
+<strong>8.</strong>
+
+$$
+(x + y + z)(x + \bar{y} + z)(x + y + \bar{z})(\bar{x} + y + z)(\bar{x} + \bar{y} + z)
+$$
 
 [原题](dm-sup-bank-12-q.md#b8)
 
@@ -136,85 +170,147 @@
 
 <a id="b22"></a>
 
-<strong>23.</strong> x y + x y̅ + x̅ y
+<strong>23.</strong>
+
+$$
+x y + x \bar{y} + \bar{x} y
+$$
 
 [原题](dm-sup-bank-12-q.md#b24)
 
 <a id="b23"></a>
 
-<strong>24.</strong> x y + x y̅
+<strong>24.</strong>
+
+$$
+x y + x \bar{y}
+$$
 
 [原题](dm-sup-bank-12-q.md#b25)
 
 <a id="b24"></a>
 
-<strong>25.</strong> x y̅ + x̅ y
+<strong>25.</strong>
+
+$$
+x \bar{y} + \bar{x} y
+$$
 
 [原题](dm-sup-bank-12-q.md#b26)
 
 <a id="b25"></a>
 
-<strong>26.</strong> x y + x̅ y + x y̅ + x̅ y̅
+<strong>26.</strong>
+
+$$
+x y + \bar{x} y + x \bar{y} + \bar{x} \bar{y}
+$$
 
 [原题](dm-sup-bank-12-q.md#b27)
 
 <a id="b26"></a>
 
-<strong>27.</strong> x y z + x̅ y z + xy̅ z + x y z̅ + x̅ y̅ z + x̅ yz̅ + xy̅ z̅
+<strong>27.</strong>
+
+$$
+x y z + \bar{x} y z + x\bar{y} z + x y \bar{z} + \bar{x} \bar{y} z + \bar{x} y\bar{z} + x\bar{y} \bar{z}
+$$
 
 [原题](dm-sup-bank-12-q.md#b28)
 
 <a id="b27"></a>
 
-<strong>28.</strong> x y z + x y z̅
+<strong>28.</strong>
+
+$$
+x y z + x y \bar{z}
+$$
 
 [原题](dm-sup-bank-12-q.md#b29)
 
 <a id="b28"></a>
 
-<strong>29.</strong> x y z + x̅ y z
+<strong>29.</strong>
+
+$$
+x y z + \bar{x} y z
+$$
 
 [原题](dm-sup-bank-12-q.md#b30)
 
 <a id="b29"></a>
 
-<strong>30.</strong> x y z + xy̅z + x yz̅ + x y̅ z̅ + x̅ y z + x̅ y̅ z
+<strong>30.</strong>
+
+$$
+x y z + x\bar{y}z + x y\bar{z} + x \bar{y} \bar{z} + \bar{x} y z + \bar{x} \bar{y} z
+$$
 
 [原题](dm-sup-bank-12-q.md#b31)
 
 <a id="b30"></a>
 
-<strong>31.</strong> x y̅ z
+<strong>31.</strong>
+
+$$
+x \bar{y} z
+$$
 
 [原题](dm-sup-bank-12-q.md#b32)
 
 <a id="b31"></a>
 
-<strong>32.</strong> x̅ y + x y̅
+<strong>32.</strong>
+
+$$
+\bar{x} y + x \bar{y}
+$$
 
 [原题](dm-sup-bank-12-q.md#b33)
 
 <a id="b32"></a>
 
-<strong>33.</strong> x̅ y z + x y̅ z + x y z̅
+<strong>33.</strong>
+
+$$
+\bar{x} y z + x \bar{y} z + x y \bar{z}
+$$
 
 [原题](dm-sup-bank-12-q.md#b34)
 
 <a id="b33"></a>
 
-<strong>34.</strong> x y̅ z + x̅ y z
+<strong>34.</strong>
+
+$$
+x \bar{y} z + \bar{x} y z
+$$
 
 [原题](dm-sup-bank-12-q.md#b35)
 
 <a id="b34"></a>
 
-<strong>35.</strong> $\overline{x\overline{y}}$
+<strong>35.</strong>
+
+$$
+\overline{x\overline{y}}
+$$
 
 [原题](dm-sup-bank-12-q.md#b36)
 
 <a id="b35"></a>
 
-<strong>36.</strong> (a) x y z̅ + x̅ y z (b) $\overline{\overline{xy\overline{z}}\cdot \overline{\overline{x}yz}}$
+<strong>36.</strong> (a)
+
+$$
+x y \bar{z} + \bar{x} y z
+$$
+
+(b)
+
+$$
+\overline{\overline{xy\overline{z}}\cdot \overline{\overline{x}yz}}
+$$
 
 [原题](dm-sup-bank-12-q.md#b37)
 
@@ -256,31 +352,51 @@
 
 <a id="b42"></a>
 
-<strong>43.</strong> <math><mi>F</mi><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">·</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">·</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">·</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">(</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">=</mo><mi>G</mi></math>
+<strong>43.</strong>
+
+$$
+{F=\overline{x+\overline{x}y}\cdot \overline{y}} {=\overline{x}\cdot \overline{\overline{x}y}\cdot \overline{y}} {=\overline{x}(x+\overline{y})\overline{y}} {=(\overline{x}x+\overline{x}\overline{y})\overline{y}} {=\overline{x}x\overline{y}+\overline{x}\overline{y}\overline{y}} {=0+\overline{x}\overline{y}} {=\overline{x}\overline{y}} {=\overline{x+y}=G}
+$$
 
 [原题](dm-sup-bank-12-q.md#b45)
 
 <a id="b43"></a>
 
-<strong>44.</strong> <math><mi>x</mi><mo stretchy="false">(</mo><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi><mi>z</mi><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi><mo lspace=".1em" rspace=".1em">·</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>x</mi><mi>z</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">·</mo><mi>x</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mi>z</mi></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi><mo stretchy="false">(</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>x</mi><mi>z</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mi>z</mi></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi></math>
+<strong>44.</strong>
+
+$$
+{x(z+yz)+y\cdot \overline{\overline{xz}\cdot x}} {=xz+xyz} {+y(\overline{\overline{xz}}+\overline{x})} {=xz+xyz} {+xyz+\overline{x}y} {=xz+xyz+\overline{x}y} {=xz+\overline{x}y}
+$$
 
 [原题](dm-sup-bank-12-q.md#b46)
 
 <a id="b44"></a>
 
-<strong>45.</strong> <math><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mi>y</mi></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">=</mo></math> x(y + y̅) + (x + x̅)y̅ = x(y + y̅) + y̅(x + x̅) = x1 + y̅1 = x + y̅
+<strong>45.</strong>
+
+$$
+{\overline{\overline{x}+y}+xy+\overline{x+y}} {=\overline{\overline{x}}\overline{y}+xy+\overline{x}\overline{y}} {=x\overline{y}+xy+\overline{x}\overline{y}} {=x\overline{y}+x\overline{y}} {+xy+\overline{x}\overline{y}} {=x\overline{y}+xy} {+x\overline{y}+\overline{x}\overline{y}=}\quad x(y + \bar{y}) + (x + \bar{x})\bar{y} = x(y + \bar{y}) + \bar{y}(x + \bar{x}) = x1 + \bar{y}1 = x + \bar{y}
+$$
 
 [原题](dm-sup-bank-12-q.md#b47)
 
 <a id="b45"></a>
 
-<strong>46.</strong> x = x · 1 = x (x + x̅) = x x + x x̅ = x x + 0 = x x
+<strong>46.</strong>
+
+$$
+x = x \cdot 1 = x (x + \bar{x}) = x x + x \bar{x} = x x + 0 = x x
+$$
 
 [原题](dm-sup-bank-12-q.md#b48)
 
 <a id="b46"></a>
 
-<strong>47.</strong> x = x + 0 = x + x x̅ = (x + x)(x + x̅) = (x + x) · 1 = x + x
+<strong>47.</strong>
+
+$$
+x = x + 0 = x + x \bar{x} = (x + x)(x + \bar{x}) = (x + x) \cdot 1 = x + x
+$$
 
 [原题](dm-sup-bank-12-q.md#b49)
 
@@ -292,7 +408,11 @@
 
 <a id="b48"></a>
 
-<strong>49.</strong> x + 1 = (x + 1) · 1 = (x + 1)(x + x̅) = x + 1 x̅ = x + x̅ = 1
+<strong>49.</strong>
+
+$$
+x + 1 = (x + 1) \cdot 1 = (x + 1)(x + \bar{x}) = x + 1 \bar{x} = x + \bar{x} = 1
+$$
 
 [原题](dm-sup-bank-12-q.md#b51)
 
@@ -483,7 +603,11 @@ Matching letters identify a group.
 
 <a id="b79"></a>
 
-<strong>73.</strong> <math><mo stretchy="false">(</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mrow><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>y</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>z</mi></mrow></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>x</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>z</mi><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>z</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mi>y</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi>x</mi><mi>y</mi><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mi>x</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">+</mo><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>x</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mi>y</mi><mover accent="true"><mrow style="padding-inline:.055em"><mrow style="border-block-start:.062em solid currentColor;padding-block-start:.125em"><mi>z</mi></mrow></mrow><mo stretchy="false" style="opacity:0;font-size:.01em">¯</mo></mover><mo lspace=".1em" rspace=".1em">=</mo></math> (x + x̅) y + x z̅ + x̅ y z̅ = y + x̅ y z̅ + x z̅ = y + x z̅
+<strong>73.</strong>
+
+$$
+{(\overline{\overline{y}z})(x+\overline{x}y)} {=(y+\overline{z})(x+\overline{x}z)} {=xz+x\overline{z}} {+y\overline{x}y+\overline{x}y\overline{z}} {=xy+x\overline{z}} {+\overline{x}y+\overline{x}y\overline{z}} {=xy+\overline{x}y} {+x\overline{z}+\overline{x}y\overline{z}=}\quad (x + \bar{x}) y + x \bar{z} + \bar{x} y \bar{z} = y + \bar{x} y \bar{z} + x \bar{z} = y + x \bar{z}
+$$
 
 > 校注　第 73 题化简的第二式中，第二个括号应为 x + x̄y，与题干和第一式相同。下一式首项应为 xy。原页这两处把 y 误印成了 z，后续等式已恢复正确的变量。
 
@@ -545,7 +669,9 @@ The products that were not used to form products in fewer variables are y z and 
 
 <a id="b87"></a>
 
-x̅ y z x̅ y z x̅ y z̅ x̅ y̅ z x̅ y̅ z̅
+$$
+\bar{x} y z\quad \bar{x} y z\quad \bar{x} y \bar{z}\quad \bar{x} \bar{y} z\quad \bar{x} \bar{y} \bar{z}
+$$
 
 <a id="b88"></a>
 
@@ -576,7 +702,9 @@ The products that were not used to form products in fewer variables are w y and 
 
 <a id="b92"></a>
 
-w x y z w x y z̅ w x̅ y z w x̅ y z̅ w̅ x̅ y z w x̅ y̅ z w̅ x̅ y̅ z
+$$
+w x y z\quad w x y \bar{z}\quad w \bar{x} y z\quad w \bar{x} y \bar{z}\quad \bar{w} \bar{x} y z\quad w \bar{x} \bar{y} z\quad \bar{w} \bar{x} \bar{y} z
+$$
 
 <a id="b93"></a>
 

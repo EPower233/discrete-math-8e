@@ -2,6 +2,8 @@
 
 原版第 145 页 · [中文](../zh/dm-2-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-2-1-q.md#b0) · [样卷 2](dm-sup-test-2-2-q.md#b0) · [题库](dm-sup-bank-2-q.md#b0) · [教学建议](dm-sup-teaching-2.md#b0)
+
 参校 · 中文第 8 版 · 第 2 章　基本结构：集合、函数、序列、求和与矩阵 · 第 133 页
 
 <a id="b0"></a>

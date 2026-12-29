@@ -2,6 +2,8 @@
 
 原版第 5 页 · [中文](../zh/dm-sup-test-1-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-1-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Suppose that p is false, q is true, and r is false. Then (p → q) → r is false since its premise p → q is true while its conclusion r is false. On the other hand, p → (q → r) is true in this situation since its premise p is false. Therefore (p → q) → r and p → (q → r) are not equivalent.

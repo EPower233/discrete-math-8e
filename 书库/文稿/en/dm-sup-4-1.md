@@ -98,15 +98,45 @@
 
 <a id="b19"></a>
 
-<strong>a)</strong> 13 · 11 = 143 ≡ 10 (mod 19) <strong>b)</strong> 8 · 3 = 24 ≡ 5 (mod 19)
+<strong>a)</strong>
+
+$$
+13 \cdot 11 = 143 \equiv 10 (\mathrm{mod}\,19)
+$$
+
+<strong>b)</strong>
+
+$$
+8 \cdot 3 = 24 \equiv 5 (\mathrm{mod}\,19)
+$$
 
 <a id="b20"></a>
 
-<strong>c)</strong> 11 − 3 = 8 (mod 19) <strong>d)</strong> 7 · 11 + 3 · 3 = 86 ≡ 10 (mod 19)
+<strong>c)</strong>
+
+$$
+11 - 3 = 8 (\mathrm{mod}\,19)
+$$
+
+<strong>d)</strong>
+
+$$
+7 \cdot 11 + 3 \cdot 3 = 86 \equiv 10 (\mathrm{mod}\,19)
+$$
 
 <a id="b21"></a>
 
-<strong>e)</strong> 2 · 11<sup>2</sup> + 3 · 3<sup>2</sup> = 269 ≡ 3 (mod 19) <strong>f)</strong> 11<sup>3</sup> + 4 · 3<sup>3</sup> = 1439 ≡ 14 (mod 19)
+<strong>e)</strong>
+
+$$
+2 \cdot 11^{2} + 3 \cdot 3^{2} = 269 \equiv 3 (\mathrm{mod}\,19)
+$$
+
+<strong>f)</strong>
+
+$$
+11^{3} + 4 \cdot 3^{3} = 1439 \equiv 14 (\mathrm{mod}\,19)
+$$
 
 <a id="b22"></a>
 
@@ -164,11 +194,19 @@
 
 <a id="b33"></a>
 
-<strong>c)</strong> 10299 <strong>div</strong> 999 = 10, 10299 <strong>mod</strong> 999 = 10299 − 10 · 999 = 309
+<strong>c)</strong>
+
+$$
+10299 \mathbf{\operatorname{div}} 999 = 10, 10299 \bmod  999 = 10299 - 10 \cdot 999 = 309
+$$
 
 <a id="b34"></a>
 
-<strong>d)</strong> 123456 <strong>div</strong> 1001 = 123, 123456 <strong>mod</strong> 1001 = 333
+<strong>d)</strong>
+
+$$
+123456 \mathbf{\operatorname{div}} 1001 = 123, 123456 \bmod  1001 = 333
+$$
 
 <a id="b35"></a>
 
@@ -210,31 +248,55 @@
 
 <a id="b43"></a>
 
-<strong>36. a)</strong> (177 <strong>mod</strong> 31 + 270 <strong>mod</strong> 31) <strong>mod</strong> 31 = (22 + 22) <strong>mod</strong> 31 = 44 <strong>mod</strong> 31 = 13
+<strong>36. a)</strong>
+
+$$
+(177 \bmod  31 + 270 \bmod  31) \bmod  31 = (22 + 22) \bmod  31 = 44 \bmod  31 = 13
+$$
 
 [原题](dm-4-1.md#b220)
 
 <a id="b44"></a>
 
-<strong>b)</strong> (177 <strong>mod</strong> 31 · 270 <strong>mod</strong> 31) <strong>mod</strong> 31 = (22 · 22) <strong>mod</strong> 31 = 484 <strong>mod</strong> 31 = 19
+<strong>b)</strong>
+
+$$
+(177 \bmod  31 \cdot 270 \bmod  31) \bmod  31 = (22 \cdot 22) \bmod  31 = 484 \bmod  31 = 19
+$$
 
 <a id="b45"></a>
 
-<strong>38. a)</strong> (19<sup>2</sup> <strong>mod</strong> 41) <strong>mod</strong> 9 = (361 <strong>mod</strong> 41) <strong>mod</strong> 9 = 33 <strong>mod</strong> 9 = 6
+<strong>38. a)</strong>
+
+$$
+(19^{2} \bmod  41) \bmod  9 = (361 \bmod  41) \bmod  9 = 33 \bmod  9 = 6
+$$
 
 [原题](dm-4-1.md#b226)
 
 <a id="b46"></a>
 
-<strong>b)</strong> (32<sup>3</sup> <strong>mod</strong> 13)<sup>2</sup> <strong>mod</strong> 11 = (32768 <strong>mod</strong> 13)<sup>2</sup> <strong>mod</strong> 11 = 8<sup>2</sup> <strong>mod</strong> 11 = 64 <strong>mod</strong> 11 = 9
+<strong>b)</strong>
+
+$$
+(32^{3} \bmod  13)^{2} \bmod  11 = (32768 \bmod  13)^{2} \bmod  11 = 8^{2} \bmod  11 = 64 \bmod  11 = 9
+$$
 
 <a id="b47"></a>
 
-<strong>c)</strong> (7<sup>3</sup> <strong>mod</strong> 23)<sup>2</sup> <strong>mod</strong> 31 = (343 <strong>mod</strong> 23)<sup>2</sup> <strong>mod</strong> 31 = 21<sup>2</sup> <strong>mod</strong> 31 = 441 <strong>mod</strong> 31 = 7
+<strong>c)</strong>
+
+$$
+(7^{3} \bmod  23)^{2} \bmod  31 = (343 \bmod  23)^{2} \bmod  31 = 21^{2} \bmod  31 = 441 \bmod  31 = 7
+$$
 
 <a id="b48"></a>
 
-<strong>d)</strong> (21<sup>2</sup> <strong>mod</strong> 15)<sup>3</sup> <strong>mod</strong> 22 = (441 <strong>mod</strong> 15)<sup>3</sup> <strong>mod</strong> 22 = 6<sup>3</sup> <strong>mod</strong> 22 = 216 <strong>mod</strong> 22 = 18
+<strong>d)</strong>
+
+$$
+(21^{2} \bmod  15)^{3} \bmod  22 = (441 \bmod  15)^{3} \bmod  22 = 6^{3} \bmod  22 = 216 \bmod  22 = 18
+$$
 
 <a id="b49"></a>
 
@@ -268,7 +330,9 @@
 
 <a id="b54"></a>
 
-((a + b <strong>mod</strong> m) + c) <strong>mod</strong> m = (a + (b + c <strong>mod</strong> m)) <strong>mod</strong> m .
+$$
+((a + b \bmod  m) + c) \bmod  m = (a + (b + c \bmod  m)) \bmod  m .
+$$
 
 <a id="b55"></a>
 

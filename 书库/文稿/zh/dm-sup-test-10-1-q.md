@@ -2,6 +2,8 @@
 
 原版第 38 页 · [English](../en/dm-sup-test-10-1-q.md) · [目录](../目录.md)
 
+[教材](dm-10-intro.md#b0) · [整卷答案](dm-sup-test-10-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 下列各图分别有多少个顶点和多少条边？
@@ -10,19 +12,35 @@
 
 <a id="b1"></a>
 
-(a) K<sub>5</sub>
+(a)
+
+$$
+K_{5}
+$$
 
 <a id="b2"></a>
 
-(b) C<sub>4</sub>
+(b)
+
+$$
+C_{4}
+$$
 
 <a id="b3"></a>
 
-(c) W<sub>5</sub>
+(c)
+
+$$
+W_{5}
+$$
 
 <a id="b4"></a>
 
-(d) K<sub>2,5</sub>
+(d)
+
+$$
+K_{2, 5}
+$$
 
 <a id="b5"></a>
 

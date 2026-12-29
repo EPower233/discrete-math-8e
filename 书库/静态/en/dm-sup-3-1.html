@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>3.1 Algorithms · Discrete Mathematics and Its Applications, 8th ed.</title>
+<link rel="alternate" hreflang="zh-Hans" href="../zh/dm-sup-3-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to text</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-3-1"><span class="book" aria-hidden="true"></span>Discrete Mathematics<span class="edition">8th edition</span></a>
+<nav aria-label="Reading">
+<a href="../index.html#dm-sup-3-1">Contents</a>
+
+<a class="switch" lang="zh-Hans" href="../zh/dm-sup-3-1.html">中文</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="Chapter contents"><h2>Chapter 3 · Algorithms</h2><a href="dm-sup-3-1.html" aria-current="page">3.1 Algorithms</a>
+<a href="dm-sup-3-2.html">3.2 The Growth of Functions</a>
+<a href="dm-sup-3-3.html">3.3 Complexity of Algorithms</a>
+<a href="dm-sup-3-supp.html">Supplementary Exercises for Chapter 3</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-3-1">← Interactive reader</a>
+<div class="meta">Chapter 3 · Algorithms · Original pages 1–8</div>
+<h1>3.1 Algorithms</h1>
+
+<div id="flow"><div class="row k-exercise" id="b0" data-a="ex-3-1-2"><div class="cell"><strong>2. a)</strong> This procedure is not finite, since execution of the <strong>while</strong> loop continues forever.</div><a class="pair" href="../zh/dm-sup-3-1.html#b0" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b128">Exercise →</a></nav></div>
+<div class="row k-li" id="b1"><div class="cell"><strong>b)</strong> This procedure is not effective, because the step <span class="math">m := 1/n</span> cannot be performed when <span class="math">n = 0</span>, which will eventually be the case.</div><a class="pair" href="../zh/dm-sup-3-1.html#b1" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b2"><div class="cell"><strong>c)</strong> This procedure lacks definiteness, since the value of <span class="math">i</span> is never set.</div><a class="pair" href="../zh/dm-sup-3-1.html#b2" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b3"><div class="cell"><strong>d)</strong> This procedure lacks definiteness, since the statement does not tell whether <span class="math">x</span> is to be set equal to <span class="math">a</span> or to <span class="math">b</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b3" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b4" data-a="ex-3-1-4"><div class="cell"><strong>4.</strong> Set the answer to be <span class="math">−∞</span>. For <span class="math">i</span> going from 1 through <span class="math">n − 1</span>, compute the value of the <span class="math">(i + 1)<sup>st</sup></span> element in the list minus the <span class="math">i<sup>th</sup></span> element in the list. If this is larger than the answer, reset the answer to be this value.</div><a class="pair" href="../zh/dm-sup-3-1.html#b4" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b134">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b5" data-a="ex-3-1-6"><div class="cell"><strong>6.</strong> We need to go through the list and count the negative entries.</div><a class="pair" href="../zh/dm-sup-3-1.html#b5" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b136">Exercise →</a></nav></div>
+<div class="row k-code" id="b6" data-a="code-1-592"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure negatives(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : integers)
+k := 0
+for i := 1 to n
+    if a<sub>i</sub> &lt; 0 then k := k + 1
+return k {the number of negative integers in the list}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b6" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b7" data-a="ex-3-1-8"><div class="cell"><strong>8.</strong> This is similar to Exercise 7, modified to keep track of the largest even integer we encounter.</div><a class="pair" href="../zh/dm-sup-3-1.html#b7" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b138">Exercise →</a></nav></div>
+<div class="row k-code" id="b8" data-a="code-1-788"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure largest even location(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : integers)
+k := 0
+largest := −∞
+for i := 1 to n
+    if (a<sub>i</sub> is even and a<sub>i</sub> &gt; largest) then
+        k := i
+        largest := a<sub>i</sub>
+return k {the desired location (or 0 if there are no evens)}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b8" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b9" data-a="ex-3-1-10"><div class="cell"><strong>10.</strong> We assume that if the input <span class="math">x = 0</span>, then <span class="math">n &gt; 0</span>, since otherwise <span class="math">x<sup>n</sup></span> is not defined. In our procedure, we let <span class="math">m = |n|</span> and compute <span class="math">x<sup>m</sup></span> in the obvious way. Then if <span class="math">n</span> is negative, we replace the answer by its reciprocal.</div><a class="pair" href="../zh/dm-sup-3-1.html#b9" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b140">Exercise →</a></nav></div>
+<div class="row k-code" id="b10" data-a="code-1-1127"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure power(x : real number, n : integer)
+m := |n|
+power := 1
+for i := 1 to m
+    power := power · x
+if n &lt; 0 then power := 1/power
+return power { power = x<sup>n</sup> }</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b10" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b11" data-a="ex-3-1-12"><div class="cell"><strong>12.</strong> Four assignment statements are needed, one for each of the variables and a temporary assignment to get started so that we do not lose one of the original values.</div><a class="pair" href="../zh/dm-sup-3-1.html#b11" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b142">Exercise →</a></nav></div>
+<div class="row k-code" id="b12" data-a="code-2-22"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>temp := x
+x := y
+y := z
+z := temp</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b12" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b13" data-a="ex-3-1-14"><div class="cell"><strong>14. a)</strong> With linear search we start at the beginning of the list, and compare 7 successively with 1, 3, 4, 5, 6, 8, 9, and 11. When we come to the end of the list and still have not found 7, we conclude that it is not in the list.</div><a class="pair" href="../zh/dm-sup-3-1.html#b13" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b146">Exercise →</a></nav></div>
+<div class="row k-li" id="b14"><div class="cell"><strong>b)</strong> We begin the search on the entire list, with <span class="math">i = 1</span> and <span class="math">j = n = 8</span>. We set <span class="math">m := 4</span> and compare 7 to the fourth element of the list. Since <span class="math">7 &gt; 5</span>, we next restrict the search to the second half of the list, with <span class="math">i = 5</span> and <span class="math">j = 8</span>. This time we set <span class="math">m := 6</span> and compare 7 to the sixth element of the list. Since <span class="math">7 ≯ 8</span>, we next restrict ourselves to the first half of the second half of the list, with <span class="math">i = 5</span> and <span class="math">j = 6</span>. This time we set <span class="math">m := 5</span>, and compare 7 to the fifth element. Since <span class="math">7 &gt; 6</span>, we now restrict ourselves to the portion of the list between <span class="math">i = 6</span> and <span class="math">j = 6</span>. Since at this point <span class="math">i ≮ j</span>, we exit the loop. Since the sixth element of the list is not equal to 7, we conclude that 7 is not in the list.</div><a class="pair" href="../zh/dm-sup-3-1.html#b14" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b15" data-a="ex-3-1-16"><div class="cell"><strong>16.</strong> We let <span class="math">min</span> be the smallest element found so far. At the end, it is the smallest element, since we update it as necessary as we scan through the list.</div><a class="pair" href="../zh/dm-sup-3-1.html#b15" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b148">Exercise →</a></nav></div>
+<div class="row k-code" id="b16" data-a="code-2-878"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure smallest(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : natural numbers)
+min := a<sub>1</sub>
+for i := 2 to n
+    if a<sub>i</sub> &lt; min then min := a<sub>i</sub>
+return min {the smallest integer among the input}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b16" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b17" data-a="ex-3-1-18"><div class="cell"><strong>18.</strong> This is similar to Exercise 17.</div><a class="pair" href="../zh/dm-sup-3-1.html#b17" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b150">Exercise →</a></nav></div>
+<div class="row k-code" id="b18" data-a="code-2-1031"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure last smallest(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : integers)
+min := a<sub>1</sub>
+location := 1
+for i := 2 to n
+    if min ≥ a<sub>i</sub> then
+        min := a<sub>i</sub>
+        location := i
+return location {the location of the last occurrence of the smallest element in the list}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b18" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b19" data-a="ex-3-1-20"><div class="cell"><strong>20.</strong> We just combine procedures for finding the largest and smallest elements.</div><a class="pair" href="../zh/dm-sup-3-1.html#b19" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b152">Exercise →</a></nav></div>
+<div class="row k-code" id="b20" data-a="code-2-1273"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure smallest and largest(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : integers)
+min := a<sub>1</sub>
+max := a<sub>1</sub>
+for i := 2 to n
+    if a<sub>i</sub> &lt; min then min := a<sub>i</sub>
+    if a<sub>i</sub> &gt; max then max := a<sub>i</sub>
+{ min is the smallest integer among the input, and max is the largest}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b20" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b21" data-a="ex-3-1-22"><div class="cell"><strong>22.</strong> We assume that the input is a sequence of symbols, <span class="math">a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub></span>, each of which is either a letter or a blank. We build up the longest word in <em>word</em>; its length is <em>length</em>. We denote the empty word by <span class="math">λ</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b21" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b154">Exercise →</a></nav></div>
+<div class="row k-code" id="b22" data-a="code-2-1606"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure longest word(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : symbols)
+maxlength := 0
+maxword := λ
+i := 1
+while i ≤ n
+    word := λ
+    length := 0
+    while a<sub>i</sub> ≠ blank and i ≤ n
+        length := length + 1
+        word := concatenation of word and a<sub>i</sub>
+        i := i + 1
+    if length &gt; max then
+        maxlength := length
+        maxword := word
+    i := i + 1
+return maxword {the longest word in the sentence}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b22" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b23" data-a="ex-3-1-24"><div class="cell"><strong>24.</strong> This is similar to Exercise 23. We let the array <em>hit</em> keep track of which elements of the codomain <span class="math">B</span> have already been found to be images of elements of the domain <span class="math">A</span>. When we find an element that has already been hit being hit again, we conclude that the function is not one-to-one.</div><a class="pair" href="../zh/dm-sup-3-1.html#b23" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b156">Exercise →</a></nav></div>
+<div class="row k-code" id="b24" data-a="code-3-440"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure one_one(f : function, a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub>, b<sub>1</sub>, b<sub>2</sub>,..., b<sub>m</sub> : integers)
+for i := 1 to m
+    hit(b<sub>i</sub>) := 0
+one_one := true
+for j := 1 to n
+    if hit(f(a<sub>j</sub>)) = 0 then hit(f(a<sub>j</sub>)) := 1
+    else one_one := false
+return one_one</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b24" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b25" data-a="ex-3-1-26"><div class="cell"><strong>26.</strong> There are two changes. First, we need to test <span class="math">x = a<sub>m</sub></span> (right after the computation of <span class="math">m)</span> and take appropriate action if equality holds (what we do is set <span class="math">i</span> and <span class="math">j</span> both to be <span class="math">m)</span>. Second, if <span class="math">x ≯ a<sub>m</sub></span>, then instead of setting <span class="math">j</span> equal to <span class="math">m</span>, we can set <span class="math">j</span> equal to <span class="math">m − 1</span>. The advantages are that this allows the size of the “half” of the list being looked at to shrink slightly faster, and it allows us to stop essentially as soon as we have found the element we are looking for.</div><a class="pair" href="../zh/dm-sup-3-1.html#b25" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b158">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b26" data-a="ex-3-1-28"><div class="cell"><strong>28.</strong> This could be thought of as just doing two iterations of binary search at once. We compare the sought-after element to the middle element in the still-active portion of the list, and then to the middle element of either the top half or the bottom half. This will restrict the subsequent search to one of four sublists, each about one-quarter the size of the previous list. We need to stop when the list has length three or less and make explicit checks. Here is the pseudocode.</div><a class="pair" href="../zh/dm-sup-3-1.html#b26" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b160">Exercise →</a></nav></div>
+<div class="row k-code" id="b27" data-a="code-3-1378"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure tetrary search(x : integer, a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : increasing integers)
+i := 1
+j := n
+while i &lt; j − 2
+    l := ⌊(i + j)/4⌋
+    m := ⌊(i + j)/2⌋
+    u := ⌊3(i + j)/4⌋
+    if x &gt; a<sub>m</sub> then if x ≤ a<sub>u</sub> then
+            i := m + 1
+            j := u
+        else i := u + 1
+    else if x &gt; a<sub>l</sub> then
+            i := l + 1
+            j := m
+        else j := l
+if x = a<sub>i</sub> then location := i
+else if x = a<sub>j</sub> then location := j
+else if x = a<sub>⌊(i+j)/2⌋</sub> then l := ocation⌊(i + j)/2⌋
+else location := 0
+return location {the subscript of the term equal to x (0 if not found)}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b27" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b28" data-a="ex-3-1-30"><div class="cell"><strong>30.</strong> The following algorithm will find all modes in the sequence and put them into a list <span class="math">L</span>. At each point in the execution of this algorithm, <em>modecount</em> is the number of occurrences of the elements found to occur most often so far (the elements in <span class="math">L)</span>. Whenever a more frequently occurring element is found (the main inner loop), <em>modecount</em> and <span class="math">L</span> are updated; whenever an element is found with this same count, it is added to <span class="math">L</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b28" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b163">Exercise →</a></nav></div>
+<div class="row k-code" id="b29" data-a="code-4-537"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure find all modes(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : nondecreasing integers)
+modecount := 0
+i := 1
+while i ≤ n
+    value := a<sub>i</sub>
+    count := 1
+    while i ≤ n and a<sub>i</sub> = value
+        count := count + 1
+        i := i + 1
+    if count &gt; modecount then
+        modecount := count
+        set L to consist just of value
+    else if count = modecount then add value to L
+return L {the list of all the values occurring most often, namely modecount times}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b29" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b30" data-a="ex-3-1-32"><div class="cell"><strong>32.</strong> The first algorithm below sets <span class="math">min</span> equal to the distance between the first pair of numbers and sets <span class="math">a</span> and <span class="math">b</span> equal to those values. It then loops through all <span class="math">1 ≤ i &lt; j ≤ n</span> and updates the tentative solution whenever a smaller distance is found. The second algorithm sorts the values so that only the distances between successive values need to be computed.</div><a class="pair" href="../zh/dm-sup-3-1.html#b30" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b167">Exercise →</a></nav></div>
+<div class="row k-li" id="b31"><div class="cell"><strong>a) procedure</strong> <em>find closest a</em><span class="math">(x<sub>1</sub>, x<sub>2</sub>, . . . , x<sub>n</sub></span>: real numbers)</div><a class="pair" href="../zh/dm-sup-3-1.html#b31" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b32" data-a="code-4-1178"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>min := |x<sub>1</sub> − x<sub>2</sub>|
+a := x<sub>1</sub>
+b := x<sub>2</sub>
+for i := 1 to n − 1
+    for j := i + 1 to n
+        if |x<sub>i</sub> − x<sub>j</sub>| &lt; min then
+            min := |x<sub>i</sub> − x<sub>j</sub>|
+            a := x<sub>i</sub>
+            b := x<sub>j</sub>
+return a, b {the two values that are closest together }</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b32" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b33"><div class="cell"><strong>b) procedure</strong> <em>find closest b</em><span class="math">(x<sub>1</sub>, x<sub>2</sub>, . . . , x<sub>n</sub></span>: real numbers)</div><a class="pair" href="../zh/dm-sup-3-1.html#b33" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b34" data-a="code-4-1356"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>sort x<sub>1</sub>, x<sub>2</sub>,..., x<sub>n</sub> {after the sort, x<sub>1</sub> ≤ x<sub>2</sub> ≤ · · · ≤ x<sub>n</sub>}
+min := |x<sub>1</sub> − x<sub>2</sub>|
+k := 2
+for i := 3 to n
+    if |x<sub>k−1</sub> − x<sub>k</sub>| &lt; min then
+        min := |x<sub>k−1</sub> − x<sub>k</sub>|
+        k := i
+return x<sub>k−1</sub>, x<sub>k</sub> {the two values that are closest together }</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b34" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b35" data-a="ex-3-1-34"><div class="cell"><strong>34.</strong> The following algorithm will find all terms of a finite sequence of integers that are greater than the sum of all the previous terms. We put them into a list <span class="math">L</span>, but one could just as easily have them printed out, if that were desired. It might be more useful to put the <em>indices</em> of these terms into <span class="math">L</span>, rather than the terms themselves (i.e., their values), but we take the former approach for variety. As usual, the empty list is considered to have sum 0, so the first term in the sequence is included in <span class="math">L</span> if and only if it positive.</div><a class="pair" href="../zh/dm-sup-3-1.html#b35" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b171">Exercise →</a></nav></div>
+<div class="row k-code" id="b36" data-a="code-5-451"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure find all biggies(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : integers)
+set L to be the empty list
+sum := 0
+i := 1
+while i ≤ n
+    if a<sub>i</sub> &gt; sum then append a<sub>i</sub> to L
+    sum := sum + a<sub>i</sub>
+    i := i + 1
+return L {the list of all the values that exceed the sum of all the previous terms in the sequence}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b36" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b37" data-a="ex-3-1-36"><div class="cell"><strong>36.</strong> There are five passes through the list. After one pass the list reads <span class="math">2, 3, 1, 5, 4, 6</span>, since the 6 is compared and moved at each stage. During the next pass, the 2 and the 3 are not interchanged, but the 3 and the 1 are, as are the 5 and the 4, yielding <span class="math">2, 1, 3, 4, 5, 6</span>. On the third pass, the 2 and the 1 are interchanged, yielding <span class="math">1, 2, 3, 4, 5, 6</span>. There are two more passes, but no further interchanges are made, since the list is now in order.</div><a class="pair" href="../zh/dm-sup-3-1.html#b37" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b173">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b38" data-a="ex-3-1-38"><div class="cell"><strong>38.</strong> The process is the same as that given in the solution to Exercise 37. We will exhibit the lists obtained after each step, with all the lists obtained during one pass on the same line. <em>dfkmab</em>, <em>dfkmab</em>, <em>dfkmab</em>, <em>dfkamb</em>, <em>dfkabm</em> <em>dfkabm</em>, <em>dfkabm</em>, <em>dfakbm</em>, <em>dfabkm</em> <em>dfabkm</em>, <em>dafbkm</em>, <em>dabfkm</em> <em>adbfkm</em>, <em>abdfkm</em> <em>abdfkm</em></div><a class="pair" href="../zh/dm-sup-3-1.html#b38" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b175">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b39" data-a="ex-3-1-40"><div class="cell"><strong>40.</strong> We start with <span class="math">6, 2, 3, 1, 5, 4</span>. The first step inserts 2 correctly into the sorted list 6, producing <span class="math">2, 6, 3, 1, 5, 4</span>. Next 3 is inserted into <span class="math">2, 6</span>, and the list reads <span class="math">2, 3, 6, 1, 5, 4</span>. Next 1 is inserted into <span class="math">2, 3, 6</span>, and the list reads <span class="math">1, 2, 3, 6, 5, 4</span>. Next 5 is inserted into <span class="math">1, 2, 3, 6</span>, and the list reads <span class="math">1, 2, 3, 5, 6, 4</span>. Finally 4 is inserted into <span class="math">1, 2, 3, 5, 6</span>, and the list reads <span class="math">1, 2, 3, 4, 5, 6</span>. At each insertion, the element to be inserted is compared with the elements already sorted, starting from the beginning, until its correct spot is found, and then the previously sorted elements beyond that spot are each moved one position toward the back of the list.</div><a class="pair" href="../zh/dm-sup-3-1.html#b39" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b177">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b40" data-a="ex-3-1-42"><div class="cell"><strong>42.</strong> We start with <span class="math">d, f, k, m, a, b</span>. The first step inserts <span class="math">f</span> correctly into the sorted list <span class="math">d</span>, producing no change. Similarly, no change results when <span class="math">k</span> and <span class="math">m</span> are inserted into the sorted lists <span class="math">d, f</span> and <span class="math">d, f, k</span>, respectively. Next <span class="math">a</span> is inserted into <span class="math">d, f, k, m</span>, and the list reads <span class="math">a, d, f, k, m, b</span>. Finally <span class="math">b</span> is inserted into <span class="math">a, d, f, k, m</span>, and the list reads <span class="math">a, b, d, f, k, m</span>. At each insertion, the element to be inserted is compared with the elements already sorted, starting from the beginning, until its correct spot is found, and then the previously sorted elements beyond that spot are each moved one position toward the back of the list.</div><a class="pair" href="../zh/dm-sup-3-1.html#b40" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b179">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b41" data-a="ex-3-1-44"><div class="cell"><strong>44.</strong> We let <em>minspot</em> be the place at which the minimum remaining element is found. After we find it on the <span class="math">i<sup>th</sup></span> pass, we just have to interchange the elements in location <em>minspot</em> and location <span class="math">i</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b41" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b185">Exercise →</a></nav></div>
+<div class="row k-code" id="b42" data-a="code-5-2462"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure selection(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub>)
+for i := 1 to n − 1
+    minspot := i
+    for j := i + 1 to n
+        if a<sub>j</sub> &lt; a<sub>minspot</sub> then minspot := j
+    interchange a<sub>minspot</sub> and a<sub>i</sub>
+{the list is now in order}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b42" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b43" data-a="ex-3-1-46"><div class="cell"><strong>46.</strong> We carry out the binary search algorithm given as Algorithm 3 in this section, except that we replace the final check with <strong>if</strong> <span class="math">x &lt; a<sub>i</sub></span> <strong>then</strong> <em>location</em><span class="math">:= i</span> <strong>else</strong> <em>location</em><span class="math">:= i + 1</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b43" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b187">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b44" data-a="ex-3-1-48"><div class="cell"><strong>48.</strong> We are counting just the comparisons of the numbers in the list, not any comparisons needed for the bookkeeping in the <strong>for</strong> loop. The second element in the list must be compared only with the first (in other words, when <span class="math">j = 2</span> in Algorithm 5, <span class="math">i</span> takes the values 1 before we drop out of the <strong>while</strong> loop). Similarly, the third element must be compared only with the first. We continue in this way, until finally the <span class="math">n</span><span style="vertical-align:super;font-size:smaller">th</span> element must be compared only with the first. So the total number of comparisons is <span class="math">n − 1</span>. This is the best case for insertion sort in terms of the number of comparisons, but moving the elements to do the insertions requires much more effort.</div><a class="pair" href="../zh/dm-sup-3-1.html#b44" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b189">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b45" data-a="ex-3-1-50"><div class="cell"><strong>50.</strong> For the insertion sort, one comparison is needed to find the correct location of the 4, one for the 3, four for the 8, one for the 1, four for the 5, and two for the 2. This is a total of 13 comparisons. For the binary insertion sort, one comparison is needed to find the correct location of the 4, two for the 3, two for the 8, three for the 1, three for the 5, and four for the 2. This is a total of 15 comparisons. If the list were long (and not almost in decreasing order to begin with), we would use many fewer comparisons using binary insertion sort. The reason that the answer came out “wrong” here is that the list is so short that the binary search was not efficient.</div><a class="pair" href="../zh/dm-sup-3-1.html#b45" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b192">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b46" data-a="ex-3-1-52"><div class="cell"><strong>52. a)</strong> This is essentially the same as Algorithm 5, but working from the other end. However, we can do the moving while we do the searching for the correct insertion spot, so the pseudocode has only one section.</div><a class="pair" href="../zh/dm-sup-3-1.html#b46" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b194">Exercise →</a></nav></div>
+<div class="row k-code" id="b47" data-a="code-6-1410"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>procedure backward insertion sort(a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> : real numbers with n ≥ 2)
+for j := 2 to n
+    m := a<sub>j</sub>
+    i := j − 1
+    while (m &lt; a<sub>i</sub> and i &gt; 0)
+        a<sub>i+1</sub> := a<sub>i</sub>
+        i := i − 1
+    a<sub>i+1</sub> := m
+{ a<sub>1</sub>, a<sub>2</sub>,..., a<sub>n</sub> are sorted}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b47" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b48"><div class="cell"><strong>b)</strong> On the first pass the 2 is compared to the 3 and found to be less, so the 3 moves to the right. We have reached the beginning of the list, so the loop terminates <span class="math">(i = 0)</span>, and the 2 is inserted, yielding <span class="math">2, 3, 4, 5, 1, 6</span>. On the second pass the 4 is compared to the 3, and since <span class="math">4 &gt; 3</span>, the <strong>while</strong> loop terminates and nothing changes. Similarly, no changes are made as the 5 is inserted. One the fourth pass, the 1 is compared all the way to the front of the list, with each element moving toward the back of the list as the comparisons go on, and finally the 1 is inserted in its correct position, yielding <span class="math">1, 2, 3, 4, 5, 6</span>. The final pass produces no change.</div><a class="pair" href="../zh/dm-sup-3-1.html#b48" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b49"><div class="cell"><strong>c)</strong> Only one comparison is used during each pass, since the condition <span class="math">m &lt; a<sub>i</sub></span> is immediately false. Therefore a total of <span class="math">n − 1</span> comparisons are used.</div><a class="pair" href="../zh/dm-sup-3-1.html#b49" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b50"><div class="cell"><strong>d)</strong> The <span class="math">j<sup>th</sup></span> pass requires <span class="math">j − 1</span> comparisons of elements, so the total number of comparisons is <span class="math">1 + 2 + · · · +</span> <span class="math">(n − 1) = n(n − 1)/2</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b50" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b51" data-a="ex-3-1-54"><div class="cell"><strong>54.</strong> The input to <em>string match</em> is <span class="math">m = 2, n = 7, T =</span> COVFEFE, and <span class="math">P =</span> FE. The steps are listed, delimited by semicolons: <span class="math">s = 0, j = 1</span>, no match; <span class="math">s = 1, j = 1</span>, no match; <span class="math">s = 2, j = 1</span>, no match; <span class="math">s = 3, j = 1</span>, <span class="math">j = 2, j = 3</span>, “3 is a valid shift”; <span class="math">s = 4, j = 1</span>, no match; <span class="math">s = 5, j = 1, j = 2, j = 3</span>, “5 is a valid shift.”</div><a class="pair" href="../zh/dm-sup-3-1.html#b51" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b199">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b52" data-a="ex-3-1-56"><div class="cell"><strong>56.</strong> In each case we use as many quarters as we can, then as many dimes to achieve the remaining amount, then as many nickels, then as many pennies.</div><a class="pair" href="../zh/dm-sup-3-1.html#b52" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b201">Exercise →</a></nav></div>
+<div class="row k-li" id="b53"><div class="cell"><strong>a)</strong> The algorithm uses the maximum number of quarters, three, leaving 12 cents. It then uses the maximum number of dimes (one) and nickels (none), before using two pennies.</div><a class="pair" href="../zh/dm-sup-3-1.html#b53" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b54"><div class="cell"><strong>b)</strong> The algorithm uses one quarter, leaving 24 cents, then two dimes, leaving 4 cents, then four pennies.</div><a class="pair" href="../zh/dm-sup-3-1.html#b54" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b55"><div class="cell"><strong>c)</strong> The algorithm uses three quarters, leaving 24 cents, then two dimes, leaving 4 cents, then four pennies.</div><a class="pair" href="../zh/dm-sup-3-1.html#b55" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b56"><div class="cell"><strong>d)</strong> The algorithm uses one quarter, leaving 8 cents, then one nickel and three pennies.</div><a class="pair" href="../zh/dm-sup-3-1.html#b56" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b57" data-a="ex-3-1-58"><div class="cell"><strong>58. a)</strong> The algorithm uses the maximum number of quarters, three, leaving 12 cents. It then uses the maximum number of dimes (one), and then two pennies. The cashier’s algorithm worked, since we got the same answer as in Exercise 56.</div><a class="pair" href="../zh/dm-sup-3-1.html#b57" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b211">Exercise →</a></nav></div>
+<div class="row k-li" id="b58"><div class="cell"><strong>b)</strong> The algorithm uses one quarter, leaving 24 cents, then two dimes, leaving 4 cents, then four pennies. The cashier’s algorithm worked, since we got the same answer as in Exercise 56.</div><a class="pair" href="../zh/dm-sup-3-1.html#b58" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b59"><div class="cell"><strong>c)</strong> The algorithm uses three quarters, leaving 24 cents, then two dimes, leaving 4 cents, then four pennies. The cashier’s algorithm worked, since we got the same answer as in Exercise 56.</div><a class="pair" href="../zh/dm-sup-3-1.html#b59" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b60"><div class="cell"><strong>d)</strong> The cashier’s algorithm would have us use one quarter, leaving 8 cents, then eight pennies, a total of nine coins. However, we could have used three dimes and three pennies, a total of six coins. Thus the cashier’s algorithm does not use the fewest coins for this set of coins.</div><a class="pair" href="../zh/dm-sup-3-1.html#b60" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b61" data-a="ex-3-1-60"><div class="cell"><strong>60.</strong> One approach is to come up with an example in which using the 12-cent coin before using dimes or nickels would be inefficient. A dime and a nickel together are worth 15 cents, but the cashier’s algorithm would have us use four coins (a 12-cent coin and three pennies) rather than two. An alternative example would be 29 cents, in which case the cashier’s algorithm would use a quarter and four pennies, but we could have done better using two 12-cent coins and a nickel.</div><a class="pair" href="../zh/dm-sup-3-1.html#b61" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b213">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b62" data-a="ex-3-1-62"><div class="cell"><strong>62.</strong> Here is one counterexample, using 11 talks. Suppose the start and end times are as follows: A 1–3, B 3–5, C 5–7, D 7–9, E 2–4, F 2–4, G 2–4, H 4–6, J 6–8, K 6–8, L 6–8. The optimal schedule is talks A, B, C, and D. However, the talk with the fewest overlaps with other talks is H, which overlaps only with B and C (all the other talks overlap with three or four other talks). However, once we have decided to include talk H, we can no longer schedule four talks, so this algorithm will not produce an optimum solution.</div><a class="pair" href="../zh/dm-sup-3-1.html#b62" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b215">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b63" data-a="ex-3-1-64"><div class="cell"><strong>64.</strong> If all the men get their first choices, then the matching will be stable, because no man will be part of an unstable pair, preferring another woman to his assigned partner. Thus the pairing <span class="math">(m<sub>1</sub>w<sub>3</sub>, m<sub>2</sub>w<sub>1</sub>, m<sub>3</sub>w<sub>2</sub>)</span> is stable. Similarly, if all the women get their first choices, then the matching will be stable, because no woman will be part of an unstable pair, preferring another man to her assigned partner. Thus the matching <span class="math">(m<sub>1</sub>w<sub>1</sub>, m<sub>2</sub>w<sub>2</sub>, m<sub>3</sub>w<sub>3</sub>)</span> is stable. Two of the other four matchings pair <span class="math">m<sub>1</sub></span> with <span class="math">w<sub>2</sub></span>, and this cannot be stable, because <span class="math">m<sub>1</sub></span> prefers <span class="math">w<sub>1</sub></span> to <span class="math">w<sub>2</sub></span>, his assigned partner, and <span class="math">w<sub>1</sub></span> prefers <span class="math">m<sub>1</sub></span> to her assigned partner, whoever it is, because <span class="math">m<sub>1</sub></span> is her favorite. In a similar way, the matching <span class="math">(m<sub>1</sub>w<sub>3</sub>, m<sub>2</sub>w<sub>2</sub>, m<sub>3</sub>w<sub>1</sub>)</span> is unstable because of the unhappy unmatched pair <span class="math">m<sub>3</sub>w<sub>3</sub></span> (each preferring the other to his or her assigned partner). Finally, the matching <span class="math">(m<sub>1</sub>w<sub>1</sub>, m<sub>2</sub>w<sub>3</sub>, m<sub>3</sub>w<sub>2</sub>)</span> is stable, because each couple has a reason not to break up: <span class="math">w<sub>1</sub></span> got her favorite and so is content, <span class="math">m<sub>3</sub></span> got his favorite and so is content, and <span class="math">w<sub>3</sub></span> only prefers <span class="math">m<sub>3</sub></span> to her assigned partner but he doesn’t prefer her to his assigned partner.</div><a class="pair" href="../zh/dm-sup-3-1.html#b63" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b219">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b64" data-a="ex-3-1-66"><div class="cell"><strong>66.</strong> The algorithm given in the solution to Exercise 65 will terminate if at some point at the conclusion of the <strong>while</strong> loop, no man is rejected. If this happens, then that must mean that each man has one and only one proposal pending with some woman, because he proposed to only one in that round, and since he was not rejected, his proposal is the only one pending with that woman. It follows that at that point there are <span class="math">s</span> pending proposals, one from each man, so each woman will be matched with a unique man. Finally, we argue that there are at most <span class="math">s<sup>2</sup></span> iterations of the <strong>while</strong> loop, so the algorithm must terminate. Indeed, if at the conclusion of the <strong>while</strong> loop rejected men remain, then some man must have been rejected, because no man is marked as rejected at the conclusion of the proposal phase (first <strong>for</strong> loop inside the <strong>while</strong> loop). If a man is rejected, then his rejection list grows. Thus each pass through the <strong>while</strong> loop, at least one more of the <span class="math">s<sup>2</sup></span> possible rejections will have been recorded, unless the loop is about to terminate. (Actually there will be fewer than <span class="math">s<sup>2</sup></span> iterations, because no man is rejected by the woman with whom he is eventually matched.) There is one more subtlety we need to address. Is it possible that at the end of some round, some man has been rejected by <em>every</em> woman and therefore the algorithm cannot continue? We claim not. If at the end of some round some man has been rejected by every woman, then every woman has one pending proposal at the completion of that round (from someone she likes better—otherwise she never would have rejected that poor man), and of course these proposals are all from different men because a man proposes only once in each round. That means <span class="math">s</span> men have pending proposals, so in fact our poor universally-rejected man does not exist.</div><a class="pair" href="../zh/dm-sup-3-1.html#b64" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b222">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b65" data-a="ex-3-1-68"><div class="cell"><strong>68. a)</strong> A majority element is more than half the elements of the sequence; if there were two majority elements, then the portion of the sequence occupied by a majority element would be greater than 1 (the sum of two fractions each greater than <span class="math">1/2)</span>, an absurdity.</div><a class="pair" href="../zh/dm-sup-3-1.html#b65" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b225">Exercise →</a></nav></div>
+<div class="row k-li" id="b66"><div class="cell"><strong>b)</strong> The steps are listed, delimited by semicolons: <em>majority candidate</em> <span class="math">= 2</span>, <em>counter</em> <span class="math">= 1</span>; <em>counter</em> <span class="math">= 0</span>; <em>majority candidate</em> <span class="math">= 3</span>, <em>counter</em> <span class="math">= 1</span>; <em>counter</em> <span class="math">= 2</span>; <em>counter</em> <span class="math">= 1</span>; <em>counter</em> <span class="math">= 2</span>.</div><a class="pair" href="../zh/dm-sup-3-1.html#b66" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b67"><div class="cell"><strong>c) procedure</strong> <em>majority</em> <span class="math">(x<sub>1</sub>, x<sub>2</sub>, . . . , x<sub>n</sub></span>, where <span class="math">n</span> is a positive integer)</div><a class="pair" href="../zh/dm-sup-3-1.html#b67" lang="zh-Hans">中文</a></div>
+<div class="row k-code" id="b68" data-a="code-8-797"><pre class="cell" tabindex="0" role="region" aria-label="Code"><code>MC := x<sub>1</sub>
+c := 1
+for i := 2 to n
+    if c = 0 then
+        MC := x<sub>i</sub>
+        c := 1
+    else if x<sub>i</sub> = MC then c := c + 1
+    else c := c − 1
+return MC
+{ MC is the majority element if there is a majority element}</code></pre><a class="pair" href="../zh/dm-sup-3-1.html#b68" lang="zh-Hans">中文</a></div>
+<div class="row k-li" id="b69"><div class="cell"><strong>d)</strong> Go through the list and count the number of occurrences of <span class="math">MC</span> in the list; if the count is greater than <span class="math">n/2</span>, then <span class="math">MC</span> is the majority element, otherwise there is no majority element.</div><a class="pair" href="../zh/dm-sup-3-1.html#b69" lang="zh-Hans">中文</a></div>
+<div class="row k-exercise" id="b70" data-a="ex-3-1-70"><div class="cell"><strong>70.</strong> Suppose we had a program <span class="math">S</span> that could tell whether a program with its given input ever prints the digit 1. Here is an algorithm for solving the halting problem: Given a program <span class="math">P</span> and its input <span class="math">I</span>, construct a program <span class="math">P<sup>′</sup></span>, which is just like <span class="math">P</span> but never prints anything (even if <span class="math">P</span> did print something) except that if and when it is about to halt, it prints a 1 and halts. Then <span class="math">P</span> halts on an input if and only if <span class="math">P<sup>′</sup></span> ever prints a 1 on that same input. Feed <span class="math">P<sup>′</sup></span> and <span class="math">I</span> to <span class="math">S</span>, and that will tell us whether or not <span class="math">P</span> halts on input <span class="math">I</span>. Since we know that the halting problem is in fact not solvable, we have a contradiction. Therefore no such program <span class="math">S</span> exists.</div><a class="pair" href="../zh/dm-sup-3-1.html#b70" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b231">Exercise →</a></nav></div>
+<div class="row k-exercise" id="b71" data-a="ex-3-1-72"><div class="cell"><strong>72.</strong> The decision problem has no input. The answer is either always yes or always no, depending on whether or not the specific program with its specific input halts or not. In the former case, the decision procedure is “say yes,” and in the latter case it is “say no.”</div><a class="pair" href="../zh/dm-sup-3-1.html#b71" lang="zh-Hans">中文</a><nav class="related"><a href="dm-3-1.html#b233">Exercise →</a></nav></div></div>
+</article>
+<nav class="pager" aria-label="Adjacent sections"><a href="dm-sup-2-supp.html" rel="prev"><small>← Previous</small>Supplementary Exercises for Chapter 2</a><a href="dm-sup-3-2.html" rel="next"><small>Next →</small>3.2 The Growth of Functions</a></nav>
+<footer><a href="../index.html#dm-sup-3-1">Contents</a><a href="#top">Back to top ↑</a></footer>
+</main></div></body></html>

@@ -2,6 +2,8 @@
 
 原版第 17 页 · [中文](../zh/dm-sup-test-4-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-4-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> We see that 2 does not divide 111,111, but that 3 does divide 111,111, with 111,111/3 = 37,037. We see that 3 does not divide 37,037, and that 5 does not divide it either. We see that 7 does divide 37,037 with 37,037/7 = 5291. We see that 7 does not divide 5291, but 11 does divide 5291 with 5291 = 11 · 481. We find that 11 does not divide 481, but 13 does, with 481 = 13 · 37. Since 37 is prime, it follows that the prime factorization of 111,111 is 111,111 = 3 · 7 · 11 · 13 · 37.

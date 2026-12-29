@@ -2,6 +2,8 @@
 
 原版第 16 页 · [English](../en/dm-sup-test-4-2-q.md) · [目录](../目录.md)
 
+[教材](dm-4-intro.md#b0) · [整卷答案](dm-sup-test-4-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 求 111111 的素因数分解。
@@ -16,15 +18,27 @@
 
 <a id="b2"></a>
 
-(a) 18 <strong>mod</strong> 7
+(a)
+
+$$
+18 \bmod  7
+$$
 
 <a id="b3"></a>
 
-(b) −88 <strong>mod</strong> 13
+(b)
+
+$$
+-88 \bmod  13
+$$
 
 <a id="b4"></a>
 
-(c) 289 <strong>mod</strong> 17
+(c)
+
+$$
+289 \bmod  17
+$$
 
 <a id="b5"></a>
 
@@ -40,11 +54,19 @@
 
 <a id="b7"></a>
 
-(a) gcd(201, 302).
+(a)
+
+$$
+\gcd (201, 302).
+$$
 
 <a id="b8"></a>
 
-(b) gcd(144, 233).
+(b)
+
+$$
+\gcd (144, 233).
+$$
 
 <a id="b9"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 25 页 · [English](../en/dm-sup-test-6-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-6-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 由于一周有七天，要保证至少五名学生出生在一周中的同一天，至少需要 7 · 4 + 1 = 29 名学生。
@@ -42,7 +44,11 @@
 
 <a id="b7"></a>
 
-(b) $\displaystyle C(n,r)=\frac{n!}{r!(n-r)!}=\frac{n!}{(n-r)!(n-(n-r))!}=C(n,n-r)$
+(b)
+
+$$
+C(n,r)=\frac{n!}{r!(n-r)!}=\frac{n!}{(n-r)!(n-(n-r))!}=C(n,n-r)
+$$
 
 <a id="b8"></a>
 

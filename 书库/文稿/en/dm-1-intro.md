@@ -2,6 +2,8 @@
 
 原版第 25 页 · [中文](../zh/dm-1-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-1-1-q.md#b0) · [样卷 2](dm-sup-test-1-2-q.md#b0) · [题库](dm-sup-bank-1-q.md#b0) · [教学建议](dm-sup-teaching-1.md#b0)
+
 参校 · 中文第 8 版 · 第 1 章　基础：逻辑和证明 · 第 32 页
 
 <a id="b0"></a>

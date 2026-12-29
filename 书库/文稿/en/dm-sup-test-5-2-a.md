@@ -2,6 +2,8 @@
 
 原版第 21 页 · [中文](../zh/dm-sup-test-5-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-5-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> The error is that no basis step has been done.
@@ -16,7 +18,7 @@
 
 <a id="b2"></a>
 
-It follows that <math><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msubsup><mo stretchy="false">(</mo><mn>2</mn><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mi>k</mi></mrow><mrow><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msubsup><mo stretchy="false">(</mo><mn>2</mn><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">−</mo><mo stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msup><mi>k</mi><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>6</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></math>. This completes the proof.
+It follows that $\sum_{j=k+1}^{2(k+1)-1}(2j+1)$ $=\sum_{j=k}^{2k-1}(2j+1)$ $-(2k+1)$ $+(4k+1)$ $+(4k+3)$ $=3k^{2}+6k+3$ $=3(k+1)^{2}$. This completes the proof.
 
 <a id="b3"></a>
 

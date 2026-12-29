@@ -862,19 +862,35 @@ A lattice <em>L</em> is <strong>bounded</strong> if it has both an <strong>upper
 
 <a id="b193"></a>
 
-<strong>a)</strong> <em>x</em> ∨ 1 = 1
+<strong>a)</strong>
+
+$$
+x \lor 1 = 1
+$$
 
 <a id="b194"></a>
 
-<strong>b)</strong> <em>x</em> ∧ 1 = <em>x</em>
+<strong>b)</strong>
+
+$$
+x \land 1 = x
+$$
 
 <a id="b195"></a>
 
-<strong>c)</strong> <em>x</em> ∨ 0 = <em>x</em>
+<strong>c)</strong>
+
+$$
+x \lor 0 = x
+$$
 
 <a id="b196"></a>
 
-<strong>d)</strong> <em>x</em> ∧ 0 = 0
+<strong>d)</strong>
+
+$$
+x \land 0 = 0
+$$
 
 <a id="b197"></a>
 

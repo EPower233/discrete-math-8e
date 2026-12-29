@@ -17,7 +17,7 @@
 <a id="b2"></a>
 
 $$
-p(F\mid B)=\frac{p(B\mid F)p(F)}{p(B\mid F)p(F)+p(B\mid \overline F)p(\overline F)}=\frac{(5/11)(1/2)}{(5/11)(1/2)+(3/7)(1/2)}=\frac{35}{68}
+p(F\mid B)=\frac{p(B\mid F)p(F)}{p(B\mid F)p(F)+p(B\mid \overline F)p(\overline F)}=\frac{\left(\frac{5}{11}\right)\left(\frac{1}{2}\right)}{\left(\frac{5}{11}\right)\left(\frac{1}{2}\right)+\left(\frac{3}{7}\right)\left(\frac{1}{2}\right)}=\frac{35}{68}
 $$
 
 <a id="b3"></a>
@@ -104,7 +104,11 @@ $$
 
 <a id="b19"></a>
 
-<strong>a)</strong> p(E) = p(E | F<sub>1</sub>)p(F<sub>1</sub>) + p(E | F<sub>2</sub>)p(F<sub>2</sub>) = 0.9 · (2/3) + 0.2 · (1/3) = 2/3.
+<strong>a)</strong>
+
+$$
+p(E) = p(E | F_{1})p(F_{1}) + p(E | F_{2})p(F_{2}) = 0.9 \cdot \left(\frac{2}{3}\right) + 0.2 \cdot \left(\frac{1}{3}\right) = \frac{2}{3}.
+$$
 
 <a id="b20"></a>
 
@@ -113,7 +117,7 @@ $$
 <a id="b21"></a>
 
 $$
-p(F_1\mid E)=\frac{p(E\mid F_1)p(F_1)}{p(E\mid F_1)p(F_1)+p(E\mid F_2)p(F_2)}=\frac{0.9\cdot(2/3)}{0.9\cdot(2/3)+0.2\cdot(1/3)}=\frac{0.6}{2/3}=0.9
+p(F_1\mid E)=\frac{p(E\mid F_1)p(F_1)}{p(E\mid F_1)p(F_1)+p(E\mid F_2)p(F_2)}=\frac{0.9\cdot\left(\frac{2}{3}\right)}{0.9\cdot\left(\frac{2}{3}\right)+0.2\cdot\left(\frac{1}{3}\right)}=\frac{0.6}{\frac{2}{3}}=0.9
 $$
 
 <a id="b22"></a>
@@ -125,7 +129,7 @@ $$
 <a id="b23"></a>
 
 $$
-\begin{aligned}p(F_2\mid E)&=\frac{p(E\mid F_2)p(F_2)}{p(E\mid F_1)p(F_1)+p(E\mid F_2)p(F_2)+p(E\mid F_3)p(F_3)}\\&=\frac{(3/8)(1/2)}{(2/7)(1/6)+(3/8)(1/2)+(1/2)(1/3)}=\frac7{15}.\end{aligned}
+\begin{aligned}p(F_2\mid E)&=\frac{p(E\mid F_2)p(F_2)}{p(E\mid F_1)p(F_1)+p(E\mid F_2)p(F_2)+p(E\mid F_3)p(F_3)}\\&=\frac{\left(\frac{3}{8}\right)\left(\frac{1}{2}\right)}{\left(\frac{2}{7}\right)\left(\frac{1}{6}\right)+\left(\frac{3}{8}\right)\left(\frac{1}{2}\right)+\left(\frac{1}{2}\right)\left(\frac{1}{3}\right)}=\frac7{15}.\end{aligned}
 $$
 
 <a id="b24"></a>
@@ -141,7 +145,7 @@ $$
 <a id="b26"></a>
 
 $$
-\begin{aligned}p(C\mid L)&=\frac{p(L\mid C)p(C)}{p(L\mid B)p(B)+p(L\mid C)p(C)+p(L\mid O)p(O)}\\&=\frac{(0.50)(1/3)}{(0.05)(1/3)+(0.50)(1/3)+(0.20)(1/3)}=\frac23.\end{aligned}
+\begin{aligned}p(C\mid L)&=\frac{p(L\mid C)p(C)}{p(L\mid B)p(B)+p(L\mid C)p(C)+p(L\mid O)p(O)}\\&=\frac{(0.50)\left(\frac{1}{3}\right)}{(0.05)\left(\frac{1}{3}\right)+(0.50)\left(\frac{1}{3}\right)+(0.20)\left(\frac{1}{3}\right)}=\frac23.\end{aligned}
 $$
 
 <a id="b27"></a>

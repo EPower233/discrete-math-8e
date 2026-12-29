@@ -1,0 +1,67 @@
+/* Keep short answers in context. Long solutions and the manual retain their own URLs. */
+.related .answer-preview{display:inline-flex;align-items:center;gap:5px;border-radius:5px;padding:4px 8px;font:inherit;color:var(--green)}
+.related .answer-preview:hover,.related .answer-preview:focus-visible{background:var(--mint)}
+#modal.answer-sheet{width:min(94vw,760px);border-radius:12px}
+.answer-sheet .dialog-h h2{line-height:1.45}
+.answer-sheet .dialog-b{overscroll-behavior:contain;scrollbar-gutter:stable}
+.answer-actions{display:flex;justify-content:space-between;align-items:center;padding:13px 20px 15px;gap:10px;font:500 14px var(--sans);border-top:1px solid var(--line)}
+.answer-actions a,.answer-continue{display:inline-flex;align-items:center;gap:6px;color:var(--green)}
+.answer-actions a{padding:6px 10px;background:var(--mint);border-radius:6px}
+.answer-actions button{color:var(--dim)}
+.preview-body{font:var(--size)/var(--lh) var(--reading);color:var(--body);min-height:2em}
+.preview-body[aria-busy=true]{opacity:.5;min-height:4em}
+.preview-item{margin-block:0 .82em;min-width:0}
+.preview-item>.cell{max-width:100%;margin:0;overflow-x:auto;overflow-wrap:anywhere}
+.preview-item :is(pre,code){font-family:var(--mono)}
+.preview-item pre{padding:10px;border-radius:8px;line-height:1.55;background:var(--code)}
+.preview-item img{max-width:100%;height:auto;cursor:default}
+.preview-item a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.preview-item [data-tex]{cursor:zoom-in}
+.preview-item .katex-display{margin:.35em auto}
+.preview-item .table-view{overflow:auto}
+.preview-item table{border-collapse:collapse}
+.preview-item :is(td,th){padding:4px 8px}
+[data-mode=zh] .preview-item.two-texts>.en,[data-mode=en] .preview-item.two-texts>.cn{display:none}
+[data-mode=bi] .preview-item.two-texts>.en+.cn,[data-mode=bi] .preview-item.two-texts>.cn+.en{margin-top:.45em;color:var(--dim)}
+#flow .table-view table[data-records]{display:block;min-width:0;max-width:100%;width:100%;font-size:1em}
+#flow table[data-records]>thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+#flow table[data-records] :is(tbody,tbody tr,tbody td,tbody th){display:block;width:auto;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;background:none;border:0;text-align:start}
+#flow table[data-records] tbody tr{padding:10px 2px;border-bottom:1px solid var(--line)}
+#flow table[data-records] tbody :is(td,th){padding:5px 8px;overflow-x:auto;line-height:1.55;font-size:.96em}
+#flow table[data-records] [data-field]::before{content:attr(data-field);display:block;color:var(--dim);font:600 .84em/1.5 var(--sans);margin-bottom:.15em}
+#flow table[data-records] [data-field]:empty::after{content:"—";color:var(--dim)}
+#flow table[data-records] tbody code{white-space:pre-wrap;word-break:normal}
+@media(max-width:500px){.answer-actions{font-size:13px;padding:11px 14px}.answer-sheet .dialog-b{padding:14px}.answer-sheet .dialog-h h2{font-size:15px}}
+@media print{.answer-sheet,.answer-preview{display:none!important}}
+
+
+/* Local language choice for illustrations with two sets of labels. */
+.figure-language {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--dim);
+  font: 13px/1.4 var(--sans);
+  white-space: nowrap;
+}
+#flow .figure-language { margin: 0 auto 10px }
+.figure-language .pick { min-height: 32px; padding: 4px 11px }
+.figure-language .pick:hover { color: var(--green) }
+.figure-language .pick.chosen { font-weight: 600 }
+@media (max-width: 500px) {
+  #media.lightbox .media-head:has(.figure-language) { flex-wrap: wrap }
+  #media.lightbox .figure-language { flex-basis: 100% }
+  #media.lightbox .figure-language + .push { display: none }
+}
+@media print {
+  .figure-language { display: none !important }
+}
+
+/* On very narrow phones give a preview at least the text measure of the
+   page behind it. Preserve the reader's chosen font and all table cells. */
+@media (max-width: 460px) {
+  #modal.answer-sheet { width: calc(100vw - 8px); max-width: calc(100vw - 8px); }
+  #modal.answer-sheet .dialog-b { padding-inline: 8px; }
+  #modal.answer-sheet .answer-actions { padding-inline: 12px; }
+}

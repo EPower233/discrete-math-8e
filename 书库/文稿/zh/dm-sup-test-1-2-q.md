@@ -2,6 +2,8 @@
 
 原版第 4 页 · [English](../en/dm-sup-test-1-2-q.md) · [目录](../目录.md)
 
+[教材](dm-1-intro.md#b0) · [整卷答案](dm-sup-test-1-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 证明或否证 (p → q) → r 和 p → (q → r) 等价。

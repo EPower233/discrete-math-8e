@@ -2,6 +2,8 @@
 
 原版第 29 页 · [中文](../zh/dm-sup-test-7-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-7-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) The probability that a person chooses all six digits in the correct order is 1/10<sup>6</sup>.
@@ -75,5 +77,5 @@ Thus the answer is
 <a id="b13"></a>
 
 $$
-\frac{85/312}{31/48}=\frac{170}{403}.
+\frac{\frac{85}{312}}{\frac{31}{48}}=\frac{170}{403}.
 $$

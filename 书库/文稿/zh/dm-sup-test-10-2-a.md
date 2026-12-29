@@ -2,6 +2,8 @@
 
 原版第 41 页 · [English](../en/dm-sup-test-10-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-10-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong>

@@ -516,7 +516,7 @@ Size, of sets, [127](dm-2-1.md#b77)
 
 <a id="b128"></a>
 
-S<sub>k</sub>-tree, [843](dm-11-review.md#b88)
+$S_k$-tree, [843](dm-11-review.md#b88)
 
 <a id="b129"></a>
 

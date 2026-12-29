@@ -2,6 +2,8 @@
 
 原版第 54 页 · [English](../en/dm-sup-final-1-q.md) · [目录](../目录.md)
 
+[整卷答案](dm-sup-final-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 证明或反驳以下命题。若 A 和 B 是集合，则 A ∩ (A ∪ B) = A。

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 13 章概览 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-13-intro.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-13-intro"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-13-intro">全书目录</a>
+
+<a class="switch" lang="en" href="../en/dm-13-intro.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 13 章 · 计算建模</h2><a href="dm-13-intro.html" aria-current="page">第 13 章概览</a>
+<a href="dm-13-1.html">13.1 语言与文法</a>
+<a href="dm-13-2.html">13.2 有输出的有限状态机</a>
+<a href="dm-13-3.html">13.3 无输出的有限状态机</a>
+<a href="dm-13-4.html">13.4 语言识别</a>
+<a href="dm-13-5.html">13.5 图灵机</a>
+<a href="dm-13-review.html">第 13 章复习与项目</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-13-intro">← 返回交互阅读版</a>
+<div class="meta">第 13 章 · 计算建模 · 原版第 909 页</div>
+<h1>第 13 章概览</h1>
+<nav class="related"><a href="dm-sup-test-13-1-q.html#b0">样卷 1 →</a><a href="dm-sup-test-13-2-q.html#b0">样卷 2 →</a><a href="dm-sup-bank-13-q.html#b0">题库 →</a><a href="dm-sup-teaching-13.html#b0">教学建议 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">计算机能完成许多任务。给定一项任务，我们会想到两个问题。第一个问题是，能否用计算机完成这项任务？一旦知道第一个问题的答案是肯定的，就可以问第二个问题：如何完成这项任务？计算模型有助于回答这些问题。</p><a class="pair" href="../en/dm-13-intro.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">我们将研究计算模型中用到的三类结构，即文法、有限状态机和图灵机。文法用于生成一种语言中的单词，也用于判断某个单词是否属于一种语言。由文法生成的形式语言既可以为英语等自然语言建模，也可以为 Pascal、Fortran、Prolog、C 和 Java 等程序设计语言建模。特别是，文法在编译器的构造和理论研究中极为重要。我们要讨论的文法最早由美国语言学家诺姆·乔姆斯基于 20 世纪 50 年代使用。</p><a class="pair" href="../en/dm-13-intro.html#b1" lang="en">English</a></div>
+<div class="row k-p" id="b2"><p class="cell">建模时会用到多种有限状态机。所有有限状态机都有一个包含初始状态的状态集、一个输入字母表和一个转移函数。转移函数为每个由一个状态和一个输入组成的有序对指定下一状态。有限状态机的状态使它具备有限的记忆能力。有些有限状态机在每次转移时都产生一个输出符号，可用于为多种机器建模，包括自动售货机、延迟机、二进制加法器和语言识别器。我们还将研究没有输出但有终态的有限状态机。这类机器广泛用于语言识别。能使机器从初始状态转移到某个终态的字符串就是它所识别的字符串。文法和有限状态机这两个概念可以联系起来。我们将刻画有限状态机所能识别的集合，并证明这些集合恰好是某一类文法所能生成的集合。</p><a class="pair" href="../en/dm-13-intro.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">最后，我们将介绍图灵机的概念，说明如何用图灵机识别集合，以及如何用图灵机计算数论函数。我们将讨论丘奇–图灵论题，它断言每一种能按有效步骤完成的计算都能用图灵机实现。我们还将说明如何用图灵机研究某些类别的问题的求解难度。特别地，将介绍如何用图灵机区分易解问题与难解问题，以及可解问题与不可解问题。</p><a class="pair" href="../en/dm-13-intro.html#b3" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-12-review.html" rel="prev"><small>← 上一节</small>第 12 章复习与项目</a><a href="dm-13-1.html" rel="next"><small>下一节 →</small>13.1 语言与文法</a></nav>
+<footer><a href="../index.html#dm-13-intro">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

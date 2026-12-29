@@ -118,7 +118,11 @@ This proves the desired statement, with witnesses k = 1 and C = 3/2.
 
 <a id="b24"></a>
 
-<strong>18.</strong> 1<sup>k</sup> + 2<sup>k</sup> + · · · + n<sup>k</sup> ≤ n<sup>k</sup> + n<sup>k</sup> + · · · + n<sup>k</sup> = n · n<sup>k</sup> = n<sup>k+1</sup>
+<strong>18.</strong>
+
+$$
+1^{k} + 2^{k} + \cdot \cdot \cdot + n^{k} \le n^{k} + n^{k} + \cdot \cdot \cdot + n^{k} = n \cdot n^{k} = n^{k+1}
+$$
 
 [原题](dm-3-2.md#b221)
 
@@ -284,7 +288,27 @@ This proves the desired statement, with witnesses k = 1 and C = 3/2.
 
 <a id="b57"></a>
 
-|f(x)| = |a<sub>n</sub>x<sup>n</sup> + a<sub>n−1</sub>x<sup>n−1</sup> + · · · + a<sub>1</sub>x + a<sub>0</sub>|<br>≤ |a<sub>n</sub>|x<sup>n</sup> + |a<sub>n−1</sub>|x<sup>n−1</sup> + · · · + |a<sub>1</sub>|x + |a<sub>0</sub>|<br>≤ |a<sub>n</sub>|x<sup>n</sup> + |a<sub>n−1</sub>|x<sup>n</sup> + · · · + |a<sub>1</sub>|x<sup>n</sup> + |a<sub>0</sub>|x<sup>n</sup><br>≤ Mx<sup>n</sup> + Mx<sup>n</sup> + · · · + Mx<sup>n</sup> + Mx<sup>n</sup> = Cx<sup>n</sup>
+$$
+|f(x)| = |a_{n}x^{n} + a_{n-1}x^{n-1} + \cdot \cdot \cdot + a_{1}x + a_{0}|
+$$
+
+
+
+$$
+\le |a_{n}|x^{n} + |a_{n-1}|x^{n-1} + \cdot \cdot \cdot + |a_{1}|x + |a_{0}|
+$$
+
+
+
+$$
+\le |a_{n}|x^{n} + |a_{n-1}|x^{n} + \cdot \cdot \cdot + |a_{1}|x^{n} + |a_{0}|x^{n}
+$$
+
+
+
+$$
+\le Mx^{n} + Mx^{n} + \cdot \cdot \cdot + Mx^{n} + Mx^{n} = Cx^{n}
+$$
 
 <a id="b58"></a>
 
@@ -293,7 +317,7 @@ For the other direction, which is a little messier, let k be chosen larger than 
 <a id="b59"></a>
 
 $$
-\begin{aligned}|f(x)|&=|a_n x^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0|\\&=x^n\left|a_n+\frac{a_{n-1}}x+\cdots+\frac{a_1}{x^{n-1}}+\frac{a_0}{x^n}\right|\\&\ge x^n\,|a_n/2|,\end{aligned}
+\begin{aligned}|f(x)|&=|a_n x^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0|\\&=x^n\left|a_n+\frac{a_{n-1}}x+\cdots+\frac{a_1}{x^{n-1}}+\frac{a_0}{x^n}\right|\\&\ge x^n\,\left|\frac{a_n}{2}\right|,\end{aligned}
 $$
 
 <a id="b60"></a>

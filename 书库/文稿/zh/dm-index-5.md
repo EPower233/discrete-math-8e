@@ -516,7 +516,7 @@
 
 <a id="b128"></a>
 
-S<sub>k</sub> 树，[843](dm-11-review.md#b88)
+$S_k$ 树，[843](dm-11-review.md#b88)
 
 <a id="b129"></a>
 

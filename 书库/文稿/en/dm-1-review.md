@@ -452,11 +452,19 @@ Rules of inference for quantified statements.
 
 <a id="b110"></a>
 
-<strong>a)</strong> (¬<em>q</em> ∧ (<em>p</em> → <em>q</em>)) → ¬<em>p</em>
+<strong>a)</strong>
+
+$$
+(\neg q \land (p \to q)) \to \neg p
+$$
 
 <a id="b111"></a>
 
-<strong>b)</strong> ((<em>p</em> ∨ <em>q</em>) ∧ ¬<em>p</em>) → <em>q</em>
+<strong>b)</strong>
+
+$$
+((p \lor q) \land \neg p) \to q
+$$
 
 <a id="b112"></a>
 
@@ -616,27 +624,51 @@ Exercises 13 and 14 are set on the island of knights and knaves described in [Ex
 
 <a id="b142"></a>
 
-<strong>a)</strong> <em>P</em>(4, 5)
+<strong>a)</strong>
+
+$$
+P(4, 5)
+$$
 
 <a id="b143"></a>
 
-<strong>b)</strong> <em>P</em>(2, 4)
+<strong>b)</strong>
+
+$$
+P(2, 4)
+$$
 
 <a id="b144"></a>
 
-<strong>c)</strong> ∀<em>m</em> ∀<em>n P</em>(<em>m, n</em>)
+<strong>c)</strong>
+
+$$
+\forall m \forall n P(m, n)
+$$
 
 <a id="b145"></a>
 
-<strong>d)</strong> ∃<em>m</em> ∀<em>n P</em>(<em>m, n</em>)
+<strong>d)</strong>
+
+$$
+\exists m \forall n P(m, n)
+$$
 
 <a id="b146"></a>
 
-<strong>e)</strong> ∃<em>n</em> ∀<em>m P</em>(<em>m, n</em>)
+<strong>e)</strong>
+
+$$
+\exists n \forall m P(m, n)
+$$
 
 <a id="b147"></a>
 
-<strong>f)</strong> ∀<em>n P</em>(1<em>, n</em>)
+<strong>f)</strong>
+
+$$
+\forall n P(1, n)
+$$
 
 <a id="b148"></a>
 
@@ -678,19 +710,35 @@ Exercises 13 and 14 are set on the island of knights and knaves described in [Ex
 
 <a id="b155"></a>
 
-<strong>a)</strong> ∃<sub>0</sub><em>x</em>(<em>x</em><sup>2</sup> = −1)
+<strong>a)</strong>
+
+$$
+\exists _{0}x(x^{2} = -1)
+$$
 
 <a id="b156"></a>
 
-<strong>b)</strong> ∃<sub>1</sub><em>x</em>(|<em>x</em>| = 0)
+<strong>b)</strong>
+
+$$
+\exists _{1}x(|x| = 0)
+$$
 
 <a id="b157"></a>
 
-<strong>c)</strong> ∃<sub>2</sub><em>x</em>(<em>x</em><sup>2</sup> = 2)
+<strong>c)</strong>
+
+$$
+\exists _{2}x(x^{2} = 2)
+$$
 
 <a id="b158"></a>
 
-<strong>d)</strong> ∃<sub>3</sub><em>x</em>(<em>x</em> = |<em>x</em>|)
+<strong>d)</strong>
+
+$$
+\exists _{3}x(x = |x|)
+$$
 
 <a id="b159"></a>
 
@@ -700,19 +748,35 @@ Exercises 13 and 14 are set on the island of knights and knaves described in [Ex
 
 <a id="b160"></a>
 
-<strong>a)</strong> ∃<sub>0</sub><em>xP</em>(<em>x</em>)
+<strong>a)</strong>
+
+$$
+\exists _{0}xP(x)
+$$
 
 <a id="b161"></a>
 
-<strong>b)</strong> ∃<sub>1</sub><em>xP</em>(<em>x</em>)
+<strong>b)</strong>
+
+$$
+\exists _{1}xP(x)
+$$
 
 <a id="b162"></a>
 
-<strong>c)</strong> ∃<sub>2</sub><em>xP</em>(<em>x</em>)
+<strong>c)</strong>
+
+$$
+\exists _{2}xP(x)
+$$
 
 <a id="b163"></a>
 
-<strong>d)</strong> ∃<sub>3</sub><em>xP</em>(<em>x</em>)
+<strong>d)</strong>
+
+$$
+\exists _{3}xP(x)
+$$
 
 <a id="b164"></a>
 

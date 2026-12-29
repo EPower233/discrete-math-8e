@@ -22,17 +22,35 @@
 
 <a id="b4"></a>
 
-<strong>4. a)</strong> 1 + 2 + 8 + 16 = 27 <strong>b)</strong> 1 + 4 + 16 + 32 + 128 + 512 = 693
+<strong>4. a)</strong>
+
+$$
+1 + 2 + 8 + 16 = 27
+$$
+
+<strong>b)</strong>
+
+$$
+1 + 4 + 16 + 32 + 128 + 512 = 693
+$$
 
 [原题](dm-4-2.md#b157)
 
 <a id="b5"></a>
 
-<strong>c)</strong> 2 + 4 + 8 + 16 + 32 + 128 + 256 + 512 = 958
+<strong>c)</strong>
+
+$$
+2 + 4 + 8 + 16 + 32 + 128 + 256 + 512 = 958
+$$
 
 <a id="b6"></a>
 
-<strong>d)</strong> 1 + 2 + 4 + 8 + 16 + 1024 + 2048 + 4096 + 8192 + 16384 = 31775
+<strong>d)</strong>
+
+$$
+1 + 2 + 4 + 8 + 16 + 1024 + 2048 + 4096 + 8192 + 16384 = 31775
+$$
 
 <a id="b7"></a>
 
@@ -42,19 +60,35 @@
 
 <a id="b8"></a>
 
-<strong>a)</strong> (1111 0111)<sub>2</sub> = (011 110 111)<sub>2</sub> = (367)<sub>8</sub>
+<strong>a)</strong>
+
+$$
+(1111\, 0111)_{2} = (011\,110\,111)_{2} = (367)_{8}
+$$
 
 <a id="b9"></a>
 
-<strong>b)</strong> (1010 1010 1010)<sub>2</sub> = (101 010 101 010)<sub>2</sub> = (5252)<sub>8</sub>
+<strong>b)</strong>
+
+$$
+(1010\, 1010\, 1010)_{2} = (101\,010\,101\,010)_{2} = (5252)_{8}
+$$
 
 <a id="b10"></a>
 
-<strong>c)</strong> (111 0111 0111 0111)<sub>2</sub> = (111 011 101 110 111)<sub>2</sub> = (73567)<sub>8</sub>
+<strong>c)</strong>
+
+$$
+(111\, 0111\, 0111\, 0111)_{2} = (111\,011\,101\,110\,111)_{2} = (73567)_{8}
+$$
 
 <a id="b11"></a>
 
-<strong>d)</strong> (101 0101 0101 0101)<sub>2</sub> = (101 010 101 010 101)<sub>2</sub> = (52525)<sub>8</sub>
+<strong>d)</strong>
+
+$$
+(101\, 0101\, 0101\, 0101)_{2} = (101\,010\,101\,010\,101)_{2} = (52525)_{8}
+$$
 
 <a id="b12"></a>
 
@@ -70,11 +104,31 @@
 
 <a id="b14"></a>
 
-<strong>a)</strong> (1111 0111)<sub>2</sub> = (F7)<sub>16</sub> b) (1010 1010 1010)<sub>2</sub> = (AAA)<sub>16</sub>
+<strong>a)</strong>
+
+$$
+(1111\, 0111)_{2} = (\mathrm{F7})_{16}
+$$
+
+b)
+
+$$
+(1010\, 1010\, 1010)_{2} = (\mathrm{AAA})_{16}
+$$
 
 <a id="b15"></a>
 
-<strong>c)</strong> (111 0111 0111 0111)<sub>2</sub> = (7777)<sub>16</sub> <strong>d)</strong> (101 0101 0101 0101)<sub>2</sub> = (5555)<sub>16</sub>
+<strong>c)</strong>
+
+$$
+(111\, 0111\, 0111\, 0111)_{2} = (7777)_{16}
+$$
+
+<strong>d)</strong>
+
+$$
+(101\, 0101\, 0101\, 0101)_{2} = (5555)_{16}
+$$
 
 <a id="b16"></a>
 
@@ -96,7 +150,9 @@
 
 <a id="b19"></a>
 
-d<sub>0</sub> + d<sub>1</sub> · 8 + d<sub>2</sub> · 8<sup>2</sup> + · · · = d<sub>0</sub> + d<sub>1</sub> · 2<sup>3</sup> + d<sub>2</sub> · 2<sup>6</sup> + · · · .
+$$
+d_{0} + d_{1} \cdot 8 + d_{2} \cdot 8^{2} + \cdot \cdot \cdot = d_{0} + d_{1} \cdot 2^{3} + d_{2} \cdot 2^{6} + \cdot \cdot \cdot .
+$$
 
 <a id="b20"></a>
 
@@ -104,7 +160,15 @@ d<sub>0</sub> + d<sub>1</sub> · 8 + d<sub>2</sub> · 8<sup>2</sup> + · · · =
 
 <a id="b21"></a>
 
-b<sub>00</sub> + 2b<sub>01</sub> + 4b<sub>02</sub> + (b<sub>10</sub> + 2b<sub>11</sub> + 4b<sub>12</sub>) · 2<sup>3</sup> + (b<sub>20</sub> + 2b<sub>21</sub> + 4b<sub>22</sub>) · 2<sup>6</sup> + · · ·<br>= b<sub>00</sub> + 2b<sub>01</sub> + 4b<sub>02</sub> + 2<sup>3</sup>b<sub>10</sub> + 2<sup>4</sup>b<sub>11</sub> + 2<sup>5</sup>b<sub>12</sub> + 2<sup>6</sup>b<sub>20</sub> + 2<sup>6</sup>b<sub>21</sub> + 2<sup>8</sup>b<sub>22</sub> + · · · ,
+$$
+b_{00} + 2b_{01} + 4b_{02} + (b_{10} + 2b_{11} + 4b_{12}) \cdot 2^{3} + (b_{20} + 2b_{21} + 4b_{22}) \cdot 2^{6} + \cdot \cdot \cdot
+$$
+
+
+
+$$
+= b_{00} + 2b_{01} + 4b_{02} + 2^{3}b_{10} + 2^{4}b_{11} + 2^{5}b_{12} + 2^{6}b_{20} + 2^{6}b_{21} + 2^{8}b_{22} + \cdot \cdot \cdot ,
+$$
 
 <a id="b22"></a>
 
@@ -216,7 +280,29 @@ E0000E · BAAA = A,354, CA3,54 C（十进制为 14,680,078 · 47,786 = 701,502,2
 
 <a id="b46"></a>
 
-<strong>30. a)</strong> 5 = 9 − 3 − 1 <strong>b)</strong> 13 = 9 + 3 + 1 <strong>c)</strong> 37 = 27 + 9 + 1 <strong>d)</strong> 79 = 81 − 3 + 1
+<strong>30. a)</strong>
+
+$$
+5 = 9 - 3 - 1
+$$
+
+<strong>b)</strong>
+
+$$
+13 = 9 + 3 + 1
+$$
+
+<strong>c)</strong>
+
+$$
+37 = 27 + 9 + 1
+$$
+
+<strong>d)</strong>
+
+$$
+79 = 81 - 3 + 1
+$$
 
 [原题](dm-4-2.md#b215)
 
@@ -242,25 +328,45 @@ E0000E · BAAA = A,354, CA3,54 C（十进制为 14,680,078 · 47,786 = 701,502,2
 
 <a id="b51"></a>
 
-<strong>36. a)</strong> (a<sub>m</sub>a<sub>m−1</sub> . . . a<sub>1</sub>a<sub>0</sub>0)<sub>b</sub>
+<strong>36. a)</strong>
+
+$$
+(a_{m}a_{m-1} . . . a_{1}a_{0}0)_{b}
+$$
 
 [原题](dm-4-2.md#b233)
 
 <a id="b52"></a>
 
-<strong>b)</strong> (a<sub>m</sub>a<sub>m−1</sub> . . . a<sub>1</sub>a<sub>0</sub>00)<sub>b</sub>
+<strong>b)</strong>
+
+$$
+(a_{m}a_{m-1} . . . a_{1}a_{0}00)_{b}
+$$
 
 <a id="b53"></a>
 
-<strong>c)</strong> (a<sub>m</sub>a<sub>m−1</sub> . . . a<sub>1</sub>)<sub>b</sub>
+<strong>c)</strong>
+
+$$
+(a_{m}a_{m-1} . . . a_{1})_{b}
+$$
 
 <a id="b54"></a>
 
-<strong>d)</strong> (a<sub>m</sub>a<sub>m−1</sub> . . . a<sub>2</sub>)<sub>b</sub>
+<strong>d)</strong>
+
+$$
+(a_{m}a_{m-1} . . . a_{2})_{b}
+$$
 
 <a id="b55"></a>
 
-<strong>38.</strong> $(111\ldots111)_7=\sum _{k=0}^{n-1}1\cdot 7^k=\frac{7^n-1}6$
+<strong>38.</strong>
+
+$$
+(111\ldots111)_7=\sum _{k=0}^{n-1}1\cdot 7^k=\frac{7^n-1}6
+$$
 
 [原题](dm-4-2.md#b239)
 
@@ -342,11 +448,43 @@ E0000E · BAAA = A,354, CA3,54 C（十进制为 14,680,078 · 47,786 = 701,502,2
 
 <a id="b71"></a>
 
-<strong>a)</strong> 2 = 2! <strong>b)</strong> 7 = 3! + 1! <strong>c)</strong> 19 = 3 · 3! + 1! <strong>d)</strong> 87 = 3 · 4! + 2 · 3! + 2! + 1!
+<strong>a)</strong>
+
+$$
+2 = 2!
+$$
+
+<strong>b)</strong>
+
+$$
+7 = 3! + 1!
+$$
+
+<strong>c)</strong>
+
+$$
+19 = 3 \cdot 3! + 1!
+$$
+
+<strong>d)</strong>
+
+$$
+87 = 3 \cdot 4! + 2 \cdot 3! + 2! + 1!
+$$
 
 <a id="b72"></a>
 
-<strong>e)</strong> 1000 = 6! + 2 · 5! + 4! + 2 · 3! + 2 · 2! <strong>f)</strong> 1000000 = 2 · 9! + 6 · 8! + 6 · 7! + 2 · 6! + 5 · 5! + 4! + 2 · 3! + 2 · 2!
+<strong>e)</strong>
+
+$$
+1000 = 6! + 2 \cdot 5! + 4! + 2 \cdot 3! + 2 \cdot 2!
+$$
+
+<strong>f)</strong>
+
+$$
+1000000 = 2 \cdot 9! + 6 \cdot 8! + 6 \cdot 7! + 2 \cdot 6! + 5 \cdot 5! + 4! + 2 \cdot 3! + 2 \cdot 2!
+$$
 
 <a id="b73"></a>
 

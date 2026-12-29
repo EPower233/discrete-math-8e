@@ -2,6 +2,8 @@
 
 原版第 871 页 · [中文](../zh/dm-12-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-12-1-q.md#b0) · [样卷 2](dm-sup-test-12-2-q.md#b0) · [题库](dm-sup-bank-12-q.md#b0) · [教学建议](dm-sup-teaching-12.md#b0)
+
 参校 · 中文第 8 版 · 第 12 章　布尔代数 · 第 747 页
 
 <a id="b0"></a>

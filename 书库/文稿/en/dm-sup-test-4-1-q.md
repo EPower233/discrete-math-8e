@@ -2,6 +2,8 @@
 
 原版第 14 页 · [中文](../zh/dm-sup-test-4-1-q.md) · [目录](../目录.md)
 
+[教材](dm-4-intro.md#b0) · [整卷答案](dm-sup-test-4-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Decide whether 175 ≡ 22 (mod 17).
@@ -22,11 +24,19 @@
 
 <a id="b3"></a>
 
-(a) gcd(203, 101).
+(a)
+
+$$
+\gcd (203, 101).
+$$
 
 <a id="b4"></a>
 
-(b) gcd(34, 21).
+(b)
+
+$$
+\gcd (34, 21).
+$$
 
 <a id="b5"></a>
 

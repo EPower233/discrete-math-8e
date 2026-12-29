@@ -2,6 +2,8 @@
 
 原版第 27 页 · [English](../en/dm-sup-test-7-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-7-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 抛五次硬币有 2<sup>5</sup> 种可能的结果。硬币恰有四次正面朝上的方法数，就是从五次抛掷中选出四次的方法数，共有 C(5, 4) = 5 种。因此，抛五次硬币恰有四次正面朝上的概率为 5/2<sup>5</sup> = 5/32。
@@ -35,5 +37,5 @@
 <a id="b5"></a>
 
 $$
-p(U\mid R)=\frac{p(R\mid U)p(U)}{p(R\mid U)p(U)+p(R\mid\overline{U})p(\overline{U})}=\frac{(6/9)(1/2)}{(6/9)(1/2)+(5/13)(1/2)}=\frac{26}{41}.
+p(U\mid R)=\frac{p(R\mid U)p(U)}{p(R\mid U)p(U)+p(R\mid\overline{U})p(\overline{U})}=\frac{\left(\frac{6}{9}\right)\left(\frac{1}{2}\right)}{\left(\frac{6}{9}\right)\left(\frac{1}{2}\right)+\left(\frac{5}{13}\right)\left(\frac{1}{2}\right)}=\frac{26}{41}.
 $$

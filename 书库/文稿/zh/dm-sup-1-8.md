@@ -148,21 +148,37 @@ $$
 
 <a id="b25"></a>
 
-<strong>42. a)</strong> 16 → 8 → 4 → 2 → 1
+<strong>42. a)</strong>
+
+$$
+16 \to 8 \to 4 \to 2 \to 1
+$$
 
 [原题](dm-1-8.md#b241)
 
 <a id="b26"></a>
 
-<strong>b)</strong> 11 → 34 → 17 → 52 → 26 → 13 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1
+<strong>b)</strong>
+
+$$
+11 \to 34 \to 17 \to 52 \to 26 \to 13 \to 40 \to 20 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1
+$$
 
 <a id="b27"></a>
 
-<strong>c)</strong> 35 → 106 → 53 → 160 → 80 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1
+<strong>c)</strong>
+
+$$
+35 \to 106 \to 53 \to 160 \to 80 \to 40 \to 20 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1
+$$
 
 <a id="b28"></a>
 
-<strong>d)</strong> 113 → 340 → 170 → 85 → 256 → 128 → 64 → 32 → 16 → 8 → 4 → 2 → 1
+<strong>d)</strong>
+
+$$
+113 \to 340 \to 170 \to 85 \to 256 \to 128 \to 64 \to 32 \to 16 \to 8 \to 4 \to 2 \to 1
+$$
 
 <a id="b29"></a>
 

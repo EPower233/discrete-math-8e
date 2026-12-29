@@ -68,13 +68,33 @@
 
 <a id="b11"></a>
 
-<strong>21.</strong> <strong>a)</strong> <em>R</em><sub><em>n</em></sub> = <em>n</em> + <em>R</em><sub><em>n</em></sub><sub>−1</sub>, <em>R</em><sub>0</sub> = 1 <strong>b)</strong> <em>R</em><sub><em>n</em></sub> = <em>n</em>(<em>n</em> + 1)∕2 + 1
+<strong>21.</strong> <strong>a)</strong>
+
+$$
+R_{n} = n + R_{n-1}, R_{0} = 1
+$$
+
+<strong>b)</strong>
+
+$$
+R_{n} = \frac{n(n + 1)}{2} + 1
+$$
 
 [原题](dm-8-1.md#b156)
 
 <a id="b12"></a>
 
-<strong>23.</strong> <strong>a)</strong> <em>S</em><sub><em>n</em></sub> = <em>S</em><sub><em>n</em></sub><sub>−1</sub>+(<em>n</em><sup>2</sup>−<em>n</em>+2)∕2, <em>S</em><sub>0</sub> = 1 <strong>b)</strong> <em>S</em><sub><em>n</em></sub> = (<em>n</em><sup>3</sup>+5<em>n</em>+6)∕6
+<strong>23.</strong> <strong>a)</strong>
+
+$$
+S_{n} = S_{n-1}+\frac{n^{2}-n+2}{2}, S_{0} = 1
+$$
+
+<strong>b)</strong>
+
+$$
+S_{n} = \frac{n^{3}+5n+6}{6}
+$$
 
 [原题](dm-8-1.md#b160)
 
@@ -98,7 +118,17 @@
 
 <a id="b16"></a>
 
-<strong>31.</strong> <strong>a)</strong> <em>C</em><sub>5</sub> = <em>C</em><sub>0</sub><em>C</em><sub>4</sub> + <em>C</em><sub>1</sub><em>C</em><sub>3</sub>+<em>C</em><sub>2</sub><em>C</em><sub>2</sub>+<em>C</em><sub>3</sub><em>C</em><sub>1</sub>+<em>C</em><sub>4</sub><em>C</em><sub>0</sub> = 1⋅14+1⋅5+2⋅2+5⋅1+14⋅1 = 42 <strong>b)</strong> <em>C</em>(10, 5)∕6 = 42
+<strong>31.</strong> <strong>a)</strong>
+
+$$
+C_{5} = C_{0}C_{4} + C_{1}C_{3}+C_{2}C_{2}+C_{3}C_{1}+C_{4}C_{0} = 1\cdot 14+1\cdot 5+2\cdot 2+5\cdot 1+14\cdot 1 = 42
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{C(10, 5)}{6} = 42
+$$
 
 [原题](dm-8-1.md#b177)
 
@@ -156,7 +186,11 @@ Therefore, <em>R</em>(<em>n</em>) is bounded above by $(1+\sqrt{2n}+1)2^{1+\sqrt
 
 <a id="b26"></a>
 
-<strong>49.</strong> <em>a</em><sub><em>n</em></sub> − 2∇<em>a</em><sub><em>n</em></sub> + ∇<sup>2</sup><em>a</em><sub><em>n</em></sub> = <em>a</em><sub><em>n</em></sub> − 2(<em>a</em><sub><em>n</em></sub> − <em>a</em><sub><em>n</em></sub><sub>−1</sub>) + (∇<em>a</em><sub><em>n</em></sub> − ∇<em>a</em><sub><em>n</em></sub><sub>−1</sub>) = −<em>a</em><sub><em>n</em></sub> + 2<em>a</em><sub><em>n</em></sub><sub>−1</sub> + \[(<em>a</em><sub><em>n</em></sub> − <em>a</em><sub><em>n</em></sub><sub>−1</sub>) − (<em>a</em><sub><em>n</em></sub><sub>−1</sub> − <em>a</em><sub><em>n</em></sub><sub>−2</sub>)\] = −<em>a</em><sub><em>n</em></sub> + 2<em>a</em><sub><em>n</em></sub><sub>−1</sub> + (<em>a</em><sub><em>n</em></sub> − 2<em>a</em><sub><em>n</em></sub><sub>−1</sub> + <em>a</em><sub><em>n</em></sub><sub>−2</sub>) = <em>a</em><sub><em>n</em></sub><sub>−2</sub>
+<strong>49.</strong>
+
+$$
+a_{n} - 2\nabla a_{n} + \nabla ^{2}a_{n} = a_{n} - 2(a_{n} - a_{n-1}) + (\nabla a_{n} - \nabla a_{n-1}) = -a_{n} + 2a_{n-1} + [(a_{n} - a_{n-1}) - (a_{n-1} - a_{n-2})] = -a_{n} + 2a_{n-1} + (a_{n} - 2a_{n-1} + a_{n-2}) = a_{n-2}
+$$
 
 [原题](dm-8-1.md#b215)
 
@@ -218,7 +252,47 @@ d) procedure matrix order(m₁, … , m_{n}_{+1}:
 
 <a id="b35"></a>
 
-<strong>3.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = 3 ⋅ 2<sup><em>n</em></sup> <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = 2 <strong>c)</strong> <em>a</em><sub><em>n</em></sub> = 3 ⋅ 2<sup><em>n</em></sup> − 2 ⋅ 3<sup><em>n</em></sup> <strong>d)</strong> <em>a</em><sub><em>n</em></sub> = 6 ⋅ 2<sup><em>n</em></sup> − 2 ⋅ <em>n</em>2<sup><em>n</em></sup> <strong>e)</strong> <em>a</em><sub><em>n</em></sub> = <em>n</em>(−2)<sup><em>n</em></sup><sup>−1</sup> <strong>f)</strong> <em>a</em><sub><em>n</em></sub> = 2<sup><em>n</em></sup> − (−2)<sup><em>n</em></sup> <strong>g)</strong> <em>a</em><sub><em>n</em></sub> = (1∕2)<sup><em>n</em></sup><sup>+1</sup> − (−1∕2)<sup><em>n</em></sup><sup>+1</sup>
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+a_n=3\cdot2^n
+$$
+
+<strong>b)</strong>
+
+$$
+a_n=2
+$$
+
+<strong>c)</strong>
+
+$$
+a_n=3\cdot2^n-2\cdot3^n
+$$
+
+<strong>d)</strong>
+
+$$
+a_n=6\cdot2^n-2\cdot n2^n
+$$
+
+<strong>e)</strong>
+
+$$
+a_n=n(-2)^{n-1}
+$$
+
+<strong>f)</strong>
+
+$$
+a_n=2^n-(-2)^n
+$$
+
+<strong>g)</strong>
+
+$$
+a_n=\left(\frac12\right)^{n+1}-\left(-\frac12\right)^{n+1}
+$$
 
 [原题](dm-8-2.md#b202)
 
@@ -236,13 +310,27 @@ $$
 
 <a id="b38"></a>
 
-<strong>7.</strong> \[2<sup><em>n</em></sup><sup>+1</sup> + (−1)<sup><em>n</em></sup>\]∕3
+<strong>7.</strong>
+
+$$
+\frac{[2^{n+1} + (-1)^{n}]}{3}
+$$
 
 [原题](dm-8-2.md#b220)
 
 <a id="b39"></a>
 
-<strong>9.</strong> <strong>a)</strong> <em>P</em><sub><em>n</em></sub> = 1<em>.</em>2<em>P</em><sub><em>n</em></sub><sub>−1</sub> + 0<em>.</em>45<em>P</em><sub><em>n</em></sub><sub>−2</sub><em>, P</em><sub>0</sub> = 100,000<em>, P</em><sub>1</sub> = 120<em>,</em>000 <strong>b)</strong> <em>P</em><sub><em>n</em></sub> = (250,000∕3)(3∕2)<sup><em>n</em></sup> + (50,000∕3)(−3∕10)<sup><em>n</em></sup>
+<strong>9.</strong> <strong>a)</strong>
+
+$$
+P_n=1.2P_{n-1}+0.45P_{n-2},\quad P_0=100{,}000,\quad P_1=120{,}000
+$$
+
+<strong>b)</strong>
+
+$$
+P_n=\left(\frac{250{,}000}{3}\right)\left(\frac{3}{2}\right)^n+\left(\frac{50{,}000}{3}\right)\left(-\frac{3}{10}\right)^n
+$$
 
 [原题](dm-8-2.md#b224)
 
@@ -254,13 +342,21 @@ $$
 
 <a id="b41"></a>
 
-<strong>13.</strong> <em>a</em><sub><em>n</em></sub> = 8(−1)<sup><em>n</em></sup> − 3(−2)<sup><em>n</em></sup> + 4 ⋅ 3<sup><em>n</em></sup>
+<strong>13.</strong>
+
+$$
+a_{n} = 8(-1)^{n} - 3(-2)^{n} + 4 \cdot 3^{n}
+$$
 
 [原题](dm-8-2.md#b234)
 
 <a id="b42"></a>
 
-<strong>15.</strong> <em>a</em><sub><em>n</em></sub> = 5 + 3(−2)<sup><em>n</em></sup> − 3<sup><em>n</em></sup>
+<strong>15.</strong>
+
+$$
+a_{n} = 5 + 3(-2)^{n} - 3^{n}
+$$
 
 [原题](dm-8-2.md#b236)
 
@@ -272,7 +368,11 @@ $$
 
 <a id="b44"></a>
 
-<strong>19.</strong> <em>a</em><sub><em>n</em></sub> = (<em>n</em><sup>2</sup> + 3<em>n</em> + 5)(−1)<sup><em>n</em></sup>
+<strong>19.</strong>
+
+$$
+a_{n} = (n^{2} + 3n + 5)(-1)^{n}
+$$
 
 [原题](dm-8-2.md#b242)
 
@@ -284,55 +384,163 @@ $$
 
 <a id="b46"></a>
 
-<strong>23.</strong> <strong>a)</strong> 3<em>a</em><sub><em>n</em></sub><sub>−1</sub> + 2<sup><em>n</em></sup> = 3(−2)<sup><em>n</em></sup> + 2<sup><em>n</em></sup> = 2<sup><em>n</em></sup>(−3 + 1) = −2<sup><em>n</em></sup><sup>+1</sup> = <em>a</em><sub><em>n</em></sub> <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = 𝛼3<sup><em>n</em></sup> − 2<sup><em>n</em></sup><sup>+1</sup> <strong>c)</strong> <em>a</em><sub><em>n</em></sub> = 3<sup><em>n</em></sup><sup>+1</sup> − 2<sup><em>n</em></sup><sup>+1</sup>
+<strong>23.</strong> <strong>a)</strong>
+
+$$
+3a_{n-1} + 2^{n} = 3(-2)^{n} + 2^{n} = 2^{n}(-3 + 1) = -2^{n+1} = a_{n}
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n} = \alpha 3^{n} - 2^{n+1}
+$$
+
+<strong>c)</strong>
+
+$$
+a_{n} = 3^{n+1} - 2^{n+1}
+$$
 
 [原题](dm-8-2.md#b246)
 
 <a id="b47"></a>
 
-<strong>25.</strong> <strong>a)</strong> <em>A</em> = −1<em>, B</em> = −7 <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = 𝛼2<sup><em>n</em></sup> − <em>n</em> − 7 <strong>c)</strong> <em>a</em><sub><em>n</em></sub> = 11 ⋅ 2<sup><em>n</em></sup> − <em>n</em> − 7
+<strong>25.</strong> <strong>a)</strong>
+
+$$
+A = -1, B = -7
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n} = \alpha 2^{n} - n - 7
+$$
+
+<strong>c)</strong>
+
+$$
+a_{n} = 11 \cdot 2^{n} - n - 7
+$$
 
 [原题](dm-8-2.md#b254)
 
 <a id="b48"></a>
 
-<strong>27.</strong> <strong>a)</strong> <em>p</em><sub>3</sub><em>n</em><sup>3</sup> + <em>p</em><sub>2</sub><em>n</em><sup>2</sup> + <em>p</em><sub>1</sub><em>n</em> + <em>p</em><sub>0</sub> <strong>b)</strong> <em>n</em><sup>2</sup><em>p</em><sub>0</sub>(−2)<sup><em>n</em></sup> <strong>c)</strong> <em>n</em><sup>2</sup>(<em>p</em><sub>1</sub><em>n</em> + <em>p</em><sub>0</sub>)2<sup><em>n</em></sup> <strong>d)</strong> (<em>p</em><sub>2</sub><em>n</em><sup>2</sup> + <em>p</em><sub>1</sub><em>n</em> + <em>p</em><sub>0</sub>)4<sup><em>n</em></sup> <strong>e)</strong> <em>n</em><sup>2</sup>(<em>p</em><sub>2</sub><em>n</em><sup>2</sup> + <em>p</em><sub>1</sub><em>n</em> + <em>p</em><sub>0</sub>)(−2)<sup><em>n</em></sup> <strong>f)</strong> <em>n</em><sup>2</sup>(<em>p</em><sub>4</sub><em>n</em><sup>4</sup> + <em>p</em><sub>3</sub><em>n</em><sup>3</sup> + <em>p</em><sub>2</sub><em>n</em><sup>2</sup> + <em>p</em><sub>1</sub><em>n</em> + <em>p</em><sub>0</sub>)2<sup><em>n</em></sup> <strong>g)</strong> <em>p</em><sub>0</sub>
+<strong>27.</strong> <strong>a)</strong>
+
+$$
+p_{3}n^{3} + p_{2}n^{2} + p_{1}n + p_{0}
+$$
+
+<strong>b)</strong>
+
+$$
+n^{2}p_{0}(-2)^{n}
+$$
+
+<strong>c)</strong>
+
+$$
+n^{2}(p_{1}n + p_{0})2^{n}
+$$
+
+<strong>d)</strong>
+
+$$
+(p_{2}n^{2} + p_{1}n + p_{0})4^{n}
+$$
+
+<strong>e)</strong>
+
+$$
+n^{2}(p_{2}n^{2} + p_{1}n + p_{0})(-2)^{n}
+$$
+
+<strong>f)</strong>
+
+$$
+n^{2}(p_{4}n^{4} + p_{3}n^{3} + p_{2}n^{2} + p_{1}n + p_{0})2^{n}
+$$
+
+<strong>g)</strong>
+
+$$
+p_{0}
+$$
 
 [原题](dm-8-2.md#b265)
 
 <a id="b49"></a>
 
-<strong>29.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = 𝛼2<sup><em>n</em></sup> + 3<sup><em>n</em></sup><sup>+1</sup> <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = −2 ⋅ 2<sup><em>n</em></sup> + 3<sup><em>n</em></sup><sup>+1</sup>
+<strong>29.</strong> <strong>a)</strong>
+
+$$
+a_{n} = \alpha 2^{n} + 3^{n+1}
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n} = -2 \cdot 2^{n} + 3^{n+1}
+$$
 
 [原题](dm-8-2.md#b275)
 
 <a id="b50"></a>
 
-<strong>31.</strong> <em>a</em><sub><em>n</em></sub> = 𝛼2<sup><em>n</em></sup>+𝛽3<sup><em>n</em></sup>−<em>n</em>⋅2<sup><em>n</em></sup><sup>+1</sup>+3<em>n</em>∕2+21∕4
+<strong>31.</strong>
+
+$$
+a_{n} = \alpha 2^{n}+\beta 3^{n}-n\cdot 2^{n+1}+\frac{3n}{2}+\frac{21}{4}
+$$
 
 [原题](dm-8-2.md#b279)
 
 <a id="b51"></a>
 
-<strong>33.</strong> <em>a</em><sub><em>n</em></sub> = (𝛼+<em>𝛽n</em>+<em>n</em><sup>2</sup>+<em>n</em><sup>3</sup>∕6)2<sup><em>n</em></sup>
+<strong>33.</strong>
+
+$$
+a_{n} = \left(\alpha +\beta n+n^{2}+\frac{n^{3}}{6}\right)2^{n}
+$$
 
 [原题](dm-8-2.md#b281)
 
 <a id="b52"></a>
 
-<strong>35.</strong> <em>a</em><sub><em>n</em></sub> = −4 ⋅ 2<sup><em>n</em></sup> − <em>n</em><sup>2</sup>∕4 − 5<em>n</em>∕2 + 1∕8 + (39∕8)3<sup><em>n</em></sup>
+<strong>35.</strong>
+
+$$
+a_{n} = -4 \cdot 2^{n} - \frac{n^{2}}{4} - \frac{5n}{2} + \frac{1}{8} + \left(\frac{39}{8}\right)3^{n}
+$$
 
 [原题](dm-8-2.md#b283)
 
 <a id="b53"></a>
 
-<strong>37.</strong> <em>a</em><sub><em>n</em></sub> = <em>n</em>(<em>n</em> + 1)(<em>n</em> + 2)∕6
+<strong>37.</strong>
+
+$$
+a_{n} = \frac{n(n + 1)(n + 2)}{6}
+$$
 
 [原题](dm-8-2.md#b285)
 
 <a id="b54"></a>
 
-<strong>39.</strong> <strong>a)</strong> 1, −1<em>, i,</em> −<em>i</em> <strong>b)</strong> $a_{n}=\frac{1}{4}-\frac{1}{4}(-1)^{n}+$ $\frac{2+i}{4}i^{n}+\frac{2-i}{4}(-i)^{n}$
+<strong>39.</strong> <strong>a)</strong>
+
+$$
+1, -1, i, -i
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n}=\frac{1}{4}-\frac{1}{4}(-1)^{n}+ \frac{2+i}{4}i^{n}+\frac{2-i}{4}(-i)^{n}
+$$
 
 [原题](dm-8-2.md#b288)
 
@@ -348,25 +556,53 @@ $\left|f_n-\frac1{\sqrt5}\left(\frac{1+\sqrt5}2\right)^n\right|=\left|\frac1{\sq
 
 <a id="b57"></a>
 
-<strong>43.</strong> <em>a</em><sub><em>n</em></sub> = <em>f</em><sub><em>n</em></sub><sub>−1</sub> +2<em>f</em><sub><em>n</em></sub> −1
+<strong>43.</strong>
+
+$$
+a_{n} = f_{n-1} +2f_{n} -1
+$$
 
 [原题](dm-8-2.md#b299)
 
 <a id="b58"></a>
 
-<strong>45.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = 3<em>a</em><sub><em>n</em></sub><sub>−1</sub> + 4<em>a</em><sub><em>n</em></sub><sub>−2</sub><em>, a</em><sub>0</sub> = 2<em>, a</em><sub>1</sub> = 6 <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = \[4<sup><em>n</em></sup><sup>+1</sup> + (−1)<sup><em>n</em></sup>\]∕5
+<strong>45.</strong> <strong>a)</strong>
+
+$$
+a_{n} = 3a_{n-1} + 4a_{n-2}, a_{0} = 2, a_{1} = 6
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n} = \frac{[4^{n+1} + (-1)^{n}]}{5}
+$$
 
 [原题](dm-8-2.md#b301)
 
 <a id="b59"></a>
 
-<strong>47.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = 2<em>a</em><sub><em>n</em></sub><sub>+1</sub> + (<em>n</em> − 1)10,000 <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = 70,000 ⋅ 2<sup><em>n</em></sup><sup>−1</sup> − 10,000<em>n</em> − 10,000
+<strong>47.</strong> <strong>a)</strong>
+
+$$
+a_{n} = 2a_{n+1} + (n - 1)10, 000
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n} = 70, 000 \cdot 2^{n-1} - 10, 000n - 10, 000
+$$
 
 [原题](dm-8-2.md#b309)
 
 <a id="b60"></a>
 
-<strong>49.</strong> <em>a</em><sub><em>n</em></sub> = 5<em>n</em><sup>2</sup>∕12 + 13<em>n</em>∕12 + 1
+<strong>49.</strong>
+
+$$
+a_{n} = \frac{5n^{2}}{12} + \frac{13n}{12} + 1
+$$
 
 [原题](dm-8-2.md#b321)
 
@@ -378,7 +614,11 @@ $\left|f_n-\frac1{\sqrt5}\left(\frac{1+\sqrt5}2\right)^n\right|=\left|\frac1{\sq
 
 <a id="b62"></a>
 
-<strong>53.</strong> 6<sup><em>n</em></sup> ⋅ 4<sup><em>n</em></sup><sup>−1</sup>∕<em>n</em>
+<strong>53.</strong>
+
+$$
+\frac{6^{n} \cdot 4^{n-1}}{n}
+$$
 
 [原题](dm-8-2.md#b329)
 
@@ -418,13 +658,21 @@ $\left|f_n-\frac1{\sqrt5}\left(\frac{1+\sqrt5}2\right)^n\right|=\left|\frac1{\sq
 
 <a id="b69"></a>
 
-<strong>11.</strong> <em>O</em>(log <em>n</em>)
+<strong>11.</strong>
+
+$$
+O(\log n)
+$$
 
 [原题](dm-8-3.md#b125)
 
 <a id="b70"></a>
 
-<strong>13.</strong> $O(n^{\log_{3}2})$
+<strong>13.</strong>
+
+$$
+O(n^{\log_{3}2})
+$$
 
 [原题](dm-8-3.md#b127)
 
@@ -442,7 +690,17 @@ $\left|f_n-\frac1{\sqrt5}\left(\frac{1+\sqrt5}2\right)^n\right|=\left|\frac1{\sq
 
 <a id="b73"></a>
 
-<strong>19.</strong> <strong>a)</strong> <em>f</em> (<em>n</em>) = <em>f</em> (<em>n</em>∕2) + 2 <strong>b)</strong> <em>O</em>(log <em>n</em>)
+<strong>19.</strong> <strong>a)</strong>
+
+$$
+f (n) = f \left(\frac{n}{2}\right) + 2
+$$
+
+<strong>b)</strong>
+
+$$
+O(\log n)
+$$
 
 [原题](dm-8-3.md#b137)
 
@@ -508,13 +766,21 @@ a) procedure largest sum(a₁, … , a_{n})
 
 <a id="b83"></a>
 
-<strong>35.</strong> $O(n^{\log_{4}5})$
+<strong>35.</strong>
+
+$$
+O(n^{\log_{4}5})
+$$
 
 [原题](dm-8-3.md#b171)
 
 <a id="b84"></a>
 
-<strong>37.</strong> <em>O</em>(<em>n</em><sup>3</sup>)
+<strong>37.</strong>
+
+$$
+O(n^{3})
+$$
 
 [原题](dm-8-3.md#b173)
 
@@ -524,19 +790,97 @@ a) procedure largest sum(a₁, … , a_{n})
 
 <a id="b86"></a>
 
-<strong>1.</strong> <em>f</em> (<em>x</em>) = 2(<em>x</em><sup>6</sup> − 1)∕(<em>x</em> − 1)
+<strong>1.</strong>
+
+$$
+f (x) = \frac{2(x^{6} - 1)}{x - 1}
+$$
 
 [原题](dm-8-4.md#b184)
 
 <a id="b87"></a>
 
-<strong>3.</strong> <strong>a)</strong> <em>f</em> (<em>x</em>) = 2<em>x</em>(1 − <em>x</em><sup>6</sup>)∕(1 − <em>x</em>) <strong>b)</strong> <em>x</em><sup>3</sup>∕(1 − <em>x</em>) <strong>c)</strong> <em>x</em>∕(1 − <em>x</em><sup>3</sup>) <strong>d)</strong> 2∕(1 − 2<em>x</em>) <strong>e)</strong> (1 + <em>x</em>)<sup>7</sup> <strong>f)</strong> 2∕(1+<em>x</em>) <strong>g)</strong> \[1∕(1−<em>x</em>)\]−<em>x</em><sup>2</sup> <strong>h)</strong> <em>x</em><sup>3</sup>∕(1−<em>x</em>)<sup>2</sup>
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+f(x)=\frac{2x(1-x^6)}{1-x}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{x^3}{1-x}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{x}{1-x^3}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{2}{1-2x}
+$$
+
+<strong>e)</strong>
+
+$$
+(1+x)^7
+$$
+
+<strong>f)</strong>
+
+$$
+\frac{2}{1+x}
+$$
+
+<strong>g)</strong>
+
+$$
+\left[\frac1{1-x}\right]-x^2
+$$
+
+<strong>h)</strong>
+
+$$
+\frac{x^3}{(1-x)^2}
+$$
 
 [原题](dm-8-4.md#b187)
 
 <a id="b88"></a>
 
-<strong>5.</strong> <strong>a)</strong> 5∕(1−<em>x</em>) <strong>b)</strong> 1∕(1 − 3<em>x</em>) <strong>c)</strong> 2<em>x</em><sup>3</sup>∕(1 − <em>x</em>) <strong>d)</strong> (3 − <em>x</em>)∕ (1 − <em>x</em>)<sup>2</sup> <strong>e)</strong> (1 + <em>x</em>)<sup>8</sup>
+<strong>5.</strong> <strong>a)</strong>
+
+$$
+\frac{5}{1-x}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{1 - 3x}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{2x^{3}}{1 - x}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{3 - x}{(1 - x)^{2}}
+$$
+
+<strong>e)</strong>
+
+$$
+(1 + x)^{8}
+$$
 
 [原题](dm-8-4.md#b205)
 
@@ -578,7 +922,11 @@ a) procedure largest sum(a₁, … , a_{n})
 
 <a id="b95"></a>
 
-<strong>19.</strong> <em>f</em> (<em>x</em>) = 1∕\[(1 − <em>x</em>)(1 − <em>x</em><sup>2</sup>) (1 − <em>x</em><sup>5</sup>)(1 − <em>x</em><sup>10</sup>)\]
+<strong>19.</strong>
+
+$$
+f (x) = \frac{1}{(1 - x)(1 - x^{2})(1 - x^{5})(1 - x^{10})}
+$$
 
 [原题](dm-8-4.md#b266)
 
@@ -590,7 +938,17 @@ a) procedure largest sum(a₁, … , a_{n})
 
 <a id="b97"></a>
 
-<strong>23.</strong> <strong>a)</strong> <em>x</em><sup>4</sup>(1 + <em>x</em> + <em>x</em><sup>2</sup> + <em>x</em><sup>3</sup>)<sup>2</sup>∕ (1−<em>x</em>) <strong>b)</strong> 6
+<strong>23.</strong> <strong>a)</strong>
+
+$$
+\frac{x^4(1+x+x^2+x^3)^2}{1-x}
+$$
+
+<strong>b)</strong>
+
+$$
+6
+$$
 
 [原题](dm-8-4.md#b270)
 
@@ -631,24 +989,36 @@ a) procedure largest sum(a₁, … , a_{n})
 <a id="b104"></a>
 
 $$
-\begin{array}{lll}\textbf{a)}\enspace G(x)-a_0-a_1x-a_2x^2&\textbf{b)}\enspace G(x^2)&\textbf{c)}\enspace x^4G(x)\\[-7pt]&&\\\textbf{d)}\enspace G(2x)&\textbf{e)}\enspace \displaystyle\int_0^x G(t)dt&\textbf{f)}\enspace G(x)/(1-x)\end{array}
+\begin{array}{lll}\textbf{a)}\enspace G(x)-a_0-a_1x-a_2x^2&\textbf{b)}\enspace G(x^2)&\textbf{c)}\enspace x^4G(x)\\[-7pt]&&\\\textbf{d)}\enspace G(2x)&\textbf{e)}\enspace \displaystyle\int_0^x G(t)dt&\textbf{f)}\enspace \frac{G(x)}{1-x}\end{array}
 $$
 
 <a id="b105"></a>
 
-<strong>35.</strong> <em>a</em><sub><em>k</em></sub> = 2 ⋅ 3<sup><em>k</em></sup> − 1
+<strong>35.</strong>
+
+$$
+a_{k} = 2 \cdot 3^{k} - 1
+$$
 
 [原题](dm-8-4.md#b317)
 
 <a id="b106"></a>
 
-<strong>37.</strong> <em>a</em><sub><em>k</em></sub> = 18 ⋅ 3<sup><em>k</em></sup> − 12 ⋅ 2<sup><em>k</em></sup>
+<strong>37.</strong>
+
+$$
+a_{k} = 18 \cdot 3^{k} - 12 \cdot 2^{k}
+$$
 
 [原题](dm-8-4.md#b319)
 
 <a id="b107"></a>
 
-<strong>39.</strong> <em>a</em><sub><em>k</em></sub> = <em>k</em><sup>2</sup> + 8<em>k</em> + 20 + (6<em>k</em> − 18)2<sup><em>k</em></sup>
+<strong>39.</strong>
+
+$$
+a_{k} = k^{2} + 8k + 20 + (6k - 18)2^{k}
+$$
 
 [原题](dm-8-4.md#b321)
 
@@ -682,7 +1052,29 @@ $$
 
 <a id="b113"></a>
 
-<strong>47.</strong> <strong>a)</strong> 2<em>e</em><sup><em>x</em></sup> <strong>b)</strong> <em>e</em><sup>−</sup><sup><em>x</em></sup> <strong>c)</strong> <em>e</em><sup>3</sup><sup><em>x</em></sup> <strong>d)</strong> <em>xe</em><sup><em>x</em></sup> +<em>e</em><sup><em>x</em></sup>
+<strong>47.</strong> <strong>a)</strong>
+
+$$
+2e^{x}
+$$
+
+<strong>b)</strong>
+
+$$
+e^{-x}
+$$
+
+<strong>c)</strong>
+
+$$
+e^{3x}
+$$
+
+<strong>d)</strong>
+
+$$
+xe^{x} +e^{x}
+$$
 
 [原题](dm-8-4.md#b343)
 
@@ -700,13 +1092,21 @@ $$
 
 <a id="b116"></a>
 
-<strong>53.</strong> $\frac1{1-x}\cdot\frac1{1-x^2}\cdot\frac1{1-x^3}\ \cdots$
+<strong>53.</strong>
+
+$$
+\frac1{1-x}\cdot\frac1{1-x^2}\cdot\frac1{1-x^3}\ \cdots
+$$
 
 [原题](dm-8-4.md#b382)
 
 <a id="b117"></a>
 
-<strong>55.</strong> (1+<em>x</em>)(1+<em>x</em>)<sup>2</sup>(1+<em>x</em>)<sup>3</sup> ⋯
+<strong>55.</strong>
+
+$$
+(1+x)(1+x)^{2}(1+x)^{3} \cdots
+$$
 
 [原题](dm-8-4.md#b384)
 
@@ -740,7 +1140,17 @@ $$
 
 <a id="b123"></a>
 
-<strong>61.</strong> <strong>a)</strong> <em>G</em>(<em>x</em>) = <em>p</em><sup><em>m</em></sup>∕(1 − <em>qx</em>)<sup><em>m</em></sup> <strong>b)</strong> <em>V</em>(<em>x</em>) = <em>mq</em>∕<em>p</em><sup>2</sup>
+<strong>61.</strong> <strong>a)</strong>
+
+$$
+G(x) = \frac{p^{m}}{(1 - qx)^{m}}
+$$
+
+<strong>b)</strong>
+
+$$
+V(x) = \frac{mq}{p^{2}}
+$$
 
 [原题](dm-8-4.md#b397)
 
@@ -810,25 +1220,41 @@ $$
 
 <a id="b135"></a>
 
-<strong>21.</strong> |<em>A</em><sub>1</sub> ∪ <em>A</em><sub>2</sub> ∪ <em>A</em><sub>3</sub> ∪ <em>A</em><sub>4</sub> ∪ <em>A</em><sub>5</sub>| = |<em>A</em><sub>1</sub>| + |<em>A</em><sub>2</sub>| + |<em>A</em><sub>3</sub>| + |<em>A</em><sub>4</sub>| + |<em>A</em><sub>5</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>3</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>4</sub>|−|<em>A</em><sub>1</sub> ∩<em>A</em><sub>5</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>3</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>4</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>5</sub>|−|<em>A</em><sub>3</sub> ∩<em>A</em><sub>4</sub>|− |<em>A</em><sub>3</sub> ∩ <em>A</em><sub>5</sub>| − |<em>A</em><sub>4</sub> ∩ <em>A</em><sub>5</sub>| + |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ <em>A</em><sub>3</sub>| + |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ <em>A</em><sub>4</sub>| + |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩<em>A</em><sub>5</sub>|+|<em>A</em><sub>1</sub> ∩<em>A</em><sub>3</sub> ∩<em>A</em><sub>4</sub>|+|<em>A</em><sub>1</sub> ∩<em>A</em><sub>3</sub> ∩<em>A</em><sub>5</sub>|+|<em>A</em><sub>1</sub> ∩<em>A</em><sub>4</sub> ∩<em>A</em><sub>5</sub>|+|<em>A</em><sub>2</sub> ∩ <em>A</em><sub>3</sub> ∩<em>A</em><sub>4</sub>|+|<em>A</em><sub>2</sub> ∩<em>A</em><sub>3</sub> ∩<em>A</em><sub>5</sub>|+|<em>A</em><sub>2</sub> ∩<em>A</em><sub>4</sub> ∩<em>A</em><sub>5</sub>|+|<em>A</em><sub>3</sub> ∩<em>A</em><sub>4</sub> ∩<em>A</em><sub>5</sub>|−|<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩<em>A</em><sub>3</sub> ∩<em>A</em><sub>4</sub>|−|<em>A</em><sub>1</sub> ∩<em>A</em><sub>2</sub> ∩<em>A</em><sub>3</sub> ∩<em>A</em><sub>5</sub>|−|<em>A</em><sub>1</sub> ∩<em>A</em><sub>2</sub> ∩<em>A</em><sub>4</sub> ∩<em>A</em><sub>5</sub>|−|<em>A</em><sub>1</sub> ∩ <em>A</em><sub>3</sub> ∩ <em>A</em><sub>4</sub> ∩ <em>A</em><sub>5</sub>| − |<em>A</em><sub>2</sub> ∩ <em>A</em><sub>3</sub> ∩ <em>A</em><sub>4</sub> ∩ <em>A</em><sub>5</sub>| + |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ <em>A</em><sub>3</sub> ∩ <em>A</em><sub>4</sub> ∩ <em>A</em><sub>5</sub>|
+<strong>21.</strong>
+
+$$
+|A_{1} \cup A_{2} \cup A_{3} \cup A_{4} \cup A_{5}| = |A_{1}| + |A_{2}| + |A_{3}| + |A_{4}| + |A_{5}| - |A_{1} \cap A_{2}| - |A_{1} \cap A_{3}| - |A_{1} \cap A_{4}|-|A_{1} \cap A_{5}|-|A_{2} \cap A_{3}|-|A_{2} \cap A_{4}|-|A_{2} \cap A_{5}|-|A_{3} \cap A_{4}|- |A_{3} \cap A_{5}| - |A_{4} \cap A_{5}| + |A_{1} \cap A_{2} \cap A_{3}| + |A_{1} \cap A_{2} \cap A_{4}| + |A_{1} \cap A_{2} \cap A_{5}|+|A_{1} \cap A_{3} \cap A_{4}|+|A_{1} \cap A_{3} \cap A_{5}|+|A_{1} \cap A_{4} \cap A_{5}|+|A_{2} \cap A_{3} \cap A_{4}|+|A_{2} \cap A_{3} \cap A_{5}|+|A_{2} \cap A_{4} \cap A_{5}|+|A_{3} \cap A_{4} \cap A_{5}|-|A_{1} \cap A_{2} \cap A_{3} \cap A_{4}|-|A_{1} \cap A_{2} \cap A_{3} \cap A_{5}|-|A_{1} \cap A_{2} \cap A_{4} \cap A_{5}|-|A_{1} \cap A_{3} \cap A_{4} \cap A_{5}| - |A_{2} \cap A_{3} \cap A_{4} \cap A_{5}| + |A_{1} \cap A_{2} \cap A_{3} \cap A_{4} \cap A_{5}|
+$$
 
 [原题](dm-8-5.md#b94)
 
 <a id="b136"></a>
 
-<strong>23.</strong> |<em>A</em><sub>1</sub> ∪ <em>A</em><sub>2</sub> ∪ <em>A</em><sub>3</sub> ∪ <em>A</em><sub>4</sub> ∪ <em>A</em><sub>5</sub> ∪ <em>A</em><sub>6</sub>| = |<em>A</em><sub>1</sub>| + |<em>A</em><sub>2</sub>| + |<em>A</em><sub>3</sub>| + |<em>A</em><sub>4</sub>| + |<em>A</em><sub>5</sub>| + |<em>A</em><sub>6</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>3</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>4</sub>| − |<em>A</em><sub>1</sub> ∩ <em>A</em><sub>5</sub>| − |<em>A</em><sub>1</sub> ∩<em>A</em><sub>6</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>3</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>4</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>5</sub>|−|<em>A</em><sub>2</sub> ∩<em>A</em><sub>6</sub>|−|<em>A</em><sub>3</sub> ∩ <em>A</em><sub>4</sub>| − |<em>A</em><sub>3</sub> ∩ <em>A</em><sub>5</sub>| − |<em>A</em><sub>3</sub> ∩ <em>A</em><sub>6</sub>| − |<em>A</em><sub>4</sub> ∩ <em>A</em><sub>5</sub>| − |<em>A</em><sub>4</sub> ∩ <em>A</em><sub>6</sub>| − |<em>A</em><sub>5</sub> ∩ <em>A</em><sub>6</sub>|
+<strong>23.</strong>
+
+$$
+|A_{1} \cup A_{2} \cup A_{3} \cup A_{4} \cup A_{5} \cup A_{6}| = |A_{1}| + |A_{2}| + |A_{3}| + |A_{4}| + |A_{5}| + |A_{6}| - |A_{1} \cap A_{2}| - |A_{1} \cap A_{3}| - |A_{1} \cap A_{4}| - |A_{1} \cap A_{5}| - |A_{1} \cap A_{6}|-|A_{2} \cap A_{3}|-|A_{2} \cap A_{4}|-|A_{2} \cap A_{5}|-|A_{2} \cap A_{6}|-|A_{3} \cap A_{4}| - |A_{3} \cap A_{5}| - |A_{3} \cap A_{6}| - |A_{4} \cap A_{5}| - |A_{4} \cap A_{6}| - |A_{5} \cap A_{6}|
+$$
 
 [原题](dm-8-5.md#b96)
 
 <a id="b137"></a>
 
-<strong>25.</strong> <em>p</em>(<em>E</em><sub>1</sub> ∪ <em>E</em><sub>2</sub> ∪ <em>E</em><sub>3</sub>) = <em>p</em>(<em>E</em><sub>1</sub>) + <em>p</em>(<em>E</em><sub>2</sub>) + <em>p</em>(<em>E</em><sub>3</sub>) − <em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub>) − <em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>3</sub>) − <em>p</em>(<em>E</em><sub>2</sub> ∩ <em>E</em><sub>3</sub>) + <em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∩ <em>E</em><sub>3</sub>)
+<strong>25.</strong>
+
+$$
+p(E_{1} \cup E_{2} \cup E_{3}) = p(E_{1}) + p(E_{2}) + p(E_{3}) - p(E_{1} \cap E_{2}) - p(E_{1} \cap E_{3}) - p(E_{2} \cap E_{3}) + p(E_{1} \cap E_{2} \cap E_{3})
+$$
 
 [原题](dm-8-5.md#b98)
 
 <a id="b138"></a>
 
-<strong>27.</strong> 4972∕71,295
+<strong>27.</strong>
+
+$$
+\frac{4972}{71{,}295}
+$$
 
 [原题](dm-8-5.md#b100)
 
@@ -840,7 +1266,11 @@ $$
 
 <a id="b140"></a>
 
-<strong>31.</strong> $p\left(\bigcup\nolimits_{i=1}^{n} E_i\right)=\sum\nolimits_{1\le i\le n}p(E_i)-\sum\nolimits_{1\le i<j\le n}p(E_i\cap E_j)+$ $\sum\nolimits_{1\le i<j<k\le n}p(E_i\cap E_j\cap E_k)-\cdots+(-1)^{n+1}p\left(\bigcap\nolimits_{i=1}^{n}E_i\right)$
+<strong>31.</strong>
+
+$$
+p\left(\bigcup\nolimits_{i=1}^{n} E_i\right)=\sum\nolimits_{1\le i\le n}p(E_i)-\sum\nolimits_{1\le i<j\le n}p(E_i\cap E_j)+ \sum\nolimits_{1\le i<j<k\le n}p(E_i\cap E_j\cap E_k)-\cdots+(-1)^{n+1}p\left(\bigcap\nolimits_{i=1}^{n}E_i\right)
+$$
 
 [原题](dm-8-5.md#b104)
 
@@ -892,7 +1322,35 @@ $$
 
 <a id="b149"></a>
 
-<strong>15.</strong> <strong>a)</strong> <em>D</em><sub>100</sub>∕100! <strong>b)</strong> 100<em>D</em><sub>99</sub>∕100! <strong>c)</strong> <em>C</em>(100,2)∕100! <strong>d)</strong> 0 <strong>e)</strong> 1∕100!
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+\frac{D_{100}}{100!}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{100D_{99}}{100!}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{C(100,2)}{100!}
+$$
+
+<strong>d)</strong>
+
+$$
+0
+$$
+
+<strong>e)</strong>
+
+$$
+\frac{1}{100!}
+$$
 
 [原题](dm-8-6.md#b113)
 
@@ -916,7 +1374,11 @@ $$
 
 <a id="b153"></a>
 
-<strong>23.</strong> $\phi(n)=n-\sum\nolimits_{i=1}^{m}\frac{n}{p_i}+\sum\nolimits_{1\le i<j\le m}\frac{n}{p_i p_j}-\cdots\pm\frac{n}{p_1p_2\cdots p_m}=$ $n\prod^{m}_{i=1}\Big(a-\frac{1}{p_{i}}\Big)$
+<strong>23.</strong>
+
+$$
+\phi(n)=n-\sum\nolimits_{i=1}^{m}\frac{n}{p_i}+\sum\nolimits_{1\le i<j\le m}\frac{n}{p_i p_j}-\cdots\pm\frac{n}{p_1p_2\cdots p_m}= n\prod^{m}_{i=1}\Big(a-\frac{1}{p_{i}}\Big)
+$$
 
 [原题](dm-8-6.md#b130)
 
@@ -946,13 +1408,57 @@ $$
 
 <a id="b158"></a>
 
-<strong>3.</strong> <strong>a)</strong> <em>M</em><sub><em>n</em></sub> = <em>M</em><sub><em>n</em></sub><sub>−1</sub> + 160,000 <strong>b)</strong> <em>M</em><sub>1</sub> = 186,000 <strong>c)</strong> <em>M</em><sub><em>n</em></sub> = 160,000<em>n</em> + 26,000 <strong>d)</strong> <em>T</em><sub><em>n</em></sub> = <em>T</em><sub><em>n</em></sub><sub>−1</sub> + 160,000<em>n</em> + 26,000 <strong>e)</strong> <em>T</em><sub><em>n</em></sub> = 80,000<em>n</em><sup>2</sup> + 106,000<em>n</em>
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+M_{n} = M_{n-1} + 160, 000
+$$
+
+<strong>b)</strong>
+
+$$
+M_{1} = 186, 000
+$$
+
+<strong>c)</strong>
+
+$$
+M_{n} = 160, 000n + 26, 000
+$$
+
+<strong>d)</strong>
+
+$$
+T_{n} = T_{n-1} + 160, 000n + 26, 000
+$$
+
+<strong>e)</strong>
+
+$$
+T_{n} = 80, 000n^{2} + 106, 000n
+$$
 
 [原题](dm-8-review.md#b67)
 
 <a id="b159"></a>
 
-<strong>5.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = <em>a</em><sub><em>n</em></sub><sub>−2</sub> + <em>a</em><sub><em>n</em></sub><sub>−3</sub> <strong>b)</strong> <em>a</em><sub>1</sub> = 0, <em>a</em><sub>2</sub> = 1, <em>a</em><sub>3</sub> = 1 <strong>c)</strong> <em>a</em><sub>12</sub> = 12
+<strong>5.</strong> <strong>a)</strong>
+
+$$
+a_{n} = a_{n-2} + a_{n-3}
+$$
+
+<strong>b)</strong>
+
+$$
+a_{1} = 0, a_{2} = 1, a_{3} = 1
+$$
+
+<strong>c)</strong>
+
+$$
+a_{12} = 12
+$$
 
 [原题](dm-8-review.md#b77)
 
@@ -964,19 +1470,31 @@ $$
 
 <a id="b161"></a>
 
-<strong>9.</strong> <em>a</em><sub><em>n</em></sub> = 2<sup><em>n</em></sup>
+<strong>9.</strong>
+
+$$
+a_{n} = 2^{n}
+$$
 
 [原题](dm-8-review.md#b89)
 
 <a id="b162"></a>
 
-<strong>11.</strong> <em>a</em><sub><em>n</em></sub> = 2 + 4<em>n</em>∕3 + <em>n</em><sup>2</sup>∕2 + <em>n</em><sup>3</sup>∕6
+<strong>11.</strong>
+
+$$
+a_{n} = 2 + \frac{4n}{3} + \frac{n^{2}}{2} + \frac{n^{3}}{6}
+$$
 
 [原题](dm-8-review.md#b91)
 
 <a id="b163"></a>
 
-<strong>13.</strong> <em>a</em><sub><em>n</em></sub> = <em>a</em><sub><em>n</em></sub><sub>−2</sub> +<em>a</em><sub><em>n</em></sub><sub>−3</sub>
+<strong>13.</strong>
+
+$$
+a_{n} = a_{n-2} +a_{n-3}
+$$
 
 [原题](dm-8-review.md#b93)
 
@@ -1009,19 +1527,31 @@ return L(m, n)
 
 <a id="b167"></a>
 
-<strong>19.</strong> <em>f</em> (<em>n</em>) = (4<em>n</em><sup>2</sup> − 1)∕3
+<strong>19.</strong>
+
+$$
+f (n) = \frac{4n^{2} - 1}{3}
+$$
 
 [原题](dm-8-review.md#b106)
 
 <a id="b168"></a>
 
-<strong>21.</strong> <em>O</em>(<em>n</em><sup>4</sup>)
+<strong>21.</strong>
+
+$$
+O(n^{4})
+$$
 
 [原题](dm-8-review.md#b108)
 
 <a id="b169"></a>
 
-<strong>23.</strong> <em>O</em>(<em>n</em>)
+<strong>23.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-8-review.md#b110)
 
@@ -1039,7 +1569,11 @@ return L(m, n)
 
 <a id="b172"></a>
 
-<strong>29.</strong> Δ(<em>a</em><sub><em>n</em></sub><em>b</em><sub><em>n</em></sub>) = <em>a</em><sub><em>n</em></sub><sub>+1</sub><em>b</em><sub><em>n</em></sub><sub>+1</sub>− <em>a</em><sub><em>n</em></sub><em>b</em><sub><em>n</em></sub> = <em>a</em><sub><em>n</em></sub><sub>+1</sub>(<em>b</em><sub><em>n</em></sub><sub>+1</sub> − <em>b</em><sub><em>n</em></sub>) + <em>b</em><sub><em>n</em></sub>(<em>a</em><sub><em>n</em></sub><sub>+1</sub> − <em>a</em><sub><em>n</em></sub>) = <em>a</em><sub><em>n</em></sub><sub>+1</sub>Δ<em>b</em><sub><em>n</em></sub> + <em>b</em><sub><em>n</em></sub>Δ<em>a</em><sub><em>n</em></sub>
+<strong>29.</strong>
+
+$$
+\Delta (a_{n}b_{n}) = a_{n+1}b_{n+1}- a_{n}b_{n} = a_{n+1}(b_{n+1} - b_{n}) + b_{n}(a_{n+1} - a_{n}) = a_{n+1}\Delta b_{n} + b_{n}\Delta a_{n}
+$$
 
 [原题](dm-8-review.md#b126)
 
@@ -1075,12 +1609,20 @@ return L(m, n)
 
 <a id="b178"></a>
 
-<strong>41.</strong> <em>D</em><sub><em>n</em></sub><sub>−1</sub>∕(<em>n</em> − 1)!
+<strong>41.</strong>
+
+$$
+\frac{D_{n-1}}{(n - 1)!}
+$$
 
 [原题](dm-8-review.md#b151)
 
 <a id="b179"></a>
 
-<strong>43.</strong> 11∕32
+<strong>43.</strong>
+
+$$
+\frac{11}{32}
+$$
 
 [原题](dm-8-review.md#b153)

@@ -342,15 +342,27 @@ For Exercises 3 and 4, let <em>G</em> = (<em>V, T, S, P</em>) be the context-fre
 
 <a id="b82"></a>
 
-<strong>a)</strong> (())
+<strong>a)</strong>
+
+$$
+(())
+$$
 
 <a id="b83"></a>
 
-<strong>b)</strong> ()(())
+<strong>b)</strong>
+
+$$
+()(())
+$$
 
 <a id="b84"></a>
 
-<strong>c)</strong> ((()()))
+<strong>c)</strong>
+
+$$
+((()()))
+$$
 
 <a id="b85"></a>
 
@@ -388,19 +400,35 @@ A context-free grammar is <strong>ambiguous</strong> if there is a word in <em>L
 
 <a id="b91"></a>
 
-<strong>a)</strong> <em>A</em>(<em>B</em> ∪ <em>C</em>) = <em>AB</em> ∪ <em>AC</em>
+<strong>a)</strong>
+
+$$
+A(B \cup C) = AB \cup AC
+$$
 
 <a id="b92"></a>
 
-<strong>b)</strong> <em>A</em>(<em>B</em> ∩ <em>C</em>) = <em>AB</em> ∩ <em>AC</em>
+<strong>b)</strong>
+
+$$
+A(B \cap C) = AB \cap AC
+$$
 
 <a id="b93"></a>
 
-<strong>c)</strong> (<em>AB</em>)<em>C</em> = <em>A</em>(<em>BC</em>)
+<strong>c)</strong>
+
+$$
+(AB)C = A(BC)
+$$
 
 <a id="b94"></a>
 
-<strong>d)</strong> (<em>A</em> ∪ <em>B</em>)<sup>∗</sup> = <em>A</em><sup>∗</sup> ∪ <em>B</em><sup>∗</sup>
+<strong>d)</strong>
+
+$$
+(A \cup B)^{\ast } = A^{\ast } \cup B^{\ast }
+$$
 
 <a id="b95"></a>
 
@@ -410,7 +438,7 @@ A context-free grammar is <strong>ambiguous</strong> if there is a word in <em>L
 
 <a id="b96"></a>
 
-<strong>10.</strong> What set of strings with symbols in the set {0, 1, 2} is represented by the regular expression (<strong>2</strong><sup><strong>∗</strong></sup>)(<strong>0</strong> ∪ (<strong>12</strong><sup><strong>∗</strong></sup>))<sup><strong>∗</strong></sup>?
+<strong>10.</strong> What set of strings with symbols in the set {0, 1, 2} is represented by the regular expression $(2^{\ast})(0\cup (12^{\ast}))^{\ast}$?
 
 [题解](dm-sup-13-supp.md#b7)
 
@@ -430,27 +458,51 @@ The <strong>star height</strong> <em>h</em>(<strong>E</strong>) of a regular exp
 
 <a id="b100"></a>
 
-<strong>a) 0</strong><sup><strong>∗</strong></sup><strong>1</strong>
+<strong>a)</strong>
+
+$$
+0^{\ast}1
+$$
 
 <a id="b101"></a>
 
-<strong>b) 0</strong><sup><strong>∗</strong></sup><strong>1</strong><sup><strong>∗</strong></sup>
+<strong>b)</strong>
+
+$$
+0^{\ast}1^{\ast}
+$$
 
 <a id="b102"></a>
 
-<strong>c)</strong> (<strong>0</strong><sup><strong>∗</strong></sup><strong>01</strong>)<sup><strong>∗</strong></sup>
+<strong>c)</strong>
+
+$$
+(0^{\ast}01)^{\ast}
+$$
 
 <a id="b103"></a>
 
-<strong>d) ((0</strong><sup><strong>∗</strong></sup><strong>1</strong>)<sup><strong>∗</strong></sup>)<sup><strong>∗</strong></sup>
+<strong>d)</strong>
+
+$$
+((0^{\ast}1)^{\ast})^{\ast}
+$$
 
 <a id="b104"></a>
 
-<strong>e)</strong> (<strong>010</strong><sup><strong>∗</strong></sup>)(<strong>1</strong><sup><strong>∗</strong></sup><strong>01</strong><sup>∗</sup>)<sup><strong>∗</strong></sup>((<strong>01</strong>)<sup><strong>∗</strong></sup>(<strong>10</strong>)<sup><strong>∗</strong></sup>)<sup><strong>∗</strong></sup>
+<strong>e)</strong>
+
+$$
+(010^{\ast})(1^{\ast}01^{\ast})^{\ast}((01)^{\ast}(10)^{\ast})^{\ast}
+$$
 
 <a id="b105"></a>
 
-<strong>f)</strong> (((((<strong>0</strong><sup><strong>∗</strong></sup>)<strong>1</strong>)<sup><strong>∗</strong></sup><strong>0</strong>)<sup><strong>∗</strong></sup>)<strong>1</strong>)<sup><strong>∗</strong></sup>
+<strong>f)</strong>
+
+$$
+(((((0^{\ast})1)^{\ast}0)^{\ast})1)^{\ast}
+$$
 
 <a id="b106"></a>
 
@@ -460,15 +512,27 @@ The <strong>star height</strong> <em>h</em>(<strong>E</strong>) of a regular exp
 
 <a id="b107"></a>
 
-<strong>a)</strong> (<strong>0</strong><sup><strong>∗</strong></sup><strong>1</strong><sup><strong>∗</strong></sup>)<sup><strong>∗</strong></sup>
+<strong>a)</strong>
+
+$$
+(0^{\ast}1^{\ast})^{\ast}
+$$
 
 <a id="b108"></a>
 
-<strong>b)</strong> (<strong>0</strong>(<strong>01</strong><sup><strong>∗</strong></sup><strong>0</strong>)<sup><strong>∗</strong></sup>)<sup><strong>∗</strong></sup>
+<strong>b)</strong>
+
+$$
+(0(01^{\ast}0)^{\ast})^{\ast}
+$$
 
 <a id="b109"></a>
 
-<strong>c)</strong> (<strong>0</strong><sup><strong>∗</strong></sup> ∪ (<strong>01</strong>)<sup><strong>∗</strong></sup> ∪ <strong>1</strong><sup><strong>∗</strong></sup>)<sup><strong>∗</strong></sup>
+<strong>c)</strong>
+
+$$
+(0^{\ast}\cup (01)^{\ast}\cup 1^{\ast})^{\ast}
+$$
 
 <a id="b110"></a>
 
@@ -566,15 +630,27 @@ The <strong>star height</strong> <em>h</em>(<strong>E</strong>) of a regular exp
 
 <a id="b129"></a>
 
-<strong>a) 0</strong><sup><strong>∗</strong></sup>(<strong>10</strong>)<sup><strong>∗</strong></sup>
+<strong>a)</strong>
+
+$$
+0^{\ast}(10)^{\ast}
+$$
 
 <a id="b130"></a>
 
-<strong>b)</strong> (<strong>01</strong> ∪ <strong>111</strong>)<sup><strong>∗</strong></sup><strong>10</strong><sup><strong>∗</strong></sup>(<strong>0</strong> ∪ <strong>1</strong>)
+<strong>b)</strong>
+
+$$
+(01\cup 111)^{\ast}10^{\ast}(0\cup 1)
+$$
 
 <a id="b131"></a>
 
-<strong>c)</strong> (<strong>001</strong> ∪ (<strong>11</strong>)<sup><strong>∗</strong></sup>)<sup><strong>∗</strong></sup>
+<strong>c)</strong>
+
+$$
+(001\cup (11)^{\ast})^{\ast}
+$$
 
 <a id="b132"></a>
 

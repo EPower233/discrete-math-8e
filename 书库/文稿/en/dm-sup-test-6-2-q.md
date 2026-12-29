@@ -2,6 +2,8 @@
 
 原版第 24 页 · [中文](../zh/dm-sup-test-6-2-q.md) · [目录](../目录.md)
 
+[教材](dm-6-intro.md#b0) · [整卷答案](dm-sup-test-6-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> How many students must be in a class to guarantee that at least five were born on the same day of the week?

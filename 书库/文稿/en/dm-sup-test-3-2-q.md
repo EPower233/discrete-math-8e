@@ -2,6 +2,8 @@
 
 原版第 12 页 · [中文](../zh/dm-sup-test-3-2-q.md) · [目录](../目录.md)
 
+[教材](dm-3-intro.md#b0) · [整卷答案](dm-sup-test-3-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) Describe an algorithm for finding the second largest integer in a sequence of distinct integers.

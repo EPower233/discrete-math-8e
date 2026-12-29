@@ -22,7 +22,7 @@
 
 <a id="b3"></a>
 
-<strong>8.</strong> 这个有向多重图有 4 个顶点和 8 条边。各顶点的入度和出度为 deg<sup>−</sup>(a) = 2、deg<sup>+</sup>(a) = 2、deg<sup>−</sup>(b) = 3、deg<sup>+</sup>(b) = 4、deg<sup>−</sup>(c) = 2、deg<sup>+</sup>(c) = 1、deg<sup>−</sup>(d) = 1 和 deg<sup>+</sup>(d) = 1。
+<strong>8.</strong> 这个有向多重图有 4 个顶点和 8 条边。各顶点的入度和出度为 $\deg^{-}(a) = 2$、$\deg^{+}(a) = 2$、$\deg^{-}(b) = 3$、$\deg^{+}(b) = 4$、$\deg^{-}(c) = 2$、$\deg^{+}(c) = 1$、$\deg^{-}(d) = 1$ 和 $\deg^{+}(d) = 1$。
 
 [原题](dm-10-2.md#b182)
 

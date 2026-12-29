@@ -2,6 +2,8 @@
 
 原版第 40–44 页 · [English](../en/dm-sup-bank-4-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-4-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 49 秒
@@ -88,43 +90,71 @@
 
 <a id="b14"></a>
 
-<strong>15.</strong> 2<sup>10</sup>
+<strong>15.</strong>
+
+$$
+2^{10}
+$$
 
 [原题](dm-sup-bank-4-q.md#b15)
 
 <a id="b15"></a>
 
-<strong>16.</strong> 5<sup>2</sup> · 41
+<strong>16.</strong>
+
+$$
+5^{2} \cdot 41
+$$
 
 [原题](dm-sup-bank-4-q.md#b16)
 
 <a id="b16"></a>
 
-<strong>17.</strong> 2 · 3 · 5 · 7 · 11 · 13 · 17
+<strong>17.</strong>
+
+$$
+2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 \cdot 17
+$$
 
 [原题](dm-sup-bank-4-q.md#b17)
 
 <a id="b17"></a>
 
-<strong>18.</strong> 7 · 13 · 97
+<strong>18.</strong>
+
+$$
+7 \cdot 13 \cdot 97
+$$
 
 [原题](dm-sup-bank-4-q.md#b18)
 
 <a id="b18"></a>
 
-<strong>19.</strong> 11<sup>2</sup> · 13 · 29
+<strong>19.</strong>
+
+$$
+11^{2} \cdot 13 \cdot 29
+$$
 
 [原题](dm-sup-bank-4-q.md#b19)
 
 <a id="b19"></a>
 
-<strong>20.</strong> 3 · 7 · 11 · 13 · 37
+<strong>20.</strong>
+
+$$
+3 \cdot 7 \cdot 11 \cdot 13 \cdot 37
+$$
 
 [原题](dm-sup-bank-4-q.md#b20)
 
 <a id="b20"></a>
 
-<strong>21.</strong> 1, 3, 7, 9, 11, 13, 17, 19, 21, 23, 27, 29
+<strong>21.</strong>
+
+$$
+1, 3, 7, 9, 11, 13, 17, 19, 21, 23, 27, 29
+$$
 
 [原题](dm-sup-bank-4-q.md#b21)
 
@@ -136,7 +166,11 @@
 
 <a id="b22"></a>
 
-<strong>23.</strong> 2<sup>89</sup>
+<strong>23.</strong>
+
+$$
+2^{89}
+$$
 
 [原题](dm-sup-bank-4-q.md#b23)
 
@@ -148,7 +182,11 @@
 
 <a id="b24"></a>
 
-<strong>25.</strong> 2<sup>346</sup>
+<strong>25.</strong>
+
+$$
+2^{346}
+$$
 
 [原题](dm-sup-bank-4-q.md#b25)
 
@@ -250,7 +288,11 @@
 
 <a id="b41"></a>
 
-<strong>42.</strong> 2, 3, 6
+<strong>42.</strong>
+
+$$
+2, 3, 6
+$$
 
 [原题](dm-sup-bank-4-q.md#b42)
 
@@ -262,13 +304,21 @@
 
 <a id="b43"></a>
 
-<strong>44.</strong> 3, 7, 11, 15, . . . , −1, −5, −9, . . .
+<strong>44.</strong>
+
+$$
+3, 7, 11, 15, . . . , -1, -5, -9, . . .
+$$
 
 [原题](dm-sup-bank-4-q.md#b44)
 
 <a id="b44"></a>
 
-<strong>45.</strong> 0, ±7, ±14, . . .
+<strong>45.</strong>
+
+$$
+0, ±7, ±14, . . .
+$$
 
 [原题](dm-sup-bank-4-q.md#b45)
 
@@ -286,7 +336,11 @@
 
 <a id="b47"></a>
 
-<strong>48.</strong> −1, 34
+<strong>48.</strong>
+
+$$
+-1, 34
+$$
 
 [原题](dm-sup-bank-4-q.md#b48)
 
@@ -298,7 +352,11 @@
 
 <a id="b49"></a>
 
-<strong>50.</strong> −23
+<strong>50.</strong>
+
+$$
+-23
+$$
 
 [原题](dm-sup-bank-4-q.md#b50)
 
@@ -466,61 +524,101 @@
 
 <a id="b77"></a>
 
-<strong>78.</strong> (1011 1001)<sub>2</sub>
+<strong>78.</strong>
+
+$$
+(1011\, 1001)_{2}
+$$
 
 [原题](dm-sup-bank-4-q.md#b81)
 
 <a id="b78"></a>
 
-<strong>79.</strong> (1100 1010 1011)<sub>2</sub>
+<strong>79.</strong>
+
+$$
+(1100\, 1010\, 1011)_{2}
+$$
 
 [原题](dm-sup-bank-4-q.md#b82)
 
 <a id="b79"></a>
 
-<strong>80.</strong> (53)<sub>8</sub>
+<strong>80.</strong>
+
+$$
+(53)_{8}
+$$
 
 [原题](dm-sup-bank-4-q.md#b83)
 
 <a id="b80"></a>
 
-<strong>81.</strong> (3274)<sub>8</sub>
+<strong>81.</strong>
+
+$$
+(3274)_{8}
+$$
 
 [原题](dm-sup-bank-4-q.md#b84)
 
 <a id="b81"></a>
 
-<strong>82.</strong> (1001 0110)<sub>2</sub>, (1 0001 1111 1001)<sub>2</sub>
+<strong>82.</strong>
+
+$$
+(1001\, 0110)_{2}, (1\, 0001\, 1111\, 1001)_{2}
+$$
 
 [原题](dm-sup-bank-4-q.md#b86)
 
 <a id="b82"></a>
 
-<strong>83.</strong> (1110 0011 0011)<sub>2</sub>, (11 0010 0100 0101 0110 0100)<sub>2</sub>
+<strong>83.</strong>
+
+$$
+(1110\, 0011\, 0011)_{2}, (11\, 0010\, 0100\, 0101\, 0110\, 0100)_{2}
+$$
 
 [原题](dm-sup-bank-4-q.md#b87)
 
 <a id="b83"></a>
 
-<strong>84.</strong> (1101)<sub>3</sub>, (110121)<sub>3</sub>
+<strong>84.</strong>
+
+$$
+(1101)_{3}, (110121)_{3}
+$$
 
 [原题](dm-sup-bank-4-q.md#b89)
 
 <a id="b84"></a>
 
-<strong>85.</strong> (111121)<sub>3</sub>, (1200022001)<sub>3</sub>
+<strong>85.</strong>
+
+$$
+(111121)_{3}, (1200022001)_{3}
+$$
 
 [原题](dm-sup-bank-4-q.md#b90)
 
 <a id="b85"></a>
 
-<strong>86.</strong> (1215)<sub>8</sub>, (304364)<sub>8</sub>
+<strong>86.</strong>
+
+$$
+(1215)_{8}, (304364)_{8}
+$$
 
 [原题](dm-sup-bank-4-q.md#b92)
 
 <a id="b86"></a>
 
-<strong>87.</strong> (11662)<sub>8</sub>, (27736250)<sub>8</sub>
+<strong>87.</strong>
+
+$$
+(11662)_{8}, (27736250)_{8}
+$$
 
 [原题](dm-sup-bank-4-q.md#b93)
 
@@ -646,25 +744,41 @@
 
 <a id="b107"></a>
 
-<strong>108.</strong> 620 · (−2) + 140 · 9
+<strong>108.</strong>
+
+$$
+620 \cdot (-2) + 140 \cdot 9
+$$
 
 [原题](dm-sup-bank-4-q.md#b120)
 
 <a id="b108"></a>
 
-<strong>109.</strong> 662 · (−5) + 414 · 8
+<strong>109.</strong>
+
+$$
+662 \cdot (-5) + 414 \cdot 8
+$$
 
 [原题](dm-sup-bank-4-q.md#b121)
 
 <a id="b109"></a>
 
-<strong>110.</strong> 18 · (−9) + 84 · 2
+<strong>110.</strong>
+
+$$
+18 \cdot (-9) + 84 \cdot 2
+$$
 
 [原题](dm-sup-bank-4-q.md#b122)
 
 <a id="b110"></a>
 
-<strong>111.</strong> 120 · 4 + 450 · (−1)
+<strong>111.</strong>
+
+$$
+120 \cdot 4 + 450 \cdot (-1)
+$$
 
 [原题](dm-sup-bank-4-q.md#b123)
 
@@ -682,13 +796,21 @@
 
 <a id="b113"></a>
 
-<strong>114.</strong> 7 + 9k
+<strong>114.</strong>
+
+$$
+7 + 9k
+$$
 
 [原题](dm-sup-bank-4-q.md#b126)
 
 <a id="b114"></a>
 
-<strong>115.</strong> 5 + 11k
+<strong>115.</strong>
+
+$$
+5 + 11k
+$$
 
 [原题](dm-sup-bank-4-q.md#b127)
 
@@ -814,7 +936,11 @@
 
 <a id="b135"></a>
 
-<strong>136.</strong> 2, 17, 3
+<strong>136.</strong>
+
+$$
+2, 17, 3
+$$
 
 [原题](dm-sup-bank-4-q.md#b149)
 
@@ -856,7 +982,11 @@
 
 <a id="b142"></a>
 
-<strong>143.</strong> f(x) = 9x + 15
+<strong>143.</strong>
+
+$$
+f(x) = 9x + 15
+$$
 
 [原题](dm-sup-bank-4-q.md#b156)
 
@@ -910,13 +1040,21 @@
 
 <a id="b151"></a>
 
-<strong>152.</strong> (7<sup>12</sup>)<sup>25</sup> <strong>mod</strong> 67 = 59
+<strong>152.</strong>
+
+$$
+(7^{12})^{25} \bmod  67 = 59
+$$
 
 [原题](dm-sup-bank-4-q.md#b165)
 
 <a id="b152"></a>
 
-<strong>153.</strong> (79<sup>236</sup>)<sup>334</sup> <strong>mod</strong> 431 = 353
+<strong>153.</strong>
+
+$$
+(79^{236})^{334} \bmod  431 = 353
+$$
 
 [原题](dm-sup-bank-4-q.md#b166)
 

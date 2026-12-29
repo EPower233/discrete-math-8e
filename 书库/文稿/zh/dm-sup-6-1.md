@@ -182,13 +182,21 @@
 
 <a id="b37"></a>
 
-<strong>28.</strong> 10<sup>3</sup>26<sup>3</sup> + 26<sup>3</sup>10<sup>3</sup> = 35,152,000
+<strong>28.</strong>
+
+$$
+10^{3}26^{3} + 26^{3}10^{3} = 35, 152, 000
+$$
 
 [原题](dm-6-1.md#b211)
 
 <a id="b38"></a>
 
-<strong>30.</strong> 26<sup>3</sup>10<sup>3</sup> + 26<sup>4</sup>10<sup>2</sup> = 63,273,600
+<strong>30.</strong>
+
+$$
+26^{3}10^{3} + 26^{4}10^{2} = 63, 273, 600
+$$
 
 [原题](dm-6-1.md#b213)
 
@@ -234,7 +242,29 @@
 
 <a id="b48"></a>
 
-<strong>a)</strong> 2<sup>10</sup> = 1024 <strong>b)</strong> 3<sup>10</sup> = 59,049 <strong>c)</strong> 4<sup>10</sup> = 1,048,576 <strong>d)</strong> 5<sup>10</sup> = 9,765,625
+<strong>a)</strong>
+
+$$
+2^{10} = 1024
+$$
+
+<strong>b)</strong>
+
+$$
+3^{10} = 59, 049
+$$
+
+<strong>c)</strong>
+
+$$
+4^{10} = 1, 048, 576
+$$
+
+<strong>d)</strong>
+
+$$
+5^{10} = 9, 765, 625
+$$
 
 <a id="b49"></a>
 
@@ -250,7 +280,29 @@
 
 <a id="b51"></a>
 
-<strong>a)</strong> 2<sup>5</sup> = 32 <strong>b)</strong> 3<sup>5</sup> = 243 <strong>c)</strong> 6<sup>5</sup> = 7776 <strong>d)</strong> 10<sup>5</sup> = 100,000
+<strong>a)</strong>
+
+$$
+2^{5} = 32
+$$
+
+<strong>b)</strong>
+
+$$
+3^{5} = 243
+$$
+
+<strong>c)</strong>
+
+$$
+6^{5} = 7776
+$$
+
+<strong>d)</strong>
+
+$$
+10^{5} = 100, 000
+$$
 
 <a id="b52"></a>
 

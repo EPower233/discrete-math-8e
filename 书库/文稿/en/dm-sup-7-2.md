@@ -102,7 +102,9 @@
 
 <a id="b21"></a>
 
-p(E<sub>1</sub> ∩ E<sub>2</sub> ∩ · · · ∩ E<sub>n</sub>) ≥ p(E<sub>1</sub>) + p(E<sub>2</sub>) + · · · + p(E<sub>n</sub>) − (n − 1)
+$$
+p(E_{1} \cap E_{2} \cap \cdot \cdot \cdot \cap E_{n}) \ge p(E_{1}) + p(E_{2}) + \cdot \cdot \cdot + p(E_{n}) - (n - 1)
+$$
 
 <a id="b22"></a>
 
@@ -110,7 +112,9 @@ Now let E = E<sub>1</sub> ∩ E<sub>2</sub> ∩ · · · ∩ E<sub>n</sub> and l
 
 <a id="b23"></a>
 
-p(E<sub>1</sub> ∩ E<sub>2</sub> ∩ · · · ∩ E<sub>n</sub> ∩ E<sub>n+1</sub>) ≥ p(E<sub>1</sub> ∩ E<sub>2</sub> ∩ · · · ∩ E<sub>n</sub>) + p(E<sub>n+1</sub>) − 1 .
+$$
+p(E_{1} \cap E_{2} \cap \cdot \cdot \cdot \cap E_{n} \cap E_{n+1}) \ge p(E_{1} \cap E_{2} \cap \cdot \cdot \cdot \cap E_{n}) + p(E_{n+1}) - 1 .
+$$
 
 <a id="b24"></a>
 
@@ -118,7 +122,15 @@ Substituting from the inductive hypothesis we have
 
 <a id="b25"></a>
 
-p(E<sub>1</sub> ∩ E<sub>2</sub> ∩ · · · ∩ E<sub>n</sub> ∩ E<sub>n+1</sub>) ≥ p(E<sub>1</sub>) + p(E<sub>2</sub>) + · · · + p(E<sub>n</sub>) − (n − 1) + p(E<sub>n+1</sub>) − 1<br>= p(E<sub>1</sub>) + p(E<sub>2</sub>) + · · · + p(E<sub>n</sub>) + p(E<sub>n+1</sub>) − ((n + 1) − 1) ,
+$$
+p(E_{1} \cap E_{2} \cap \cdot \cdot \cdot \cap E_{n} \cap E_{n+1}) \ge p(E_{1}) + p(E_{2}) + \cdot \cdot \cdot + p(E_{n}) - (n - 1) + p(E_{n+1}) - 1
+$$
+
+
+
+$$
+= p(E_{1}) + p(E_{2}) + \cdot \cdot \cdot + p(E_{n}) + p(E_{n+1}) - ((n + 1) - 1) ,
+$$
 
 <a id="b26"></a>
 
@@ -186,7 +198,9 @@ since each person after the first must have a different birth day-of-the-week fr
 
 <a id="b39"></a>
 
-n · 1460 · 1456 · · · (1468 − 4n)
+$$
+n \cdot 1460 \cdot 1456 \cdot \cdot \cdot (1468 - 4n)
+$$
 
 <a id="b40"></a>
 
@@ -194,7 +208,9 @@ ways in all. The other case is that in which there is no leap-day birthday. Then
 
 <a id="b41"></a>
 
-1460 · 1456 · · · (1464 − 4n) .
+$$
+1460 \cdot 1456 \cdot \cdot \cdot (1464 - 4n) .
+$$
 
 <a id="b42"></a>
 
@@ -286,7 +302,9 @@ $$
 
 <a id="b60"></a>
 
-0.6 + 0.16 − 0.6 · 0.16 = 0.664 .
+$$
+0.6 + 0.16 - 0.6 \cdot 0.16 = 0.664 .
+$$
 
 <a id="b61"></a>
 
@@ -304,7 +322,9 @@ Therefore the answer is
 
 <a id="b64"></a>
 
-<math style="padding-block:.18em"><mfrac><mn>1</mn><mrow><mn>2</mn></mrow></mfrac><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mn>9</mn></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>10</mn></mrow></msup></mrow></mfrac><mo lspace=".1em" rspace=".1em">+</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>19</mn></mrow></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><mn>2</mn></mrow></mfrac><mo lspace=".1em" rspace=".1em">·</mo><mo stretchy="false">(</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mn>9</mn></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>10</mn></mrow></msup></mrow></mfrac><mo lspace=".1em" rspace=".1em">+</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>19</mn></mrow></msup></mrow></mfrac><mo stretchy="false">)</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mn>9</mn></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>11</mn></mrow></msup></mrow></mfrac><mo lspace=".1em" rspace=".1em">+</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>19</mn></mrow></msup></mrow></mfrac></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">−</mo><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mrow><mn>20</mn></mrow></msup></mrow></mfrac><mo>.</mo></math>
+$$
+\frac{1}{2}+1-\frac{1}{2^{9}}\quad -\frac{1}{2^{10}}+\frac{1}{2^{19}}\quad -\frac{1}{2}\cdot (1-\frac{1}{2^{9}}\quad -\frac{1}{2^{10}}+\frac{1}{2^{19}})\quad =1-\frac{1}{2^{9}}\quad +\frac{1}{2^{11}}+\frac{1}{2^{19}}\quad -\frac{1}{2^{20}}.
+$$
 
 <a id="b65"></a>
 
@@ -314,7 +334,9 @@ Therefore the answer is
 
 <a id="b66"></a>
 
-b(k; n, p) = C(n, k)p<sup>k</sup>(1 − p)<sup>n−k</sup> .
+$$
+b(k; n, p) = C(n, k)p^{k}(1 - p)^{n-k} .
+$$
 
 <a id="b67"></a>
 

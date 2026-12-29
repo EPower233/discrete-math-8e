@@ -2,6 +2,8 @@
 
 原版第 13 页 · [中文](../zh/dm-sup-test-3-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-3-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) We first compare the first and second integers in the sequence a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>, setting the value of the variable <em>firstmax</em> equal to the larger, and the value of the variable <em>secondmax</em> equal to the smaller. For each successive integer a<sub>i</sub> in the sequence, i = 3, 4, . . . , n, we first compare it to <em>firstmax</em>. If a<sub>i</sub> &gt; <em>firstmax</em>, then we make the assignments <em>secondmax</em>:= <em>firstmax</em> and <em>firstmax</em>:= a<sub>i</sub>. Otherwise, we compare a<sub>i</sub> to <em>secondmax</em>, and if a<sub>i</sub> &gt; <em>secondmax</em>, then we make the assignment <em>secondmax</em>:= a<sub>i</sub>. At the end of this procedure the value of <em>secondmax</em> will be the second largest integer in the sequence.

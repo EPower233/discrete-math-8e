@@ -2,6 +2,8 @@
 
 原版第 30 页 · [中文](../zh/dm-sup-test-8-1-q.md) · [目录](../目录.md)
 
+[教材](dm-8-intro.md#b0) · [整卷答案](dm-sup-test-8-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Find a recurrence relation and initial condition for the number of fruit flies in a jar if there are 12 flies initially and every week there are six times as many flies in the jar as there were the previous week.

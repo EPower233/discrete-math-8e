@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="520" height="377" viewBox="0 0 520 377" role="img" aria-labelledby="title desc">
+<title id="title">Inorder traversal</title>
+<desc id="desc">Traverse the first subtree, visit root r, then traverse the remaining subtrees.</desc>
+<style>
+svg { --ink:#292824; --blue:#087eb4; fill:var(--ink) }
+@media (prefers-color-scheme:dark) { svg { --ink:#e9e7df; --blue:#64c9fc } }
+text { font:20px "Times New Roman","Liberation Serif","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif; text-anchor:middle }
+.math { font-family:"Times New Roman","Liberation Serif",serif; font-style:italic }
+.blue { fill:var(--blue) }
+.edges { stroke:var(--ink); stroke-width:1.6; fill:none; stroke-linejoin:round; stroke-linecap:round }
+text {font-size:20px} .math {font-size:21px} tspan[baseline-shift] {font-size:14px}
+</style>
+<g class="edges" >
+<line x1="228" y1="51" x2="73" y2="185" data-edge="r-T1"/>
+<line x1="228" y1="51" x2="216" y2="185" data-edge="r-T2"/>
+<line x1="228" y1="51" x2="447" y2="185" data-edge="r-Tn"/>
+</g><circle cx="228" cy="51" r="4.6"/><text x="228" y="32" class="math">r</text><text x="371" y="57"><tspan class="blue">Step 2:</tspan> Visit <tspan class="math">r</tspan></text><text x="430" y="116" class="blue">Inorder traversal</text><ellipse class="edges" cx="73" cy="225" rx="33" ry="40"/><text x="73" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="73" y="294" class="blue">Step 1:</text><text x="73" y="320">Visit <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="73" y="351">in inorder</text>
+<ellipse class="edges" cx="216" cy="225" rx="33" ry="40"/><text x="216" y="231" class="blue"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text><text x="216" y="294" class="blue">Step 3:</text><text x="216" y="320">Visit <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text><text x="216" y="351">in inorder</text>
+<ellipse class="edges" cx="447" cy="225" rx="33" ry="40"/><text x="447" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14" class="math">n</tspan></text><text x="447" y="294" class="blue">Step <tspan class="math">n</tspan> + 1:</text><text x="447" y="320">Visit <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14" class="math">n</tspan></text><text x="447" y="351">in inorder</text><text x="333" y="230" class="blue">· · ·</text>
+</svg>

@@ -2,6 +2,8 @@
 
 原版第 59–62 页 · [English](../en/dm-sup-bank-7-q.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0) · [题库答案](dm-sup-bank-7-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 从一副普通的 52 张扑克牌中抽出一张，抽到 A 的概率是多少？

@@ -2,6 +2,8 @@
 
 原版第 973–975 页 · [中文](../zh/dm-app-2.md) · [目录](../目录.md)
 
+[教学建议](dm-sup-teaching-a.md#b5)
+
 参校 · 中文第 8 版 · 附录 B 指数与对数函数 · 第 838 页
 
 <a id="b0"></a>
@@ -18,7 +20,9 @@ Let <em>n</em> be a positive integer, and let <em>b</em> be a fixed positive rea
 
 <a id="b3"></a>
 
-<em>f</em><sub><em>b</em></sub>(<em>n</em>) = <em>b</em><sup><em>n</em></sup> = <em>b</em> ⋅ <em>b</em> ⋅ <em>b</em> ⋅ ⋯ ⋅ <em>b</em><em>,</em>
+$$
+f_{b}(n) = b^{n} = b \cdot b \cdot b \cdot \cdots \cdot b,
+$$
 
 <a id="b4"></a>
 
@@ -42,7 +46,11 @@ Two of the important properties satisfied by exponential functions are given in 
 
 <a id="b9"></a>
 
-2\. (<em>b</em><sup><em>x</em></sup>)<sup><em>y</em></sup> = <em>b</em><sup><em>xy</em></sup>.
+2\.
+
+$$
+(b^{x})^{y} = b^{xy}.
+$$
 
 <a id="b10"></a>
 
@@ -58,7 +66,9 @@ Suppose that <em>b</em> is a real number with <em>b &gt;</em> 1. Then the expone
 
 <a id="b13"></a>
 
-$b^{\log_{b}x}=x$<em>.</em>
+$$
+b^{\log_{b}x}=x.
+$$
 
 <a id="b14"></a>
 
@@ -70,7 +80,9 @@ From the definition, it follows that
 
 <a id="b16"></a>
 
-log<sub><em>b</em></sub><em>b</em><sup><em>x</em></sup> = <em>x</em><em>.</em>
+$$
+\log _{b}b^{x} = x.
+$$
 
 <a id="b17"></a>
 
@@ -102,11 +114,15 @@ We give several important properties of logarithms in [Theorem 2](dm-app-2.md#b2
 
 <a id="b24"></a>
 
-$b^{\log_b x+\log_b y}=b^{\log_b x}b^{\log_b y}$
+$$
+b^{\log_b x+\log_b y}=b^{\log_b x}b^{\log_b y}
+$$
 
 <a id="b25"></a>
 
-= <em>xy</em><em>.</em>
+$$
+= xy.
+$$
 
 <a id="b26"></a>
 
@@ -114,11 +130,15 @@ To prove part 2, it suffices to show that $b^{y\log_{b}x}=x^{y}$. By part 2 of [
 
 <a id="b27"></a>
 
-$b^{y\log_{b}x}=(b^{\log_{b}x})^{y}$
+$$
+b^{y\log_{b}x}=(b^{\log_{b}x})^{y}
+$$
 
 <a id="b28"></a>
 
-= <em>x</em><sup><em>y</em></sup><em>.</em>
+$$
+= x^{y}.
+$$
 
 <a id="b29"></a>
 
@@ -130,7 +150,9 @@ The following theorem relates logarithms to two different bases.
 
 <a id="b31"></a>
 
-log<sub><em>a</em></sub> <em>x</em> = log<sub><em>b</em></sub> <em>x</em>∕log<sub><em>b</em></sub> <em>a</em><em>.</em>
+$$
+\log _{a} x = \frac{\log _{b} x}{\log _{b} a}.
+$$
 
 <a id="b32"></a>
 
@@ -138,7 +160,9 @@ log<sub><em>a</em></sub> <em>x</em> = log<sub><em>b</em></sub> <em>x</em>∕log<
 
 <a id="b33"></a>
 
-$b^{\log_{a}x\cdot\log_{b}a}=x$<em>.</em>
+$$
+b^{\log_{a}x\cdot\log_{b}a}=x.
+$$
 
 <a id="b34"></a>
 
@@ -146,15 +170,21 @@ By part 2 of [Theorem 1](dm-app-2.md#b7), we have
 
 <a id="b35"></a>
 
-$b^{\log_a x\,\cdot\,\log_b a}=(b^{\log_b a})^{\log_a x}$
+$$
+b^{\log_a x\,\cdot\,\log_b a}=(b^{\log_b a})^{\log_a x}
+$$
 
 <a id="b36"></a>
 
-$=a^{\log_{a}x}$
+$$
+=a^{\log_{a}x}
+$$
 
 <a id="b37"></a>
 
-= <em>x</em><em>.</em>
+$$
+= x.
+$$
 
 <a id="b38"></a>
 
@@ -166,7 +196,7 @@ This completes the proof.
 
 <a id="b40"></a>
 
-<strong>FIGURE 2</strong> <strong>The graph of</strong> <strong><em>f</em></strong><strong>(</strong><strong><em>x</em></strong><strong>)</strong> <strong>=</strong> <strong>𝐥𝐨𝐠</strong> <strong><em>x</em></strong><strong>.</strong>
+<strong>FIGURE 2</strong> <strong>The graph of</strong> $\boldsymbol{f(x)=\log x}$<strong>.</strong>
 
 <a id="b41"></a>
 
@@ -188,15 +218,27 @@ The graph of the function <em>f</em> (<em>x</em>) = log <em>x</em> is displayed 
 
 <a id="b45"></a>
 
-<strong>a)</strong> 2 ⋅ 2<sup>2</sup>
+<strong>a)</strong>
+
+$$
+2 \cdot 2^{2}
+$$
 
 <a id="b46"></a>
 
-<strong>b)</strong> (2<sup>2</sup>)<sup>3</sup>
+<strong>b)</strong>
+
+$$
+(2^{2})^{3}
+$$
 
 <a id="b47"></a>
 
-<strong>c)</strong> $2^{(2^{2})}$
+<strong>c)</strong>
+
+$$
+2^{(2^{2})}
+$$
 
 <a id="b48"></a>
 
@@ -206,15 +248,27 @@ The graph of the function <em>f</em> (<em>x</em>) = log <em>x</em> is displayed 
 
 <a id="b49"></a>
 
-<strong>a)</strong> log<sub>2</sub> 1024
+<strong>a)</strong>
+
+$$
+\log _{2} 1024
+$$
 
 <a id="b50"></a>
 
-<strong>b)</strong> log<sub>2</sub> 1∕4
+<strong>b)</strong>
+
+$$
+\log _{2} \frac{1}{4}
+$$
 
 <a id="b51"></a>
 
-<strong>c)</strong> log<sub>4</sub> 8
+<strong>c)</strong>
+
+$$
+\log _{4} 8
+$$
 
 <a id="b52"></a>
 
@@ -224,15 +278,27 @@ The graph of the function <em>f</em> (<em>x</em>) = log <em>x</em> is displayed 
 
 <a id="b53"></a>
 
-<strong>a)</strong> log<sub>2</sub> <em>x</em>
+<strong>a)</strong>
+
+$$
+\log _{2} x
+$$
 
 <a id="b54"></a>
 
-<strong>b)</strong> log<sub>8</sub> <em>x</em>
+<strong>b)</strong>
+
+$$
+\log _{8} x
+$$
 
 <a id="b55"></a>
 
-<strong>c)</strong> log<sub>16</sub> <em>x</em>
+<strong>c)</strong>
+
+$$
+\log _{16} x
+$$
 
 <a id="b56"></a>
 
@@ -252,7 +318,11 @@ The graph of the function <em>f</em> (<em>x</em>) = log <em>x</em> is displayed 
 
 <a id="b59"></a>
 
-<strong>b)</strong> 1∕3.
+<strong>b)</strong>
+
+$$
+\frac{1}{3}.
+$$
 
 <a id="b60"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 109–114 页 · [English](../en/dm-sup-bank-13-q.md) · [目录](../目录.md)
 
+[教材](dm-13-intro.md#b0) · [题库答案](dm-sup-bank-13-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 设 A = {0, 1}。描述属于 A<sup>∗</sup> 的所有串。
@@ -146,37 +148,61 @@
 
 <a id="b24"></a>
 
-<strong>24.</strong> S → A10, AB → 0
+<strong>24.</strong>
+
+$$
+S \to A10, AB \to 0
+$$
 
 [答案](dm-sup-bank-13-a.md#b23)
 
 <a id="b25"></a>
 
-<strong>25.</strong> S → B, A → B, B → A
+<strong>25.</strong>
+
+$$
+S \to B, A \to B, B \to A
+$$
 
 [答案](dm-sup-bank-13-a.md#b24)
 
 <a id="b26"></a>
 
-<strong>26.</strong> S → AB, A → 0B1, 0B1 → 0
+<strong>26.</strong>
+
+$$
+S \to AB, A \to 0B1, 0B1 \to 0
+$$
 
 [答案](dm-sup-bank-13-a.md#b25)
 
 <a id="b27"></a>
 
-<strong>27.</strong> S → 1A, A → 1, S → λ
+<strong>27.</strong>
+
+$$
+S \to 1A, A \to 1, S \to \lambda
+$$
 
 [答案](dm-sup-bank-13-a.md#b26)
 
 <a id="b28"></a>
 
-<strong>28.</strong> S → 1AB, AB → 0B, B → 0, A → 1B
+<strong>28.</strong>
+
+$$
+S \to 1AB, AB \to 0B, B \to 0, A \to 1B
+$$
 
 [答案](dm-sup-bank-13-a.md#b27)
 
 <a id="b29"></a>
 
-<strong>29.</strong> S → 0B, B → 1A, B → 0, A → 0B
+<strong>29.</strong>
+
+$$
+S \to 0B, B \to 1A, B \to 0, A \to 0B
+$$
 
 [答案](dm-sup-bank-13-a.md#b28)
 
@@ -428,11 +454,13 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | $\cdots$ |
 
 <a id="b75"></a>
 
-(s<sub>0</sub>, 0, s<sub>0</sub>, 0, R), (s<sub>0</sub>, 1, s<sub>1</sub>, 0, R), (s<sub>1</sub>, 0, s<sub>1</sub>, 1, R), (s<sub>1</sub>, 1, s<sub>2</sub>, 1, L), (s<sub>1</sub>, B, s<sub>1</sub>, 1, L).
+$$
+(s_{0}, 0, s_{0}, 0, R), (s_{0}, 1, s_{1}, 0, R), (s_{1}, 0, s_{1}, 1, R), (s_{1}, 1, s_{2}, 1, L), (s_{1}, B, s_{1}, 1, L).
+$$
 
 <a id="b76"></a>
 
@@ -444,11 +472,13 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | $\cdots$ |
 
 <a id="b78"></a>
 
-(s<sub>0</sub>, 0, s<sub>0</sub>, 1, R), (s<sub>0</sub>, 1, s<sub>1</sub>, 0, R), (s<sub>1</sub>, 1, s<sub>2</sub>, 1, R), (s<sub>1</sub>, B, s<sub>0</sub>, 0, R).
+$$
+(s_{0}, 0, s_{0}, 1, R), (s_{0}, 1, s_{1}, 0, R), (s_{1}, 1, s_{2}, 1, R), (s_{1}, B, s_{0}, 0, R).
+$$
 
 <a id="b79"></a>
 
@@ -460,11 +490,13 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | $\cdots$ |
 
 <a id="b81"></a>
 
-(s<sub>0</sub>, 0, s<sub>1</sub>, 1, R), (s<sub>0</sub>, 1, s<sub>1</sub>, 1, L), (s<sub>1</sub>, 0, s<sub>0</sub>, 1, L).
+$$
+(s_{0}, 0, s_{1}, 1, R), (s_{0}, 1, s_{1}, 1, L), (s_{1}, 0, s_{0}, 1, L).
+$$
 
 <a id="b82"></a>
 
@@ -476,11 +508,13 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 0 | 0 | 0 | 1 | B | 0 | B | B | $\cdots$ |
 
 <a id="b84"></a>
 
-(s<sub>0</sub>, 0, s<sub>2</sub>, 0, R), (s<sub>0</sub>, B, s<sub>0</sub>, 1, R), (s<sub>1</sub>, 0, s<sub>2</sub>, 1, R), (s<sub>2</sub>, 0, s<sub>1</sub>, 1, L), (s<sub>2</sub>, 1, s<sub>0</sub>, 1, R).
+$$
+(s_{0}, 0, s_{2}, 0, R), (s_{0}, B, s_{0}, 1, R), (s_{1}, 0, s_{2}, 1, R), (s_{2}, 0, s_{1}, 1, L), (s_{2}, 1, s_{0}, 1, R).
+$$
 
 <a id="b85"></a>
 
@@ -490,7 +524,9 @@
 
 <a id="b86"></a>
 
-(s<sub>0</sub>, 0, s<sub>1</sub>, 1, R), (s<sub>0</sub>, 1, s<sub>1</sub>, 1, R), (s<sub>1</sub>, 0, s<sub>0</sub>, 1, L), (s<sub>1</sub>, 1, s<sub>0</sub>, 0, R), (s<sub>0</sub>, B, s<sub>1</sub>, 1, R) .
+$$
+(s_{0}, 0, s_{1}, 1, R), (s_{0}, 1, s_{1}, 1, R), (s_{1}, 0, s_{0}, 1, L), (s_{1}, 1, s_{0}, 0, R), (s_{0}, B, s_{1}, 1, R) .
+$$
 
 <a id="b87"></a>
 
@@ -500,7 +536,7 @@
 
 |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 1 | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 1 | 0 | B | B | $\cdots$ |
 
 <a id="b89"></a>
 
@@ -510,7 +546,9 @@
 
 <a id="b90"></a>
 
-(s<sub>0</sub>, 0, s<sub>1</sub>, 1, R), (s<sub>0</sub>, 1, s<sub>1</sub>, 1, R), (s<sub>1</sub>, 0, s<sub>0</sub>, 1, L), (s<sub>1</sub>, 1, s<sub>0</sub>, 0, R), (s<sub>0</sub>, B, s<sub>1</sub>, 1, R) .
+$$
+(s_{0}, 0, s_{1}, 1, R), (s_{0}, 1, s_{1}, 1, R), (s_{1}, 0, s_{0}, 1, L), (s_{1}, 1, s_{0}, 0, R), (s_{0}, B, s_{1}, 1, R) .
+$$
 
 <a id="b91"></a>
 
@@ -520,7 +558,7 @@
 
 |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 0 | 0 | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 0 | 0 | 0 | B | B | $\cdots$ |
 
 <a id="b93"></a>
 
@@ -530,7 +568,9 @@
 
 <a id="b94"></a>
 
-(s<sub>0</sub>, 0, s<sub>1</sub>, 1, R), (s<sub>0</sub>, 1, s<sub>1</sub>, 1, R), (s<sub>1</sub>, 0, s<sub>0</sub>, 1, L), (s<sub>1</sub>, 1, s<sub>0</sub>, 0, R), (s<sub>0</sub>, B, s<sub>1</sub>, 1, R) .
+$$
+(s_{0}, 0, s_{1}, 1, R), (s_{0}, 1, s_{1}, 1, R), (s_{1}, 0, s_{0}, 1, L), (s_{1}, 1, s_{0}, 0, R), (s_{0}, B, s_{1}, 1, R) .
+$$
 
 <a id="b95"></a>
 
@@ -540,7 +580,7 @@
 
 |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 0 | 1 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 0 | 1 | B | B | $\cdots$ |
 
 <a id="b97"></a>
 

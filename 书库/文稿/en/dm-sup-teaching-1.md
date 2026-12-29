@@ -2,6 +2,8 @@
 
 原版第 1–6 页 · [中文](../zh/dm-sup-teaching-1.md) · [目录](../目录.md)
 
+[教材](dm-1-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> [Chapter 1](dm-1-intro.md) begins with an introduction to propositional and predicate logic. It then continues with presentations of the rules of inference for both propositional and predicate logic. After developing logic and rules of inference, the chapter introduces an arsenal of proof methods. The chapter concludes with a discussion of proof strategy, as well as the process of formulating conjectures and then using proof methods and strategies to settle them. The material on logic and proof in this chapter provides the foundations needed throughout higher mathematics and computer science. Without a firm foundation in logic, students have a great deal of difficulty with this course and subsequent courses. If you are lucky enough to have students with strong backgrounds, you might be able to cover quickly, or even skip, some of the contents of this chapter. But be sure to cover what your students need from this chapter, or the rest of the course could be tough sledding.

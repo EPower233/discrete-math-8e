@@ -2,6 +2,8 @@
 
 原版第 977–982 页 · [中文](../zh/dm-app-3.md) · [目录](../目录.md)
 
+[教学建议](dm-sup-teaching-a.md#b10)
+
 参校 · 中文第 8 版 · 附录 C 伪代码 · 第 840 页
 
 <a id="b0"></a>
@@ -56,7 +58,9 @@ For example, the statement
 
 <a id="b12"></a>
 
-<em>max</em> := <em>a</em>
+$$
+\max: = a
+$$
 
 <a id="b13"></a>
 
@@ -308,7 +312,9 @@ When this construction is used, the condition given is checked, and if it is tru
 
 <a id="b74"></a>
 
-<em>n</em> := <em>n</em> − 1
+$$
+n:= n - 1
+$$
 
 <a id="b75"></a>
 
@@ -332,7 +338,9 @@ We can use a procedure from within another procedure (or within itself in a recu
 
 <a id="b80"></a>
 
-<em>max</em>(<em>L</em>)
+$$
+\max (L)
+$$
 
 <a id="b81"></a>
 

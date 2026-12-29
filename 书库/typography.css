@@ -1,40 +1,39 @@
 /* KaTeX math typography, one-page fit tables, and crisp SVG/dark-mode presentation. */
 
-/* Prevent KaTeX hidden MathML / wide sub-boxes from widening document viewport */
-#flow {
-  overflow-x: clip;
-}
-
-#flow [data-tex] .katex {
+:is(#flow,.preview-body) [data-tex] .katex {
   position: relative;
 }
 
 /* KaTeX elements inside reader flow */
-#flow [data-tex] {
+:is(#flow,.preview-body) [data-tex] {
   cursor: pointer;
   border-radius: 3px;
   transition: background-color 0.14s;
 }
 
-#flow [data-tex]:hover {
+:is(#flow,.preview-body) [data-tex]:hover {
   background: color-mix(in srgb, var(--mint) 65%, transparent);
 }
 
-#flow [data-tex] .katex {
-  font-size: 1.06em;
-  line-height: 1.25;
+:is(#flow,.preview-body) [data-tex] .katex {
+  font-size: 1.21em;
+  line-height: 1.2;
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-weight: normal;
   color: inherit;
 }
 
-#flow .tex-display[data-math-fit="scaled"] .katex {
-  font-size: calc(1.06em * var(--math-scale, 1));
+:is(#flow,.preview-body) .katex .mord.text > .cjk_fallback,
+.preview-item .katex .cjk_fallback, .detail-paper .katex .cjk_fallback {
+  font: normal .84em/1.4 var(--reading);
 }
 
-#flow .tex-display {
+:is(#flow,.preview-body) .tex-display {
   display: block;
   width: 100%;
-  margin: 0.55em 0;
-  padding: 0.25em 0.15em;
+  margin: 0.15em 0;
+  padding: 0 .15em;
   text-align: center;
   overflow-x: auto;
   overflow-y: hidden;
@@ -42,36 +41,59 @@
   overscroll-behavior-x: contain;
 }
 
-#flow .tex-display .katex-display {
-  margin: 0.25em 0;
+:is(#flow,.preview-body) .tex-display .katex-display {
+  margin: 0;
   overflow-x: auto;
   overflow-y: hidden;
-  padding: 0.15em 0;
+  padding: .40em 0 calc(.40em + var(--math-tail, 0px));
 }
 
-#flow .tex-display .katex-display > .katex {
+:is(#flow,.preview-body) .tex-display .katex-display > .katex {
   display: block;
   text-align: center;
-  min-width: min-content;
 }
 
-#flow .tex-display .katex-display > .katex > .katex-html {
+:is(#flow,.preview-body) .tex-display .katex-display > .katex > .katex-html {
   display: block;
   position: relative;
 }
 
-#flow .tex-display .katex-display > .katex > .katex-html > .tag {
+:is(#flow,.preview-body) .tex-display .katex-display > .katex > .katex-html > :is(.katex-tag,.tag) {
   position: absolute;
   right: 0;
   padding-left: 1em;
 }
 
 /* Give tagged equations breathing room so tag never collides with formula body */
-#flow .tex-display:has(.tag) .katex-display > .katex > .katex-html {
-  padding-right: 3.4em;
+:is(#flow,.preview-body) .tex-display:has(.katex-tag,.tag) .katex-display > .katex > .katex-html {
+  padding-inline: 4.3em;
+  min-width: max-content;
+}
+:is(#flow,.preview-body) .tex-display[data-tag-below] .katex-display > .katex > .katex-html {
+  padding-inline: 0;
+}
+:is(#flow,.preview-body) .tex-display[data-tag-below] .katex-display > .katex > .katex-html > :is(.katex-tag,.tag) {
+  position: static;
+  display: block;
+  text-align: right;
+  padding-left: 0;
+  margin-top: .15em;
+}
+:is(#flow,.preview-body) .tex-display + br {
+  display: none;
+}
+:is(#flow,.preview-body) .k-math .cell:has(> .tex-display) {
+  overflow: visible;
+}
+:is(#flow,.preview-body) .tex-display .katex-display {
+  scrollbar-width: thin;
+}
+:is(#flow,.preview-body) .tex-display .katex-display > .katex {
+  width: max-content;
+  min-width: 100%;
 }
 
-#flow .k-math .cell {
+:is(#flow,.preview-body) .k-math .cell {
   font-family: var(--reading);
   white-space: normal;
   overflow-x: auto;
@@ -79,131 +101,14 @@
   padding: 0.25em 0.1em;
 }
 
-/* Inline math inside tables & headings */
-#flow :is(th, td) [data-tex] .katex {
-  font-size: 1.02em;
+[data-mode=bi] :is(#flow,.preview-body) .row.paired[data-stack-math] .cells {
+  grid-template-columns: minmax(0,1fr);
+  row-gap: .4em;
 }
-
-#flow :is(th, td) [data-tex] {
-  white-space: nowrap;
+[data-mode=bi] :is(#flow,.preview-body) .row.paired[data-stack-math] .cell + .cell {
+  padding-top: .4em;
+  border-top: 1px dashed var(--line);
 }
-
-/* Clean one-page adaptive tables: avoid unnecessary horizontal scrollbars */
-#flow .table-view {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-}
-
-#flow .table-view > table {
-  width: auto;
-  max-width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  font-size: 0.94em;
-  line-height: 1.5;
-}
-
-#flow .table-view > table :is(th, td) {
-  padding: 0.42em 0.68em;
-  min-width: 1.8em;
-  vertical-align: middle;
-  overflow-wrap: break-word;
-  word-break: normal;
-}
-
-/* Progressive fit tiers driven by fitTypography() */
-#flow .table-view table[data-fit="compact"] {
-  font-size: 0.9em;
-}
-
-#flow .table-view table[data-fit="compact"] :is(th, td) {
-  padding: 0.34em 0.52em;
-  white-space: normal;
-}
-
-#flow .table-view table[data-fit="tight"] {
-  font-size: 0.85em;
-}
-
-#flow .table-view table[data-fit="tight"] :is(th, td) {
-  padding: 0.28em 0.42em;
-  min-width: 1.4em;
-  white-space: normal;
-}
-
-#flow .table-view table[data-fit="scaled"] {
-  font-size: var(--table-font, 13px);
-  width: 100%;
-}
-
-#flow .table-view table[data-fit="scaled"] :is(th, td) {
-  padding: 0.26em 0.38em;
-  min-width: 0;
-  white-space: normal;
-}
-
-#flow .table-view table[data-fit] code {
-  white-space: pre-wrap;
-  word-break: normal;
-}
-
-/* CLRS algorithm cost/times table (e.g. INSERTION-SORT): fits cleanly on one page */
-#flow table.cost-table {
-  width: 100%;
-  max-width: 100%;
-  font-size: 0.92em;
-}
-
-#flow table.cost-table th:first-child,
-#flow table.cost-table td:first-child {
-  text-align: left;
-  width: 68%;
-}
-
-#flow table.cost-table th:nth-child(2),
-#flow table.cost-table td:nth-child(2),
-#flow table.cost-table th:nth-child(3),
-#flow table.cost-table td:nth-child(3) {
-  text-align: center;
-  white-space: nowrap;
-  width: auto;
-  padding-inline: 0.55em;
-}
-
-#flow table.cost-table td:first-child > code {
-  display: flex;
-  align-items: baseline;
-  gap: 0.3em;
-  background: transparent;
-  padding: 0;
-  border-radius: 0;
-  font: 0.94em/1.55 var(--mono);
-  white-space: normal;
-  color: inherit;
-}
-
-#flow table.cost-table .ln {
-  flex: none;
-  min-width: 1.4em;
-  text-align: right;
-  color: var(--soft);
-  user-select: none;
-}
-
-#flow table.cost-table .instruction {
-  min-width: 0;
-  white-space: pre-wrap;
-  overflow-wrap: break-word;
-}
-
-#flow table.cost-table .comment {
-  color: var(--dim);
-  font-family: var(--sans);
-  font-size: 0.94em;
-}
-
 /* Crisp SVG diagrams (redrawn with svg-diagram skill & vector artwork) */
 #flow .k-figure .cell img.vector-art {
   background: #ffffff;
@@ -295,7 +200,403 @@ html.dark #flow .k-figure .cell img.paper.vector-art,
   #flow .tex-display {
     overflow: visible;
   }
-  #flow .table-view > table[data-fit="scaled"] {
-    font-size: 9.5pt;
+}
+
+:is(#flow,.preview-body) .k-math .cell small {
+  display: block;
+  text-align: start;
+  color: var(--dim);
+  line-height: 1.65;
+}
+
+/* Reflow only the presentation layer, at full display size. */
+:is(#flow,.preview-body) .tex-display[data-reflow] .katex-display > .katex,
+:is(#flow,.preview-body) .tex-display[data-reflow] .katex-display > .katex > .katex-html {
+  width: 100%;
+  min-width: 0;
+  white-space: normal;
+}
+:is(#flow,.preview-body) .tex-display[data-tag-below] :is(.katex-tag,.tag) > :is(.katex-strut,.strut) {
+  display: none;
+}
+:is(#flow,.preview-body) .math-flow, :is(#flow,.preview-body) .math-step, :is(#flow,.preview-body) .math-run, :is(#flow,.preview-body) .math-branch,
+:is(#flow,.preview-body) .math-line, :is(#flow,.preview-body) .math-branches {
+  display: block;
+  min-width: 0;
+  text-align: start;
+}
+:is(#flow,.preview-body) .math-flow {
+  line-height: 1.35;
+  padding-block: .12em;
+}
+:is(#flow,.preview-body) .math-step + .math-step, :is(#flow,.preview-body) .math-branch + .math-branch {
+  margin-block-start: .55em;
+}
+:is(#flow,.preview-body) .math-line + .math-line { margin-block-start: .23em; }
+:is(#flow,.preview-body) .math-line:has(.mfrac) + .math-line:has(.mfrac) { margin-block-start: .55em; }
+:is(#flow,.preview-body) [data-compact-grid] .mtable > .arraycolsep[style*="0.5em"] { width: .25em !important; }
+:is(#flow,.preview-body) .math-line, :is(#flow,.preview-body) .math-piece { white-space: nowrap; }
+:is(#flow,.preview-body) .math-piece, :is(#flow,.preview-body) .math-gap { display: inline-block; }
+:is(#flow,.preview-body) .math-line > .math-piece:first-child > .math-gap { display: none; }
+:is(#flow,.preview-body) .math-line:has(.math-prose), :is(#flow,.preview-body) .math-prose, :is(#flow,.preview-body) .math-prose > .text {
+  white-space: normal;
+}
+:is(#flow,.preview-body) .math-prose { display: inline; }
+:is(#flow,.preview-body) :is(.math-note,.math-condition) {
+  margin-block-start: .23em;
+  margin-inline-start: .75em;
+  line-height: 1.45;
+}
+:is(#flow,.preview-body) .math-note {
+  color: var(--dim);
+  font-size: .91em;
+}
+:is(#flow,.preview-body) .math-number .math-line { text-align: end; }
+:is(#flow,.preview-body) .math-cases {
+  display: grid;
+  grid-template-columns: 1em minmax(0,1fr);
+  margin-block-start: .25em;
+  align-items: center;
+}
+:is(#flow,.preview-body) .math-brace { display: block; text-align: start; }
+:is(#flow,.preview-body) .math-branches { padding: .13em 0; }
+
+:is(#flow,.preview-body) .math-cases.math-joined { grid-template-columns: 1.25em 1em minmax(0,1fr); }
+:is(#flow,.preview-body) .math-vertical .math-line { text-align: center; }
+:is(#flow,.preview-body) .math-step:has(> .math-number) { margin-block-end: .5em; }
+:is(#flow,.preview-body) .math-flow .math-prose { text-wrap: pretty; }
+:is(#flow,.preview-body) .math-flow .math-prose .text { text-wrap: pretty; }
+
+/* Factorials extend outside the fraction's nominal box in KaTeX. */
+:is(#flow,.preview-body) .math-line:has(.mfrac .mclose:not(.nulldelimiter)) { padding-block: .19em; }
+:is(#flow,.preview-body) .math-line:has(.large-op) { padding-block: .35em; }
+:is(#flow,.preview-body) .math-note .math-line:has(.math-prose) { text-wrap: balance; }
+:is(#flow,.preview-body) .math-flow:not(:has(.math-cases)) .math-line:only-child { min-height: 1.25em; }
+
+/* The bookmark occupies the gutter beside the toolbar. On a phone, the
+   grid below can use the full article width without covering the bookmark. */
+@media screen and (max-width: 450px) {
+  #flow .row.k-table > .block-tools { min-height: 48px; }
+}
+/* A numbered exercise can consist entirely of a display. The label stays
+   outside the TeX and its hanging indent never leaks into the formula. */
+:is(#flow,.preview-body) :is(.k-h4,.k-li) .cell:has(> .eq-item) {
+  padding-inline: 0;
+  text-indent: 0;
+}
+:is(#flow,.preview-body) .eq-item {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: .55em;
+  text-indent: 0;
+}
+:is(#flow,.preview-body) .eq-item > .tex-display {
+  margin: 0;
+  text-align: start;
+}
+:is(#flow,.preview-body) .eq-item .katex-display > .katex {
+  text-align: start;
+}
+:is(#flow,.preview-body) .eq-part {
+  display: block;
+  text-align: start;
+  margin-block: .5em .22em;
+}
+:is(#flow,.preview-body) .k-math .cell .eq-why {
+  font-size: .94em;
+  text-align: center;
+  margin-block: .1em .4em;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+:is(#flow,.preview-body) .k-math .cell .eq-why [data-tex] {
+  cursor: pointer;
+}
+/* Keep the copy choices together and give the full table its own line. */
+@media screen and (max-width: 460px) {
+  #flow .row.k-table > .block-tools {
+    padding-inline: 0;
+    column-gap: .16rem;
+    justify-content: flex-end;
   }
+  #flow .row.k-table > .block-tools > .push { flex: 1; }
+  #flow .row.k-table > .block-tools > span:has(+ button[data-act$=":zh"]) { font-size: 11px; }
+  #flow .row.k-table > .block-tools > button { padding-inline: .14rem; gap: .15rem; min-height: 32px; }
+}
+@media screen and (max-width: 350px) {
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools > button[data-act$=":zh"] svg,
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools > button[data-act$=":en"] svg { display: none; }
+  #flow :is(.row.k-table,.diagram-tables) > .block-tools > button { min-width: 2.3rem; justify-content: center; }
+}
+
+:is(#flow,.preview-body,.detail-paper) .table-en { font-family: var(--reading); line-height: 1.5; }
+
+/* A stepped proof consists of lines. An array of independent answers
+   gets a distinct row for each item, preserving its original order. */
+:is(#flow,.preview-body) .math-list .math-run + .math-run {
+  margin-block-start: .48em;
+}
+:is(#flow,.preview-body) .eq-item[data-label-above] {
+  grid-template-columns: minmax(0,1fr);
+}
+:is(#flow,.preview-body) .katex .math-inline-pieces {
+  display: inline;
+  white-space: normal;
+}
+:is(#flow,.preview-body) .math-inline-pieces .math-piece {
+  vertical-align: baseline;
+  line-height: 1.42;
+}
+:is(#flow,.preview-body) .tex-inline-pan {
+  display: inline-block;
+  max-width: 100%;
+  padding-block: .28em;
+  vertical-align: middle;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  text-indent: 0;
+}
+
+/* The transient ruler inherits the actual KaTeX face and font size. */
+:is(#flow,.preview-body) .math-probe {
+  position: absolute;
+  visibility: hidden;
+  inline-size: max-content;
+  white-space: nowrap;
+}
+
+:is(#flow,.preview-body) .math-step.math-rule {
+  border-block-start: .05em solid currentColor;
+  padding-block-start: .22em;
+  margin-block-start: .22em;
+}
+:is(#flow,.preview-body) .katex .mtable.math-columns {
+  display: inline-grid;
+  grid-template-columns: repeat(var(--math-cols), max-content);
+  gap: 1em .58em;
+  justify-items: center;
+  align-items: center;
+}
+:is(#flow,.preview-body) .math-columns > .arraycolsep {
+  display: none;
+}
+
+:is(#flow,.preview-body) .katex .math-panels {
+  display: grid;
+  width: max-content;
+  min-width: 100%;
+  row-gap: .9em;
+  justify-items: center;
+}
+:is(#flow,.preview-body) .math-panels .mspace[style*="margin-right: 1em"],
+:is(#flow,.preview-body) .math-panels .mspace[style*="margin-right:1em"] {
+  margin-right: var(--panel-gap, 1em) !important;
+}
+:is(#flow,.preview-body) .math-panels > .mord:last-child .mtable :has(> .mspace) > .mord {
+  display: inline-block;
+  min-width: 1.1em;
+  text-align: center;
+}
+:is(#flow,.preview-body) [data-compact-grid=lattice] .mtable > .arraycolsep[style*="0.5em"] {
+  width: .17em !important;
+}
+
+:is(#flow,.preview-body) [data-compact-grid=tight] .mtable > .arraycolsep[style*="0.5em"] {
+  width: .16em !important;
+}
+:is(#flow,.preview-body) [data-compact-grid=tight] .mtable .mspace[style*="0.2222em"] {
+  margin-right: .135em !important;
+}
+:is(#flow,.preview-body) .tex-display[data-reflow=columns] .katex-display > .katex,
+:is(#flow,.preview-body) .tex-display[data-reflow=columns] .katex-display > .katex > .katex-html {
+  width: max-content;
+  min-width: 100%;
+  white-space: nowrap;
+}
+/* Typography stays constant across natural, narrow and split tables. */
+:is(#flow,.preview-body) .table-view {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+:is(#flow,.preview-body) .table-view table {
+  width: auto;
+  max-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .94em;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+:is(#flow,.preview-body) .table-view table :is(th,td) {
+  padding: .42em .6em;
+  min-width: 1.8em;
+  font-size: inherit;
+  vertical-align: middle;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+:is(#flow,.preview-body) .table-view table[data-fit] :is(th,td) {
+  padding: .34em .25em;
+  min-width: 0;
+  line-height: 1.48;
+  white-space: normal;
+}
+:is(#flow,.preview-body) .table-view :is(th,td) [data-tex] .katex {
+  font-size: 1.14em;
+}
+:is(#flow,.preview-body) .table-view table[data-fit] code {
+  white-space: pre-wrap;
+  word-break: normal;
+}
+:is(#flow,.preview-body) .table-panels {
+  display: grid;
+  gap: .82em;
+  grid-template-columns: minmax(0,1fr);
+}
+:is(#flow,.preview-body) .table-panels + *, :is(#flow,.preview-body) .table-view > table + .table-panels { margin-top: 1.4em; }
+:is(#flow,.preview-body) .table-panels table + table { margin-top: 0; }
+:is(#flow,.preview-body) .table-view table[data-layout=bands] { width: 100%; }
+:is(#flow,.preview-body) .table-view table[data-layout=bands] :is(td,th) { text-align: center; }
+:is(#flow,.preview-body) .table-view table:is([data-layout=proof],[data-layout=fields],[data-layout=symbols]) {
+  display: block;
+  inline-size: 100%;
+}
+:is(#flow,.preview-body) table:is([data-layout=proof],[data-layout=fields],[data-layout=symbols]) :is(thead,tbody,tr,th,td) {
+  display: block;
+  inline-size: 100%;
+  max-width: 100%;
+  text-align: start;
+}
+:is(#flow,.preview-body) table[data-layout=fields] > tbody + tbody,
+:is(#flow,.preview-body) table[data-layout=proof] tr + tr,
+:is(#flow,.preview-body) table[data-layout=symbols] tr + tr {
+  border-block-start: 2px solid var(--line);
+}
+:is(#flow,.preview-body) .table-view table[data-layout=fields] tr > th,
+:is(#flow,.preview-body) .table-view table[data-layout=proof] tr > td {
+  border-inline-end: 0;
+  border-block-end: 0;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=fields] :is(th,td),
+:is(#flow,.preview-body) .table-view table[data-layout=proof] tr > td {
+  padding: .28em .48em;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=proof] tr > td + td {
+  padding-inline-start: 1em;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=proof] tr > td:empty { padding: 0; }
+:is(#flow,.preview-body) .table-view table[data-layout=symbols] tr {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.27fr);
+}
+:is(#flow,.preview-body) .table-view table[data-layout=symbols] :is(th,td) {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=tape] :is(th,td) {
+  padding-inline: .10em !important;
+  min-width: 0 !important;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=map] :is(th,td) {
+  text-align: center;
+  padding-inline: 0;
+  min-width: 0;
+}
+:is(#flow,.preview-body) table[data-layout=map] thead .katex-html > :is(.base,.katex-base) {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: .08em;
+}
+:is(#flow,.preview-body) table[data-layout=map] thead .katex-html > :is(.base,.katex-base) > :is(.strut,.katex-strut) {
+  position: absolute;
+}
+
+:is(#flow,.preview-body) .table-view table[data-layout=tape] th { text-align: start; }
+:is(#flow,.preview-body) .table-view table[data-layout=tape] td { text-align: center; }
+:is(#flow,.preview-body) .table-view table[data-layout=board] :is(td,th) {
+  padding-inline: .12em;
+  min-width: 0;
+  width: 1.28em !important;
+  text-align: center;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=logic] td {
+  min-width: 2.35em !important;
+  padding-inline: .12em;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=symbols] td:has(img),
+:is(#flow,.preview-body) .table-view table[data-layout=symbols] tr:has(img) td:first-child {
+  grid-column: 1 / -1;
+}
+:is(#flow,.preview-body) table[data-truth] :is(td,th) {
+  text-align: center;
+}
+:is(#flow,.preview-body) table[data-truth]:not([data-layout=bands]) thead [data-tex] {
+  white-space: nowrap;
+}
+@media screen and (max-width: 450px) {
+  #flow .row.k-table > .block-tools + .cells {
+    margin-inline: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+:is(#flow,.preview-body) table[data-layout=map] tbody td:first-child .katex-html > :is(.base,.katex-base) {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: .12em;
+}
+:is(#flow,.preview-body) table[data-layout=map] tbody td:first-child .katex-html > :is(.base,.katex-base) > :is(.strut,.katex-strut) {
+  position: absolute;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=address] :is(th,td) {
+  min-width: 0 !important;
+  padding-inline: .05em !important;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=logicSum] {
+  table-layout: fixed;
+  width: 100%;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=logicSum] :is(td,th) {
+  min-width: 0 !important;
+  padding-inline: .08em !important;
+}
+
+:is(#flow,.preview-body) .table-view table:is([data-layout=map],[data-layout=sieve]) {
+  width: 100%;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=sieve] td {
+  text-align: end;
+  padding-inline: .5em;
+}
+:is(#flow,.preview-body) .table-view table[data-labels] :is(td,th) {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+:is(#flow,.preview-body) .table-view table[data-layout=logicTerms] :is(td,th) {
+  min-width: 0 !important;
+  padding-inline: .12em;
+}
+:is(#flow,.preview-body) table[data-layout=logicTerms] tbody td .katex-html > :is(.base,.katex-base) {
+  display: inline-grid;
+  grid-template-columns: repeat(2,max-content);
+  align-items: baseline;
+  justify-items: center;
+}
+:is(#flow,.preview-body) table[data-layout=logicTerms] tbody td .katex-html > :is(.base,.katex-base) > :is(.strut,.katex-strut) {
+  position: absolute;
+}
+/* Reflow removes the original KaTeX strut. Reserve its height for
+   fixed size-four delimiters, even if their pair is on another line. */
+:is(#flow,.preview-body) .tex-display[data-tex*="\\Bigg"] .math-line > .math-piece > :is(.mopen,.mclose):not(.delimcenter) > .delimsizing.size4::before {
+  content: "";
+  display: inline-block;
+  height: 3em;
+  vertical-align: -1.25em;
 }

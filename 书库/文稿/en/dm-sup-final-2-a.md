@@ -2,6 +2,8 @@
 
 原版第 58–59 页 · [中文](../zh/dm-sup-final-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-final-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> This set equality can be proved in several different ways. One method is to use set identities already known to hold. We find that $\overline{(A-B)}=\overline{(A\cap\overline B)}=\overline A\cup\overline{(\overline B)}=\overline A\cup B$, where we have used De Morgan’s laws and the double complementation law.

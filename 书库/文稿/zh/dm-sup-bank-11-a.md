@@ -2,6 +2,8 @@
 
 原版第 97–103 页 · [English](../en/dm-sup-bank-11-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-11-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 998
@@ -34,13 +36,21 @@
 
 <a id="b5"></a>
 
-<strong>6.</strong> −1
+<strong>6.</strong>
+
+$$
+-1
+$$
 
 [原题](dm-sup-bank-11-q.md#b6)
 
 <a id="b6"></a>
 
-<strong>7.</strong> − · 3 n + k 5
+<strong>7.</strong>
+
+$$
+- \cdot 3 n + k 5
+$$
 
 [原题](dm-sup-bank-11-q.md#b7)
 
@@ -58,13 +68,21 @@
 
 <a id="b9"></a>
 
-<strong>10.</strong> n log<sub>2</sub> n
+<strong>10.</strong>
+
+$$
+n \log _{2} n
+$$
 
 [原题](dm-sup-bank-11-q.md#b10)
 
 <a id="b10"></a>
 
-<strong>11.</strong> n<sup>2</sup>
+<strong>11.</strong>
+
+$$
+n^{2}
+$$
 
 [原题](dm-sup-bank-11-q.md#b11)
 
@@ -106,7 +124,11 @@
 
 <a id="b17"></a>
 
-<strong>18.</strong> h + 1, 2<sup>h</sup>
+<strong>18.</strong>
+
+$$
+h + 1, 2^{h}
+$$
 
 [原题](dm-sup-bank-11-q.md#b18)
 
@@ -124,7 +146,11 @@
 
 <a id="b20"></a>
 
-<strong>21.</strong> 7, 13
+<strong>21.</strong>
+
+$$
+7, 13
+$$
 
 [原题](dm-sup-bank-11-q.md#b21)
 
@@ -362,13 +388,21 @@
 
 <a id="b65"></a>
 
-<strong>50.</strong> $-\;\uparrow \;-\;\cdot \;8\;x\;y\;5\;\cdot \;7\;\surd\;-\;\cdot \;4\;z\;3$
+<strong>50.</strong>
+
+$$
+-\;\uparrow \;-\;\cdot \;8\;x\;y\;5\;\cdot \;7\;\surd\;-\;\cdot \;4\;z\;3
+$$
 
 [原题](dm-sup-bank-11-q.md#b63)
 
 <a id="b66"></a>
 
-<strong>51.</strong> $8\;x\;\cdot \;y\;-\;5\;\uparrow \;\neg \;4\;z\;\cdot \;3\;-\;\surd\;\cdot \;-$
+<strong>51.</strong>
+
+$$
+8\;x\;\cdot \;y\;-\;5\;\uparrow \;\neg \;4\;z\;\cdot \;3\;-\;\surd\;\cdot \;-
+$$
 
 > 校注　第 51 题的后序遍历在 ↑ 后印作 ¬。按题干及相邻两题的同一表达式，此处应为数字 7。
 
@@ -376,73 +410,121 @@
 
 <a id="b67"></a>
 
-<strong>52.</strong> $8\;\cdot \;x\;-\;y\;\uparrow \;5\;-\;7\;\cdot \;4\;\cdot \;z\;-\;3\;\surd$
+<strong>52.</strong>
+
+$$
+8\;\cdot \;x\;-\;y\;\uparrow \;5\;-\;7\;\cdot \;4\;\cdot \;z\;-\;3\;\surd
+$$
 
 [原题](dm-sup-bank-11-q.md#b65)
 
 <a id="b68"></a>
 
-<strong>53.</strong> d b a c e f g h i l j m k n o p
+<strong>53.</strong>
+
+$$
+d b a c e f g h i l j m k n o p
+$$
 
 [原题](dm-sup-bank-11-q.md#b67)
 
 <a id="b69"></a>
 
-<strong>54.</strong> a b c f e g d i h j l k m n o p
+<strong>54.</strong>
+
+$$
+a b c f e g d i h j l k m n o p
+$$
 
 [原题](dm-sup-bank-11-q.md#b68)
 
 <a id="b70"></a>
 
-<strong>55.</strong> a c f g e b i j k n m o p l h d
+<strong>55.</strong>
+
+$$
+a c f g e b i j k n m o p l h d
+$$
 
 [原题](dm-sup-bank-11-q.md#b69)
 
 <a id="b71"></a>
 
-<strong>56.</strong> a 7 c · − 3 ↑ 4 − 3 b · /
+<strong>56.</strong>
+
+$$
+a\;7\;c\;\cdot\;-\;3\;\uparrow\;4\;-\;3\;b\;\cdot\;/
+$$
 
 [原题](dm-sup-bank-11-q.md#b71)
 
 <a id="b72"></a>
 
-<strong>57.</strong> p ¬ q r s ¬ ∧ ∨ →
+<strong>57.</strong>
+
+$$
+p \neg q r s \neg \land \lor \to
+$$
 
 [原题](dm-sup-bank-11-q.md#b72)
 
 <a id="b73"></a>
 
-<strong>58.</strong> → ¬ p ∨ q ∧ r ¬ s
+<strong>58.</strong>
+
+$$
+\to \neg p \lor q \land r \neg s
+$$
 
 [原题](dm-sup-bank-11-q.md#b73)
 
 <a id="b74"></a>
 
-<strong>59.</strong> p ¬ → q ∨ r ∧ s ¬
+<strong>59.</strong>
+
+$$
+p \neg \to q \lor r \land s \neg
+$$
 
 [原题](dm-sup-bank-11-q.md#b74)
 
 <a id="b75"></a>
 
-<strong>60.</strong> ↑ + 2 ↑ + · 3 a x 4 7
+<strong>60.</strong>
+
+$$
+\uparrow + 2 \uparrow + \cdot 3 a x 4 7
+$$
 
 [原题](dm-sup-bank-11-q.md#b75)
 
 <a id="b76"></a>
 
-<strong>61.</strong> 2 + 3 · a + x ↑ 4 ↑ 7
+<strong>61.</strong>
+
+$$
+2 + 3 \cdot a + x \uparrow 4 \uparrow 7
+$$
 
 [原题](dm-sup-bank-11-q.md#b76)
 
 <a id="b77"></a>
 
-<strong>62.</strong> 2 x a − · 4 y + −
+<strong>62.</strong>
+
+$$
+2 x a - \cdot 4 y + -
+$$
 
 [原题](dm-sup-bank-11-q.md#b77)
 
 <a id="b78"></a>
 
-<strong>63.</strong> 2 · x − a − 4 + y
+<strong>63.</strong>
+
+$$
+2 \cdot x - a - 4 + y
+$$
 
 [原题](dm-sup-bank-11-q.md#b78)
 

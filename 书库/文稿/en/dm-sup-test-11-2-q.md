@@ -2,6 +2,8 @@
 
 原版第 44 页 · [中文](../zh/dm-sup-test-11-2-q.md) · [目录](../目录.md)
 
+[教材](dm-11-intro.md#b0) · [整卷答案](dm-sup-test-11-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) Suppose that a full 3-ary tree has 100 internal vertices. How many leaves does it have?

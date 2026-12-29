@@ -2,6 +2,8 @@
 
 原版第 42 页 · [中文](../zh/dm-sup-test-11-1-q.md) · [目录](../目录.md)
 
+[教材](dm-11-intro.md#b0) · [整卷答案](dm-sup-test-11-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Which of the following graphs are trees? Explain your answers.

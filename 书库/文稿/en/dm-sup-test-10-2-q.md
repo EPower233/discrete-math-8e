@@ -2,6 +2,8 @@
 
 原版第 40 页 · [中文](../zh/dm-sup-test-10-2-q.md) · [目录](../目录.md)
 
+[教材](dm-10-intro.md#b0) · [整卷答案](dm-sup-test-10-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> For each of the following sequences determine whether there is a simple graph whose vertices have these degrees. Draw such a graph if it exists.
@@ -10,15 +12,27 @@
 
 <a id="b1"></a>
 
-(a) 0, 1, 1, 2
+(a)
+
+$$
+0, 1, 1, 2
+$$
 
 <a id="b2"></a>
 
-(b) 2, 2, 2, 2
+(b)
+
+$$
+2, 2, 2, 2
+$$
 
 <a id="b3"></a>
 
-(c) 1, 2, 3, 4, 5
+(c)
+
+$$
+1, 2, 3, 4, 5
+$$
 
 <a id="b4"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 37 页 · [English](../en/dm-sup-test-9-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-9-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) R<sub>1</sub> 不是自反的，因为 1 + 1 &lt; 10，所以 (1, 1) 不属于 R<sub>1</sub>. R<sub>2</sub> 是自反的，因为对每个正整数 x 都有 x | x，故 (x, x) ∈ R<sub>2</sub> 对应于任意正整数 x. R<sub>3</sub> 不是自反的，因为 gcd(2, 2) = 2，所以 (2, 2) 不属于 R<sub>3</sub>. R<sub>4</sub> 是自反的，因为对每个正整数 x，x 和 x 具有相同的素因子，所以 (x, x) ∈ R<sub>4</sub> 对任意正整数 x 都成立。
@@ -34,7 +36,21 @@
 
 <a id="b6"></a>
 
-{(Lewis, MS410, N507, Monday, 6:00), (Lewis, MS410, N507, Wednesday, 6:00),<br>(Rosen, CS540, N525, Monday, 7:30), (Smith, CS518, N504, Tuesday, 6:00),<br>(Smith, CS518, N504, Thursday, 6:00)}
+$$
+\{ (\mathrm{Lewis}, MS410, N507, \mathrm{Monday}, 6:00), (\mathrm{Lewis}, MS410, N507, \mathrm{Wednesday}, 6:00),
+$$
+
+
+
+$$
+(\mathrm{Rosen}, CS540, N525, \mathrm{Monday}, 7:30), (\mathrm{Smith}, CS518, N504, \mathrm{Tuesday}, 6:00),
+$$
+
+
+
+$$
+(\mathrm{Smith}, CS518, N504, \mathrm{Thursday}, 6:00)\}
+$$
 
 <a id="b7"></a>
 

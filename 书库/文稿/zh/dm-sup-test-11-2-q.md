@@ -2,6 +2,8 @@
 
 原版第 44 页 · [English](../en/dm-sup-test-11-2-q.md) · [目录](../目录.md)
 
+[教材](dm-11-intro.md#b0) · [整卷答案](dm-sup-test-11-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) 假设一棵严格 3 叉树有 100 个内部顶点。它有多少个叶子？

@@ -14,7 +14,17 @@
 
 <a id="b2"></a>
 
-<strong>3.</strong> <strong>a)</strong> $(1\cdot1)+(\overline{0\cdot1}+0)$ = $1+(\overline{0}+0)=1+(1+0)=1+1=1$ <strong>b)</strong> (<strong>T</strong> ∧ <strong>T</strong>) ∨ (¬(<strong>F</strong> ∧ <strong>T</strong>) ∨ <strong>F</strong>) ≡ <strong>T</strong>
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+(1\cdot1)+(\overline{0\cdot1}+0) = 1+(\overline{0}+0)=1+(1+0)=1+1=1
+$$
+
+<strong>b)</strong>
+
+$$
+(\mathbf{T} \land \mathbf{T}) \lor (\neg (\mathbf{F} \land \mathbf{T}) \lor \mathbf{F}) \equiv \mathbf{T}
+$$
 
 [原题](dm-12-1.md#b106)
 
@@ -110,7 +120,11 @@
 
 <a id="b15"></a>
 
-<strong>11.</strong> <em>x</em> + <em>xy</em> = <em>x</em> ⋅ 1 + <em>xy</em> = <em>x</em>(1 + <em>y</em>) = <em>x</em>( <em>y</em> + 1) = <em>x</em> ⋅ 1 = <em>x</em>
+<strong>11.</strong>
+
+$$
+x + xy = x \cdot 1 + xy = x(1 + y) = x( y + 1) = x \cdot 1 = x
+$$
 
 [原题](dm-12-1.md#b124)
 
@@ -195,7 +209,11 @@
 
 <a id="b26"></a>
 
-<strong>23.</strong> $0\cdot\overline{0}=0\cdot1=0$; $1\cdot\overline{1}=1\cdot0=0$
+<strong>23.</strong>
+
+$$
+0\cdot\overline{0}=0\cdot1=0;\quad 1\cdot\overline{1}=1\cdot0=0
+$$
 
 [原题](dm-12-1.md#b137)
 
@@ -240,7 +258,7 @@
 
 <a id="b33"></a>
 
-replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by ∨, Boolean product by ∧, and <math><mo>¯</mo></math> by ¬
+replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by ∨, Boolean product by ∧, and $¯$ by ¬
 
 <a id="b34"></a>
 
@@ -284,7 +302,29 @@ replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by �
 
 <a id="b41"></a>
 
-<strong>1.</strong> <strong>a)</strong> $\overline{x}\,\overline{y}z$ <strong>b)</strong> $\overline{x}y\overline{z}$ <strong>c)</strong> $\overline{x}yz$ <strong>d)</strong> $\overline x\,\overline y\,\overline z$
+<strong>1.</strong> <strong>a)</strong>
+
+$$
+\overline{x}\,\overline{y}z
+$$
+
+<strong>b)</strong>
+
+$$
+\overline{x}y\overline{z}
+$$
+
+<strong>c)</strong>
+
+$$
+\overline{x}yz
+$$
+
+<strong>d)</strong>
+
+$$
+\overline x\,\overline y\,\overline z
+$$
 
 [原题](dm-12-2.md#b39)
 
@@ -296,13 +336,33 @@ replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by �
 
 <a id="b43"></a>
 
-<strong>5.</strong> <em>w</em><em>x</em><em>y</em><span style="text-decoration:overline"><em>z</em></span> + <em>w</em><em>x</em><span style="text-decoration:overline"><em>y</em></span><em>z</em> + <em>w</em><span style="text-decoration:overline"><em>x</em></span><em>y</em><em>z</em> + <span style="text-decoration:overline"><em>w</em></span><em>x</em><em>y</em><em>z</em> + <span style="text-decoration:overline"><em>w</em></span><em>x</em><span style="text-decoration:overline"><em>y</em></span><span style="text-decoration:overline"><em>z</em></span> + <span style="text-decoration:overline"><em>w</em></span><span style="text-decoration:overline"><em>x</em></span><span style="text-decoration:overline"><em>y</em></span><em>z</em> + <span style="text-decoration:overline"><em>w</em></span><span style="text-decoration:overline"><em>x</em></span><em>y</em><span style="text-decoration:overline"><em>z</em></span> + <em>w</em><span style="text-decoration:overline"><em>x</em></span><span style="text-decoration:overline"><em>y</em></span><span style="text-decoration:overline"><em>z</em></span>
+<strong>5.</strong>
+
+$$
+wxy\overline{z} + wx\overline{y}z + w\overline{x}yz + \overline{w}xyz + \overline{w}x\overline{y}\overline{z} + \overline{w}\overline{x}\overline{y}z + \overline{w}\overline{x}y\overline{z} + w\overline{x}\overline{y}\overline{z}
+$$
 
 [原题](dm-12-2.md#b59)
 
 <a id="b44"></a>
 
-<strong>7.</strong> <strong>a)</strong> $\overline{x}+\overline{y}+z$ <strong>b)</strong> <em>x</em>+<em>y</em>+<em>z</em> <strong>c)</strong> $x+\overline{y}+z$
+<strong>7.</strong> <strong>a)</strong>
+
+$$
+\overline{x}+\overline{y}+z
+$$
+
+<strong>b)</strong>
+
+$$
+x+y+z
+$$
+
+<strong>c)</strong>
+
+$$
+x+\overline{y}+z
+$$
 
 [原题](dm-12-2.md#b62)
 
@@ -320,7 +380,29 @@ replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by �
 
 <a id="b47"></a>
 
-<strong>13.</strong> <strong>a)</strong> <em>x</em> + <em>y</em> + <em>z</em> <strong>b)</strong> $x+\overline{[y+\overline{(\overline x+z)}]}$ <strong>c)</strong> $\overline{(x+\overline{y})}$ <strong>d)</strong> $\overline{[x+\overline{(x+\overline y+\overline z)}]}$
+<strong>13.</strong> <strong>a)</strong>
+
+$$
+x + y + z
+$$
+
+<strong>b)</strong>
+
+$$
+x+\overline{[y+\overline{(\overline x+z)}]}
+$$
+
+<strong>c)</strong>
+
+$$
+\overline{(x+\overline{y})}
+$$
+
+<strong>d)</strong>
+
+$$
+\overline{[x+\overline{(x+\overline y+\overline z)}]}
+$$
 
 [原题](dm-12-2.md#b75)
 
@@ -381,19 +463,31 @@ replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by �
 
 <a id="b57"></a>
 
-<strong>1.</strong> $(x+y)\overline{y}$
+<strong>1.</strong>
+
+$$
+(x+y)\overline{y}
+$$
 
 [原题](dm-12-3.md#b53)
 
 <a id="b58"></a>
 
-<strong>3.</strong> $\overline{(xy)}+(\overline{z}+x)$
+<strong>3.</strong>
+
+$$
+\overline{(xy)}+(\overline{z}+x)
+$$
 
 [原题](dm-12-3.md#b57)
 
 <a id="b59"></a>
 
-<strong>5.</strong> $(x+y+z)+(\overline x+y+z)+(\overline x+\overline y+\overline z)$
+<strong>5.</strong>
+
+$$
+(x+y+z)+(\overline x+y+z)+(\overline x+\overline y+\overline z)
+$$
 
 [原题](dm-12-3.md#b61)
 
@@ -706,7 +800,29 @@ f)
 
 <a id="b98"></a>
 
-<strong>23.</strong> <strong>a)</strong> $\overline{x}z$ <strong>b)</strong> <em>y</em> <strong>c)</strong> $x\overline z+\overline x z+\overline y z$ <strong>d)</strong> $xz+\overline x y+\overline y\,\overline z$
+<strong>23.</strong> <strong>a)</strong>
+
+$$
+\overline{x}z
+$$
+
+<strong>b)</strong>
+
+$$
+y
+$$
+
+<strong>c)</strong>
+
+$$
+x\overline z+\overline x z+\overline y z
+$$
+
+<strong>d)</strong>
+
+$$
+xz+\overline x y+\overline y\,\overline z
+$$
 
 [原题](dm-12-4.md#b181)
 
@@ -718,7 +834,11 @@ f)
 
 <a id="b100"></a>
 
-<strong>27.</strong> <em>x</em>( <em>y</em> + <em>z</em>)
+<strong>27.</strong>
+
+$$
+x( y + z)
+$$
 
 [原题](dm-12-4.md#b185)
 
@@ -734,7 +854,11 @@ f)
 
 <a id="b103"></a>
 
-<strong>31.</strong> $\overline{x}\,\overline{z}+xz$
+<strong>31.</strong>
+
+$$
+\overline{x}\,\overline{z}+xz
+$$
 
 [原题](dm-12-4.md#b192)
 
@@ -762,7 +886,11 @@ f)
 
 <a id="b108"></a>
 
-<strong>5.</strong> $2^{2^{n-1}}$
+<strong>5.</strong>
+
+$$
+2^{2^{n-1}}
+$$
 
 [原题](dm-12-review.md#b75)
 
@@ -780,7 +908,23 @@ f)
 
 <a id="b111"></a>
 
-<strong>11.</strong> <strong>a)</strong> <em>x</em> = 1<em>, y</em> = 0<em>, z</em> = 0 <strong>b)</strong> <em>x</em> = 1<em>, y</em> = 0<em>, z</em> = 0 <strong>c)</strong> <em>x</em> = 1<em>, y</em> = 0<em>, z</em> = 0
+<strong>11.</strong> <strong>a)</strong>
+
+$$
+x = 1, y = 0, z = 0
+$$
+
+<strong>b)</strong>
+
+$$
+x = 1, y = 0, z = 0
+$$
+
+<strong>c)</strong>
+
+$$
+x = 1, y = 0, z = 0
+$$
 
 [原题](dm-12-review.md#b87)
 
@@ -823,7 +967,11 @@ f)
 
 <a id="b118"></a>
 
-<strong>21.</strong> $x_{3}+x_{2}\,\overline{x}_{1}$
+<strong>21.</strong>
+
+$$
+x_{3}+x_{2}\,\overline{x}_{1}
+$$
 
 [原题](dm-12-review.md#b116)
 

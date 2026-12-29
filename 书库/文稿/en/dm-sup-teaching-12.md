@@ -2,6 +2,8 @@
 
 原版第 37–38 页 · [中文](../zh/dm-sup-teaching-12.md) · [目录](../目录.md)
 
+[教材](dm-12-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> This chapter presents a brief introduction to Boolean algebra. We do not study Boolean algebra in a general setting, but rather we study the set {0, 1}<sup>n</sup> and Boolean functions on this set. In [Section 12.1](dm-12-1.md) we prove some fundamental identities satisfied by Boolean functions. We show in [Section 12.2](dm-12-2.md) how to represent Boolean functions using sum-of-products expansions. We show that certain sets of operators are functionally complete, that is, can be used to represent all Boolean expressions. Next, in [Section 12.3](dm-12-3.md) we show how to build circuits to perform some simple tasks using the rules of Boolean algebra. Finally, in [Section 12.4](dm-12-4.md) we show how to minimize sum-of-products expansions using K-maps and the Quine–McCluskey method.

@@ -10,7 +10,29 @@
 
 <a id="b1"></a>
 
-<strong>4. a)</strong> <strong>Z</strong> <strong>b)</strong> ∅ <strong>c)</strong> <strong>O</strong> <strong>d)</strong> <strong>E</strong>
+<strong>4. a)</strong>
+
+$$
+\mathbf{Z}
+$$
+
+<strong>b)</strong>
+
+$$
+\emptyset
+$$
+
+<strong>c)</strong>
+
+$$
+\mathbf{O}
+$$
+
+<strong>d)</strong>
+
+$$
+\mathbf{E}
+$$
 
 [原题](dm-2-review.md#b114)
 
@@ -98,7 +120,11 @@
 
 <a id="b17"></a>
 
-<strong>28. a)</strong> 1, 2, 3, 4, 6, 8, 11, 13, 16, 18, 26, 28, 36, 38, 47, 48, 53, 57, 62, 69
+<strong>28. a)</strong>
+
+$$
+1, 2, 3, 4, 6, 8, 11, 13, 16, 18, 26, 28, 36, 38, 47, 48, 53, 57, 62, 69
+$$
 
 [原题](dm-2-review.md#b156)
 
@@ -144,7 +170,9 @@
 
 <a id="b25"></a>
 
-(<strong>AB</strong>)(<strong>B</strong><sup>−1</sup><strong>A</strong><sup>−1</sup>) = <strong>A</strong>(<strong>BB</strong><sup>−1</sup>)<strong>A</strong><sup>−1</sup> = <strong>AIA</strong><sup>−1</sup> = <strong>AA</strong><sup>−1</sup> = <strong>I</strong> ,
+$$
+(\mathbf{AB})(\mathbf{B}^{-1}\mathbf{A}^{-1}) = \mathbf{A}(\mathbf{BB}^{-1})\mathbf{A}^{-1} = \mathbf{\mathrm{AIA}}^{-1} = \mathbf{AA}^{-1} = \mathbf{I} ,
+$$
 
 <a id="b26"></a>
 

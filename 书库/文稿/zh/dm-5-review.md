@@ -242,7 +242,9 @@
 
 <a id="b57"></a>
 
-$\displaystyle\frac1{1\cdot3}+\frac1{3\cdot5}+\cdots+\frac1{(2n-1)(2n+1)}=\frac n{2n+1}$
+$$
+\frac1{1\cdot3}+\frac1{3\cdot5}+\cdots+\frac1{(2n-1)(2n+1)}=\frac n{2n+1}
+$$
 
 <a id="b58"></a>
 
@@ -256,7 +258,9 @@ $\displaystyle\frac1{1\cdot3}+\frac1{3\cdot5}+\cdots+\frac1{(2n-1)(2n+1)}=\frac 
 
 <a id="b60"></a>
 
-$\displaystyle\frac1{1\cdot4}+\frac1{4\cdot7}+\cdots+\frac1{(3n-2)(3n+1)}=\frac n{3n+1}$
+$$
+\frac1{1\cdot4}+\frac1{4\cdot7}+\cdots+\frac1{(3n-2)(3n+1)}=\frac n{3n+1}
+$$
 
 <a id="b61"></a>
 
@@ -312,7 +316,9 @@ $\displaystyle\frac1{1\cdot4}+\frac1{4\cdot7}+\cdots+\frac1{(3n-2)(3n+1)}=\frac 
 
 <a id="b70"></a>
 
-<em>a</em> + (<em>a</em> + <em>d</em>) + ⋯ + (<em>a</em> + <em>nd</em>) = (<em>n</em> + 1)(2<em>a</em> + <em>nd</em>)∕2
+$$
+a + (a + d) + \cdots + (a + nd) = \frac{(n + 1)(2a + nd)}{2}
+$$
 
 <a id="b71"></a>
 
@@ -322,11 +328,19 @@ $\displaystyle\frac1{1\cdot4}+\frac1{4\cdot7}+\cdots+\frac1{(3n-2)(3n+1)}=\frac 
 
 <a id="b72"></a>
 
-<strong>a)</strong> $\sum\limits^{n}_{j=1} a_{j}\equiv\sum\limits^{n}_{j=1} b_{j}\pmod{m}$.
+<strong>a)</strong>
+
+$$
+\sum\limits^{n}_{j=1} a_{j}\equiv\sum\limits^{n}_{j=1} b_{j}\pmod{m}.
+$$
 
 <a id="b73"></a>
 
-<strong>b)</strong> $\prod\limits^{n}_{j=1} a_{j}\equiv\prod\limits^{n}_{j=1} b_{j}\pmod{m}$.
+<strong>b)</strong>
+
+$$
+\prod\limits^{n}_{j=1} a_{j}\equiv\prod\limits^{n}_{j=1} b_{j}\pmod{m}.
+$$
 
 <a id="b74"></a>
 
@@ -336,7 +350,9 @@ $\displaystyle\frac1{1\cdot4}+\frac1{4\cdot7}+\cdots+\frac1{(3n-2)(3n+1)}=\frac 
 
 <a id="b75"></a>
 
-$\displaystyle\sum_{k=1}^n\frac{k+4}{k(k+1)(k+2)}=\frac{n(3n+7)}{2(n+1)(n+2)}$<em>.</em>
+$$
+\sum_{k=1}^n\frac{k+4}{k(k+1)(k+2)}=\frac{n(3n+7)}{2(n+1)(n+2)}.
+$$
 
 <a id="b76"></a>
 
@@ -440,7 +456,9 @@ $\displaystyle\sum_{k=1}^n\frac{k+4}{k(k+1)(k+2)}=\frac{n(3n+7)}{2(n+1)(n+2)}$<e
 
 <a id="b94"></a>
 
-$\displaystyle\sum_{j=2}^n\frac1{j^2-1}=\frac{(n-1)(3n+2)}{4n(n+1)}$ <em>.</em>
+$$
+\sum_{j=2}^n\frac1{j^2-1}=\frac{(n-1)(3n+2)}{4n(n+1)}.
+$$
 
 <a id="b95"></a>
 
@@ -462,15 +480,19 @@ $\displaystyle\sum_{j=2}^n\frac1{j^2-1}=\frac{(n-1)(3n+2)}{4n(n+1)}$ <em>.</em>
 
 <a id="b98"></a>
 
-$\displaystyle\frac{(f_1(x)f_2(x)\cdots f_n(x))'}{f_1(x)f_2(x)\cdots f_n(x)}$
+$$
+\frac{(f_1(x)f_2(x)\cdots f_n(x))'}{f_1(x)f_2(x)\cdots f_n(x)}
+$$
 
 <a id="b99"></a>
 
-$\displaystyle{}=\frac{f_1'(x)}{f_1(x)}+\frac{f_2'(x)}{f_2(x)}+\cdots+\frac{f_n'(x)}{f_n(x)}$ <em>.</em>
+$$
+{}=\frac{f_1'(x)}{f_1(x)}+\frac{f_2'(x)}{f_2(x)}+\cdots+\frac{f_n'(x)}{f_n(x)}.
+$$
 
 <a id="b100"></a>
 
-<strong>33.</strong> （需要[第 2.6 节](dm-2-6.md)的知识）假设 <strong>B</strong> = MAM<sup>−1</sup>，其中 <strong>A</strong> 和 <strong>B</strong> 是 <em>n</em> × <em>n</em> 矩阵，且 <strong>M</strong> 可逆。证明：对所有正整数 <em>k</em>，都有 <strong>B</strong><sup><em>k</em></sup> = <strong>MA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup>。（参阅[第 2.6 节](dm-2-6.md)正文及该节[练习 18](dm-2-6.md#b132) 前的说明。）
+<strong>33.</strong> （需要[第 2.6 节](dm-2-6.md)的知识）假设 <strong>B</strong> = <strong>MAM</strong><sup>−1</sup>，其中 <strong>A</strong> 和 <strong>B</strong> 是 <em>n</em> × <em>n</em> 矩阵，且 <strong>M</strong> 可逆。证明：对所有正整数 <em>k</em>，都有 <strong>B</strong><sup><em>k</em></sup> = <strong>MA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup>。（参阅[第 2.6 节](dm-2-6.md)正文及该节[练习 18](dm-2-6.md#b132) 前的说明。）
 
 [答案](dm-answers-5.md#b180)
 
@@ -494,11 +516,15 @@ $\displaystyle{}=\frac{f_1'(x)}{f_1(x)}+\frac{f_2'(x)}{f_2(x)}+\cdots+\frac{f_n'
 
 <a id="b104"></a>
 
-$\displaystyle\left(x_1+\frac1{x_1}\right)\left(x_2+\frac1{x_2}\right)\cdots\left(x_n+\frac1{x_n}\right)\ge$
+$$
+\left(x_1+\frac1{x_1}\right)\left(x_2+\frac1{x_2}\right)\cdots\left(x_n+\frac1{x_n}\right)\ge
+$$
 
 <a id="b105"></a>
 
-$\displaystyle\left(x_1+\frac1{x_2}\right)\left(x_2+\frac1{x_3}\right)\cdots\left(x_{n-1}+\frac1{x_n}\right)\left(x_n+\frac1{x_1}\right)$
+$$
+\left(x_1+\frac1{x_2}\right)\left(x_2+\frac1{x_3}\right)\cdots\left(x_{n-1}+\frac1{x_n}\right)\left(x_n+\frac1{x_1}\right)
+$$
 
 <a id="b106"></a>
 
@@ -532,7 +558,9 @@ $\displaystyle\left(x_1+\frac1{x_2}\right)\left(x_2+\frac1{x_3}\right)\cdots\lef
 
 <a id="b111"></a>
 
-$\displaystyle\sum_{j=1}^n(2j-1)\left(\sum_{k=j}^n1/k\right)=n(n+1)/2$<em>.</em>
+$$
+\sum_{j=1}^n(2j-1)\left(\sum_{k=j}^n\frac{1}{k}\right)=\frac{n(n+1)}{2}.
+$$
 
 <a id="b112"></a>
 
@@ -566,7 +594,9 @@ $\displaystyle\sum_{j=1}^n(2j-1)\left(\sum_{k=j}^n1/k\right)=n(n+1)/2$<em>.</em>
 
 <a id="b118"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;font-size:clamp(.9em,4.25vw,1em)"><mstyle displaystyle="true"><mrow><mi>M</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo lspace=".16em" rspace=".16em">=</mo></mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">{</mo><mtable><mtr><mtd style="text-align:left;padding:0.2em 0.31em"><mi>n</mi><mo lspace=".16em" rspace=".16em">−</mo><mn>10</mn></mtd><mtd style="text-align:left;padding:0.2em 0.31em"><mtext style="font-family:Cambria,SimSun,serif">若</mtext><mspace width="0.26em"></mspace><mi>n</mi><mo lspace=".16em" rspace=".16em">&gt;</mo><mn>100</mn></mtd></mtr><mtr><mtd style="text-align:left;padding:0.2em 0.31em"><mi>M</mi><mo>(</mo><mi>M</mi><mo>(</mo><mi>n</mi><mo lspace=".16em" rspace=".16em">+</mo><mn>11</mn><mo>)</mo><mo>)</mo></mtd><mtd style="text-align:left;padding:0.2em 0.31em"><mtext style="font-family:Cambria,SimSun,serif">若</mtext><mspace width="0.26em"></mspace><mi>n</mi><mo lspace=".16em" rspace=".16em">≤</mo><mn>100</mn></mtd></mtr></mtable></mrow></mstyle></math>
+$$
+M(n)=\begin{cases}n-10&\text{若}\;n>100\\M(M(n+11))&\text{若}\;n\le 100\end{cases}
+$$
 
 <a id="b119"></a>
 
@@ -580,27 +610,51 @@ $\displaystyle\sum_{j=1}^n(2j-1)\left(\sum_{k=j}^n1/k\right)=n(n+1)/2$<em>.</em>
 
 <a id="b121"></a>
 
-<strong>a)</strong> <em>M</em>(102).
+<strong>a)</strong>
+
+$$
+M(102).
+$$
 
 <a id="b122"></a>
 
-<strong>b)</strong> <em>M</em>(101).
+<strong>b)</strong>
+
+$$
+M(101).
+$$
 
 <a id="b123"></a>
 
-<strong>c)</strong> <em>M</em>(99).
+<strong>c)</strong>
+
+$$
+M(99).
+$$
 
 <a id="b124"></a>
 
-<strong>d)</strong> <em>M</em>(97).
+<strong>d)</strong>
+
+$$
+M(97).
+$$
 
 <a id="b125"></a>
 
-<strong>e)</strong> <em>M</em>(87).
+<strong>e)</strong>
+
+$$
+M(87).
+$$
 
 <a id="b126"></a>
 
-<strong>f)</strong> <em>M</em>(76).
+<strong>f)</strong>
+
+$$
+M(76).
+$$
 
 <a id="b127"></a>
 
@@ -624,7 +678,9 @@ $\displaystyle\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{(n-1)n}=\frac32-\fra
 
 <a id="b131"></a>
 
-$\displaystyle\frac1{1\cdot2}=\frac32-\frac11$<em>.</em>
+$$
+\frac1{1\cdot2}=\frac32-\frac11.
+$$
 
 <a id="b132"></a>
 
@@ -632,15 +688,21 @@ $\displaystyle\frac1{1\cdot2}=\frac32-\frac11$<em>.</em>
 
 <a id="b133"></a>
 
-$\displaystyle\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{(n-1)n}+\frac1{n(n+1)}$
+$$
+\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{(n-1)n}+\frac1{n(n+1)}
+$$
 
 <a id="b134"></a>
 
-$\displaystyle{}=\frac32-\frac1n+\left(\frac1n-\frac1{n+1}\right)$
+$$
+{}=\frac32-\frac1n+\left(\frac1n-\frac1{n+1}\right)
+$$
 
 <a id="b135"></a>
 
-$=\dfrac{3}{2}-\dfrac{1}{n+1}$<em>.</em>
+$$
+=\dfrac{3}{2}-\dfrac{1}{n+1}.
+$$
 
 <a id="b136"></a>
 
@@ -804,19 +866,35 @@ $=\dfrac{3}{2}-\dfrac{1}{n+1}$<em>.</em>
 
 <a id="b168"></a>
 
-<strong>a)</strong> <em>N</em>(( ))<em>.</em>
+<strong>a)</strong>
+
+$$
+N(( )).
+$$
 
 <a id="b169"></a>
 
-<strong>b)</strong> <em>N</em>( )))( ))(( )<em>.</em>
+<strong>b)</strong>
+
+$$
+N(\,)))(\,))((\,).
+$$
 
 <a id="b170"></a>
 
-<strong>c)</strong> <em>N</em>((( )(( ))<em>.</em>
+<strong>c)</strong>
+
+$$
+N((( )(( )).
+$$
 
 <a id="b171"></a>
 
-<strong>d)</strong> <em>N</em>( )((( )))(( )))<em>.</em>
+<strong>d)</strong>
+
+$$
+N(\,)(((\,)))((\,))).
+$$
 
 <a id="b172"></a>
 

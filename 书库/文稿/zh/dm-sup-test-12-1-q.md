@@ -2,6 +2,8 @@
 
 原版第 46 页 · [English](../en/dm-sup-test-12-1-q.md) · [目录](../目录.md)
 
+[教材](dm-12-intro.md#b0) · [整卷答案](dm-sup-test-12-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 当 x = 1, y = 0 且 z = 1 时，布尔函数 f(x, y, z) = (x̅ + y̅)z + x y z 的值是多少？

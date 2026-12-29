@@ -94,11 +94,31 @@ $$
 
 <a id="b15"></a>
 
-<strong>a)</strong> 1/C(30, 6) = 1/593775 ≈ 1.7 × 10<sup>−6</sup> <strong>b)</strong> 1/C(36, 6) = 1/1947792 ≈ 5.1 × 10<sup>−7</sup>
+<strong>a)</strong>
+
+$$
+\frac{1}{C(30, 6)} = \frac{1}{593775} \approx 1.7 \times 10^{-6}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{C(36, 6)} = \frac{1}{1947792} \approx 5.1 \times 10^{-7}
+$$
 
 <a id="b16"></a>
 
-<strong>c)</strong> 1/C(42, 6) = 1/5245786 ≈ 1.9 × 10<sup>−7</sup> <strong>d)</strong> 1/C(48, 6) = 1/12271512 ≈ 8.1 × 10<sup>−8</sup>
+<strong>c)</strong>
+
+$$
+\frac{1}{C(42, 6)} = \frac{1}{5245786} \approx 1.9 \times 10^{-7}
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{1}{C(48, 6)} = \frac{1}{12271512} \approx 8.1 \times 10^{-8}
+$$
 
 <a id="b17"></a>
 
@@ -108,11 +128,31 @@ $$
 
 <a id="b18"></a>
 
-<strong>a)</strong> C(34, 6)/C(40, 6) = 1344904/3838380 ≈ 0.35 <strong>b)</strong> C(42, 6)/C(48, 6) = 5245786/12271512 ≈ 0.43
+<strong>a)</strong>
+
+$$
+\frac{C(34, 6)}{C(40, 6)} = \frac{1344904}{3838380} \approx 0.35
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{C(42, 6)}{C(48, 6)} = \frac{5245786}{12271512} \approx 0.43
+$$
 
 <a id="b19"></a>
 
-<strong>c)</strong> C(50, 6)/C(56, 6) = 15890700/32468436 ≈ 0.49 <strong>d)</strong> C(58, 6)/C(64, 6) = 40475358/74974368 ≈ 0.54
+<strong>c)</strong>
+
+$$
+\frac{C(50, 6)}{C(56, 6)} = \frac{15890700}{32468436} \approx 0.49
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{C(58, 6)}{C(64, 6)} = \frac{40475358}{74974368} \approx 0.54
+$$
 
 <a id="b20"></a>
 

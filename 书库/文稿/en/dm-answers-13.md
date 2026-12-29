@@ -32,7 +32,9 @@
 
 <a id="b5"></a>
 
-<em>S</em> ⇒ 0<em>S</em>1 ⇒ 00<em>S</em>11 ⇒ 000<em>S</em>111 ⇒ 000111
+$$
+S \Rightarrow 0S1 \Rightarrow 00S11 \Rightarrow 000S111 \Rightarrow 000111
+$$
 
 <a id="b6"></a>
 
@@ -208,6 +210,8 @@ $$
 
 ![Solution · PDF 1079](../../assets/dm/p1079-fig02.svg)
 
+$\mathscr{C}$ = cola<br>$\mathscr{R}$ = root beer<br>$\mathscr{G}$ = ginger ale
+
 <a id="b38"></a>
 
 <strong>9.</strong>
@@ -227,6 +231,8 @@ $$
 <a id="b41"></a>
 
 ![Solution · PDF 1079](../../assets/dm/p1079-fig04.svg)
+
+$v$ = Valid ID, $i$ = Invalid ID, $p$ = Valid password, $q$ = Invalid password<br>$a$ = “Enter user ID”, $b$ = “Enter password”, $c$ = Prompt, $x$ = Any input
 
 <a id="b42"></a>
 
@@ -298,7 +304,29 @@ $$
 
 <a id="b55"></a>
 
-<strong>1.</strong> <strong>a)</strong> {000,001,1100,1101} <strong>b)</strong> {000,0011,010,0111} <strong>c)</strong> {00, 011, 110, 1111} <strong>d)</strong> {000000, 000001, 000100, 000101, 010000, 010001, 010100, 010101}
+<strong>1.</strong> <strong>a)</strong>
+
+$$
+\{ 000, 001, 1100, 1101\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 000, 0011, 010, 0111\}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ 00, 011, 110, 1111\}
+$$
+
+<strong>d)</strong>
+
+$$
+\{ 000000, 000001, 000100, 000101, 010000, 010001, 010100, 010101\}
+$$
 
 [原题](dm-13-3.md#b107)
 
@@ -346,7 +374,11 @@ $$
 
 <a id="b63"></a>
 
-<strong>17.</strong> {0, 10, 11}{0, 1}<sup>∗</sup>
+<strong>17.</strong>
+
+$$
+\{ 0, 10, 11\} \{ 0, 1\} ^{\ast }
+$$
 
 [原题](dm-13-3.md#b167)
 
@@ -358,7 +390,11 @@ $$
 
 <a id="b65"></a>
 
-<strong>21.</strong> {𝜆} ∪ {0}{1}<sup>∗</sup> {0} ∪ {10,11}{0, 1}<sup>∗</sup> ∪ {0}{1}<sup>∗</sup> {01} {0, 1}<sup>∗</sup> ∪ {0}{1}<sup>∗</sup>{00}{0}<sup>∗</sup>{1}{0, 1}<sup>∗</sup>
+<strong>21.</strong>
+
+$$
+\{ \lambda \} \cup \{ 0\} \{ 1\} ^{\ast } \{ 0\} \cup \{ 10, 11\} \{ 0, 1\} ^{\ast } \cup \{ 0\} \{ 1\} ^{\ast } \{ 01\}\quad \{ 0, 1\} ^{\ast } \cup \{ 0\} \{ 1\} ^{\ast }\{ 00\} \{ 0\} ^{\ast }\{ 1\} \{ 0, 1\} ^{\ast }
+$$
 
 [原题](dm-13-3.md#b175)
 
@@ -432,19 +468,31 @@ $$
 
 <a id="b78"></a>
 
-<strong>43.</strong> {0,01,11}
+<strong>43.</strong>
+
+$$
+\{ 0, 01, 11\}
+$$
 
 [原题](dm-13-3.md#b203)
 
 <a id="b79"></a>
 
-<strong>45.</strong> {𝜆,0} ∪ {0<sup><em>m</em></sup>1<sup><em>n</em></sup> ∣ <em>m</em> ≥ 1<em>, n</em> ≥ 1}
+<strong>45.</strong>
+
+$$
+\{ \lambda , 0\} \cup \{ 0^{m}1^{n} \mid m \ge 1, n \ge 1\}
+$$
 
 [原题](dm-13-3.md#b207)
 
 <a id="b80"></a>
 
-<strong>47.</strong> {10<sup><em>n</em></sup> ∣ <em>n</em> ≥ 0} ∪ {10<sup><em>n</em></sup>10<sup><em>m</em></sup> ∣ <em>n, m</em> ≥ 0}
+<strong>47.</strong>
+
+$$
+\{ 10^{n} \mid n \ge 0\} \cup \{ 10^{n}10^{m} \mid n, m \ge 0\}
+$$
 
 [原题](dm-13-3.md#b211)
 
@@ -516,13 +564,63 @@ $$
 
 <a id="b93"></a>
 
-<strong>5.</strong> <strong>a) 0</strong> ∪ <strong>11</strong> ∪ <strong>010</strong> <strong>b) 000000</strong><sup>∗</sup> <strong>c)</strong> (<strong>0</strong> ∪ <strong>1</strong>)((<strong>0</strong> ∪ <strong>1</strong>)(<strong>0</strong> ∪ <strong>1</strong>))<sup>∗</sup> <strong>d) 0</strong><sup>∗</sup><strong>10</strong><sup>∗</sup> <strong>e)</strong> (<strong>1</strong> ∪ <strong>01</strong> ∪ <strong>001</strong>)<sup>∗</sup>
+<strong>5.</strong> <strong>a)</strong>
+
+$$
+0\cup 11\cup 010
+$$
+
+<strong>b)</strong>
+
+$$
+000000^{\ast}
+$$
+
+<strong>c)</strong>
+
+$$
+(0\cup 1)((0\cup 1)(0\cup 1))^{\ast}
+$$
+
+<strong>d)</strong>
+
+$$
+0^{\ast}10^{\ast}
+$$
+
+<strong>e)</strong>
+
+$$
+(1\cup 01\cup 001)^{\ast}
+$$
 
 [原题](dm-13-4.md#b126)
 
 <a id="b94"></a>
 
-<strong>7.</strong> <strong>a) 00</strong><sup>∗</sup><strong>1 b)</strong> (<strong>0</strong> ∪ <strong>1</strong>)(<strong>0</strong> ∪ <strong>1</strong>)(<strong>0</strong> ∪ <strong>1</strong>)<sup>∗</sup><strong>0000</strong><sup>∗</sup> <strong>c) 0</strong><sup>∗</sup><strong>1</strong><sup>∗</sup> ∪ <strong>1</strong><sup>∗</sup><strong>0</strong><sup>∗</sup> <strong>d) 11</strong>(<strong>111</strong>)<sup>∗</sup>(<strong>00</strong>)<sup>∗</sup>
+<strong>7.</strong> <strong>a)</strong>
+
+$$
+00^{\ast}1
+$$
+
+<strong>b)</strong>
+
+$$
+(0\cup 1)(0\cup 1)(0\cup 1)^{\ast}0000^{\ast}
+$$
+
+<strong>c)</strong>
+
+$$
+0^{\ast}1^{\ast}\cup 1^{\ast}0^{\ast}
+$$
+
+<strong>d)</strong>
+
+$$
+11(111)^{\ast}(00)^{\ast}
+$$
 
 [原题](dm-13-4.md#b138)
 
@@ -554,7 +652,11 @@ $$
 
 <a id="b100"></a>
 
-<strong>15.</strong> <em>S</em> → 0<em>A, S</em> → 1<em>B, S</em> → 0<em>, A</em> → 0<em>B, A</em> → 1<em>B, B</em> → 0<em>B, B</em> → 1<em>B</em>
+<strong>15.</strong>
+
+$$
+S \to 0A, S \to 1B, S \to 0, A \to 0B, A \to 1B, B\quad \to 0B, B \to 1B
+$$
 
 [原题](dm-13-4.md#b166)
 
@@ -630,13 +732,21 @@ $$
 
 <a id="b113"></a>
 
-<strong>7.</strong> (<em>s</em><sub>0</sub>, 0<em>, s</em><sub>1</sub>, 1<em>, R</em>), (<em>s</em><sub>0</sub>, 1<em>, s</em><sub>0</sub>, 1<em>, R</em>)
+<strong>7.</strong>
+
+$$
+(s_{0}, 0, s_{1}, 1, R), (s_{0}, 1, s_{0}, 1, R)
+$$
 
 [原题](dm-13-5.md#b118)
 
 <a id="b114"></a>
 
-<strong>9.</strong> (<em>s</em><sub>0</sub>, 0<em>, s</em><sub>0</sub>, 0<em>, R</em>), (<em>s</em><sub>0</sub>, 1<em>, s</em><sub>1</sub>, 1<em>, R</em>), (<em>s</em><sub>1</sub><em>, s</em><sub>1</sub>, 0<em>, R</em>), (<em>s</em><sub>1</sub>, 1<em>, s</em><sub>1</sub>, 0<em>, R</em>)
+<strong>9.</strong>
+
+$$
+(s_{0}, 0, s_{0}, 0, R), (s_{0}, 1, s_{1}, 1, R), (s_{1}, s_{1}, 0, R), (s_{1}, 1, s_{1}, 0, R)
+$$
 
 [原题](dm-13-5.md#b120)
 
@@ -648,7 +758,11 @@ $$
 
 <a id="b116"></a>
 
-<strong>13.</strong> (<em>s</em><sub>0</sub>, 0<em>, s</em><sub>0</sub>, 0<em>, R</em>), (<em>s</em><sub>0</sub>, 1<em>, s</em><sub>1</sub>, 1<em>, R</em>), (<em>s</em><sub>1</sub>, 0<em>, s</em><sub>1</sub>, 0<em>, R</em>), (<em>s</em><sub>1</sub>, 1<em>, s</em><sub>0</sub>, 1<em>, R</em>), (<em>s</em><sub>0</sub><em>, B, s</em><sub>2</sub><em>, B, R</em>)
+<strong>13.</strong>
+
+$$
+(s_{0}, 0, s_{0}, 0, R), (s_{0}, 1, s_{1}, 1, R), (s_{1}, 0, s_{1}, 0, R), (s_{1}, 1, s_{0}, 1, R), (s_{0}, B, s_{2}, B, R)
+$$
 
 [原题](dm-13-5.md#b124)
 
@@ -666,7 +780,11 @@ $$
 
 <a id="b119"></a>
 
-<strong>19.</strong> (<em>s</em><sub>0</sub>, 1<em>, s</em><sub>1</sub><em>, B, R</em>), (<em>s</em><sub>1</sub>, 1<em>, s</em><sub>2</sub><em>, B, R</em>), (<em>s</em><sub>2</sub>, 1<em>, s</em><sub>3</sub><em>, B, R</em>), (<em>s</em><sub>3</sub>, 1<em>, s</em><sub>4</sub>, 1<em>, R</em>), (<em>s</em><sub>1</sub><em>, B, s</em><sub>4</sub>, 1<em>, R</em>), (<em>s</em><sub>2</sub><em>, B, s</em><sub>4</sub>, 1<em>, R</em>), (<em>s</em><sub>3</sub><em>, B, s</em><sub>4</sub>, 1<em>, R</em>)
+<strong>19.</strong>
+
+$$
+(s_{0}, 1, s_{1}, B, R), (s_{1}, 1, s_{2}, B, R), (s_{2}, 1, s_{3}, B, R), (s_{3}, 1, s_{4}, 1, R), (s_{1}, B, s_{4}, 1, R), (s_{2}, B, s_{4}, 1, R), (s_{3}, B, s_{4}, 1, R)
+$$
 
 [原题](dm-13-5.md#b134)
 
@@ -702,7 +820,11 @@ $$
 
 <a id="b125"></a>
 
-<strong>31.</strong> (<em>s</em><sub>0</sub><em>, B, s</em><sub>1</sub>, 1<em>, L</em>), (<em>s</em><sub>0</sub>, 1<em>, s</em><sub>1</sub>, 1<em>, R</em>), (<em>s</em><sub>1</sub><em>, B, s</em><sub>0</sub>, 1<em>, R</em>)
+<strong>31.</strong>
+
+$$
+(s_{0}, B, s_{1}, 1, L), (s_{0}, 1, s_{1}, 1, R), (s_{1}, B, s_{0}, 1, R)
+$$
 
 [原题](dm-13-5.md#b157)
 
@@ -724,7 +846,7 @@ $$
 
 <a id="b129"></a>
 
-![Solution · PDF 1085](../../assets/dm/p1085-fig01.png)
+![Derivation trees for three strings of balanced parentheses. The leaves of the three trees read (()), ()(()) and ((()())) from left to right.](../../assets/dm/drawings/p1085-fig01.svg)
 
 <a id="b130"></a>
 
@@ -776,7 +898,17 @@ $$
 
 <a id="b139"></a>
 
-<strong>17.</strong> <strong>a)</strong> <em>n</em><sup><em>nk</em></sup><sup>+1</sup><em>m</em><sup><em>nk</em></sup> <strong>b)</strong> <em>n</em><sup><em>nk</em></sup><sup>+1</sup><em>m</em><sup><em>n</em></sup>
+<strong>17.</strong> <strong>a)</strong>
+
+$$
+n^{nk+1}m^{nk}
+$$
+
+<strong>b)</strong>
+
+$$
+n^{nk+1}m^{n}
+$$
 
 [原题](dm-13-review.md#b119)
 

@@ -2,6 +2,8 @@
 
 原版第 55–56 页 · [中文](../zh/dm-sup-final-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-final-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Suppose that x ∈ A. Then x ∈ A∪B, so x ∈ A∩(A∪B). Conversely, suppose that x ∈ A∩(A∪B). Then x ∈ A. Hence A ∩ (A ∪ B) = A.

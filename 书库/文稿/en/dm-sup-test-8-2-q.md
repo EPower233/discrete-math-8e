@@ -2,6 +2,8 @@
 
 原版第 32 页 · [中文](../zh/dm-sup-test-8-2-q.md) · [目录](../目录.md)
 
+[教材](dm-8-intro.md#b0) · [整卷答案](dm-sup-test-8-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) Find a recurrence relation for the number of ways to climb n stairs if stairs can be climbed two or three at a time.

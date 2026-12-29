@@ -246,11 +246,19 @@ The Quine–McCluskey method for minimizing Boolean expressions.
 
 <a id="b59"></a>
 
-<strong>b)</strong> <em>x</em>(<em>y</em> + <em>z</em>) = <em>x</em> + <em>yz</em>?
+<strong>b)</strong>
+
+$$
+x(y + z) = x + yz?
+$$
 
 <a id="b60"></a>
 
-<strong>c)</strong> $\overline{x}\,\overline{y}\,\overline{z}=x+y+z$?
+<strong>c)</strong>
+
+$$
+\overline{x}\,\overline{y}\,\overline{z}=x+y+z?
+$$
 
 <a id="b61"></a>
 
@@ -260,23 +268,43 @@ The Quine–McCluskey method for minimizing Boolean expressions.
 
 <a id="b62"></a>
 
-<strong>a)</strong> <em>xz</em> = <em>yz</em>?
+<strong>a)</strong>
+
+$$
+xz = yz?
+$$
 
 <a id="b63"></a>
 
-<strong>b)</strong> <em>x</em> + <em>z</em> = <em>y</em> + <em>z</em>?
+<strong>b)</strong>
+
+$$
+x + z = y + z?
+$$
 
 <a id="b64"></a>
 
-<strong>c)</strong> <em>x ⊕ z</em> = <em>y ⊕ z</em>?
+<strong>c)</strong>
+
+$$
+x \oplus z = y \oplus z?
+$$
 
 <a id="b65"></a>
 
-<strong>d)</strong> <em>x</em> ↓ <em>z</em> = <em>y</em> ↓ <em>z</em>?
+<strong>d)</strong>
+
+$$
+x \downarrow z = y \downarrow z?
+$$
 
 <a id="b66"></a>
 
-<strong>e)</strong> <em>x</em> ∣ <em>z</em> = <em>y</em> ∣ <em>z</em>?
+<strong>e)</strong>
+
+$$
+x \mid z = y \mid z?
+$$
 
 <a id="b67"></a>
 
@@ -284,7 +312,9 @@ A Boolean function <em>F</em> is called <strong>self-dual</strong> if and only i
 
 <a id="b68"></a>
 
-$F(x_{1},\ldots,x_{n})=\overline{F(\overline{x}_{1},\ldots,\overline{x}_{n})}$.
+$$
+F(x_{1},\ldots,x_{n})=\overline{F(\overline{x}_{1},\ldots,\overline{x}_{n})}.
+$$
 
 <a id="b69"></a>
 
@@ -294,19 +324,35 @@ $F(x_{1},\ldots,x_{n})=\overline{F(\overline{x}_{1},\ldots,\overline{x}_{n})}$.
 
 <a id="b70"></a>
 
-<strong>a)</strong> <em>F</em>(<em>x, y</em>) = <em>x</em>
+<strong>a)</strong>
+
+$$
+F(x, y) = x
+$$
 
 <a id="b71"></a>
 
-<strong>b)</strong> $F(x,y)=xy+\overline{x}\,\overline{y}$
+<strong>b)</strong>
+
+$$
+F(x,y)=xy+\overline{x}\,\overline{y}
+$$
 
 <a id="b72"></a>
 
-<strong>c)</strong> <em>F</em>(<em>x, y</em>) = <em>x</em> + <em>y</em>
+<strong>c)</strong>
+
+$$
+F(x, y) = x + y
+$$
 
 <a id="b73"></a>
 
-<strong>d)</strong> $F(x,y)=xy+\overline{x}y$
+<strong>d)</strong>
+
+$$
+F(x,y)=xy+\overline{x}y
+$$
 
 <a id="b74"></a>
 
@@ -332,15 +378,27 @@ We define the relation ≤ on the set of Boolean functions of degree <em>n</em> 
 
 <a id="b78"></a>
 
-<strong>a)</strong> <em>F</em>(<em>x, y</em>) = <em>x, G</em>(<em>x, y</em>) = <em>x</em> + <em>y</em>
+<strong>a)</strong>
+
+$$
+F(x, y) = x, G(x, y) = x + y
+$$
 
 <a id="b79"></a>
 
-<strong>b)</strong> <em>F</em>(<em>x, y</em>) = <em>x</em> + <em>y, G</em>(<em>x, y</em>) = <em>xy</em>
+<strong>b)</strong>
+
+$$
+F(x, y) = x + y, G(x, y) = xy
+$$
 
 <a id="b80"></a>
 
-<strong>c)</strong> $F(x,y)=\overline{x},G(x,y)=x+y$
+<strong>c)</strong>
+
+$$
+F(x,y)=\overline{x},G(x,y)=x+y
+$$
 
 <a id="b81"></a>
 
@@ -350,11 +408,19 @@ We define the relation ≤ on the set of Boolean functions of degree <em>n</em> 
 
 <a id="b82"></a>
 
-<strong>a)</strong> <em>F</em> ≤ <em>F</em> + <em>G</em>.
+<strong>a)</strong>
+
+$$
+F \le F + G.
+$$
 
 <a id="b83"></a>
 
-<strong>b)</strong> <em>FG</em> ≤ <em>F</em>.
+<strong>b)</strong>
+
+$$
+FG \le F.
+$$
 
 <a id="b84"></a>
 
@@ -382,15 +448,27 @@ We define the relation ≤ on the set of Boolean functions of degree <em>n</em> 
 
 <a id="b88"></a>
 
-<strong>a)</strong> <em>x</em> ∣ (<em>y</em> ∣ <em>z</em>) = (<em>x</em> ∣ <em>y</em>) ∣ <em>z</em>
+<strong>a)</strong>
+
+$$
+x \mid (y \mid z) = (x \mid y) \mid z
+$$
 
 <a id="b89"></a>
 
-<strong>b)</strong> <em>x</em> ↓ (<em>y</em> ↓ <em>z</em>) = (<em>x</em> ↓ <em>y</em>) ↓ (<em>x</em> ↓ <em>z</em>)
+<strong>b)</strong>
+
+$$
+x \downarrow (y \downarrow z) = (x \downarrow y) \downarrow (x \downarrow z)
+$$
 
 <a id="b90"></a>
 
-<strong>c)</strong> <em>x</em> ↓ (<em>y</em> ∣ <em>z</em>) = (<em>x</em> ↓ <em>y</em>) ∣ (<em>x</em> ↓ <em>z</em>)
+<strong>c)</strong>
+
+$$
+x \downarrow (y \mid z) = (x \downarrow y) \mid (x \downarrow z)
+$$
 
 <a id="b91"></a>
 
@@ -416,15 +494,27 @@ Define the Boolean operator ⊙ as follows: 1 ⊙ 1 = 1, 1 ⊙ 0 = 0, 0 ⊙ 1 = 
 
 <a id="b95"></a>
 
-<strong>a)</strong> <em>x ⊙ x</em> = 1
+<strong>a)</strong>
+
+$$
+x \odot x = 1
+$$
 
 <a id="b96"></a>
 
-<strong>b)</strong> $x\odot\overline{x}=0$
+<strong>b)</strong>
+
+$$
+x\odot\overline{x}=0
+$$
 
 <a id="b97"></a>
 
-<strong>c)</strong> <em>x ⊙ y</em> = <em>y ⊙ x</em>
+<strong>c)</strong>
+
+$$
+x \odot y = y \odot x
+$$
 
 <a id="b98"></a>
 
@@ -446,19 +536,35 @@ Define the Boolean operator ⊙ as follows: 1 ⊙ 1 = 1, 1 ⊙ 0 = 0, 0 ⊙ 1 = 
 
 <a id="b101"></a>
 
-<strong>a)</strong> {¯}
+<strong>a)</strong>
+
+$$
+\{ ¯\}
+$$
 
 <a id="b102"></a>
 
-<strong>b)</strong> {⋅}
+<strong>b)</strong>
+
+$$
+\{ \cdot \}
+$$
 
 <a id="b103"></a>
 
-<strong>c)</strong> {+}
+<strong>c)</strong>
+
+$$
+\{ +\}
+$$
 
 <a id="b104"></a>
 
-<strong>d)</strong> {⋅, +}
+<strong>d)</strong>
+
+$$
+\{ \cdot , +\}
+$$
 
 <a id="b105"></a>
 
@@ -528,31 +634,59 @@ A <strong>threshold gate</strong> produces an output <em>y</em> that is either 0
 
 <a id="b119"></a>
 
-<strong>a)</strong> $F(x)=\overline{x}$
+<strong>a)</strong>
+
+$$
+F(x)=\overline{x}
+$$
 
 <a id="b120"></a>
 
-<strong>b)</strong> <em>F</em>(<em>x, y</em>) = <em>x</em> + <em>y</em>
+<strong>b)</strong>
+
+$$
+F(x, y) = x + y
+$$
 
 <a id="b121"></a>
 
-<strong>c)</strong> <em>F</em>(<em>x, y</em>) = <em>xy</em>
+<strong>c)</strong>
+
+$$
+F(x, y) = xy
+$$
 
 <a id="b122"></a>
 
-<strong>d)</strong> <em>F</em>(<em>x, y</em>) = <em>x</em> ∣ <em>y</em>
+<strong>d)</strong>
+
+$$
+F(x, y) = x \mid y
+$$
 
 <a id="b123"></a>
 
-<strong>e)</strong> <em>F</em>(<em>x, y</em>) = <em>x</em> ↓ <em>y</em>
+<strong>e)</strong>
+
+$$
+F(x, y) = x \downarrow y
+$$
 
 <a id="b124"></a>
 
-<strong>f)</strong> <em>F</em>(<em>x, y, z</em>) = <em>x</em> + <em>yz</em>
+<strong>f)</strong>
+
+$$
+F(x, y, z) = x + yz
+$$
 
 <a id="b125"></a>
 
-<strong>g)</strong> <em>F</em>(<em>w, x, y, z</em>) = <em>w</em> + <em>xy</em> + <em>z</em>
+<strong>g)</strong>
+
+$$
+F(w, x, y, z) = w + xy + z
+$$
 
 <a id="b126"></a>
 

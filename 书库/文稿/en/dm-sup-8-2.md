@@ -40,59 +40,269 @@
 
 <a id="b8"></a>
 
-<strong>a)</strong> r<sup>2</sup> − r − 6 = 0 r = −2, 3
+<strong>a)</strong>
+
+$$
+r^{2} - r - 6 = 0 r = -2, 3
+$$
 
 <a id="b9"></a>
 
-a<sub>n</sub> = α<sub>1</sub>(−2)<sup>n</sup> + α<sub>2</sub>3<sup>n</sup><br>3 = α<sub>1</sub> + α<sub>2</sub><br>6 = −2α<sub>1</sub> + 3α<sub>2</sub><br>α<sub>1</sub> = 3/5 α<sub>2</sub> = 12/5<br>a<sub>n</sub> = (3/5)(−2)<sup>n</sup> + (12/5)3<sup>n</sup>
+$$
+a_{n} = \alpha _{1}(-2)^{n} + \alpha _{2}3^{n}
+$$
+
+
+
+$$
+3 = \alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+6 = -2\alpha _{1} + 3\alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = \frac{3}{5}\quad \alpha _{2} = \frac{12}{5}
+$$
+
+
+
+$$
+a_{n} = \left(\frac{3}{5}\right)(-2)^{n} + \left(\frac{12}{5}\right)3^{n}
+$$
 
 <a id="b10"></a>
 
-<strong>b)</strong> r<sup>2</sup> − 7r + 10 = 0 r = 2, 5
+<strong>b)</strong>
+
+$$
+r^{2} - 7r + 10 = 0 r = 2, 5
+$$
 
 <a id="b11"></a>
 
-a<sub>n</sub> = α<sub>1</sub>2<sup>n</sup> + α<sub>2</sub>5<sup>n</sup><br>2 = α<sub>1</sub> + α<sub>2</sub><br>1 = 2α<sub>1</sub> + 5α<sub>2</sub><br>α<sub>1</sub> = 3 α<sub>2</sub> = −1<br>a<sub>n</sub> = 3 · 2<sup>n</sup> − 5<sup>n</sup>
+$$
+a_{n} = \alpha _{1}2^{n} + \alpha _{2}5^{n}
+$$
+
+
+
+$$
+2 = \alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+1 = 2\alpha _{1} + 5\alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = 3\quad \alpha _{2} = -1
+$$
+
+
+
+$$
+a_{n} = 3 \cdot 2^{n} - 5^{n}
+$$
 
 <a id="b12"></a>
 
-<strong>c)</strong> r<sup>2</sup> − 6r + 8 = 0 r = 2, 4
+<strong>c)</strong>
+
+$$
+r^{2} - 6r + 8 = 0 r = 2, 4
+$$
 
 <a id="b13"></a>
 
-a<sub>n</sub> = α<sub>1</sub>2<sup>n</sup> + α<sub>2</sub>4<sup>n</sup><br>4 = α<sub>1</sub> + α<sub>2</sub><br>10 = 2α<sub>1</sub> + 4α<sub>2</sub><br>α<sub>1</sub> = 3 α<sub>2</sub> = 1<br>a<sub>n</sub> = 3 · 2<sup>n</sup> + 4<sup>n</sup>
+$$
+a_{n} = \alpha _{1}2^{n} + \alpha _{2}4^{n}
+$$
+
+
+
+$$
+4 = \alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+10 = 2\alpha _{1} + 4\alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = 3\quad \alpha _{2} = 1
+$$
+
+
+
+$$
+a_{n} = 3 \cdot 2^{n} + 4^{n}
+$$
 
 <a id="b14"></a>
 
-<strong>d)</strong> r<sup>2</sup> − 2r + 1 = 0 r = 1, 1
+<strong>d)</strong>
+
+$$
+r^{2} - 2r + 1 = 0 r = 1, 1
+$$
 
 <a id="b15"></a>
 
-a<sub>n</sub> = α<sub>1</sub>1<sup>n</sup> + α<sub>2</sub>n1<sup>n</sup> = α<sub>1</sub> + α<sub>2</sub>n<br>4 = α<sub>1</sub><br>1 = α<sub>1</sub> + α<sub>2</sub><br>α<sub>1</sub> = 4 α<sub>2</sub> = −3<br>a<sub>n</sub> = 4 − 3n
+$$
+a_{n} = \alpha _{1}1^{n} + \alpha _{2}n1^{n} = \alpha _{1} + \alpha _{2}n
+$$
+
+
+
+$$
+4 = \alpha _{1}
+$$
+
+
+
+$$
+1 = \alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = 4\quad \alpha _{2} = -3
+$$
+
+
+
+$$
+a_{n} = 4 - 3n
+$$
 
 <a id="b16"></a>
 
-<strong>e)</strong> r<sup>2</sup> − 1 = 0 r = −1, 1
+<strong>e)</strong>
+
+$$
+r^{2} - 1 = 0 r = -1, 1
+$$
 
 <a id="b17"></a>
 
-a<sub>n</sub> = α<sub>1</sub>(−1)<sup>n</sup> + α<sub>2</sub>1<sup>n</sup> = α<sub>1</sub>(−1)<sup>n</sup> + α<sub>2</sub><br>5 = α<sub>1</sub> + α<sub>2</sub><br>− 1 = −α<sub>1</sub> + α<sub>2</sub><br>α<sub>1</sub> = 3 α<sub>2</sub> = 2<br>a<sub>n</sub> = 3 · (−1)<sup>n</sup> + 2
+$$
+a_{n} = \alpha _{1}(-1)^{n} + \alpha _{2}1^{n} = \alpha _{1}(-1)^{n} + \alpha _{2}
+$$
+
+
+
+$$
+5 = \alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+- 1 = -\alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = 3\quad \alpha _{2} = 2
+$$
+
+
+
+$$
+a_{n} = 3 \cdot (-1)^{n} + 2
+$$
 
 <a id="b18"></a>
 
-<strong>f)</strong> r<sup>2</sup> + 6r + 9 = 0 r = −3, −3
+<strong>f)</strong>
+
+$$
+r^{2} + 6r + 9 = 0 r = -3, -3
+$$
 
 <a id="b19"></a>
 
-a<sub>n</sub> = α<sub>1</sub>(−3)<sup>n</sup> + α<sub>2</sub>n(−3)<sup>n</sup><br>3 = α<sub>1</sub><br>− 3 = −3α<sub>1</sub> − 3α<sub>2</sub><br>α<sub>1</sub> = 3 α<sub>2</sub> = −2<br>a<sub>n</sub> = 3(−3)<sup>n</sup> − 2n(−3)<sup>n</sup> = (3 − 2n)(−3)<sup>n</sup>
+$$
+a_{n} = \alpha _{1}(-3)^{n} + \alpha _{2}n(-3)^{n}
+$$
+
+
+
+$$
+3 = \alpha _{1}
+$$
+
+
+
+$$
+- 3 = -3\alpha _{1} - 3\alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = 3\quad \alpha _{2} = -2
+$$
+
+
+
+$$
+a_{n} = 3(-3)^{n} - 2n(-3)^{n} = (3 - 2n)(-3)^{n}
+$$
 
 <a id="b20"></a>
 
-<strong>g)</strong> r<sup>2</sup> + 4r − 5 = 0 r = −5, 1
+<strong>g)</strong>
+
+$$
+r^{2} + 4r - 5 = 0 r = -5, 1
+$$
 
 <a id="b21"></a>
 
-a<sub>n</sub> = α<sub>1</sub>(−5)<sup>n</sup> + α<sub>2</sub>1<sup>n</sup> = α<sub>1</sub>(−5)<sup>n</sup> + α<sub>2</sub><br>2 = α<sub>1</sub> + α<sub>2</sub><br>8 = −5α<sub>1</sub> + α<sub>2</sub><br>α<sub>1</sub> = −1 α<sub>2</sub> = 3<br>a<sub>n</sub> = − (−5)<sup>n</sup> + 3
+$$
+a_{n} = \alpha _{1}(-5)^{n} + \alpha _{2}1^{n} = \alpha _{1}(-5)^{n} + \alpha _{2}
+$$
+
+
+
+$$
+2 = \alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+8 = -5\alpha _{1} + \alpha _{2}
+$$
+
+
+
+$$
+\alpha _{1} = -1\quad \alpha _{2} = 3
+$$
+
+
+
+$$
+a_{n} = - (-5)^{n} + 3
+$$
 
 <a id="b22"></a>
 
@@ -142,7 +352,21 @@ a<sub>n</sub> = α<sub>1</sub>(−5)<sup>n</sup> + α<sub>2</sub>1<sup>n</sup> =
 
 <a id="b30"></a>
 
-−5 = a<sub>0</sub> = α<sub>1</sub><br>4 = a<sub>1</sub> = 2α<sub>1</sub> + 2α<sub>2</sub> + 2α<sub>3</sub><br>88 = a<sub>2</sub> = 4α<sub>1</sub> + 8α<sub>2</sub> + 16α<sub>3</sub> .
+$$
+-5 = a_{0} = \alpha _{1}
+$$
+
+
+
+$$
+4 = a_{1} = 2\alpha _{1} + 2\alpha _{2} + 2\alpha _{3}
+$$
+
+
+
+$$
+88 = a_{2} = 4\alpha _{1} + 8\alpha _{2} + 16\alpha _{3} .
+$$
 
 <a id="b31"></a>
 

@@ -2,6 +2,8 @@
 
 原版第 8 页 · [中文](../zh/dm-sup-test-2-2-q.md) · [目录](../目录.md)
 
+[教材](dm-2-intro.md#b0) · [整卷答案](dm-sup-test-2-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Let A, B, and C be sets. Prove or disprove that A − (B ∩ C) = (A − B) ∪ (A − C).

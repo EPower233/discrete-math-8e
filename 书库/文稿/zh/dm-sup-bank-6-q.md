@@ -2,6 +2,8 @@
 
 原版第 49–55 页 · [English](../en/dm-sup-bank-6-q.md) · [目录](../目录.md)
 
+[教材](dm-6-intro.md#b0) · [题库答案](dm-sup-bank-6-a.md#b0)
+
 <a id="b0"></a>
 
 在第 1–12 题中，假设一个“单词”是由字母表中的七个字母组成的任意串，允许字母重复。
@@ -630,7 +632,7 @@
 
 <a id="b109"></a>
 
-<strong>96.</strong> 右图为一个由街道围成的 4 × 5 个街区的网格。求从点 A 到点 B 的走法数，要求每一步只能向右或向上走（不能向左或向下走）。例如，从 A 到 B 的一条可行路线为右、右、上、右、上、上、右、右、上。
+<strong>96.</strong> 右图为一个由街道围成的 $4\times 5$ 个街区的网格。求从点 A 到点 B 的走法数，要求每一步只能向右或向上走（不能向左或向下走）。例如，从 A 到 B 的一条可行路线为右、右、上、右、上、上、右、右、上。
 
 [答案](dm-sup-bank-6-a.md#b95)
 
@@ -792,7 +794,9 @@
 
 <a id="b138"></a>
 
-<math style="padding-block:.18em"><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>0</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>4</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>6</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>98</mn></mrow></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>1</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>3</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>5</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>97</mn></mrow></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>99</mn></mrow></mfrac><mo>)</mo></mrow></math>
+$$
+\binom{100}{0}\quad +\binom{100}{2}\quad +\binom{100}{4}\quad +\binom{100}{6}\quad +\cdots\quad +\binom{100}{98}\quad +\binom{100}{100}\quad =\binom{100}{1}\quad +\binom{100}{3}\quad +\binom{100}{5}\quad +\cdots\quad +\binom{100}{97}\quad +\binom{100}{99}
+$$
 
 <a id="b139"></a>
 
@@ -802,7 +806,9 @@
 
 <a id="b140"></a>
 
-<math style="padding-block:.18em"><msup><mn>3</mn><mrow><mn>100</mn></mrow></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>0</mn></mfrac><mo>)</mo></mrow></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>1</mn></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><mn>2</mn></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>2</mn></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mn>2</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mn>3</mn></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mn>3</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>99</mn></mrow></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mrow><mn>99</mn></mrow></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>100</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>)</mo></mrow><mo lspace=".1em" rspace=".1em">·</mo><msup><mn>2</mn><mrow><mn>100</mn></mrow></msup></math>
+$$
+3^{100}\quad =\binom{100}{0}\quad +\binom{100}{1}\cdot 2\quad +\binom{100}{2}\cdot 2^{2}\quad +\binom{100}{3}\cdot 2^{3}\quad +\cdots\quad +\binom{100}{99}\cdot 2^{99}\quad +\binom{100}{100}\cdot 2^{100}
+$$
 
 <a id="b141"></a>
 

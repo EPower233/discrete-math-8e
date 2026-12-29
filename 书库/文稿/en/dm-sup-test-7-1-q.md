@@ -2,6 +2,8 @@
 
 原版第 26 页 · [中文](../zh/dm-sup-test-7-1-q.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0) · [整卷答案](dm-sup-test-7-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> What is the probability that a fair coin lands heads four times out of five flips?

@@ -1,4 +1,4 @@
-/* Bridge Codex's offline bilingual reader cleanly into VitePress 1.6.4 + Teek 1.6.3. */
+/* Reader layout for VitePress 1.6.4 and Teek 1.6.3, including offline chapter routes. */
 :root {
   --page: var(--vp-c-bg, #ffffff);
   --pane: var(--vp-c-bg-soft, #f6f6f7);
@@ -17,33 +17,17 @@
   --code: var(--vp-code-block-bg, #f6f8fa);
   --rule: var(--vp-c-brand-3, rgba(52, 81, 178, 0.35));
   --head: var(--vp-nav-height, 64px);
-  --size: 16px;
-  --lh: 1.75;
+  --sans: var(--vp-font-family-base);
+  --serif: 'Iowan Old Style', 'Palatino Linotype', 'Songti SC', 'Source Han Serif SC',
+    'Noto Serif CJK SC', 'STSong', 'SimSun', serif;
+  --size: calc(17px + var(--adjust, 0px));
+  --lh: var(--leading, 1.86);
+  --measure: 768px;
   --reading: var(--sans);
 }
 
 :root[data-face=serif] {
   --reading: var(--serif);
-}
-
-:root[data-tone=cream] {
-  --vp-c-bg: #f9f4e8;
-  --vp-c-bg-soft: #f2ebdc;
-  --vp-c-bg-mute: #ebe3d2;
-  --vp-c-bg-elv: #fffbf2;
-  --vp-nav-bg-color: rgba(249, 244, 232, 0.95);
-  --vp-c-divider: #e2d8c5;
-  --vp-c-text-1: #32291f;
-  --vp-c-text-2: #665947;
-  --vp-c-text-3: #837562;
-  --page: #f9f4e8;
-  --pane: #f2ebdc;
-  --lift: #fffbf2;
-  --line: #e2d8c5;
-  --lite: #ebe3d2;
-  --body: #362e23;
-  --ink: #2c241b;
-  --code: #efe8d8;
 }
 
 html.dark,
@@ -80,101 +64,55 @@ html.dark,
   display: none !important;
 }
 
-/* Solid frosted navbar so scrolled text never bleeds through */
-.VPNavBar {
-  background-color: var(--bar) !important;
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--vp-c-divider) !important;
+#flow figcaption.diagram-note, .preview-item figcaption.diagram-note {
+  margin: .6em auto; min-width: 0; max-width: 100%; font-size: .93em; line-height: 1.65; color: var(--body); text-wrap: pretty;
 }
-
-.VPNavBar .content-body {
-  background-color: transparent !important;
-}
-
-.VPNavBar .divider {
-  display: none !important;
-}
-
-.VPNavBar > .wrapper > .container {
-  min-width: 0;
-}
-
-.VPNavBar > .wrapper > .container > .title {
-  flex-shrink: 1;
-  min-width: 0;
-}
-
-.VPNavBar > .wrapper > .container > .content {
-  min-width: 0;
-}
-
-/* Navbar slot integration */
-.VPNavBarTitle .title {
-  gap: 8px;
-}
-
-#vp-book-title {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-  line-height: 1.25;
-  font-size: 15px;
-  font-weight: 650;
-  color: var(--vp-c-text-1);
-}
-
-#vp-find {
-  display: flex;
-  align-items: center;
-  margin-right: auto;
-  padding-left: 16px;
-}
-
+/* Use the native navigation, social links and narrow-screen menus. */
+.VPNavBar > .wrapper > .container > .title { min-width: 0; flex-shrink: 1 }
+.VPNavBar > .wrapper > .container > .content { min-width: 0 }
+#vp-book-title { min-width: 0; line-height: 1.24; text-wrap: balance; white-space: normal }
+#vp-book-title .edition { white-space: nowrap }
+@media (min-width: 960px) { .reading #vp-book-title { white-space: nowrap; font-size: 15px } }
+@media (min-width: 360px) and (max-width: 559px) { #vp-book-title .edition { display: none } }
+#vp-find { flex: 1; display: flex; align-items: center; min-width: 0; padding-left: 20px }
 #vp-find .find {
-  margin: 0;
-  min-width: 170px;
-  height: 36px;
-  background: var(--vp-c-bg-alt, var(--pane));
-  border: 1px solid var(--vp-c-divider, var(--line));
-  border-radius: 8px;
-  color: var(--vp-c-text-2);
-  font-size: 13px;
+  margin: 0; min-width: 0; gap: 7px; padding: 0 10px; height: 38px;
+  background: var(--vp-c-bg-alt, var(--pane)); border: 1px solid transparent;
+  color: var(--dim); font: 500 13px/1 var(--sans); white-space: nowrap;
 }
-
-#vp-find .find:hover {
-  border-color: var(--vp-c-brand-1);
-  color: var(--vp-c-text-1);
+#vp-find .find:hover { border-color: var(--green); color: var(--ink) }
+#vp-find .find kbd { color: var(--dim); font-size: 12px; line-height: 20px; padding: 0 5px }
+#vp-find .mode { margin-left: auto; margin-right: 14px; flex: none }
+#vp-find .bilingual-btn { white-space: nowrap; font-weight: 500 }
+#vp-find .bilingual-btn:hover { color: var(--green) }
+#bar { position: static; height: auto; background: transparent; border: 0; backdrop-filter: none; display: flex; align-items: center }
+#bar .bar-in { height: auto; margin: 0; padding: 0; gap: 0 }
+body:not(.reading) #bar { display: none }
+.language-menu { display: none }
+@media (max-width: 959px) {
+  #bar .open-settings { display: none }
+  #vp-find { padding-left: 4px }
+  #vp-find .find { padding: 0 8px; border: none; background: transparent; height: 44px }
+  #vp-find .find span, #vp-find .find kbd { display: none }
+  #vp-find .find svg { width: 18px; height: 18px }
+  #vp-find .mode { margin-right: 5px }
 }
-
-#bar {
-  position: static !important;
-  top: auto !important;
-  height: auto !important;
-  background: transparent !important;
-  border: 0 !important;
-  backdrop-filter: none !important;
-  z-index: auto !important;
-  display: flex;
-  align-items: center;
+@media (max-width: 559px) {
+  #vp-find .mode { display: none }
+  .reading .VPNavBar .content { flex: 1 0 auto }
+  .language-menu { position: relative; margin-left: auto; display: flex; align-items: center; gap: 2px; padding: 0 5px; height: 44px; color: var(--dim); font-size: 13px }
+  .language-menu select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px }
+  .language-menu:focus-within { outline: 2px solid var(--green); border-radius: 5px }
 }
-
-#bar .bar-in {
-  height: auto;
-  max-width: none;
-  margin: 0;
-  padding: 0 0 0 8px;
-  gap: 6px;
+@media (max-width: 359px) {
+  .VPNavBar .wrapper { padding-inline: 12px }
+  #vp-book-title .edition { display: none }
+  .VPNavBar .VPNavBarTitle .title { font-size: 15px }
+  .Layout .VPLocalNav .container :is(.menu,.VPLocalNavOutlineDropdown) { padding-inline: 12px }
 }
-
-.bilingual-switcher.mode {
-  margin-left: 6px;
+@media (min-width: 960px) and (max-width: 1279px) {
+  .Layout .VPNavBar.has-sidebar .content-body { margin-inline-end: -32px; padding-inline-end: 32px; pointer-events: auto }
 }
-
-.bilingual-btn {
-  white-space: nowrap;
-}
-
 /* Non-reading views (#home, #book/...): hide sidebar & aside so catalog centers cleanly */
 body:not(.reading) .VPSidebar,
 body:not(.reading) .VPLocalNav,
@@ -273,9 +211,7 @@ body:not(.reading) .VPDoc .content-container {
   body.reading.folded #VPContent.has-sidebar {
     padding-left: 0 !important;
   }
-  body.reading.folded .VPNavBar.has-sidebar .content {
-    padding-left: 16px !important;
-  }
+  body.reading.folded .VPNavBar.has-sidebar .title { background-color: var(--page) }
 }
 
 /* Right aside (#outline inside .VPDocAside) */
@@ -284,74 +220,172 @@ body:not(.reading) .VPDoc .content-container {
   top: auto !important;
   height: auto !important;
   width: auto !important;
-  padding: 4px 0 32px !important;
+  padding: 0 0 32px !important;
   overflow: visible !important;
   background: transparent !important;
   box-shadow: none !important;
 }
 
-body.show-ol #outline {
-  display: block !important;
-  position: fixed !important;
-  right: 0;
-  top: 0;
-  height: 100dvh;
-  z-index: 60;
-  background: var(--lift);
-  width: min(350px, 86vw);
-  padding: 24px;
-  overflow: auto;
-  box-shadow: var(--shadow);
+#section-panel[open] { overflow: auto; scrollbar-width: thin }
+#section-panel #outline {
+  position: static; display: block; height: auto; width: 100%; padding: 0;
+  background: var(--page); overflow: visible; box-shadow: none;
+}
+#section-panel .ol-caption {
+  background: var(--page); font-size: 16px; font-weight: 600; padding: 8px 12px 8px 20px;
+  margin-bottom: 14px; position: sticky; top: 0; border-bottom: 1px solid var(--line); z-index: 2;
+}
+#section-panel .ol-caption .ic { width: 38px; height: 38px }
+#section-panel #outline .ol-wrap { padding-bottom: 18px }
+#section-panel #outline .ol-wrap>*:not(.ol-caption) { margin-inline: 18px }
+#section-panel .guide-list a { font-size: 15px; line-height: 1.55 }
+#section-panel #outline .guide-list .jump.now:before { left: -6px }
+#section-panel #outline .guide-list { padding-inline: 8px }
+#section-panel #outline .guide-list:not(:has([data-heading])) { margin-bottom: 12px }
+#section-panel .guide-choice { position: sticky; top: 55px; background: var(--page); z-index: 1; padding: 8px 0 }
+#section-panel .guide-choice button { background: var(--pane) }
+#section-panel .guide-title { font-size: 14px }
+#section-panel .guide-choice~.plate-guide .guide-title { display: none }
+#section-panel .guide-title small { font-size: 13px }
+#section-panel #outline .guide-grid { grid-template-columns: repeat(4,minmax(0,1fr)) }
+body.show-ol #section-panel #outline .guide-close { display: inline-grid }
+#section-panel .guide-msg { font-size: 14px }
+#section-panel .ol-wrap .exercise-guide { min-width: 0 }
+#section-panel .guide-grid a { min-height: 40px }
+#vp-find .reopen-toc { display: none }
+@media(min-width:960px) {
+  .reading.folded #vp-find .reopen-toc { display: inline-grid; margin-right: 10px }
+}
+@media(max-width:959px) {
+}
+/* The small margin controls float outside the text measure. */
+html[data-width=narrow] { --measure: 644px; --paired: 1110px }
+html[data-width=broad] { --measure: 920px; --paired: 1660px }
+@media (max-width:767px) {
+  :root { --size: calc(16px + var(--adjust,0px)) }
+  html[data-spacing=standard] { --lh: 1.83 }
+}
+body.reading .Layout .VPDoc > .container > .content { min-width: 0 }
+:where(body.reading) .Layout .VPDoc.has-sidebar .content-container { max-width: var(--measure) }
+body.reading .Layout .VPDoc .aside-container { scrollbar-width: thin }
+body.reading .Layout .VPDoc .aside-container::-webkit-scrollbar { width: 4px }
+body.reading .Layout .VPDoc .aside-container::-webkit-scrollbar-thumb {
+  background: var(--vp-c-divider);
+  border-radius: 1em;
+}
+body.reading .Layout .VPDoc .aside-content { padding-bottom: 60px }
+body.reading .Layout .VPDoc { padding-top: 40px }
+body.reading .Layout .VPDoc .aside-container {
+  padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + var(--vp-doc-top-height, 0px) + 40px);
+}
+@media (min-width:960px) {
+  body.reading .Layout .VPDoc > .container > .content { padding-inline: 18px }
+  body.reading .Layout .VPDoc.has-sidebar { padding-inline: 24px }
+}
+@media (min-width:1280px) {
+  body.reading .Layout .VPDoc > .container > .aside { padding-left: 24px; max-width: 236px; flex-shrink: 0 }
+  body.reading .Layout .VPDoc .aside-container, body.reading .Layout .VPDoc .aside-curtain { width: 212px }
+}
+/* Let a full line of mathematics fit when VitePress first opens its right sidebar. */
+@media (min-width:960px) and (max-width:1359px) {
+  .Layout { --vp-sidebar-width: 240px }
+  .Layout .VPSidebar, .Layout .VPNavBar.has-sidebar .container > .title { padding-inline: 22px }
+  body.reading .Layout .VPDoc.has-sidebar { padding-inline: 16px }
+  body.reading .Layout .VPDoc > .container > .content { padding-inline: 12px }
+}
+/* Leave room for the same equations on a landscape tablet. */
+@media (min-width:960px) and (max-width:1063px) {
+  .Layout { --vp-sidebar-width: clamp(200px, calc(100vw - 824px), 240px) }
+  .Layout .VPSidebar, .Layout .VPNavBar.has-sidebar .container > .title { padding-inline: 15px }
+  .Layout .VPNavBarTitle > .title { font-size: 15px }
+}
+@media (min-width:1280px) and (max-width:1359px) {
+  body.reading .Layout .VPDoc > .container > .aside { padding-left: 18px; max-width: 216px }
+  body.reading .Layout .VPDoc .aside-container, body.reading .Layout .VPDoc .aside-curtain { width: 198px }
+}
+@media (max-width:767px) {
+  body.reading .Layout .VPDoc { padding: 22px clamp(16px, 4.5vw, 24px) 60px }
 }
 
-/* Article layout inside .VPDoc .content-container */
-body.reading .VPDoc {
-  padding: 24px 28px 80px !important;
-}
-
-body.reading .VPDoc .content {
-  padding-bottom: 40px !important;
-}
-
-body.reading .VPDoc .content-container {
-  max-width: calc(var(--measure) + 64px) !important;
-  margin: 0 auto !important;
-}
-
-body.reading #article {
-  max-width: none;
-  margin: 0;
-  padding: 6px 0 24px 36px;
-}
-
-/* Bilingual split mode on desktop (>=1280px): mirror concrete-mathematics bilingual.css */
-@media (min-width: 1280px) {
-  html[data-mode=bi] body.reading .VPDoc .aside {
-    display: none !important;
+/* Maintain a roughly 45-character line as the sidebar first appears.
+   Use the same type scale for text, notation, tables and code. */
+@media (min-width: 768px) and (max-width: 831px) {
+  :root {
+    --size: calc(clamp(16px, (100vw - 32px) / 45.35, 17px) + var(--adjust, 0px));
   }
-  html[data-mode=bi] body.reading .VPDoc .container,
-  html[data-mode=bi] body.reading .VPDoc .content,
-  html[data-mode=bi] body.reading .VPDoc .content-container {
-    max-width: min(100%, var(--paired)) !important;
+  body.reading .Layout .VPDoc { padding-inline: clamp(16px, (100vw - 768px) / 2, 32px) }
+}
+@media (min-width: 960px) and (max-width: 1023px) {
+  :root {
+    --size: calc(clamp(16px, (100vw - 232px) / 45.35, 17px) + var(--adjust, 0px));
   }
-  html[data-mode=bi] body.reading .VPDoc .content {
-    padding: 0 24px 40px !important;
-  }
+  body.reading .Layout .VPDoc.has-sidebar { padding-inline: clamp(8px, (100vw - 984px) / 4, 16px) }
+  body.reading .Layout .VPDoc > .container > .content { padding-inline: clamp(8px, (100vw - 984px) / 4, 12px) }
 }
 
+
+body.reading #article { padding: 0; margin: 0; max-width: none; font-size: var(--size) }
+body.reading .titleblock h1 {
+  font: 680 clamp(1.56em,2.4vw,1.92em)/1.4 var(--sans);
+  letter-spacing: .005em; text-wrap: balance; margin: 0 0 .6em; padding: 0;
+}
+body.reading #flow { margin-top: 0; font-kerning: normal }
+#flow .k-p { margin: .95em 0 }
+#flow .k-p:first-child { margin-top: 0 }
+#flow .k-p .cell, #flow .k-li .cell { letter-spacing: .012em; text-wrap: pretty }
+#flow .k-h2 { margin: 2.479em 0 .965em; padding-top: 1.206em; border-color: color-mix(in srgb, var(--ink) 12%, transparent) }
+#flow .k-h2:first-child { margin-top: 1.407em; padding-top: 0; border: 0 }
+#flow .k-h3 { margin: 1.8975em 0 .7475em }
+#flow .k-h4 { margin: 1.346em 0 .56em }
+#flow :is(h2,h3,h4).cell { text-wrap: pretty; font-family: var(--sans); letter-spacing: .005em; line-height: 1.45; font-weight: 600 }
+#flow h2.cell { font-size: 1.34em }
+#flow h3.cell { font-size: 1.15em }
+#flow h4.cell { font-size: 1.02em }
+#flow .marginal { right: calc(100% + 4px); width: 24px }
+@media (max-width:767px), (min-width:960px) and (max-width:1023px) {
+  #flow .marginal { right: 100%; width: 16px }
+  #flow .marginal .pin { width: 16px; display: flex; justify-content: flex-start; align-items: center }
+  #flow .marginal .pin svg { width: 11px; height: 14px }
+}
+@media (max-width:600px) {
+  #flow .k-h2 { margin-top: 1.975em }
+  #flow h2.cell { font-size: 1.25em }
+  #flow h3.cell { font-size: 1.1em }
+}
+@media (min-width:1280px) {
+  html[data-mode=bi] body.reading .VPDoc .aside { display: none !important }
+  html[data-mode=bi] body.reading .Layout .VPDoc.has-sidebar .content-container { max-width: var(--paired) }
+  html[data-mode=bi][layout-mode=fullWidth] .reading .Layout .VPDoc.has-sidebar .content-container { max-width: 100% }
+  html[data-mode=bi][layout-mode=bothWidthAdjustable] .reading .Layout .VPDoc.has-sidebar .content-container { max-width: max(min(100%,780px),var(--tk-doc-max-width,95%)) }
+  html[data-mode=bi] body.reading .VPDoc .content { width: 100% }
+  html[data-mode=bi] body.reading .titleblock { column-gap: clamp(22px,2.8vw,44px) }
+  html[data-mode=bi] .reading .titleblock h1 { font-size: clamp(1.42em,2vw,1.78em); text-wrap: pretty }
+}
+@media (max-width:1279px) {
+  [data-mode=bi] .titleblock,[data-mode=bi] .row.paired:not(.wide) .cells { display: block }
+  [data-mode=bi] #flow:before { display: none }
+  [data-mode=bi] .row.paired:not(.wide) .cell.en { margin-top: .5em; color: var(--dim) }
+  html[data-mode=bi] body.reading .titleblock h1 { margin-bottom: .32em }
+  html[data-mode=bi] body.reading .titleblock h1.en { color: var(--dim); font-size: 1.18em; margin-bottom: .93em }
+}
 /* Progress bar under VitePress navbar */
 #progress {
-  top: var(--vp-nav-height, 64px);
+  top: calc(var(--vp-nav-height, 64px) - 2px);
   height: 2px;
   background: var(--vp-c-brand-1);
   z-index: 35;
+  pointer-events: none;
+}
+/* On phones the tall title bar scrolls away. The sticky row starts at y=0. */
+@media screen and (max-width: 959.98px) {
+  body.reading #progress { top: 0 }
 }
 
 /* Primary buttons match VitePress brand */
 .start,
 .primary {
-  background: var(--vp-c-brand-3, #3451b2);
-  color: #fff !important;
+  background: var(--vp-c-brand-1);
+  color: var(--vp-c-bg) !important;
 }
 .start:hover,
 .primary:hover {
@@ -385,96 +419,29 @@ body.reading #article {
   letter-spacing: -0.02em;
 }
 
-/* Anchor jump clearance beneath fixed VitePress navbar */
-.row {
-  scroll-margin-top: calc(var(--vp-nav-height, 64px) + 22px) !important;
+/* Leave the chapter entry below both stationary navigation bars. */
+.row { scroll-margin-top: calc(var(--vp-nav-height,64px) + 22px) }
+@media (max-width:1279px) {
+  .reading .row { scroll-margin-top: calc(var(--vp-nav-height,64px) + 62px) }
 }
-
-/* Clean mobile adjustments */
-@media (max-width: 1279px) {
-  .bilingual-switcher.mode [data-act="mode:bi"] {
-    display: none;
-  }
+@media (min-width:1280px) {
+  html[data-mode=bi] .reading .row { scroll-margin-top: calc(var(--vp-nav-height,64px) + 62px) }
 }
-
-@media (max-width: 959px) {
-  .VPNavBarHamburger {
-    display: none !important;
-  }
-  .VPNavBar .wrapper {
-    padding: 0 12px !important;
-  }
-  .VPNavBar .content-body {
-    gap: 2px;
-  }
-  #vp-book-title {
-    font-size: 13.5px;
-  }
-  .row {
-    scroll-margin-top: 118px !important;
-  }
-  body.reading .VPDoc {
-    padding: 16px 14px 64px !important;
-  }
-  body.reading #article {
-    padding: 4px 0 24px 26px;
-  }
-  #vp-find {
-    padding-left: 4px;
-    margin-right: 2px;
-  }
-  #vp-find .find {
-    min-width: 0;
-    padding: 0 7px;
-    border: none;
-    background: transparent;
-  }
-  #vp-find .find span,
-  #vp-find .find kbd {
-    display: none;
-  }
-  #bar .bar-in {
-    padding-left: 2px;
-    gap: 2px;
-  }
-  .bilingual-switcher.mode {
-    margin-left: 2px;
-  }
-  .bilingual-btn {
-    padding: 3px 6px;
-    font-size: 11.5px;
-  }
-  .tk-right-bottom-button {
-    right: 10px !important;
-    bottom: 14px !important;
-    opacity: 0.72;
-  }
+@media(max-width:959px) {
+  .reading .row { scroll-margin-top: 64px }
 }
-
-@media (max-width: 560px) {
-  #bar .original,
-  #bar .all-marks {
-    display: none !important;
-  }
-}
-
-@media (max-width: 480px) {
-  body.reading .VPDoc {
-    padding: 12px 10px 56px !important;
-  }
-  body.reading #article {
-    padding: 2px 0 20px 22px;
-  }
-  .marginal {
-    right: calc(100% + 2px);
-    width: 24px;
-  }
-  .marginal .pg {
-    width: 24px;
-    font-size: 9.5px;
-  }
-}
-
+.VPSidebar #toc .tree summary { padding: 5px 0; display: flex; gap: 8px; font-size: 14px; align-items: baseline; justify-content: space-between; line-height: 1.6 }
+.VPSidebar #toc .tree summary svg { order: 1; flex-shrink: 0 }
+.VPSidebar #toc .tree details { padding-block: 9px }
+.VPSidebar #toc .tree details+details { border-top-color: var(--line) }
+.VPSidebar #toc .tree a { margin-inline: 0; border-radius: 0; padding: 5px 1px 5px 14px; position: relative; font-size: 14px; line-height: 1.55 }
+.VPSidebar #toc .tree a[aria-current] { background: none; font-weight: 500 }
+.VPSidebar #toc .tree a[aria-current]::before { position: absolute; content: ''; inset: 3px auto 3px 0; width: 2px; border-radius: 2px; background: var(--green) }
+.VPSidebar #toc .tree a:hover { color: var(--green) }
+.VPSidebar #toc .toc-head { padding-inline: 0; margin-bottom: 3px }
+.VPSidebar #toc .toc-head a { font-weight: 600 }
+#article .end { flex-wrap: wrap; gap: 12px }
+#article .end :is(a,button) { min-height: 32px; font: 14px/1.5 var(--sans) }
 /* Prevent VitePress default .vp-doc table/heading/code resets from breaking reader layout */
 .vp-doc #flow h2.cell,
 .vp-doc #flow h3.cell,
@@ -555,19 +522,57 @@ body.reading #article {
  .intro-copy{flex:1 1 158px;min-width:0}
  .volume-tabs{top:0}
 }
-/* A visible section guide at every viewport, including after the main nav scrolls away. */
-.VPLocalNav.empty{padding:0!important;margin:0!important;max-width:none}
-.VPLocalNav .container{align-items:center;justify-content:space-between}
-.VPLocalNav .mobile-guide,.VPLocalNav .mobile-marks,.VPLocalNav .reading-aa{display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:3px;padding:0 6px;color:var(--dim);font-size:13px}
-#bar .reading-aa,.VPLocalNav .reading-aa{font:600 19px/1.2 Georgia,serif}
+/* Keep the section guide reachable as either rail collapses. */
+.reading.folded .VPLocalNav.has-sidebar { padding-left: 0 !important }
+.VPLocalNav .container { align-items: center; justify-content: space-between }
+.reading .VPLocalNav { background: var(--page); z-index: 22 }
+.book-type-toggle, .book-mark-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 600 19px/1.2 Georgia, serif;
+  color: var(--vp-c-text-2);
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+}
+:is(.book-type-toggle,.book-mark-toggle):hover { background: var(--vp-c-bg-soft); color: var(--vp-c-brand-1) }
+:is(.book-type-toggle,.book-mark-toggle):focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: -2px }
+.local-guide-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  order: 1;
+  gap: 4px;
+  height: 46px;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+}
+.VPLocalNav .VPLocalNavOutlineDropdown { order: 3 }
+@media (min-width:960px) and (max-width:1279px) {
+  .Layout .VPLocalNav.empty:has(.local-guide-toggle) { display: block }
+  .Layout .VPLocalNav .local-guide-toggle { padding-left: 40px }
+  html:has(.local-guide-toggle) { --book-offset: calc(var(--vp-nav-height) + 66px) }
+}
+@media (max-width:959px) {
+  .book-type-toggle, .book-mark-toggle { order: 2; height: 44px; width: 38px }
+  .VPLocalNav .local-guide-toggle { padding-inline: 6px }
+}
+
+@media(min-width:960px) { .VPLocalNav .local-aa { display: none } }
+@media(min-width:1280px) {
+  html[data-mode=bi] .reading .VPLocalNav.empty:has(.local-guide-toggle) { display: block }
+  html[data-mode=bi] .reading .VPLocalNav .local-guide-toggle { padding-left: 40px }
+}
 body.reading .VPSidebar #toc:not([hidden]){display:block}
 body.reading .VPDoc .content-container{min-width:0}
 #outline .ol-caption{display:flex;align-items:center;justify-content:space-between}
 #outline .guide-close{display:none}
 body.show-ol #outline .guide-close{display:inline-grid}
-body.show-ol #outline{z-index:120!important}
-body.show-ol #veil{z-index:110;display:block}
-body.show-ol #outline .ol-wrap{border:0;padding:0}
+body.show-ol #outline .ol-wrap{border:0;padding:0 0 18px}
 #outline .jump{font-size:13px;line-height:1.5}
 #outline .jump.now{font-weight:600}
 .exercise-guide{padding:16px 0 0;margin-top:18px;border-top:1px solid var(--line);color:var(--dim)}
@@ -581,50 +586,14 @@ body.show-ol #outline .ol-wrap{border:0;padding:0}
 .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(38px,1fr));gap:5px}
 .guide-grid a{background:var(--pane);padding:6px 2px;border-radius:5px;font:12px/1.45 var(--sans);color:var(--dim);text-align:center;overflow-wrap:anywhere}
 .guide-grid a:hover{color:var(--green);background:var(--mint)}
-.guide-grid a[aria-current]{background:var(--vp-c-brand-3,#3451b2);color:white;font-weight:650}
+.guide-grid a[aria-current]{background:var(--vp-c-brand-1);color:var(--vp-c-bg);font-weight:650}
 .guide-pages[hidden]{display:none}
 .guide-pages{margin-top:10px}
 .guide-pages button:disabled{opacity:.35}
 .guide-msg:not(:empty){margin-bottom:10px;font-size:12px}
-@media(min-width:1280px){
- html:not([data-mode=bi]) .topline .ol-open{display:none}
-}
-@media(max-width:1279px){
- .topline .ol-open,.bilingual-switcher.mode [data-act="mode:bi"]{display:inline-flex}
- [data-mode=bi] .titleblock,[data-mode=bi] .row.paired:not(.wide) .cells{display:block}
- [data-mode=bi] .lang-head,[data-mode=bi] #flow:before{display:none}
- [data-mode=bi] .row.paired:not(.wide) .cell.en,[data-mode=bi] .titleblock h1.en{margin-top:.5em;color:var(--dim)}
- [data-mode=bi] .titleblock h1.en{font-size:20px}
-}
-@media(max-width:959px){
- .VPLocalNav .container .menu,.VPLocalNavOutlineDropdown>button{padding-inline:14px!important}
- .reading #progress{top:46px;height:2px}
- .reading .tk-right-bottom-button,.reading .topline .ol-open{display:none!important}
- .reading .row{scroll-margin-top:60px!important}
- .reading .VPLocalNav{background:var(--page);z-index:22}
- body.reading #article{padding:6px 0 24px 16px}
- .reading #flow{overflow-x:visible}
- .reading #flow .marginal{right:100%;width:24px}
- .reading #flow .marginal .pin{width:24px}
- .reading .VPDoc #flow .cells{min-width:0}
- .reading .nav-guide-trigger{display:none}
-}
-@media(max-width:560px){
- body.reading #bar .open-settings{display:none}
- .reading #vp-book-title{font-size:12px}
- .reading .VPNavBar.has-sidebar .content{padding-left:0!important}
- .reading .VPNavBar .wrapper{padding-inline:12px!important}
- .reading .bilingual-btn{font-size:12px;padding-inline:5px}
- .reading .bar-in{padding-left:0!important}
- .reading .VPNavBar .content-body{gap:0}
- .reading .VPNavBar .content{flex-shrink:0!important}
- .reading #flow .block-tools{gap:5px}
- .reading #flow .block-tools button{min-height:30px}
-}
-@media(max-width:360px){
- .VPLocalNav .mobile-guide,.VPLocalNav .mobile-marks,.VPLocalNav .reading-aa{padding-inline:3px}
- .reading .bilingual-btn{padding-inline:4px}
- .reading .VPNavBar .wrapper{padding-inline:7px!important}
+@media (max-width: 560px) {
+  .reading #flow .block-tools { gap: 5px }
+  .reading #flow .block-tools button { min-height: 30px }
 }
 #media .media-head small{flex:none;color:var(--dim);font-size:12px}
 #media.lightbox .headline{display:none}
@@ -639,7 +608,7 @@ body.show-ol #outline .ol-wrap{border:0;padding:0}
 .detail-paper table{font-size:1em;max-width:none}
 .detail-paper .detail-math{cursor:copy}
 .detail-paper .detail-math .katex-display>.katex{padding-inline:1em}
-.detail-paper .detail-math .katex-display>.katex>.katex-html>.tag{position:static;display:inline-block;margin-left:1.5em}
+.detail-paper .detail-math .katex-display>.katex>.katex-html>:is(.tag,.katex-tag){position:static;display:inline-block;margin-left:1.5em}
 #flow .tex-display[data-tex]{cursor:zoom-in}
 #flow .related a{text-decoration:none}
 #flow .table-view:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
@@ -669,3 +638,314 @@ html:has(body.reading){scroll-padding-top:0}
 }
 .detail-paper .table-records code{white-space:pre-wrap!important;overflow-wrap:anywhere;word-break:normal}
 .detail-paper .table-records dl :is(dd,dt){overflow-x:auto;scrollbar-width:thin}
+
+/* Section guide and question shortcuts */
+#outline .guide-list{max-height:calc(100dvh - 205px);overflow-y:auto;padding-inline:3px 5px;scrollbar-width:thin;overscroll-behavior:contain}
+#outline .guide-list.has-ex{max-height:clamp(120px,calc(100dvh - 475px),55dvh)}
+#outline .guide-list .jump.now:before{left:-15px}
+.VPDocAside #outline .ol-wrap { padding-left: 0; border: 0 }
+.VPDocAside #outline .ol-caption { margin-bottom: 6px; font-size: 14px; line-height: 1.65 }
+.VPDocAside #outline .guide-list { border-left: 1px solid var(--line); padding: 0 5px 0 14px }
+.VPDocAside #outline .guide-list.has-ex { max-height: clamp(115px,calc(100dvh - 490px),46dvh) }
+.VPDocAside #outline .guide-list .jump { line-height: 1.55; padding-block: 6px }
+.VPDocAside #outline .guide-list .jump.h4 { padding-left: 18px }
+.VPDocAside #outline .guide-grid { grid-template-columns: repeat(4,minmax(0,1fr)) }
+.VPDocAside #outline .guide-grid.long-numbers { grid-template-columns: repeat(3,minmax(0,1fr)) }
+.VPDocAside #outline .guide-grid a { line-height: 1.3; min-height: 31px; font-weight: 500; font-size: 12px; padding: 4px 1px }
+#outline .guide-grid a[aria-current] { background: var(--mint); color: var(--green); font-weight: 650 }
+#outline .guide-grid a:hover { color: var(--green); box-shadow: inset 0 0 0 1px var(--green) }
+#outline .guide-msg { color: var(--dim) }
+#outline .plate-guide form button { white-space: nowrap }
+#outline .plate-guide form { padding-left: 2px }
+#outline .plate-guide form:focus-within { outline: 1px solid var(--green) }
+#outline .plate-guide form input:focus { outline: none }
+#outline .guide-pages .ic { width: 30px; height: 28px }
+#outline .guide-pages span { font-size: 12px }
+#outline .guide-pages button:disabled { visibility: hidden }
+#outline .guide-list a:hover { color: var(--green) }
+#outline .guide-list .jump:focus-visible{outline-offset:-1px}
+#outline .guide-choice{display:none}
+#outline .guide-grid{grid-template-columns:repeat(auto-fill,minmax(60px,1fr))}
+#outline .guide-grid a{position:relative;display:grid;place-items:center;min-height:32px;font-size:13px;font-variant-numeric:tabular-nums}
+#outline .guide-grid .has-answer:after,#outline .guide-key:before{content:"";width:5px;height:5px;background:var(--green);border-radius:50%}
+#outline .guide-grid .has-answer:after{position:absolute;right:4px;top:4px}
+#outline .guide-grid [aria-current].has-answer:after{background:currentColor}
+#section-panel #outline .guide-grid.long-numbers { grid-template-columns: repeat(3,minmax(0,1fr)) }
+#outline .guide-key{display:flex;align-items:center;gap:6px;font-size:12px;margin-top:8px}
+#outline .guide-msg .related a{padding:6px 8px}
+body.show-ol #outline .guide-list{max-height:none;overflow:visible}
+body.show-ol #outline .guide-choice{display:flex;gap:4px;margin-bottom:10px}
+body.show-ol #outline .guide-choice button{flex:1;border-radius:6px;min-height:40px;font-size:14px}
+body.show-ol #outline .guide-choice [aria-pressed=true]{background:var(--mint);color:var(--green);font-weight:600}
+body.show-ol #outline .ol-wrap:not([data-view="headings"]) .guide-choice~.guide-list,
+body.show-ol #outline .ol-wrap:not([data-view="tasks"]) .guide-choice~.task-guide,
+body.show-ol #outline .ol-wrap:not([data-view="plates"]) .guide-choice~.plate-guide { display: none }
+.VPDocAside #outline .ol-wrap:has(.task-guide):has(.plate-guide) .guide-choice { display: flex; gap: 6px; margin: 12px 0 }
+.VPDocAside #outline .guide-choice button { flex: 1; font-size: 13px; line-height: 1.5; min-height: 32px; border-radius: 6px }
+.VPDocAside #outline .guide-choice button[data-view="headings"] { display: none }
+.VPDocAside #outline .guide-choice button[aria-pressed="true"] { color: var(--green); background: var(--mint); font-weight: 600 }
+.VPDocAside #outline .ol-wrap:has(.task-guide):not([data-view="plates"]) .plate-guide,
+.VPDocAside #outline .ol-wrap[data-view="plates"] .task-guide { display: none }
+.VPDocAside #outline .ol-wrap:has(.task-guide):has(.plate-guide) .exercise-guide { margin-top: 0; padding-top: 8px }
+.VPDocAside #outline .ol-wrap:has(.task-guide):has(.plate-guide) .guide-choice { order: 1 }
+.VPDocAside #outline .ol-wrap:has(.task-guide):has(.plate-guide) { display: flex; flex-direction: column }
+.VPDocAside #outline .exercise-guide { order: 2 }
+#outline .guide-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(68px,1fr)) }
+#outline .guide-msg .related { max-height: 9rem; overflow:auto }
+#outline .guide-choice button { overflow-wrap:anywhere }
+#outline .guide-pages[hidden] { display:none }
+body.show-ol #outline .guide-choice~.exercise-guide{margin:0;padding:0;border:0}
+body.show-ol #outline .guide-grid a{min-height:42px;font-size:15px}
+body.show-ol #outline .exercise-guide input{font-size:16px}
+body.show-ol #outline .exercise-guide form button{min-height:40px}
+body.show-ol #outline .guide-list .jump{padding-block:9px}
+#search-status{overflow-wrap:anywhere}
+
+/* The Aa panel and its bookmark view */
+.reading-panel {
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg);
+  padding: 0;
+  border: 1px solid var(--vp-c-divider);
+  width: min(440px, calc(100vw - 28px));
+  max-height: min(92dvh, 880px);
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border-radius: 14px;
+  box-shadow: var(--vp-shadow-4);
+  overscroll-behavior-y: contain;
+}
+.reading-panel::backdrop { background: rgba(8,11,23,.42); backdrop-filter: blur(3px) }
+.reading-panel .dialog-h {
+  position: sticky;
+  inset-block-start: 0;
+  background: var(--vp-c-bg);
+  border-bottom: 1px solid var(--vp-c-divider);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px 8px 20px;
+  font-size: 16px;
+  z-index: 1;
+}
+.reading-panel .dialog-h button { font-size: 25px; width: 38px; height: 38px }
+.reading-panel .dialog-h h2 { font-weight: 600; font-size: 15px }
+.reading-panel .dialog-b { padding: 18px 22px 20px }
+.reading-panel .dialog-h { padding: 12px 14px 12px 20px }
+.book-type .book-row > span { white-space: nowrap }
+.book-type .size-value { font-variant-numeric: tabular-nums; min-width: 24px; min-height: 32px; font-weight: 500 }
+.book-type .size-step button:disabled { opacity: .35 }
+.book-type .pick { padding: 5px 12px; color: var(--dim) }
+.book-type .pick[aria-pressed=true] { background: var(--page); color: var(--green) }
+.book-type .width-hint { font-size: 12px; color: var(--dim); margin: -4px 0 8px }
+.book-type .width-hint + .pref { border-top: 1px solid var(--line) }
+.book-type .book-actions { flex-wrap: wrap; row-gap: 9px }
+.book-type .book-actions a { font-size: 13px; color: var(--dim) }
+.book-type .tools-row > :hover { color: var(--green); text-decoration: underline; text-underline-offset: .2em }
+.book-type .tools-row button { min-height: 24px }
+#flow .advice-fold { margin-top: .72em }
+#flow .advice-fold .advice { margin-top: 0 }
+@media (max-width:767px) {
+  .book-type :is(.option-width,.width-hint) { display: none }
+}
+@media (pointer: coarse) {
+  .book-type .option-spotlight { display: none }
+}
+@media (max-width:420px) {
+  .book-type .book-row { padding: 9px 0; gap: 5px; font-size: 13px }
+  .book-type .pick { padding-inline: clamp(5px, 3.8vw - 7px, 10px); min-height: 31px }
+  .book-type .tools-row { font-size: 13px; margin-top: 10px; padding-top: 10px; gap: 8px; flex-wrap: wrap }
+}
+@media (max-width:359px) {
+  .VPLocalNav .local-aa { width: 34px }
+  .VPLocalNav .container .local-guide-toggle { padding-inline: 3px }
+  .book-type .seg .pick { font-size: 12px }
+}
+.mark-choices { font-size: 14px; margin-bottom: 12px }
+.mark-choices p { color: var(--ink); margin-bottom: 10px }
+.mark-choices button { color: var(--green); min-height: 40px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--line) }
+.mark-choices button+button { margin-left: 5px }
+.mark-choices button:hover { background: var(--pane) }
+.reading-panel.bookmarks .mark-list { overflow-wrap: anywhere }
+.reading-panel.bookmarks .mark-list .empty { padding: 10px 0; line-height: 1.7; font-size: 14px }
+.reading-panel.bookmarks .tools-row { flex-wrap: wrap }
+.reading-panel .dialog-b { min-width: 0; min-height: 0 }
+.reading-panel .dialog-b button { cursor: pointer }
+.reading-panel .dialog-b button:disabled { cursor: default }
+@media (max-width:390px) {
+  .reading-panel .dialog-b { padding-inline: 16px }
+}
+
+/* Search starts with relevant examples and grows only when there are results. */
+#modal.search-dlg {
+  inset: 0; top: clamp(16px,8vh,90px); width: min(660px,calc(100vw - 28px));
+  margin: 0 auto; height: auto; max-height: min(82dvh,760px);
+  background: var(--page); box-shadow: var(--vp-shadow-4); border-radius: 14px
+}
+#modal.search-dlg .dialog-b { padding: 14px 18px; min-height: 0 }
+.search-dlg .querybox { flex: none; gap: 8px; min-width: 0; padding: 9px 10px; line-height: 1.5 }
+.search-dlg .querybox button { color: var(--green); font-size: 14px; white-space: nowrap }
+.search-dlg .querybox svg { flex: none }
+.search-dlg #query { padding: 0; box-shadow: none; min-width: 0 }
+.search-dlg .search-tabs { margin: 10px 0 6px; gap: 4px }
+.search-dlg .search-tabs button { color: var(--dim); line-height: 1.42; padding: 5px 11px }
+.search-dlg .search-tabs .chosen, .search-dlg .search-tabs button:hover { color: var(--green); background: var(--mint) }
+.search-dlg #search-status { padding: 8px 2px; color: var(--dim) }
+.search-dlg .suggest { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 13px }
+.search-dlg .suggest button { border-radius: 5px; padding: 4px 7px; background: var(--pane); color: var(--green); font-size: 13px }
+.search-dlg .suggest button:hover { background: var(--mint) }
+.search-hint { border-top: 1px solid var(--line); padding: 9px 2px 0; font-size: 12px; color: var(--dim); margin-top: 4px; text-align: right }
+.search-dlg .results { flex: 1 1 auto; min-height: 0; overscroll-behavior: contain }
+.search-dlg .results a:focus-visible { outline: 2px solid var(--green); outline-offset: -2px }
+.search-dlg .results strong { font-size: 15px }
+.search-dlg .results p { text-wrap: pretty }
+@media (max-width:560px) {
+  #modal.search-dlg { top: 12px; max-height: calc(100dvh - 24px) }
+  #modal.search-dlg .dialog-b { padding: 12px }
+  .search-hint { display: none }
+  .search-dlg .querybox { padding: 8px }
+  .search-dlg #query::placeholder { font-size: 13px }
+}
+
+/* A real fragment link is keyboard-focusable, even without hover. */
+.reading :is(#flow,.titleblock) a.part-link {
+  display: inline-flex;
+  font: 500 .8em/1 var(--sans);
+  text-decoration: none;
+  color: var(--vp-c-brand-1);
+  vertical-align: .08em;
+  align-items: center;
+  justify-content: center;
+  width: 1.25em;
+  min-height: 1.25em;
+  opacity: 0;
+}
+.reading .part-link::before { content: "#" }
+.reading :is(#flow,.titleblock) :is(h1,h2,h3,h4):is(:hover,:focus-within) a.part-link { opacity: 1 }
+@media (hover:none) {
+  .reading :is(#flow,.titleblock) a.part-link { opacity: .7 }
+}
+#flow .see-also {
+  display: flex; align-items: baseline; gap: .85em;
+  margin: .65em 0 .9em; color: var(--dim);
+  font: 400 .84em/1.65 var(--sans);
+}
+#flow .see-also > span { flex-shrink: 0 }
+#flow .see-also > div { min-width: 0; display: flex; flex-wrap: wrap; gap: .2em 1.15em }
+#flow .see-also a { color: inherit; overflow-wrap: anywhere; text-decoration: none }
+#flow .see-also a b { font-weight: 500; color: var(--green) }
+#flow .see-also a:is(:hover,:focus-visible) b { text-decoration: underline; text-underline-offset: .2em }
+.bookmarks .reading-progress, .home-progress {
+  display: flex; align-items: baseline; gap: .2em 1em;
+  color: var(--green); flex-wrap: wrap; overflow-wrap: anywhere;
+  font: 400 13px/1.65 var(--sans);
+}
+.home-progress { grid-column: 1/-1; justify-content: center }
+.home-progress:empty { display: none }
+.reading-progress { padding: .8em 0; border-bottom: 1px solid var(--line); justify-content: space-between }
+.clear-progress { color: var(--dim); font-size: 12px; padding: .2em 0 }
+.clear-progress:hover, .reading-progress a:hover { color: var(--green); text-decoration: underline }
+.record-warning { color: var(--vp-c-warning-1); font-size: 14px; line-height: 1.6; overflow-wrap: anywhere }
+.bookmarks .mark-list a.hit :is(p,strong), .note-line { white-space: pre-wrap; overflow-wrap: anywhere }
+.bookmarks .mark-choices { overflow-wrap: anywhere }
+.mark-choices button { margin-bottom: 4px }
+#flow .note-line { display: flex; align-items: baseline }
+#flow .note-line svg { flex-shrink: 0 }
+
+
+/* The two Teek sliders have different jobs. The page control moves the
+   sidebar. Measure the text only once, inside the space it leaves, so no
+   combination can place the left edge behind the fixed navigation. The
+   narrowest settings taper gently on short lines instead of locking up. */
+@media (min-width: 1440px) {
+  html:is([layout-mode=bothWidthAdjustable],[layout-mode=sidebarWidthAdjustableOnly]) body.reading:not(.folded) #VPContent.has-sidebar {
+    padding-left: calc(var(--vp-sidebar-width) + (100% - var(--tk-page-max-width, 100%)) / 2) !important;
+  }
+  html:is([layout-mode=bothWidthAdjustable],[layout-mode=sidebarWidthAdjustableOnly]) body.reading #VPContent.has-sidebar {
+    padding-right: 0 !important;
+  }
+  html[layout-mode=bothWidthAdjustable] body.reading .Layout .VPDoc > .container {
+    max-width: none;
+  }
+  html[layout-mode=bothWidthAdjustable] body.reading .Layout .VPDoc.has-sidebar .content-container {
+    --width-range: min(100%, 650px);
+    max-width: max(var(--tk-doc-max-width,95%),var(--width-range) - (100% - var(--tk-doc-max-width,95%)) / 2);
+  }
+  html[data-mode=bi][layout-mode=bothWidthAdjustable] body.reading .Layout .VPDoc.has-sidebar .content-container {
+    --width-range: min(100%, 900px);
+    max-width: max(var(--tk-doc-max-width,95%),var(--width-range) - (100% - var(--tk-doc-max-width,95%)) / 4);
+  }
+}
+
+/* Keep the entire GitHub hit area clear of the adjacent reading tools. */
+@media (min-width:960px) {
+  .VPNav .VPNavBar :is(.VPNavBarExtra,.VPNavBarSocialLinks) { margin-right: 0 }
+  body.reading #bar .open-settings { margin-left: 0 }
+}
+/* Mouse hover must not override a menu dismissed with Escape or a second tap. */
+.VPNav .VPNavBarExtra > .button[aria-expanded=false] + .menu {
+  visibility: hidden; opacity: 0; pointer-events: none; transition: none;
+}
+
+/* If the bundle or catalogue fails, leave the independent HTML link available. */
+#reader-help + #app { visibility: hidden }
+@media (min-width:768px) and (max-width:959px) {
+  .VPNav .VPNavBarExtra { margin-right: 0 }
+}
+
+/* The reading width is a cap; the outer VitePress column can be narrower.
+   In that case let the wide preset reclaim some inner padding, and size
+   the narrow preset relative to the space actually available. */
+@media (min-width:768px) {
+  html[layout-mode=original][data-width=narrow] .Layout .VPDoc.has-sidebar .content-container {
+    max-width: min(86%, 644px)
+  }
+  html[layout-mode=original][data-width=broad] .Layout .VPDoc.has-sidebar {
+    padding-inline: 12px
+  }
+}
+@media (min-width:960px) {
+  html[layout-mode=original][data-width=broad] .Layout .VPDoc.has-sidebar {
+    padding-inline: 8px
+  }
+  html[layout-mode=original][data-width=broad] .Layout .VPDoc > .container > .content {
+    padding-inline: 4px
+  }
+}
+@media (min-width:1280px) {
+  html[layout-mode=original][data-width=broad] .Layout .VPDoc.has-sidebar {
+    padding-inline: 12px
+  }
+  html[layout-mode=original][data-width=broad] .Layout .VPDoc > .container > .content {
+    padding-inline: 8px
+  }
+}
+@media (min-width:1280px) {
+  html[data-mode=bi][layout-mode=original][data-width=narrow] body.reading .Layout .VPDoc.has-sidebar .content-container {
+    max-width: min(89%, 1110px)
+  }
+}
+/* Pins stay inside the available gutter in the wide preset. */
+@media (min-width:768px) {
+  html[data-width=broad][layout-mode=original] #flow .marginal { right: 100%; width: 18px }
+  html[data-width=broad][layout-mode=original] #flow .marginal .pin {
+    width: 18px; display: flex; align-items: center; justify-content: center
+  }
+}
+@media (min-width:768px) and (max-width:1279px) {
+  html[data-width=broad][layout-mode=original] #flow .marginal,
+  html[data-width=broad][layout-mode=original] #flow .marginal .pin { width: 12px }
+  html[data-width=broad][layout-mode=original] #flow .marginal .pin svg { width: 10px }
+}
+
+#flow .k-figure :is(picture,figcaption.diagram-note) { display: block; width: 100%; min-width: 0; max-width: 100% }
+#flow .k-figure figcaption.diagram-note [lang] + [lang] { margin-top: .45em }
+@media screen and (max-width: 600px) {
+  #flow .k-figure .cell picture img.adaptive {
+    width: 100% !important; height: auto !important; max-width: 100% !important;
+    aspect-ratio: auto !important; max-height: none !important;
+  }
+}
+
+#flow picture.stacked-plate img { min-width: 0; margin-inline: auto }

@@ -86,7 +86,17 @@
 
 <a id="b18"></a>
 
-<strong>b)</strong> ∀x(C(x) ∨ D(x) ∨ F(x)) <strong>c)</strong> ∃x(C(x) ∧ F(x) ∧ ¬D(x))
+<strong>b)</strong>
+
+$$
+\forall x(C(x) \lor D(x) \lor F(x))
+$$
+
+<strong>c)</strong>
+
+$$
+\exists x(C(x) \land F(x) \land \neg D(x))
+$$
 
 <a id="b19"></a>
 
@@ -166,15 +176,27 @@
 
 <a id="b36"></a>
 
-<strong>b)</strong> P(−2) ∧ P(−1) ∧ P(0) ∧ P(1) ∧ P(2)
+<strong>b)</strong>
+
+$$
+P(-2) \land P(-1) \land P(0) \land P(1) \land P(2)
+$$
 
 <a id="b37"></a>
 
-<strong>c)</strong> ¬P(−2) ∨ ¬P(−1) ∨ ¬P(0) ∨ ¬P(1) ∨ ¬P(2)
+<strong>c)</strong>
+
+$$
+\neg P(-2) \lor \neg P(-1) \lor \neg P(0) \lor \neg P(1) \lor \neg P(2)
+$$
 
 <a id="b38"></a>
 
-<strong>d)</strong> ¬P(−2) ∧ ¬P(−1) ∧ ¬P(0) ∧ ¬P(1) ∧ ¬P(2)
+<strong>d)</strong>
+
+$$
+\neg P(-2) \land \neg P(-1) \land \neg P(0) \land \neg P(1) \land \neg P(2)
+$$
 
 <a id="b39"></a>
 
@@ -196,7 +218,11 @@
 
 <a id="b43"></a>
 
-<strong>b)</strong> P(−5) ∧ P(−3) ∧ P(−1) ∧ P(1) ∧ P(3) ∧ P(5)
+<strong>b)</strong>
+
+$$
+P(-5) \land P(-3) \land P(-1) \land P(1) \land P(3) \land P(5)
+$$
 
 <a id="b44"></a>
 
@@ -300,7 +326,11 @@
 
 <a id="b67"></a>
 
-<strong>c)</strong> ∀x (R(x) ∧ E(x))
+<strong>c)</strong>
+
+$$
+\forall x (R(x) \land E(x))
+$$
 
 <a id="b68"></a>
 
@@ -312,13 +342,33 @@
 
 <a id="b70"></a>
 
-<strong>30. a)</strong> P(1, 3) ∨ P(2, 3) ∨ P(3, 3) <strong>b)</strong> P(1, 1) ∧ P(1, 2) ∧ P(1, 3)
+<strong>30. a)</strong>
+
+$$
+P(1, 3) \lor P(2, 3) \lor P(3, 3)
+$$
+
+<strong>b)</strong>
+
+$$
+P(1, 1) \land P(1, 2) \land P(1, 3)
+$$
 
 [原题](dm-1-4.md#b423)
 
 <a id="b71"></a>
 
-<strong>c)</strong> ¬P(2, 1) ∨ ¬P(2, 2) ∨ ¬P(2, 3) <strong>d)</strong> ¬P(1, 2) ∧ ¬P(2, 2) ∧ ¬P(3, 2)
+<strong>c)</strong>
+
+$$
+\neg P(2, 1) \lor \neg P(2, 2) \lor \neg P(2, 3)
+$$
+
+<strong>d)</strong>
+
+$$
+\neg P(1, 2) \land \neg P(2, 2) \land \neg P(3, 2)
+$$
 
 <a id="b72"></a>
 
@@ -366,13 +416,33 @@
 
 <a id="b82"></a>
 
-<strong>36. a)</strong> ∃x((x ≤ −2) ∨ (x ≥ 3)) <strong>b)</strong> ∃x((x &lt; 0) ∨ (x ≥ 5)) <strong>c)</strong> ∀x((x &lt; −4) ∨ (x &gt; 1))
+<strong>36. a)</strong>
+
+$$
+\exists x((x \le -2) \lor (x \ge 3))
+$$
+
+<strong>b)</strong>
+
+$$
+\exists x((x < 0) \lor (x \ge 5))
+$$
+
+<strong>c)</strong>
+
+$$
+\forall x((x < -4) \lor (x > 1))
+$$
 
 [原题](dm-1-4.md#b457)
 
 <a id="b83"></a>
 
-<strong>d)</strong> ∀x((x ≤ −5) ∨ (x ≥ −1))
+<strong>d)</strong>
+
+$$
+\forall x((x \le -5) \lor (x \ge -1))
+$$
 
 <a id="b84"></a>
 
@@ -536,7 +606,23 @@
 
 <a id="b118"></a>
 
-<strong>62. a)</strong> ∀x(P(x) → Q(x)) <strong>b)</strong> ∃x(R(x) ∧ ¬Q(x)) <strong>c)</strong> ∃x(R(x) ∧ ¬P(x))
+<strong>62. a)</strong>
+
+$$
+\forall x(P(x) \to Q(x))
+$$
+
+<strong>b)</strong>
+
+$$
+\exists x(R(x) \land \neg Q(x))
+$$
+
+<strong>c)</strong>
+
+$$
+\exists x(R(x) \land \neg P(x))
+$$
 
 [原题](dm-1-4.md#b552)
 
@@ -546,7 +632,29 @@
 
 <a id="b120"></a>
 
-<strong>64. a)</strong> ∀x(P(x) → ¬S(x)) <strong>b)</strong> ∀x(R(x) → S(x)) <strong>c)</strong> ∀x(Q(x) → P(x)) <strong>d)</strong> ∀x(Q(x) → ¬R(x))
+<strong>64. a)</strong>
+
+$$
+\forall x(P(x) \to \neg S(x))
+$$
+
+<strong>b)</strong>
+
+$$
+\forall x(R(x) \to S(x))
+$$
+
+<strong>c)</strong>
+
+$$
+\forall x(Q(x) \to P(x))
+$$
+
+<strong>d)</strong>
+
+$$
+\forall x(Q(x) \to \neg R(x))
+$$
 
 [原题](dm-1-4.md#b561)
 

@@ -2,6 +2,8 @@
 
 原版第 35 页 · [中文](../zh/dm-sup-test-9-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-9-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> The ordered pairs in this relation are (3, 1), (4, 1), and (4, 2).

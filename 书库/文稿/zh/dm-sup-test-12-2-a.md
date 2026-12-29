@@ -2,6 +2,8 @@
 
 原版第 49 页 · [English](../en/dm-sup-test-12-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-12-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 当 x 取值 1 时，x + x y + x y z = 1 + 1 · y + 1 · y z = 1 = x。当 x 取值 0 时，x + x y + x y z = 0 + 0 · y + 0 · y z = 0 + 0 + 0 = 0 = x。因此对于布尔变元 x, y 和 z 的所有取值，该恒等式都成立。

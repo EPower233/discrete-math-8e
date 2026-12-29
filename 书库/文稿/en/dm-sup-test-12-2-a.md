@@ -2,6 +2,8 @@
 
 原版第 49 页 · [中文](../zh/dm-sup-test-12-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-12-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> When x has the value 1, then x + x y + x y z = 1 + 1 · y + 1 · y z = 1 = x. When x has the value 0, then x + x y + x y z = 0 + 0 · y + 0 · y z = 0 + 0 + 0 = 0 = x. Hence this identity holds for all values of the Boolean variables x, y, and z.

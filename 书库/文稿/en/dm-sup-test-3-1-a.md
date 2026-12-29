@@ -2,6 +2,8 @@
 
 原版第 11 页 · [中文](../zh/dm-sup-test-3-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-3-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Suppose the terms of the sequence are a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>. First, assign min := a<sub>1</sub>. Then successively compare a<sub>i</sub> with min for i = 2, 3, . . . , n, assigning the value of a<sub>i</sub> to min if a<sub>i</sub> &lt; min. After all the terms have been examined, the value of min will be the smallest integer in the sequence.

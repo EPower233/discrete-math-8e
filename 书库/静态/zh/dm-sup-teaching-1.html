@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 1 章 · 基础知识——逻辑与证明 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-teaching-1.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-teaching-1"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-teaching-1">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/dm-sup-teaching-1.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2><a href="dm-sup-teaching.html">教学建议</a></h2><a href="dm-sup-teaching-1.html" aria-current="page">第 1 章 · 基础知识——逻辑与证明</a>
+<a href="dm-sup-teaching-2.html">第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a>
+<a href="dm-sup-teaching-3.html">第 3 章 · 算法</a>
+<a href="dm-sup-teaching-4.html">第 4 章 · 数论与密码学</a>
+<a href="dm-sup-teaching-5.html">第 5 章 · 归纳与递归</a>
+<a href="dm-sup-teaching-6.html">第 6 章 · 计数</a>
+<a href="dm-sup-teaching-7.html">第 7 章 · 离散概率</a>
+<a href="dm-sup-teaching-8.html">第 8 章 · 高级计数技巧</a>
+<a href="dm-sup-teaching-9.html">第 9 章 · 关系</a>
+<a href="dm-sup-teaching-10.html">第 10 章 · 图</a>
+<a href="dm-sup-teaching-11.html">第 11 章 · 树</a>
+<a href="dm-sup-teaching-12.html">第 12 章 · 布尔代数</a>
+<a href="dm-sup-teaching-13.html">第 13 章 · 计算建模</a>
+<a href="dm-sup-teaching-a.html">附录</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b2">1.1 命题逻辑</a>
+<a class="depth-h3" href="#b8">1.2 命题逻辑的应用</a>
+<a class="depth-h3" href="#b13">1.3 命题的逻辑等价性</a>
+<a class="depth-h3" href="#b18">1.4 谓词与量词</a>
+<a class="depth-h3" href="#b24">1.5 嵌套量词</a>
+<a class="depth-h3" href="#b29">1.6 推理规则</a>
+<a class="depth-h3" href="#b35">1.7 证明入门</a>
+<a class="depth-h3" href="#b41">1.8 证明方法与策略</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-teaching-1">← 返回交互阅读版</a>
+<div class="meta">教学建议 · 原版第 1–6 页</div>
+<h1>第 1 章 · 基础知识——逻辑与证明</h1>
+<nav class="related"><a href="dm-1-intro.html#b0">教材 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">【概述】<a href="dm-1-intro.html">第 1 章</a>首先介绍命题逻辑和谓词逻辑，接着讲解这两种逻辑的推理规则。在讲授逻辑和推理规则之后，本章介绍一系列证明方法，最后讨论证明策略，以及如何提出猜想并运用证明方法和策略判定猜想是否成立。本章所讲的逻辑与证明，是学习高等数学和计算机科学各个领域所需的基础。没有扎实的逻辑基础，学生学习这门课和后续课程都会遇到很大困难。如果有幸遇上一批基础扎实的学生，您也许可以快速讲过，甚至略去本章的部分内容。但务必讲到学生需要掌握的内容，否则后面的课可能会很难上。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">前五节讨论逻辑。第 1.1–1.3 节讲命题逻辑，<a href="dm-1-4.html">第 1.4 节</a>和<a href="dm-1-5.html">第 1.5 节</a>讲谓词逻辑。离散数学课程最好从逻辑讲起（当然，学生已经掌握这些内容的情形除外），因为学生必须能进行逻辑思考和严密推理。<a href="dm-1-6.html">第 1.6 节</a>介绍推理规则，<a href="dm-1-7.html">第 1.7 节</a>介绍基本证明方法。<a href="dm-1-8.html">第 1.8 节</a>介绍更多证明方法，并讨论构思证明时的几个关键策略问题。请注意，<a href="dm-1-7.html">第 1.7 节</a>和<a href="dm-1-8.html">第 1.8 节</a>讨论的证明方法贯穿全书，尤其常见于<a href="dm-2-intro.html">第 2 章</a>的集合与函数以及<a href="dm-3-intro.html">第 3 章</a>和<a href="dm-4-intro.html">第 4 章</a>的算法与数论。<a href="dm-5-intro.html">第 5 章</a>将介绍另一种关键的证明方法，即数学归纳法及其变体。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b1" lang="en">English</a></div>
+<div class="row k-h3" id="b2" data-a="teaching-section1-1"><h3 class="cell">1.1 命题逻辑</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b2" lang="en">English</a><nav class="related"><a href="dm-1-1.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b3"><p class="cell">【目标】介绍命题逻辑的基本术语，包括逻辑联结词；说明如何构造真值表；通过应用展示逻辑的重要性；利用逻辑谜题和系统规范激发学生学习逻辑的兴趣。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">【预备知识】无。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">【教学建议】逻辑联结词的内容比较简单。学习这部分内容时，多数困难源于混淆了日常英语用法和严格的数学定义。学生尤其容易分不清相容或与异或，务必把两者的区别讲清楚（见例 6–9）。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">着重讲解条件命题的定义，尤其要讲清前提为假的情形。也就是说，要强调只有当 <span class="math">p</span> 为真且 <span class="math">q</span> 为假时，<span class="math">p → q</span> 才为假。<a href="dm-1-6.html">第 1.6 节</a>讲推理规则、<a href="dm-1-7.html">第 1.7 节</a>讨论条件命题的证明方法以及第 5.1–5.3 节讲数学归纳法及其变体时，都会大量用到这部分知识。逐一讲解条件命题的不同表达方式，定义 5 后面列出了这些表达方式。给出条件命题的逆命题、逆否命题和否命题的定义（见例 10），这些术语常被混淆。务必讨论复合命题等价的概念。说明条件命题与其逆否命题逻辑等价，但与其逆命题或否命题并不逻辑等价。介绍双条件命题及其表达方式，并指出双条件命题常常是隐含的。简要介绍真值表，<a href="dm-1-3.html">第 1.3 节</a>将大量用到它。还要简略提及逻辑运算符的优先级。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">【练习】练习 49–51 介绍模糊逻辑，它在专家系统和人工智能中都有应用。练习 52–54 讨论几个逻辑悖论。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b7" lang="en">English</a></div>
+<div class="row k-h3" id="b8" data-a="teaching-section1-2"><h3 class="cell">1.2 命题逻辑的应用</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b8" lang="en">English</a><nav class="related"><a href="dm-1-2.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b9"><p class="cell">【目标】介绍命题逻辑的一些重要应用，包括它在计算机科学中的许多重要应用。还要练习解逻辑谜题，让学生以有趣的方式学习命题逻辑，体会其中的乐趣。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">【预备知识】<a href="dm-1-1.html">第 1.1 节</a>。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">【教学建议】讲授如何把英语句子翻译成逻辑语句，学生在完成这项重要任务时常常需要帮助。系统规范这一小节对计算机科学和工程专业的学生特别有吸引力，因为它表明逻辑有直接的实用价值。计算机科学专业的学生通常在编程时就已熟悉逻辑运算符，因此要把本节内容与程序设计语言中的逻辑运算符联系起来。（事实上，几乎每个人在网上进行布尔检索时都不得不弄懂逻辑运算，见例 6。）不妨花些时间讲解逻辑谜题这一小节。许多人对这些谜题很着迷，尤其请看例 8，其中介绍了雷蒙德·斯穆里安的一道骑士与无赖谜题。本节还简要介绍了逻辑电路，供希望把形式逻辑和逻辑电路联系起来的教师使用。（<a href="dm-12-intro.html">第 12 章</a>将详细讲授逻辑电路。）</p><a class="pair" href="../en/dm-sup-teaching-1.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">【练习】练习 7–12 专门讨论系统规范。练习 17–22 和 36–42 是一些对学生颇有挑战性的逻辑谜题。练习 23–27 是斯穆里安提出的骑士与无赖谜题，练习 28–35 则是同样由斯穆里安提出的涉及骑士、无赖和间谍的谜题。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b12" lang="en">English</a></div>
+<div class="row k-h3" id="b13" data-a="teaching-section1-3"><h3 class="cell">1.3 命题的逻辑等价性</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b13" lang="en">English</a><nav class="related"><a href="dm-1-3.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b14"><p class="cell">【目标】说明如何证明命题之间的逻辑等价性，并介绍其中最重要的一些逻辑等价式。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">【预备知识】<a href="dm-1-1.html">第 1.1 节</a>。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b15" lang="en">English</a></div>
+<div class="row k-p" id="b16"><p class="cell">【教学建议】先证明德摩根律，借此引入命题等价的概念，见例 2。表 6 列出了基本的命题等价式。<a href="dm-2-2.html">第 2.2 节</a>介绍集合恒等式、<a href="dm-12-1.html">第 12.1 节</a>介绍布尔代数时，还会看到类似的表格。可以指出，这些性质在许多不同的情境下都成立，而这些情境都能纳入同一种抽象形式。许多学生倾向于死记这些性质，因此要强调，更重要的是理解这些性质的含义以及它们成立的原因。讲解证明这类命题等价式的不同方法，包括使用真值表，证明这些命题恰好在相同的赋值下为真（或为假），以及利用已经证明的等价式（包括表 6–8 中的等价式）。（注意，<a href="dm-1-6.html">第 1.6 节</a>将正式讨论推理规则，<a href="dm-1-7.html">第 1.7 节</a>将介绍证明。这里安排一些简单的证明练习，有助于激发学生深入学习后续内容的兴趣。）本节引入了命题可满足性的概念。最后讨论如何将 <span class="math">n</span> 皇后问题和数独谜题建模为可满足性问题。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">【练习】本组练习引入了一些新专题，包括对偶性、析取范式和功能完备性。学生可以通过练习 38–43 了解对偶性。练习 44–46 逐步阐明析取范式的概念。练习 47–49 介绍功能完备性的概念，练习 50–58 介绍与非运算符 <span class="math">(|)</span> 和或非运算符 <span class="math">(↓)</span>，并说明集合 <span class="math">{ | }</span> 和 <span class="math">{ ↓ }</span> 都具有功能完备性。练习 64–66 涉及可满足性，练习 70–72 涉及数独。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b17" lang="en">English</a></div>
+<div class="row k-h3" id="b18" data-a="teaching-section1-4"><h3 class="cell">1.4 谓词与量词</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b18" lang="en">English</a><nav class="related"><a href="dm-1-4.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b19"><p class="cell">【目标】介绍谓词逻辑，特别是存在量化和全称量化。此外，讲解如何在英语句子（或数学命题）和逻辑表达式之间进行转换。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">【预备知识】<a href="dm-1-1.html">第 1.1 节</a>和<a href="dm-1-3.html">第 1.3 节</a>。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">【教学建议】本节很重要，因为学生在证明含量词的命题时常常遇到困难，数学归纳法中的归纳步骤就是一例。要确保学生清楚理解存在量化和全称量化的真值意味着什么。告诉学生，只有指定论域，量化才有明确的定义，改变论域可能改变量化的真值。指出可以用反例说明形如 <span class="math">∀x P(x)</span> 的命题为假。讲解如何对存在量化和全称量化取否定（见表 2）。<a href="dm-1-7.html">第 1.7 节</a>和<a href="dm-1-8.html">第 1.8 节</a>讨论如何证明含量词的定理时会用到这一点，特别是在讨论存在性证明和反例时。讨论用英语表达全称量化和存在量化的不同方式。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">要特别重视将英语句子翻译成逻辑语句这一小节，对许多学生而言这项任务尤其困难。务必强调，同一个英语句子可以用多种方式翻译成逻辑语句，见例 23 和例 24。例 25 说明如何在系统规约中使用量词。例 26 和例 27 取材于刘易斯·卡罗尔的作品，说明将英语句子翻译成正确的谓词逻辑和命题逻辑语句时需要留意的细微差别。逻辑程序设计一小节说明本节内容在计算机程序设计和人工智能中的重要性。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">【练习】练习 23–28 提供了多种例子，说明将英语句子翻译成逻辑语句时如何使用量词。练习 32–36 涉及量化命题的否定。练习 40–44 讨论用量词表达系统规约。练习 48–51 介绍一些称为空量化的有用逻辑等价式。练习 54–56 涉及唯一性量词。练习 57–60 涉及 Prolog。练习 61–64 的问题取材于刘易斯·卡罗尔的作品。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b23" lang="en">English</a></div>
+<div class="row k-h3" id="b24" data-a="teaching-section1-5"><h3 class="cell">1.5 嵌套量词</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b24" lang="en">English</a><nav class="related"><a href="dm-1-5.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b25"><p class="cell">【目标】本节讲解如何处理嵌套量词，并阐明量化次序的重要性，帮助学生更熟练地处理包含多个量词的复杂逻辑表达式。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b25" lang="en">English</a></div>
+<div class="row k-p" id="b26"><p class="cell">【预备知识】第 1.1、1.3 和 1.4 节。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b26" lang="en">English</a></div>
+<div class="row k-p" id="b27"><p class="cell">【教学建议】说明嵌套量词如何起作用（见表 1），与嵌套循环作类比可能会有帮助。用例 1–5 阐明含嵌套量词的语句的含义。讲解例 4，说明同一个语句中出现几种不同的量化时，量化的次序很重要。介绍将数学命题转写为含嵌套量词的逻辑表达式的过程，见例 6–8。特别是，学过极限定义的学生应该看看例 8。然后讨论如何在复杂的英语语句和含嵌套量词的逻辑表达式之间进行转换，见例 9–13。讲解例 14–16，说明如何对含量词的逻辑表达式取否定。特别是，例 16 说明如何使用量词和谓词表达极限不存在。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b27" lang="en">English</a></div>
+<div class="row k-p" id="b28"><p class="cell">【练习】练习 14–16 要求将英语句子翻译成含嵌套量词的逻辑表达式。练习 17–18 要求将系统规约转写为含嵌套量词的逻辑表达式。练习 19–23 要求将数学命题转写为含嵌套量词的表达式，练习 24 和 25 则涉及相反的过程。练习 36–38 的主题是含嵌套量词的语句的否定。练习 50–51 介绍前束范式。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b28" lang="en">English</a></div>
+<div class="row k-h3" id="b29" data-a="teaching-section1-6"><h3 class="cell">1.6 推理规则</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b29" lang="en">English</a><nav class="related"><a href="dm-1-6.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b30"><p class="cell">【目标】介绍有效论证的概念和命题逻辑的推理规则。讲解如何在命题演算中运用推理规则构造正确的论证。此外，介绍谓词逻辑的推理规则，以及如何运用这些规则在谓词逻辑中构造正确的论证。说明如何结合使用命题演算和谓词演算的推理规则。最后，学会区分正确和错误的论证。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b30" lang="en">English</a></div>
+<div class="row k-p" id="b31"><p class="cell">【预备知识】第 1.1、1.3、1.4 和 1.5 节。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b31" lang="en">English</a></div>
+<div class="row k-p" id="b32"><p class="cell">【教学建议】解释命题逻辑中论证形式有效的含义。务必告诉学生，如果有效论证形式中的假设不为真，论证的结论也可能不为真。介绍命题演算的基本推理规则，见表 1。可以考虑讲解例 6 和例 7，其中展示了如何运用推理规则在命题逻辑中构造有效论证。介绍量化命题的推理规则，见表 2。讲解如何结合使用命题逻辑和谓词逻辑的推理规则。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b32" lang="en">English</a></div>
+<div class="row k-p" id="b33"><p class="cell">提一下循环论证。学生可能觉得这种错误不太会发生，但可以从他们自己的论证中找出实例给他们看。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b33" lang="en">English</a></div>
+<div class="row k-p" id="b34"><p class="cell">【练习】练习 23 和 24 要求学生找出谓词演算中错误论证的错处。练习 26 要求说明谓词演算中一条称为全称传递规则的推理规则为何成立。练习 27–29 要求学生运用谓词演算中的推理规则构造有效论证。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b34" lang="en">English</a></div>
+<div class="row k-h3" id="b35" data-a="teaching-section1-7"><h3 class="cell">1.7 证明入门</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b35" lang="en">English</a><nav class="related"><a href="dm-1-7.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b36"><p class="cell">【目标】介绍证明的概念以及基本的证明方法，包括直接证明法、逆否证明法和反证法。此外，学会区分正确和错误的论证，理解并构造基本类型的证明。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b36" lang="en">English</a></div>
+<div class="row k-p" id="b37"><p class="cell">【预备知识】第 1.1、1.3–1.6 节。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b37" lang="en">English</a></div>
+<div class="row k-p" id="b38"><p class="cell">【教学建议】首先定义一些重要术语，包括定理、证明、推论、引理和猜想。一个关键目标是让学生理解怎样才算有效的证明，他们既需要能看懂已有的证明，也需要能自己构造证明。告诉他们，可以使用公理和先前证明过的结果，论证必须遵循命题和谓词的正确推理规则。（可以考虑复习<a href="dm-app-1.html">附录 1</a> 中的实数公理。）学生需要理解形式证明与非形式证明之间的区别，后者在必要时可以扩展成形式证明。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b38" lang="en">English</a></div>
+<div class="row k-p" id="b39"><p class="cell">用较多时间展示如何用直接证明法和逆否证明法证明条件命题。这将有助于日后讨论数学归纳法，也将有助于证明那些对条件命题作全称量化而得到的定理。介绍一些选择证明策略的要点，说明何时应尝试直接证明，何时应采用间接证明（逆否证明法或反证法）。可以通过讲解例 8 和例 9 加以说明。务必留出足够的时间讨论反证法。例 10 展示了一个反证法的例子，也为<a href="dm-6-2.html">第 6.2 节</a>深入讨论鸽巢原理作了铺垫。解释证明若干命题等价意味着什么。例 14 说明如何证明三个命题等价。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b39" lang="en">English</a></div>
+<div class="row k-p" id="b40"><p class="cell">【练习】从练习 1–4、6、7、9、10、17、19 和 20 中选取若干题布置给学生，让他们练习直接证明法、逆否证明法和反证法。这些练习都指定了证明方法。再从练习 5、8、13、14、15、16 和 18 中选取若干题，让学生练习判断该采用哪种证明方法。还可以考虑布置练习 11 和 12，它们要求学生证明或否证一个命题。练习 24–26 要求使用反证法，这些题其实都是鸽巢原理的实例。练习 28–30 要求学生证明两个命题等价。练习 32–35 和 43–44 要求证明三个或四个命题等价。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b40" lang="en">English</a></div>
+<div class="row k-h3" id="b41" data-a="teaching-section1-8"><h3 class="cell">1.8 证明方法与策略</h3><a class="pair" href="../en/dm-sup-teaching-1.html#b41" lang="en">English</a><nav class="related"><a href="dm-1-8.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b42"><p class="cell">【目标】学习分情形证明和存在性证明等重要证明方法，补充<a href="dm-1-7.html">第 1.7 节</a>介绍的基本方法。介绍证明定理的主要策略，理解猜想和反例的作用，并了解一些重要的未解决问题。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b42" lang="en">English</a></div>
+<div class="row k-p" id="b43"><p class="cell">【预备知识】第 1.1、1.3 和 1.4–1.7 节。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b43" lang="en">English</a></div>
+<div class="row k-p" id="b44"><p class="cell">【教学建议】介绍穷举证明和分情形证明。可以考虑讲解例 4，其中用分情形证明说明两数乘积的绝对值等于两数绝对值的乘积。提及“不失一般性”的含义，并说明如何用它简化原本可能需要分情形讨论的证明。介绍错误的分情形证明中常见的一些问题。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b44" lang="en">English</a></div>
+<div class="row k-p" id="b45"><p class="cell">介绍存在性证明，并讨论构造性与非构造性存在性证明之间的区别。例 11 和例 12 是非构造性存在性证明的好例子。讲解唯一性证明需要证明哪些内容，并用例 13 说明唯一性证明如何展开。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b45" lang="en">English</a></div>
+<div class="row k-p" id="b46"><p class="cell">这里的内容为学生了解数学的本质打开了一扇窗。讲解寻找定理证明的一些策略。说明<a href="dm-1-7.html">第 1.7 节</a>和本节前半部分所学的证明方法提供了可用的工具，而找到证明的技巧则是另一回事。可以通过讲解例 14 和例 15 加以说明。此外，务必讲解例 16，它说明借鉴已有的证明如何能为构造新证明提供良好的起点。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b46" lang="en">English</a></div>
+<div class="row k-p" id="b47"><p class="cell">利用铺砌问题的内容讨论猜想的作用，以及如何运用书中介绍的证明方法判定猜想是否成立。这部分内容无须用到额外的数学工具，因此相当容易理解。对棋盘及其一部分的铺砌问题提出猜想很容易，但要判定这些猜想是否成立，难度就各不相同，有些很直接，有些则极为棘手。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b47" lang="en">English</a></div>
+<div class="row k-p" id="b48"><p class="cell">花些时间讨论未解决问题的作用。学生会觉得费马大定理背后的故事引人入胜。了解一些容易理解但至今仍未解决的猜想，如 <span class="math">3x + 1</span> 猜想，也能激发许多学生的学习兴趣。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b48" lang="en">English</a></div>
+<div class="row k-p" id="b49"><p class="cell">【练习】要让学生练习分情形证明，可从练习 2、3、5 和 6 中选几道布置给他们。练习 7 和 8 涉及“不失一般性”的概念。练习 10–14 要求给出存在性证明，并说明为什么所给证明是构造性的或非构造性的。练习 25 和 26 介绍调和平均数和平方平均数，让学生练习提出并证明自己的猜想。练习 28 是运用逆向推理的极好例子。练习 35 让学生有机会改编已有的证明。练习 40 讨论著名的三壶问题，要求学生证明或反驳该问题有解的说法。练习 43–52 向学生提出有关棋盘铺砌的问题。练习 43–46 要求学生证明或反驳一个关于铺砌的命题，借此练习分析猜想是否成立，以及应采用哪种证明方法证实或否定该猜想。练习 50 是一道颇具挑战性的铺砌题，解法格外巧妙。</p><a class="pair" href="../en/dm-sup-teaching-1.html#b49" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-teaching.html" rel="prev"><small>← 上一节</small>教学建议</a><a href="dm-sup-teaching-2.html" rel="next"><small>下一节 →</small>第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a></nav>
+<footer><a href="../index.html#dm-sup-teaching-1">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

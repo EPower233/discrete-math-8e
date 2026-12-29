@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="1241" height="385" viewBox="0 0 1241 385" role="img" aria-labelledby="title desc">
+<title id="title">An organizational tree for a computer company</title>
+<desc id="desc">Four vice presidents report to the president. Their divisions have three, two, two and two reporting offices.</desc>
+<style>
+svg { --ink:#292824; --blue:#087eb4; fill:var(--ink) }
+@media (prefers-color-scheme:dark) { svg { --ink:#e9e7df; --blue:#64c9fc } }
+text { font:20px "Times New Roman","Liberation Serif","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif; text-anchor:middle }
+.math { font-family:"Times New Roman","Liberation Serif",serif; font-style:italic }
+.blue { fill:var(--blue) }
+.edges { stroke:var(--ink); stroke-width:1.6; fill:none; stroke-linejoin:round; stroke-linecap:round }
+text {font-size:19px} .edges {stroke-width:1.45}
+</style>
+<g class="edges" >
+<line x1="620" y1="66" x2="198" y2="129" data-edge="president-vp0"/>
+<line x1="620" y1="66" x2="555" y2="129" data-edge="president-vp1"/>
+<line x1="620" y1="66" x2="828" y2="129" data-edge="president-vp2"/>
+<line x1="620" y1="66" x2="1108" y2="129" data-edge="president-vp3"/>
+<line x1="198" y1="203" x2="66" y2="274" data-edge="vp0-office0"/>
+<line x1="198" y1="203" x2="198" y2="274" data-edge="vp0-office1"/>
+<line x1="198" y1="203" x2="344" y2="274" data-edge="vp0-office2"/>
+<line x1="555" y1="203" x2="490" y2="274" data-edge="vp1-office3"/>
+<line x1="555" y1="203" x2="619" y2="274" data-edge="vp1-office4"/>
+<line x1="828" y1="203" x2="758" y2="274" data-edge="vp2-office5"/>
+<line x1="828" y1="203" x2="897" y2="274" data-edge="vp2-office6"/>
+<line x1="1108" y1="203" x2="1045" y2="274" data-edge="vp3-office7"/>
+<line x1="1108" y1="203" x2="1172" y2="274" data-edge="vp3-office8"/>
+</g><rect class="edges" x="531.5" y="15" width="177" height="51"/>
+<text x="620" y="46.5" class="blue">President</text>
+<rect class="edges" x="119" y="129" width="158" height="74"/>
+<text x="198" y="161" class="blue">VP</text>
+<text x="198" y="183" class="blue">R&amp;D</text>
+<rect class="edges" x="476" y="129" width="158" height="74"/>
+<text x="555" y="161" class="blue">VP</text>
+<text x="555" y="183" class="blue">Marketing</text>
+<rect class="edges" x="749" y="129" width="158" height="74"/>
+<text x="828" y="161" class="blue">VP</text>
+<text x="828" y="183" class="blue">Services</text>
+<rect class="edges" x="1029" y="129" width="158" height="74"/>
+<text x="1108" y="161" class="blue">VP</text>
+<text x="1108" y="183" class="blue">Finance</text>
+<rect class="edges" x="13" y="274" width="106" height="95"/>
+<text x="66" y="316.5" class="blue">Director</text>
+<text x="66" y="338.5" class="blue">Research</text>
+<rect class="edges" x="131" y="274" width="134" height="95"/>
+<text x="198" y="305.5" class="blue">Director</text>
+<text x="198" y="327.5" class="blue">Software</text>
+<text x="198" y="349.5" class="blue">Development</text>
+<rect class="edges" x="277" y="274" width="134" height="95"/>
+<text x="344" y="305.5" class="blue">Director</text>
+<text x="344" y="327.5" class="blue">Hardware</text>
+<text x="344" y="349.5" class="blue">Development</text>
+<rect class="edges" x="432" y="274" width="116" height="95"/>
+<text x="490" y="316.5" class="blue">AVP</text>
+<text x="490" y="338.5" class="blue">Sales</text>
+<rect class="edges" x="560" y="274" width="118" height="95"/>
+<text x="619" y="316.5" class="blue">AVP</text>
+<text x="619" y="338.5" class="blue">Marketing</text>
+<rect class="edges" x="699" y="274" width="118" height="95"/>
+<text x="758" y="305.5" class="blue">Chief</text>
+<text x="758" y="327.5" class="blue">Field</text>
+<text x="758" y="349.5" class="blue">Operations</text>
+<rect class="edges" x="829" y="274" width="136" height="95"/>
+<text x="897" y="305.5" class="blue">Director</text>
+<text x="897" y="327.5" class="blue">Material</text>
+<text x="897" y="349.5" class="blue">Management</text>
+<rect class="edges" x="986" y="274" width="118" height="95"/>
+<text x="1045" y="316.5" class="blue">Director</text>
+<text x="1045" y="338.5" class="blue">Accounting</text>
+<rect class="edges" x="1116" y="274" width="112" height="95"/>
+<text x="1172" y="316.5" class="blue">Director</text>
+<text x="1172" y="338.5" class="blue">MIS</text>
+</svg>

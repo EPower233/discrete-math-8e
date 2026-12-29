@@ -70,7 +70,11 @@
 
 <a id="b15"></a>
 
-<strong>8. a)</strong> ∃x∃yQ(x, y)
+<strong>8. a)</strong>
+
+$$
+\exists x\exists yQ(x, y)
+$$
 
 [原题](dm-1-5.md#b168)
 
@@ -102,7 +106,17 @@
 
 <a id="b22"></a>
 
-<strong>h)</strong> ∃y(∀xF(x, y) ∧ ∀z(∀xF(x, z) → z = y)) <strong>i)</strong> ¬∃xF(x, x)
+<strong>h)</strong>
+
+$$
+\exists y(\forall xF(x, y) \land \forall z(\forall xF(x, z) \to z = y))
+$$
+
+<strong>i)</strong>
+
+$$
+\neg \exists xF(x, x)
+$$
 
 <a id="b23"></a>
 
@@ -124,15 +138,57 @@
 
 <a id="b27"></a>
 
-<strong>h)</strong> ∃x∀y(x = y ↔ I(y)) <strong>i)</strong> ∃x∀y(x ≠ y ↔ I(y)) <strong>j)</strong> ∀x(I(x) → ∃y(x ≠ y ∧ C(x, y)))
+<strong>h)</strong>
+
+$$
+\exists x\forall y(x = y \leftrightarrow I(y))
+$$
+
+<strong>i)</strong>
+
+$$
+\exists x\forall y(x \ne y \leftrightarrow I(y))
+$$
+
+<strong>j)</strong>
+
+$$
+\forall x(I(x) \to \exists y(x \ne y \land C(x, y)))
+$$
 
 <a id="b28"></a>
 
-<strong>k)</strong> ∃x(I(x) ∧ ∀y(x ≠ y → ¬C(x, y))) <strong>l)</strong> ∃x∃y(x ≠ y ∧ ¬C(x, y)) <strong>m)</strong> ∃x∀y C(x, y)
+<strong>k)</strong>
+
+$$
+\exists x(I(x) \land \forall y(x \ne y \to \neg C(x, y)))
+$$
+
+<strong>l)</strong>
+
+$$
+\exists x\exists y(x \ne y \land \neg C(x, y))
+$$
+
+<strong>m)</strong>
+
+$$
+\exists x\forall y C(x, y)
+$$
 
 <a id="b29"></a>
 
-<strong>n)</strong> ∃x∃y(x ≠ y ∧ ∀z ¬(C(x, z) ∧ C(y, z))) <strong>o)</strong> ∃x∃y(x ≠ y ∧ ∀z(C(x, z) ∨ C(y, z)))
+<strong>n)</strong>
+
+$$
+\exists x\exists y(x \ne y \land \forall z \neg (C(x, z) \land C(y, z)))
+$$
+
+<strong>o)</strong>
+
+$$
+\exists x\exists y(x \ne y \land \forall z(C(x, z) \lor C(y, z)))
+$$
 
 <a id="b30"></a>
 
@@ -218,7 +274,17 @@
 
 <a id="b49"></a>
 
-<strong>20. a)</strong> ∀x∀y((x &lt; 0) ∧ (y &lt; 0) → (xy &gt; 0)) <strong>b)</strong> ∀x∀y((x &gt; 0) ∧ (y &gt; 0) → ((x + y)/2 &gt; 0))
+<strong>20. a)</strong>
+
+$$
+\forall x\forall y((x < 0) \land (y < 0) \to (xy > 0))
+$$
+
+<strong>b)</strong>
+
+$$
+\forall x\forall y\left((x > 0) \land (y > 0) \to \left(\frac{x + y}{2} > 0\right)\right)
+$$
 
 [原题](dm-1-5.md#b274)
 
@@ -228,7 +294,11 @@
 
 <a id="b51"></a>
 
-<strong>d)</strong> ∀x∀y (|x + y| ≤ |x| + |y|)
+<strong>d)</strong>
+
+$$
+\forall x\forall y (|x + y| \le |x| + |y|)
+$$
 
 <a id="b52"></a>
 
@@ -330,11 +400,37 @@
 
 <a id="b74"></a>
 
-<strong>a)</strong> ∀y∀x ¬P(x, y) <strong>b)</strong> ∃x∀y ¬P(x, y) <strong>c)</strong> ∀y(¬Q(y) ∨ ∃x R(x, y))
+<strong>a)</strong>
+
+$$
+\forall y\forall x \neg P(x, y)
+$$
+
+<strong>b)</strong>
+
+$$
+\exists x\forall y \neg P(x, y)
+$$
+
+<strong>c)</strong>
+
+$$
+\forall y(\neg Q(y) \lor \exists x R(x, y))
+$$
 
 <a id="b75"></a>
 
-<strong>d)</strong> ∀y(∀x ¬R(x, y) ∧ ∃x ¬S(x, y)) <strong>e)</strong> ∀y(∃x∀z ¬T(x, y, z) ∧ ∀x∃z ¬U(x, y, z))
+<strong>d)</strong>
+
+$$
+\forall y(\forall x \neg R(x, y) \land \exists x \neg S(x, y))
+$$
+
+<strong>e)</strong>
+
+$$
+\forall y(\exists x\forall z \neg T(x, y, z) \land \forall x\exists z \neg U(x, y, z))
+$$
 
 <a id="b76"></a>
 
@@ -344,35 +440,89 @@
 
 <a id="b77"></a>
 
-<strong>a)</strong> ¬∃z∀y∀x T(x, y, z) ≡ ∀z¬∀y∀x T(x, y, z)
+<strong>a)</strong>
+
+$$
+\neg \exists z\forall y\forall x T(x, y, z) \equiv \forall z\neg \forall y\forall x T(x, y, z)
+$$
 
 <a id="b78"></a>
 
-≡ ∀z∃y¬∀x T(x, y, z)<br>≡ ∀z∃y∃x ¬T(x, y, z)
+$$
+\equiv \forall z\exists y\neg \forall x T(x, y, z)
+$$
+
+
+
+$$
+\equiv \forall z\exists y\exists x \neg T(x, y, z)
+$$
 
 <a id="b79"></a>
 
-<strong>b)</strong> ¬(∃x∃y P(x, y) ∧ ∀x∀y Q(x, y)) ≡ ¬∃x∃y P(x, y) ∨ ¬∀x∀y Q(x, y)
+<strong>b)</strong>
+
+$$
+\neg (\exists x\exists y P(x, y) \land \forall x\forall y Q(x, y)) \equiv \neg \exists x\exists y P(x, y) \lor \neg \forall x\forall y Q(x, y)
+$$
 
 <a id="b80"></a>
 
-≡ ∀x¬∃y P(x, y) ∨ ∃x¬∀y Q(x, y)<br>≡ ∀x∀y ¬P(x, y) ∨ ∃x∃y ¬ Q(x, y)
+$$
+\equiv \forall x\neg \exists y P(x, y) \lor \exists x\neg \forall y Q(x, y)
+$$
+
+
+
+$$
+\equiv \forall x\forall y \neg P(x, y) \lor \exists x\exists y \neg Q(x, y)
+$$
 
 <a id="b81"></a>
 
-<strong>c)</strong> ¬∃x∃y(Q(x, y) ↔ Q(y, x)) ≡ ∀x¬∃y(Q(x, y) ↔ Q(y, x))
+<strong>c)</strong>
+
+$$
+\neg \exists x\exists y(Q(x, y) \leftrightarrow Q(y, x)) \equiv \forall x\neg \exists y(Q(x, y) \leftrightarrow Q(y, x))
+$$
 
 <a id="b82"></a>
 
-≡ ∀x∀y¬(Q(x, y) ↔ Q(y, x))<br>≡ ∀x∀y(¬Q(x, y) ↔ Q(y, x))
+$$
+\equiv \forall x\forall y\neg (Q(x, y) \leftrightarrow Q(y, x))
+$$
+
+
+
+$$
+\equiv \forall x\forall y(\neg Q(x, y) \leftrightarrow Q(y, x))
+$$
 
 <a id="b83"></a>
 
-<strong>d)</strong> ¬∀y∃x∃z (T(x, y, z) ∨ Q(x, y)) ≡ ∃y¬∃x∃z (T(x, y, z) ∨ Q(x, y))
+<strong>d)</strong>
+
+$$
+\neg \forall y\exists x\exists z (T(x, y, z) \lor Q(x, y)) \equiv \exists y\neg \exists x\exists z (T(x, y, z) \lor Q(x, y))
+$$
 
 <a id="b84"></a>
 
-≡ ∃y∀x¬∃z (T(x, y, z) ∨ Q(x, y))<br>≡ ∃y∀x∀z ¬(T(x, y, z) ∨ Q(x, y))<br>≡ ∃y∀x∀z (¬T(x, y, z) ∧ ¬Q(x, y))
+$$
+\equiv \exists y\forall x\neg \exists z (T(x, y, z) \lor Q(x, y))
+$$
+
+
+
+$$
+\equiv \exists y\forall x\forall z \neg (T(x, y, z) \lor Q(x, y))
+$$
+
+
+
+$$
+\equiv \exists y\forall x\forall z (\neg T(x, y, z) \land \neg Q(x, y))
+$$
 
 <a id="b85"></a>
 
@@ -446,7 +596,7 @@
 
 <a id="b100"></a>
 
-<strong>44.</strong> We want to say that for each triple of coefficients (the a, b, and c in the expression ax<sup>2</sup> + bx + c, where we insist that a ≠ 0 so that this actually is quadratic), there are at most two values of x making that expression equal to 0. The domain here is all real numbers. We write <math><mo>∀</mo><mi>a</mi><mo>∀</mo><mi>b</mi><mo>∀</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo lspace=".1em" rspace=".1em">≠</mo><mn>0</mn></math> <math><mo lspace=".1em" rspace=".1em">→</mo><mo>∀</mo><msub><mi>x</mi><mn>1</mn></msub><mo>∀</mo><msub><mi>x</mi><mn>2</mn></msub><mo>∀</mo><msub><mi>x</mi><mn>3</mn></msub><mo stretchy="false">(</mo></math> <math><mi>a</mi><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mi>b</mi><msub><mi>x</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mi>c</mi><mo lspace=".1em" rspace=".1em">=</mo></math> <math><mn>0</mn></math> <math><mo lspace=".1em" rspace=".1em">∧</mo><mi>a</mi><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mi>b</mi><msub><mi>x</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mi>c</mi><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn></math> <math><mo lspace=".1em" rspace=".1em">∧</mo><mi>a</mi><msubsup><mi>x</mi><mn>3</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mi>b</mi><msub><mi>x</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mi>c</mi><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">→</mo><mo stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msub><mi>x</mi><mn>2</mn></msub></math> <math><mo lspace=".1em" rspace=".1em">∨</mo><msub><mi>x</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msub><mi>x</mi><mn>3</mn></msub></math> <math><mo lspace=".1em" rspace=".1em">∨</mo><msub><mi>x</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msub><mi>x</mi><mn>3</mn></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo></math>.
+<strong>44.</strong> We want to say that for each triple of coefficients (the a, b, and c in the expression ax<sup>2</sup> + bx + c, where we insist that a ≠ 0 so that this actually is quadratic), there are at most two values of x making that expression equal to 0. The domain here is all real numbers. We write $\forall a\forall b\forall c(a\ne 0$ $\to \forall x_{1}\forall x_{2}\forall x_{3}($ $ax_{1}^{2}+bx_{1}+c=$ $0$ $\land ax_{2}^{2}+bx_{2}+c=0$ $\land ax_{3}^{2}+bx_{3}+c=0)$ $\to (x_{1}=x_{2}$ $\lor x_{1}=x_{3}$ $\lor x_{2}=x_{3}))$.
 
 [原题](dm-1-5.md#b383)
 

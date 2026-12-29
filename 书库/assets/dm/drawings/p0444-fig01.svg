@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1498 536" width="1498" height="536" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">More pigeons than pigeonholes</title>
+<desc id="desc">Three grids show 13 pigeons distributed among 12 holes. In every grid at least one hole contains two or more pigeons.</desc>
+<style>
+svg { --ink:#292824; --accent:#087eb4; --muted:#726e67; --tint:#a5dcef; --light:#e8e4db; --paper:#fbf8f2; fill:var(--ink) }
+@media (prefers-color-scheme: dark) {
+ svg { --ink:#e9e7df; --accent:#64c9fc; --muted:#b5afa6; --tint:#195779; --light:#454441; --paper:#242423 }
+}
+text { text-anchor:middle; font:30px 'Times New Roman', 'Liberation Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.var { font-style:italic }
+.zh { font:24px 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.edges { fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round }
+.fare { fill:var(--accent) }
+
+</style>
+<defs>
+<g id="pigeon" stroke="var(--accent)" fill="none" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M2 14 L8 10 C10 1 20 1 25 7 C32 13 45 12 53 23 L66 37 L82 48 L77 51 L67 49 L72 54 L61 53 L51 47 C42 45 30 43 22 36 C15 30 15 21 12 17Z"/>
+ <path d="M49 45 L66 48 M61 38 L73 45 M39 44 L37 50 L32 52 M37 50 L42 52 M43 45 L42 50 L46 52 M23 13 Q18 18 23 25 M26 28 C20 11 39 15 49 26 L63 42 Q33 38 26 28Z"/>
+ <path d="M32 23 Q30 28 39 30 M39 23 L47 27 M42 30 L54 36 M32 33 L39 36 M20 27 Q22 34 33 38"/>
+ <circle cx="16" cy="9" r="1.9" fill="var(--accent)" stroke="none"/>
+</g>
+</defs><g transform="translate(20 20) scale(1)">
+<g class="edges">
+<path d="M0 0 H450 V440 H0 Z M150 0 V440 M300 0 V440 M0 110 H450 M0 220 H450 M0 330 H450"/>
+</g><g transform="translate(0 0) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 0) scale(1)">
+<g transform="translate(9 9) scale(0.78)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(76 9) scale(0.78)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(40 57) scale(0.78)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 0) scale(1)">
+
+</g>
+<g transform="translate(0 110) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 110) scale(1)">
+
+</g>
+<g transform="translate(300 110) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 220) scale(1)">
+<g transform="translate(7 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(75 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g><text x="225" y="492">(a)</text>
+</g>
+<g transform="translate(524 20) scale(1)">
+<g class="edges">
+<path d="M0 0 H450 V440 H0 Z M150 0 V440 M300 0 V440 M0 110 H450 M0 220 H450 M0 330 H450"/>
+</g><g transform="translate(0 0) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 0) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 0) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 110) scale(1)">
+<g transform="translate(7 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(75 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 110) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 110) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g><text x="225" y="492">(b)</text>
+</g>
+<g transform="translate(1028 20) scale(1)">
+<g class="edges">
+<path d="M0 0 H450 V440 H0 Z M150 0 V440 M300 0 V440 M0 110 H450 M0 220 H450 M0 330 H450"/>
+</g><g transform="translate(0 0) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 0) scale(1)">
+
+</g>
+<g transform="translate(300 0) scale(1)">
+<g transform="translate(9 9) scale(0.78)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(76 9) scale(0.78)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(40 57) scale(0.78)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 110) scale(1)">
+<g transform="translate(7 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(75 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 110) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 110) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 220) scale(1)">
+<g transform="translate(7 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g><g transform="translate(75 34) scale(0.81)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(150 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(300 220) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g>
+<g transform="translate(0 330) scale(1)">
+
+</g>
+<g transform="translate(150 330) scale(1)">
+
+</g>
+<g transform="translate(300 330) scale(1)">
+<g transform="translate(39 29) scale(0.98)">
+<use xlink:href="#pigeon" x="0" y="0" />
+</g>
+</g><text x="225" y="492">(c)</text>
+</g>
+</svg>

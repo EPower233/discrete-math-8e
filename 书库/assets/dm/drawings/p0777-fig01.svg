@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 726" width="940" height="726" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Three houses and three utilities</title>
+<desc id="desc">Each house connects to gas, water and electricity. The nine links form the complete bipartite graph K₃,₃.</desc>
+<style>
+svg { --ink:#292824; --accent:#087eb4; --muted:#726e67; --tint:#a5dcef; --light:#e8e4db; --paper:#fbf8f2; fill:var(--ink) }
+@media (prefers-color-scheme: dark) {
+ svg { --ink:#e9e7df; --accent:#64c9fc; --muted:#b5afa6; --tint:#195779; --light:#454441; --paper:#242423 }
+}
+text { text-anchor:middle; font:30px 'Times New Roman', 'Liberation Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.var { font-style:italic }
+.zh { font:24px 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.edges { fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round }
+.fare { fill:var(--accent) }
+
+</style>
+<defs>
+ <g id="window" stroke-width="1.6">
+  <rect width="33" height="31" fill="var(--paper)"/>
+  <path d="M16.5 0 V31 M0 15.5 H33 M-2 32 H35"/>
+ </g>
+ <g id="entry">
+  <path d="M0 0 H27 V52 H0Z M5 48 V5 H22 V48 Z" fill="var(--paper)"/>
+  <path d="M-3 52 H30 V57 H-3Z M-7 57 H34 V62 H-7Z" fill="var(--light)"/>
+  <circle cx="17" cy="29" r="1.3"/>
+ </g>
+ <g id="shrub">
+  <path fill="var(--light)" d="M0 0 Q0-10 7-8 Q7-15 15-13 Q21-24 30-14 Q42-17 42-8 Q54-10 56 0 Z"/>
+  <path d="M10-4 Q12-8 16-6 M26-8 Q29-11 32-7 M36-3 Q37-6 41-5"/>
+ </g>
+</defs>
+<g class="edges" style="stroke-width:1.9">
+ <g transform="translate(39 26)">
+  <path d="M23 157 V92 H258 V157Z M207 96 H251 M23 141 H258" fill="var(--paper)"/>
+  <path d="M75 36 H232 L270 99 H115Z" fill="var(--light)"/>
+  <path d="M84 46 L237 46" />
+<path d="M91 55 L242 55" />
+<path d="M98 64 L247 64" />
+<path d="M105 73 L252 73" />
+<path d="M112 82 L257 82" />
+<path d="M119 91 L262 91" />
+  <path d="M226 26 H248 V83 L226 58Z M222 20 H252 V27 H222 Z" fill="var(--paper)"/>
+  <path d="M15 101 L75 30 L134 101Z" fill="var(--paper)"/>
+  <path d="M8 101 L75 21 L142 101 H131 L75 35 L19 101Z" fill="var(--light)"/>
+  <circle cx="75" cy="72" r="12"/><circle cx="75" cy="72" r="9"/>
+  <use xlink:href="#window" x="37" y="106" /><use xlink:href="#window" x="82" y="106" /><use xlink:href="#window" x="196" y="106" /><use xlink:href="#entry" x="148" y="100" /><use xlink:href="#shrub" x="-10" y="162" /><use xlink:href="#shrub" x="95" y="161" /><use xlink:href="#shrub" x="219" y="162" />
+ </g>
+ <g transform="translate(341 16)">
+  <path d="M26 168 V87 L129 6 L232 87 V168Z" fill="var(--paper)"/>
+  <path d="M16 97 L129 2 L242 97 H230 L129 14 L28 97Z" fill="var(--light)"/>
+  <path d="M108 32 L150 32" />
+<path d="M97 41 L161 41" />
+<path d="M86 50 L172 50" />
+<path d="M75 59 L183 59" />
+<path d="M64 68 L194 68" />
+<path d="M53 77 L205 77" />
+<path d="M42 86 L216 86" />
+<path d="M31 95 L227 95" />
+  <path d="M129 32 L140 43 L129 54 L118 43Z M95 164 V105 L129 62 L163 105 V164Z" fill="var(--paper)"/>
+  <path d="M88 109 L129 55 L170 109 H159 L129 69 L99 109Z" fill="var(--light)"/>
+  <use xlink:href="#window" x="45" y="109" /><use xlink:href="#window" x="180" y="109" /><use xlink:href="#entry" x="116" y="110" /><use xlink:href="#shrub" x="5" y="172" /><use xlink:href="#shrub" x="174" y="171" /><use xlink:href="#shrub" x="201" y="174" />
+ </g>
+ <g transform="translate(623 20)">
+  <path d="M21 164 V92 H261 V164Z" fill="var(--paper)"/>
+  <path d="M8 94 L30 22 H254 L276 94Z" fill="var(--light)"/>
+  <path d="M28 31 L256 31" />
+<path d="M25 40 L259 40" />
+<path d="M22 49 L262 49" />
+<path d="M19 58 L265 58" />
+<path d="M16 67 L268 67" />
+<path d="M13 76 L271 76" />
+<path d="M10 85 L274 85" />
+  <path d="M37 13 H58 V90 H37 Z M33 9 H62 V15 H33 Z" fill="var(--paper)"/>
+  <path d="M101 164 V97 L147 45 L193 97 V164Z" fill="var(--paper)"/>
+  <path d="M94 97 L147 34 L200 97 H188 L147 48 L106 97Z" fill="var(--light)"/>
+  <path d="M121 99 H173 M115 100 V160 M180 100 V160"/>
+  <use xlink:href="#window" x="49" y="106" /><use xlink:href="#window" x="209" y="106" /><use xlink:href="#entry" x="133" y="104" /><use xlink:href="#shrub" x="5" y="168" /><use xlink:href="#shrub" x="67" y="169" /><use xlink:href="#shrub" x="190" y="170" /><use xlink:href="#shrub" x="227" y="168" />
+ </g>
+</g><g class="edges">
+<path d="M170 206 L170.00 504.00" data-link="house1-gas"/>
+<path d="M170 206 L408.80 524.40" data-link="house1-water"/>
+<path d="M170 206 L685.13 549.42" data-link="house1-electricity"/>
+<path d="M470 206 L231.20 524.40" data-link="house2-gas"/>
+<path d="M470 206 L470.00 504.00" data-link="house2-water"/>
+<path d="M470 206 L708.80 524.40" data-link="house2-electricity"/>
+<path d="M770 206 L254.87 549.42" data-link="house3-gas"/>
+<path d="M770 206 L531.20 524.40" data-link="house3-water"/>
+<path d="M770 206 L770.00 504.00" data-link="house3-electricity"/>
+</g><g class="edges" stroke-linejoin="round">
+ <circle cx="170" cy="606" r="102"/><circle cx="470" cy="606" r="102"/><circle cx="770" cy="606" r="102"/>
+ <g transform="translate(170 606)">
+  <ellipse cy="61" rx="37" ry="27"/><ellipse cy="61" rx="26" ry="17"/>
+  <path fill="var(--paper)" d="M-9 80 V40 H9 V80Z M-15 40 V17 L-6 6 H6 L15 17 V40 Q0 35-15 40Z"/>
+  <path d="M-4 6 C-42-25-5-46 3-88 C8-62 32-53 23-24 Q19-7 5 6Z M-3 4 C-20-24 8-18 2-47 Q23-30 4 4" />
+ </g>
+ <g transform="translate(470 606)">
+  <ellipse cx="-50" cy="0" rx="17" ry="36"/><ellipse cx="-47" rx="11" ry="28"/>
+  <path d="M-41-20 Q-19-14-18-43 H13 Q13-19 27-19 C54-19 56-6 56 12 V40 H24 V12 Q24 3 14 3 Q8 35-25 22 Q-35 18-41 19" fill="var(--paper)"/>
+  <path d="M-34 0 Q-34 25-9 25 Q10 25 14 3 M-23-43 H18 L12-55 H-17Z M-9-55 V-71 H5 V-55" />
+  <ellipse cx="-2" cy="-76" rx="39" ry="6"/>
+  <path d="M-41-76 V-68 C-41-61 37-61 37-68 V-76 M21 40 H59 M21 43 H59"/>
+  <path d="M40 46 C39 57 25 68 31 81 C36 90 52 87 52 76 C52 64 43 59 40 46Z M46 74 Q48 79 42 81"/>
+ </g>
+ <g transform="translate(770 606)">
+  <path d="M25-80 L-27-29 L4-36 L-54 19 L-19 12 L-58 63 L16 10 L-13 8 L46-48 L16-45 L48-80Z"/>
+  <path d="M-75-46 C-26-53 7-43-41-32 C-94-18-81 8-48-3 C-20-11 6-8 29 1" stroke-width="8"/>
+  <g transform="translate(27 -19) rotate(23)">
+   <path fill="var(--light)" d="M7 0 H42 Q53 0 53 26 Q53 52 42 52 H7 C-12 52-12 0 7 0Z"/>
+   <ellipse cx="42" cy="26" rx="14" ry="26" fill="var(--paper)"/>
+   <path d="M38 13 H65 V19 H38Z M38 31 H65 V37 H38Z M2 8 H14 M-2 16 H11 M-3 24 H10 M-3 32 H10 M1 40 H13"/>
+  </g>
+ </g>
+</g>
+</svg>

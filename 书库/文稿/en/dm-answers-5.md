@@ -212,7 +212,11 @@
 
 <a id="b35"></a>
 
-<strong>69.</strong> <em>G</em>(1) = 0, <em>G</em>(2) = 1, <em>G</em>(3) = 3, <em>G</em>(4) = 4
+<strong>69.</strong>
+
+$$
+G(1) = 0, G(2) = 1, G(3) = 3, G(4) = 4
+$$
 
 [原题](dm-5-1.md#b397)
 
@@ -432,7 +436,29 @@ What this says in particular is that if Pick’s formula gives the correct area 
 
 <a id="b74"></a>
 
-<strong>3.</strong> <strong>a)</strong> <em>f</em> (2) = −1, <em>f</em> (3) = 5, <em>f</em> (4) = 2, <em>f</em> (5) = 17 <strong>b)</strong> <em>f</em> (2) = −4, <em>f</em> (3) = 32, <em>f</em> (4) = −4096, <em>f</em> (5) = 536,870,912 <strong>c)</strong> <em>f</em> (2) = 8, <em>f</em> (3) = 176, <em>f</em> (4) = 92,672, <em>f</em> (5) = 25,764,174,848 <strong>d)</strong> $f(2)=-\tfrac12,f(3)=-4,f(4)=\tfrac18,f(5)=-32$
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+f (2) = -1, f (3) = 5, f (4) = 2, f (5) = 17
+$$
+
+<strong>b)</strong>
+
+$$
+f (2) = -4, f (3) = 32, f (4) = -4096, f (5) = 536, 870, 912
+$$
+
+<strong>c)</strong>
+
+$$
+f (2) = 8, f (3) = 176, f (4) = 92, 672, f (5) = 25, 764, 174, 848
+$$
+
+<strong>d)</strong>
+
+$$
+f(2)=-\tfrac12,f(3)=-4,f(4)=\tfrac18,f(5)=-32
+$$
 
 [原题](dm-5-3.md#b182)
 
@@ -456,7 +482,11 @@ What this says in particular is that if Pick’s formula gives the correct area 
 
 <a id="b78"></a>
 
-<strong>11.</strong> <em>P</em><sub><em>m</em></sub>(0) = 0<em>, P</em><sub><em>m</em></sub>(<em>n</em> + 1) = <em>P</em><sub><em>m</em></sub>(<em>n</em>) + <em>m</em>
+<strong>11.</strong>
+
+$$
+P_{m}(0) = 0, P_{m}(n + 1) = P_{m}(n) + m
+$$
 
 [原题](dm-5-3.md#b216)
 
@@ -620,7 +650,11 @@ What this says in particular is that if Pick’s formula gives the correct area 
 
 <a id="b105"></a>
 
-<strong>65.</strong> $f^{\ast}_{0}(n)=\lceil n/a\rceil$
+<strong>65.</strong>
+
+$$
+f^{\ast}_{0}(n)=\left\lceil \frac{n}{a}\right\rceil
+$$
 
 [原题](dm-5-3.md#b355)
 
@@ -642,13 +676,13 @@ What this says in particular is that if Pick’s formula gives the correct area 
 
 <a id="b109"></a>
 
-<strong>3.</strong> With this input, the algorithm uses the <strong>else</strong> clause to find that gcd(8, 13) = gcd(13 <strong>𝐦𝐨𝐝</strong> 8, 8) = gcd(5, 8). It uses this clause again to find that gcd(5, 8) = gcd(8 <strong>𝐦𝐨𝐝</strong> 5, 5) = gcd(3, 5), then to get gcd(3, 5) = gcd(5 <strong>𝐦𝐨𝐝</strong> 3, 3) = gcd(2, 3), then gcd(2, 3) = gcd(3 <strong>𝐦𝐨𝐝</strong> 2, 2) = gcd(1, 2), and once more to get gcd(1, 2) = gcd(2 <strong>𝐦𝐨𝐝</strong> 1, 1) = gcd(0, 1). Finally, to find gcd(0, 1) it uses the first step with <em>a</em> = 0 to find that gcd(0, 1) = 1. Consequently, the algorithm finds that gcd(8, 13) = 1.
+<strong>3.</strong> With this input, the algorithm uses the <strong>else</strong> clause to find that $\gcd(8, 13) = \gcd(13 \mathbin{\mathbf{mod}} 8, 8) = \gcd(5, 8)$. It uses this clause again to find that $\gcd(5, 8) = \gcd(8 \mathbin{\mathbf{mod}} 5, 5) = \gcd(3, 5)$, then to get $\gcd(3, 5) = \gcd(5 \mathbin{\mathbf{mod}} 3, 3) = \gcd(2, 3)$, then $\gcd(2, 3) = \gcd(3 \mathbin{\mathbf{mod}} 2, 2) = \gcd(1, 2)$, and once more to get $\gcd(1, 2) = \gcd(2 \mathbin{\mathbf{mod}} 1, 1) = \gcd(0, 1)$. Finally, to find gcd(0, 1) it uses the first step with <em>a</em> = 0 to find that gcd(0, 1) = 1. Consequently, the algorithm finds that gcd(8, 13) = 1.
 
 [原题](dm-5-4.md#b119)
 
 <a id="b110"></a>
 
-<strong>5.</strong> First, because <em>n</em> = 11 is odd, we use the <strong>else</strong> clause to see that <em>mpower</em>(3<em>,</em> 11<em>,</em> 5) = (<em>mpower</em> (3, 5, 5)<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5 ⋅ 3 <strong>𝐦𝐨𝐝</strong> 5) <strong>𝐦𝐨𝐝</strong> 5. We next use the <strong>else</strong> clause again to see that <em>mpower</em> (3<em>,</em> 5<em>,</em> 5) = (<em>mpower</em> (3, 2, 5)<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5 ⋅ 3 <strong>mod</strong> 5) <strong>𝐦𝐨𝐝</strong> 5. Then we use the <strong>else if</strong> clause to see that <em>mpower</em> (3<em>,</em> 2<em>,</em> 5) = <em>mpower</em> (3, 1, 5)<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5. Using the <strong>else</strong> clause again, we have <em>mpower</em> (3<em>,</em> 1<em>,</em> 5) = (<em>mpower</em> (3, 0, 5)<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5 ⋅ 3 <strong>𝐦𝐨𝐝</strong> 5) <strong>𝐦𝐨𝐝</strong> 5. Finally, using the <strong>if</strong> clause, we see that <em>mpower</em> (3<em>,</em> 0<em>,</em> 5) = 1. Working backward it follows that <em>mpower</em> (3<em>,</em> 1<em>,</em> 5) = (1<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5 ⋅ 3 <strong>𝐦𝐨𝐝</strong> 5) <strong>𝐦𝐨𝐝</strong> 5 = 3<em>, mpower</em> (3, 2, 5) = 3<sup>2</sup> <strong>mod</strong> 5 = 4<em>, mpower</em> (3, 5, 5) = (4<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5⋅3 <strong>𝐦𝐨𝐝</strong> 5) <strong>𝐦𝐨𝐝</strong> 5 = 3, and finally <em>mpower</em> (3, 11, 5) = (3<sup>2</sup> <strong>𝐦𝐨𝐝</strong> 5 ⋅ 3 <strong>𝐦𝐨𝐝</strong> 5) <strong>𝐦𝐨𝐝</strong> 5 = 2. We conclude that 3<sup>11</sup> <strong>𝐦𝐨𝐝</strong> 5 = 2.
+<strong>5.</strong> First, because <em>n</em> = 11 is odd, we use the <strong>else</strong> clause to see that $\mathit{mpower}(3, 11, 5) = (\mathit{mpower} (3, 5, 5)^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5$. We next use the <strong>else</strong> clause again to see that $\mathit{mpower} (3, 5, 5) = (\mathit{mpower} (3, 2, 5)^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5$. Then we use the <strong>else if</strong> clause to see that $\mathit{mpower} (3, 2, 5) = \mathit{mpower} (3, 1, 5)^{2} \mathbin{\mathbf{mod}} 5$. Using the <strong>else</strong> clause again, we have $\mathit{mpower} (3, 1, 5) = (\mathit{mpower} (3, 0, 5)^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5$. Finally, using the <strong>if</strong> clause, we see that $\mathit{mpower} (3, 0, 5) = 1$. Working backward it follows that $\mathit{mpower} (3, 1, 5) = (1^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5 = 3$, $\mathit{mpower} (3, 2, 5) = 3^{2} \mathbin{\mathbf{mod}} 5 = 4$, $\mathit{mpower} (3, 5, 5) = (4^{2} \mathbin{\mathbf{mod}} 5\cdot 3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5 = 3$, and finally $\mathit{mpower} (3, 11, 5) = (3^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5 = 2$. We conclude that $3^{11} \mathbin{\mathbf{mod}} 5 = 2$.
 
 [原题](dm-5-4.md#b121)
 
@@ -726,7 +760,7 @@ else return
 
 ```
 procedure gcd(a, b: nonnegative integers)
- assumed to hold
+\{a<b assumed to hold\}
 if a = 0 then return b
 else if a = b − a then return a
 else if a < b − a then return gcd(a, b − a)
@@ -751,7 +785,7 @@ else return 2 ⋅ multiply (x, (y−1)∕2) + x
 
 <a id="b124"></a>
 
-<strong>19.</strong> We use strong induction on <em>a</em>. <em>Basis step:</em> If <em>a</em> = 0, we know that gcd(0<em>, b</em>) = <em>b</em> for all <em>b &gt;</em> 0, and that is precisely what the <strong>if</strong> clause does. <em>Inductive step:</em> Fix <em>k &gt;</em> 0, assume the inductive hypothesis—that the algorithm works correctly for all values of its first argument less than <em>k</em>—and consider what happens with input (<em>k, b</em>), where <em>k &lt; b</em>. Because <em>k &gt;</em> 0, the <strong>else</strong> clause is executed, and the answer is whatever the algorithm gives as output for inputs (<em>b</em> <strong>𝐦𝐨𝐝</strong> <em>k, k</em>). Because <em>b</em> <strong>𝐦𝐨𝐝</strong> <em>k &lt; k</em>, the input pair is valid. By our inductive hypothesis, this output is in fact gcd(<em>b</em> <strong>𝐦𝐨𝐝</strong> <em>k, k</em>), which equals gcd(<em>k, b</em>) by [Lemma 1](dm-4-3.md#b145) in [Section 4.3](dm-4-3.md).
+<strong>19.</strong> We use strong induction on <em>a</em>. <em>Basis step:</em> If <em>a</em> = 0, we know that gcd(0<em>, b</em>) = <em>b</em> for all <em>b &gt;</em> 0, and that is precisely what the <strong>if</strong> clause does. <em>Inductive step:</em> Fix <em>k &gt;</em> 0, assume the inductive hypothesis—that the algorithm works correctly for all values of its first argument less than <em>k</em>—and consider what happens with input (<em>k, b</em>), where <em>k &lt; b</em>. Because <em>k &gt;</em> 0, the <strong>else</strong> clause is executed, and the answer is whatever the algorithm gives as output for inputs $(b \mathbin{\mathbf{mod}} k, k)$. Because $b \mathbin{\mathbf{mod}} k < k$, the input pair is valid. By our inductive hypothesis, this output is in fact $\gcd(b \mathbin{\mathbf{mod}} k, k)$, which equals gcd(<em>k, b</em>) by [Lemma 1](dm-4-3.md#b145) in [Section 4.3](dm-4-3.md).
 
 [原题](dm-5-4.md#b135)
 
@@ -838,7 +872,7 @@ else
 x := y
    y := z
    z := w
-return  is the nth term of the sequence
+return z\{z is the nth term of the sequence\}
 ```
 
 <a id="b137"></a>
@@ -870,7 +904,7 @@ else
    x := y
    y := z
    z := w
-return  is the nth term of the sequence
+return z\{z is the nth term of the sequence\}
 ```
 
 <a id="b140"></a>
@@ -947,7 +981,11 @@ else return A(m − 1, A(m, n − 1))
 
 <a id="b151"></a>
 
-<strong>51.</strong> <em>O</em>(<em>n</em>)
+<strong>51.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-5-4.md#b175)
 
@@ -959,7 +997,11 @@ else return A(m − 1, A(m, n − 1))
 
 <a id="b153"></a>
 
-<strong>55.</strong> <em>O</em>(<em>n</em><sup>2</sup>)
+<strong>55.</strong>
+
+$$
+O(n^{2})
+$$
 
 [原题](dm-5-4.md#b179)
 
@@ -1217,7 +1259,11 @@ $$
 
 <a id="b194"></a>
 
-<strong>61.</strong> 𝜆, (), (()), ()()
+<strong>61.</strong>
+
+$$
+\lambda , (), (()), ()()
+$$
 
 [原题](dm-5-review.md#b163)
 

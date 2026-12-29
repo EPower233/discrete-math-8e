@@ -210,7 +210,7 @@ $\boldsymbol{\prod^{n}_{i=1}a_{i}}$：积 <em>a</em><sub>1</sub><em>a</em><sub>2
 
 <a id="b51"></a>
 
-𝖈：实数集的基数
+$\boldsymbol{\mathfrak{c}}$：实数集的基数
 
 <a id="b52"></a>
 
@@ -474,19 +474,35 @@ $\boldsymbol{\prod^{n}_{i=1}a_{i}}$：积 <em>a</em><sub>1</sub><em>a</em><sub>2
 
 <a id="b115"></a>
 
-<strong>a)</strong> <strong>E</strong> ∪ <strong>O</strong>
+<strong>a)</strong>
+
+$$
+\mathbf{E} \cup \mathbf{O}
+$$
 
 <a id="b116"></a>
 
-<strong>b)</strong> <strong>E</strong> ∩ <strong>O</strong>
+<strong>b)</strong>
+
+$$
+\mathbf{E} \cap \mathbf{O}
+$$
 
 <a id="b117"></a>
 
-<strong>c)</strong> <strong>Z</strong> − <strong>E</strong>
+<strong>c)</strong>
+
+$$
+\mathbf{Z} - \mathbf{E}
+$$
 
 <a id="b118"></a>
 
-<strong>d)</strong> <strong>Z</strong> − <strong>O</strong>
+<strong>d)</strong>
+
+$$
+\mathbf{Z} - \mathbf{O}
+$$
 
 <a id="b119"></a>
 
@@ -532,11 +548,19 @@ $\boldsymbol{\prod^{n}_{i=1}a_{i}}$：积 <em>a</em><sub>1</sub><em>a</em><sub>2
 
 <a id="b126"></a>
 
-<strong>a)</strong> |<em>A</em>|, |<em>A</em> ∪ <em>B</em>|, |<em>A</em> ∩ <em>B</em>|, |<em>U</em>|, |∅|
+<strong>a)</strong>
+
+$$
+|A|, |A \cup B|, |A \cap B|, |U|, |\emptyset |
+$$
 
 <a id="b127"></a>
 
-<strong>b)</strong> |<em>A</em> − <em>B</em>|, |<em>A ⊕ B</em>|, |<em>A</em>| + |<em>B</em>|, |<em>A</em> ∪ <em>B</em>|, |∅|
+<strong>b)</strong>
+
+$$
+|A - B|, |A \oplus B|, |A| + |B|, |A \cup B|, |\emptyset |
+$$
 
 <a id="b128"></a>
 
@@ -756,7 +780,9 @@ $$
 
 <a id="b168"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p0222-eq03" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.470em 0.249em 0.812em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.470em 0.249em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow><mo stretchy="false">.</mo></mrow></math>
+$$
+\begin{bmatrix}0&1\\-1&0\end{bmatrix}.
+$$
 
 <a id="b169"></a>
 

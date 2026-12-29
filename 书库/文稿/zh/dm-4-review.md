@@ -62,7 +62,7 @@
 
 <a id="b14"></a>
 
-<strong><em>n</em></strong> <strong>= (</strong><strong><em>a</em></strong><sub><strong><em>k</em></strong></sub><strong><em>a</em></strong><sub><strong><em>k</em></strong></sub><sub><strong>−1</strong></sub> <strong>…</strong> <strong><em>a</em></strong><sub><strong>1</strong></sub><strong><em>a</em></strong><sub><strong>0</strong></sub>)<sub><strong><em>b</em></strong></sub>：<em>n</em> 的 <em>b</em> 进制表示
+$n=(a_ka_{k-1}\ldots a_1a_0)_b$：<em>n</em> 的 <em>b</em> 进制表示
 
 <a id="b15"></a>
 

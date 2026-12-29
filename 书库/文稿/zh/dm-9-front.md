@@ -260,7 +260,7 @@
 
 <a id="b60"></a>
 
-![Chapter dependencies](../../assets/dm/p0015-fig01.svg)
+![章节依赖关系。带星号的章只需选学相关几节。](../../assets/dm/drawings/p0015-fig01-zh.svg)
 
 <a id="b61"></a>
 

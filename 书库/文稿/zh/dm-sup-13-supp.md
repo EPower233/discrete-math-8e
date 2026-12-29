@@ -114,7 +114,9 @@
 
 <a id="b22"></a>
 
-<strong>11</strong>(<strong>11</strong>)<sup>∗</sup>(<strong>0</strong>(<strong>00</strong>)<sup>∗</sup><strong>11</strong>(<strong>11</strong>)<sup>∗</sup>)<sup>∗</sup> .
+$$
+\mathbf{11}(\mathbf{11})^{\ast }(\mathbf{0}(\mathbf{00})^{\ast }\mathbf{11}(\mathbf{11})^{\ast })^{\ast } .
+$$
 
 <a id="b23"></a>
 

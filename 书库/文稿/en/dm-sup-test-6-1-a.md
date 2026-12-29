@@ -2,6 +2,8 @@
 
 原版第 23 页 · [中文](../zh/dm-sup-test-6-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-6-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> By the product rule for counting there are 26 · 10 · 10 · 10 = 26,000 different labels for lockers.
@@ -16,21 +18,37 @@
 
 <a id="b2"></a>
 
-<strong>3.</strong> (a) $\displaystyle C(5,4)=\frac{5!}{4!1!}=5$
+<strong>3.</strong> (a)
+
+$$
+C(5,4)=\frac{5!}{4!1!}=5
+$$
 
 [原题](dm-sup-test-6-1-q.md#b2)
 
 <a id="b3"></a>
 
-(b) $\displaystyle C(5,0)=\frac{5!}{0!5!}=1$
+(b)
+
+$$
+C(5,0)=\frac{5!}{0!5!}=1
+$$
 
 <a id="b4"></a>
 
-(c) P(5, 1) = 5
+(c)
+
+$$
+P(5, 1) = 5
+$$
 
 <a id="b5"></a>
 
-(d) P(5, 5) = 5 · 4 · 3 · 2 · 1 = 120
+(d)
+
+$$
+P(5, 5) = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120
+$$
 
 <a id="b6"></a>
 

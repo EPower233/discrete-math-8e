@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="520" height="377" viewBox="0 0 520 377" role="img" aria-labelledby="title desc">
+<title id="title">后序遍历</title>
+<desc id="desc">依次后序遍历所有子树，最后访问根 r。</desc>
+<style>
+svg { --ink:#292824; --blue:#087eb4; fill:var(--ink) }
+@media (prefers-color-scheme:dark) { svg { --ink:#e9e7df; --blue:#64c9fc } }
+text { font:20px "Times New Roman","Liberation Serif","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif; text-anchor:middle }
+.math { font-family:"Times New Roman","Liberation Serif",serif; font-style:italic }
+.blue { fill:var(--blue) }
+.edges { stroke:var(--ink); stroke-width:1.6; fill:none; stroke-linejoin:round; stroke-linecap:round }
+text {font-size:18px} .math {font-size:21px} tspan[baseline-shift] {font-size:14px}
+</style>
+<g class="edges" >
+<line x1="228" y1="51" x2="73" y2="185" data-edge="r-T1"/>
+<line x1="228" y1="51" x2="216" y2="185" data-edge="r-T2"/>
+<line x1="228" y1="51" x2="447" y2="185" data-edge="r-Tn"/>
+</g><circle cx="228" cy="51" r="4.6"/><text x="228" y="32" class="math">r</text><text x="371" y="57"><tspan class="blue">第 <tspan class="math">n</tspan> + 1 步</tspan>　访问 <tspan class="math">r</tspan></text><text x="430" y="116" class="blue">后序遍历</text><ellipse class="edges" cx="73" cy="225" rx="33" ry="40"/><text x="73" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="73" y="294" class="blue">第 1 步</text><text x="73" y="320">按后序次序</text><text x="73" y="351">遍历 <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text>
+<ellipse class="edges" cx="216" cy="225" rx="33" ry="40"/><text x="216" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text><text x="216" y="294" class="blue">第 2 步</text><text x="216" y="320">按后序次序</text><text x="216" y="351">遍历 <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text>
+<ellipse class="edges" cx="447" cy="225" rx="33" ry="40"/><text x="447" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14" class="math">n</tspan></text><text x="447" y="294" class="blue">第 <tspan class="math">n</tspan> 步</text><text x="447" y="320">按后序次序</text><text x="447" y="351">遍历 <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14" class="math">n</tspan></text><text x="333" y="230" class="blue">· · ·</text>
+</svg>

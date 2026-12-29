@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="572" height="383" viewBox="0 0 572 383" role="img" aria-labelledby="title desc">
+<title id="title">章节依赖关系</title>
+<desc id="desc">带星号的章只需选学相关几节。</desc>
+<style>
+svg { --ink:#292824; --blue:#087eb4; fill:var(--ink) }
+@media (prefers-color-scheme:dark) { svg { --ink:#e9e7df; --blue:#64c9fc } }
+text { font:20px "Times New Roman","Liberation Serif","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif; text-anchor:middle }
+.math { font-family:"Times New Roman","Liberation Serif",serif; font-style:italic }
+.blue { fill:var(--blue) }
+.edges { stroke:var(--ink); stroke-width:1.6; fill:none; stroke-linejoin:round; stroke-linecap:round }
+.edges {stroke:var(--blue);stroke-width:1.35} text {font-size:21px}
+</style>
+<g class="edges" >
+<line x1="229" y1="43" x2="229" y2="63" data-edge="1-2"/>
+<line x1="243" y1="43" x2="493" y2="82" data-edge="1-12"/>
+<line x1="229" y1="96" x2="229" y2="116" data-edge="2-3"/>
+<line x1="215" y1="96" x2="85" y2="135" data-edge="2-9"/>
+<line x1="77" y1="168" x2="77" y2="188" data-edge="9-10"/>
+<line x1="77" y1="221" x2="77" y2="241" data-edge="10-11"/>
+<line x1="229" y1="149" x2="229" y2="169" data-edge="3-4"/>
+<line x1="243" y1="149" x2="370" y2="188" data-edge="3-13"/>
+<line x1="229" y1="202" x2="229" y2="222" data-edge="4-5"/>
+<line x1="229" y1="255" x2="229" y2="275" data-edge="5-6"/>
+<line x1="215" y1="308" x2="85" y2="337" data-edge="6-7"/>
+<line x1="243" y1="308" x2="370" y2="337" data-edge="6-8"/>
+</g><text x="229" y="33" class="blue">第 1 章</text>
+<text x="229" y="86" class="blue">第 2 章*</text>
+<text x="229" y="139" class="blue">第 3 章*</text>
+<text x="229" y="192" class="blue">第 4 章*</text>
+<text x="229" y="245" class="blue">第 5 章*</text>
+<text x="229" y="298" class="blue">第 6 章*</text>
+<text x="77" y="360" class="blue">第 7 章</text>
+<text x="378" y="360" class="blue">第 8 章</text>
+<text x="77" y="158" class="blue">第 9 章*</text>
+<text x="77" y="211" class="blue">第 10 章*</text>
+<text x="77" y="264" class="blue">第 11 章</text>
+<text x="501" y="105" class="blue">第 12 章</text>
+<text x="378" y="211" class="blue">第 13 章</text>
+</svg>

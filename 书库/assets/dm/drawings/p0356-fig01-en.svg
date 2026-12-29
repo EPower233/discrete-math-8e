@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 591 997" width="591" height="997" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Climbing an infinite ladder</title>
+<desc id="desc">We can reach step 1. If we can reach step k, we can reach step k + 1.</desc>
+<style>
+svg { --ink:#292824; --accent:#087eb4; --muted:#726e67; --tint:#a5dcef; --light:#e8e4db; --paper:#fbf8f2; fill:var(--ink) }
+@media (prefers-color-scheme: dark) {
+ svg { --ink:#e9e7df; --accent:#64c9fc; --muted:#b5afa6; --tint:#195779; --light:#454441; --paper:#242423 }
+}
+text { text-anchor:middle; font:30px 'Times New Roman', 'Liberation Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.var { font-style:italic }
+.zh { font:24px 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.edges { fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round }
+.fare { fill:var(--accent) }
+text {font-size:23px}
+</style>
+<defs>
+ <g id="torso" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Origin at waist. The raised hand reaches the higher rung. -->
+
+
+  <path fill="var(--paper)" d="M21-55 L28-70 C20-94 31-112 50-106 L60-101 L60-94 L65-87 L61-85 L61-78 Q62-72 54-72 L48-72 L42-58Z"/>
+  <path fill="var(--muted)" d="M26-67 C17-70 13-85 18-97 Q22-111 39-112 L51-109 Q45-107 46-98 L43-89 C34-96 30-84 39-83 L36-77 L32-75 L32-68Z"/>
+  <path d="M47-99 L51-104 M54-92 L56-92 M56-80 L61-80 M17-87 L23-89" fill="none"/>
+  <path fill="var(--light)" d="M-15-3 Q-3-31 19-58 L28-69 Q36-65 45-57 L51-43 Q39-22 13 11Z"/>
+  <path fill="var(--paper)" d="M26-65 L30-70 L46-60 L50-51Z M49-54 L53-49 L47-42 L48 10 L41 18 L37 9 L44-43Z"/>
+  <path fill="var(--light)" d="M21-41 Q18-48 25-54 Q31-59 39-53 L57-37 L79-62 L89-55 Q75-29 60-19 Q56-17 50-21Z"/>
+  <path fill="var(--paper)" d="M78-62 L81-74 Q83-80 94-78 Q99-77 96-72 L93-61 L88-55Z"/>
+  <path fill="var(--paper)" d="M75-60 L79-65 L91-57 L88-52Z"/>
+ </g>
+</defs>
+<g stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round">
+ <path fill="var(--muted)" d="M105 956 L432 64 L450 62 L132 963Z M229 976 L498 62 L516 62 L254 976Z"/>
+ <path fill="var(--light)" d="M137.3 924H245.1l-2 8 H135.3Z"/>
+<path fill="var(--light)" d="M160.5 859H264.3l-2 8 H158.5Z"/>
+<path fill="var(--light)" d="M183.7 794H283.4l-2 8 H181.7Z"/>
+<path fill="var(--light)" d="M206.9 729H302.6l-2 8 H204.9Z"/>
+<path fill="var(--light)" d="M230.1 664H321.7l-2 8 H228.1Z"/>
+<path fill="var(--light)" d="M253.3 599H340.9l-2 8 H251.3Z"/>
+<path fill="var(--light)" d="M276.5 534H360l-2 8 H274.5Z"/>
+<path fill="var(--light)" d="M338.6 360H411.2l-2 8 H336.6Z"/>
+<path fill="var(--light)" d="M353.6 318H423.6l-2 8 H351.6Z"/>
+<path fill="var(--light)" d="M368.6 276H436l-2 8 H366.6Z"/>
+<path fill="var(--light)" d="M383.6 234H448.3l-2 8 H381.6Z"/>
+<path fill="var(--light)" d="M398.6 192H460.7l-2 8 H396.6Z"/>
+<path fill="var(--light)" d="M413.6 150H473.1l-2 8 H411.6Z"/>
+<path fill="var(--light)" d="M428.6 108H485.5l-2 8 H426.6Z"/>
+</g>
+<g fill="var(--accent)">
+ <circle cx="365" cy="404" r="4"/><circle cx="351" cy="447" r="4"/><circle cx="337" cy="490" r="4"/>
+ <circle cx="445" cy="50" r="2.8"/><circle cx="511" cy="50" r="2.8"/><circle cx="449" cy="36" r="2.8"/><circle cx="515" cy="36" r="2.8"/><circle cx="453" cy="22" r="2.8"/><circle cx="519" cy="22" r="2.8"/>
+</g>
+<g transform="translate(211 785)">
+ <path d="M-15-5 L13 6 L22 58 Q24 67 17 76 L-4 126 L-4 130 L12 135 L7 139 H-20 L-24 133 L-8 69 L-13 54 L-37 126 L-20 134 L-21 139 H-56 L-57 133 L-36 62 L-21 25Z"/>
+ <path d="M-57 131 L-38 126 L-23 131 L-5 127" fill="none" stroke="var(--muted)" stroke-width="2"/>
+ <use xlink:href="#torso" x="0" y="0" />
+</g>
+<g transform="translate(397 232) scale(.89 .91)">
+ <g stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round">
+  <path fill="var(--light)" d="M13-38 L43-60 L67-85 L78-78 L48-42 L29-28Z"/>
+  <path fill="var(--paper)" d="M66-84 Q64-91 70-95 L81-95 Q86-95 81-90 L79-82 L76-78Z"/>
+ </g>
+ <path d="M-15-5 L13 6 L9 20 L27 49 Q30 55 26 63 L5 84 L9 94 L-5 92 L-15 85 L7 57 L-4 45 L-29 126 L-14 136 L-14 140 L-39 140 L-49 128 L-29 52 L-21 13Z"/>
+ <path fill="var(--muted)" stroke="var(--ink)" stroke-width="1.5" d="M-49 123 L-31 126 L-13 140 H-36 L-50 130Z M-15 84 L2 86 L9 94 L-7 94 L-18 90Z"/>
+ <use xlink:href="#torso" x="0" y="0" />
+</g><g class="fare">
+<text x="78" y="826">We can reach</text>
+<text x="78" y="856">step 1</text>
+<text x="242" y="100">We can reach step <tspan font-style="italic">k</tspan> + 1 if</text>
+<text x="242" y="130">we can reach step <tspan font-style="italic">k</tspan></text>
+<text x="320" y="937">Step 1</text>
+<text x="339" y="872">Step 2</text>
+<text x="359" y="807">Step 3</text>
+<text x="379" y="742">Step 4</text>
+<text x="481" y="373">Step <tspan font-style="italic">k</tspan></text>
+<text x="511" y="331">Step <tspan font-style="italic">k</tspan> + 1</text>
+</g>
+</svg>

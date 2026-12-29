@@ -2,6 +2,8 @@
 
 原版第 31 页 · [中文](../zh/dm-sup-test-8-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-8-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> We have f(n) = 6f(n − 1) whenever n is a positive integer where f(n) is the number of fruit flies after n weeks, with f(0) = 12.

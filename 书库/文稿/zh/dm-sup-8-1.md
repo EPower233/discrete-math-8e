@@ -10,7 +10,11 @@
 
 <a id="b1"></a>
 
-<strong>b)</strong> P<sub>n</sub> = nP<sub>n−1</sub> = n(n − 1)P<sub>n−2</sub> = · · · = n(n − 1) · · · 2 · 1 · P<sub>0</sub> = n!
+<strong>b)</strong>
+
+$$
+P_{n} = nP_{n-1} = n(n - 1)P_{n-2} = \cdot \cdot \cdot = n(n - 1) \cdot \cdot \cdot 2 \cdot 1 \cdot P_{0} = n!
+$$
 
 <a id="b2"></a>
 
@@ -52,7 +56,33 @@
 
 <a id="b10"></a>
 
-a<sub>3</sub> = a<sub>2</sub> + a<sub>1</sub> + a<sub>0</sub> + 2<sup>0</sup> = 0 + 0 + +0 + 1 = 1<br>a<sub>4</sub> = a<sub>3</sub> + a<sub>2</sub> + a<sub>1</sub> + 2<sup>1</sup> = 1 + 0 + 0 + 2 = 3<br>a<sub>5</sub> = a<sub>4</sub> + a<sub>3</sub> + a<sub>2</sub> + 2<sup>2</sup> = 3 + 1 + 0 + 4 = 8<br>a<sub>6</sub> = a<sub>5</sub> + a<sub>4</sub> + a<sub>3</sub> + 2<sup>3</sup> = 8 + 3 + 1 + 8 = 20<br>a<sub>7</sub> = a<sub>6</sub> + a<sub>5</sub> + a<sub>4</sub> + 2<sup>4</sup> = 20 + 8 + 3 + 16 = 47
+$$
+a_{3} = a_{2} + a_{1} + a_{0} + 2^{0} = 0 + 0 + +0 + 1 = 1
+$$
+
+
+
+$$
+a_{4} = a_{3} + a_{2} + a_{1} + 2^{1} = 1 + 0 + 0 + 2 = 3
+$$
+
+
+
+$$
+a_{5} = a_{4} + a_{3} + a_{2} + 2^{2} = 3 + 1 + 0 + 4 = 8
+$$
+
+
+
+$$
+a_{6} = a_{5} + a_{4} + a_{3} + 2^{3} = 8 + 3 + 1 + 8 = 20
+$$
+
+
+
+$$
+a_{7} = a_{6} + a_{5} + a_{4} + 2^{4} = 20 + 8 + 3 + 16 = 47
+$$
 
 <a id="b11"></a>
 
@@ -78,7 +108,39 @@ a<sub>3</sub> = a<sub>2</sub> + a<sub>1</sub> + a<sub>0</sub> + 2<sup>0</sup> = 
 
 <a id="b16"></a>
 
-a<sub>2</sub> = a<sub>1</sub> + 2<sup>1</sup> − 1 = 0 + 2 − 1 = 1<br>a<sub>3</sub> = a<sub>2</sub> + 2<sup>2</sup> − 1 = 1 + 4 − 1 = 4<br>a<sub>4</sub> = a<sub>3</sub> + 2<sup>3</sup> − 1 = 4 + 8 − 1 = 11<br>a<sub>5</sub> = a<sub>4</sub> + 2<sup>4</sup> − 1 = 11 + 16 − 1 = 26<br>a<sub>6</sub> = a<sub>5</sub> + 2<sup>5</sup> − 1 = 26 + 32 − 1 = 57<br>a<sub>7</sub> = a<sub>6</sub> + 2<sup>6</sup> − 1 = 57 + 64 − 1 = 120
+$$
+a_{2} = a_{1} + 2^{1} - 1 = 0 + 2 - 1 = 1
+$$
+
+
+
+$$
+a_{3} = a_{2} + 2^{2} - 1 = 1 + 4 - 1 = 4
+$$
+
+
+
+$$
+a_{4} = a_{3} + 2^{3} - 1 = 4 + 8 - 1 = 11
+$$
+
+
+
+$$
+a_{5} = a_{4} + 2^{4} - 1 = 11 + 16 - 1 = 26
+$$
+
+
+
+$$
+a_{6} = a_{5} + 2^{5} - 1 = 26 + 32 - 1 = 57
+$$
+
+
+
+$$
+a_{7} = a_{6} + 2^{6} - 1 = 57 + 64 - 1 = 120
+$$
 
 <a id="b17"></a>
 
@@ -118,11 +180,33 @@ a<sub>2</sub> = a<sub>1</sub> + 2<sup>1</sup> − 1 = 0 + 2 − 1 = 1<br>a<sub>3
 
 <a id="b25"></a>
 
-a<sub>2</sub> = 2a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>0</sup> = 2 · 0 + 2 · 0 + 1 = 1<br>a<sub>3</sub> = 2a<sub>2</sub> + 2a<sub>1</sub> + 3<sup>1</sup> = 2 · 1 + 2 · 0 + 3 = 5<br>a<sub>4</sub> = 2a<sub>3</sub> + 2a<sub>2</sub> + 3<sup>2</sup> = 2 · 5 + 2 · 1 + 9 = 21
+$$
+a_{2} = 2a_{1} + 2a_{0} + 3^{0} = 2 \cdot 0 + 2 \cdot 0 + 1 = 1
+$$
+
+
+
+$$
+a_{3} = 2a_{2} + 2a_{1} + 3^{1} = 2 \cdot 1 + 2 \cdot 0 + 3 = 5
+$$
+
+
+
+$$
+a_{4} = 2a_{3} + 2a_{2} + 3^{2} = 2 \cdot 5 + 2 \cdot 1 + 9 = 21
+$$
 
 <a id="b26"></a>
 
-a<sub>5</sub> = 2a<sub>4</sub> + 2a<sub>3</sub> + 3<sup>3</sup> = 2 · 21 + 2 · 5 + 27 = 79<br>a<sub>6</sub> = 2a<sub>5</sub> + 2a<sub>4</sub> + 3<sup>4</sup> = 2 · 79 + 2 · 21 + 81 = 281
+$$
+a_{5} = 2a_{4} + 2a_{3} + 3^{3} = 2 \cdot 21 + 2 \cdot 5 + 27 = 79
+$$
+
+
+
+$$
+a_{6} = 2a_{5} + 2a_{4} + 3^{4} = 2 \cdot 79 + 2 \cdot 21 + 81 = 281
+$$
 
 <a id="b27"></a>
 
@@ -144,7 +228,39 @@ a<sub>5</sub> = 2a<sub>4</sub> + 2a<sub>3</sub> + 3<sup>3</sup> = 2 · 21 + 2 ·
 
 <a id="b31"></a>
 
-a<sub>2</sub> = a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>1</sup> − 1 = 0 + 2 · 0 + 3 − 1 = 2<br>a<sub>3</sub> = a<sub>2</sub> + 2a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>2</sup> − 1 = 2 + 2 · 0 + 2 · 0 + 9 − 1 = 10<br>a<sub>4</sub> = a<sub>3</sub> + 2a<sub>2</sub> + 2a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>3</sup> − 1 = 10 + 2 · 2 + 2 · 0 + 2 · 0 + 27 − 1 = 40<br>a<sub>5</sub> = a<sub>4</sub> + 2a<sub>3</sub> + 2a<sub>2</sub> + 2a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>4</sup> − 1 = 40 + 2 · 10 + 2 · 2 + 2 · 0 + 2 · 0 + 81 − 1 = 144<br>a<sub>6</sub> = a<sub>5</sub> + 2a<sub>4</sub> + 2a<sub>3</sub> + 2a<sub>2</sub> + 2a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>5</sup> − 1<br>= 144 + 2 · 40 + 2 · 10 + 2 · 2 + 2 · 0 + 2 · 0 + 243 − 1 = 490
+$$
+a_{2} = a_{1} + 2a_{0} + 3^{1} - 1 = 0 + 2 \cdot 0 + 3 - 1 = 2
+$$
+
+
+
+$$
+a_{3} = a_{2} + 2a_{1} + 2a_{0} + 3^{2} - 1 = 2 + 2 \cdot 0 + 2 \cdot 0 + 9 - 1 = 10
+$$
+
+
+
+$$
+a_{4} = a_{3} + 2a_{2} + 2a_{1} + 2a_{0} + 3^{3} - 1 = 10 + 2 \cdot 2 + 2 \cdot 0 + 2 \cdot 0 + 27 - 1 = 40
+$$
+
+
+
+$$
+a_{5} = a_{4} + 2a_{3} + 2a_{2} + 2a_{1} + 2a_{0} + 3^{4} - 1 = 40 + 2 \cdot 10 + 2 \cdot 2 + 2 \cdot 0 + 2 \cdot 0 + 81 - 1 = 144
+$$
+
+
+
+$$
+a_{6} = a_{5} + 2a_{4} + 2a_{3} + 2a_{2} + 2a_{1} + 2a_{0} + 3^{5} - 1
+$$
+
+
+
+$$
+= 144 + 2 \cdot 40 + 2 \cdot 10 + 2 \cdot 2 + 2 \cdot 0 + 2 \cdot 0 + 243 - 1 = 490
+$$
 
 <a id="b32"></a>
 
@@ -166,7 +282,33 @@ a<sub>2</sub> = a<sub>1</sub> + 2a<sub>0</sub> + 3<sup>1</sup> − 1 = 0 + 2 · 
 
 <a id="b36"></a>
 
-a<sub>2</sub> = 2a<sub>1</sub> + 3<sup>1</sup> = 2 · 0 + 3 = 3<br>a<sub>3</sub> = 2a<sub>2</sub> + 3<sup>2</sup> = 2 · 3 + 9 = 15<br>a<sub>4</sub> = 2a<sub>3</sub> + 3<sup>3</sup> = 2 · 15 + 27 = 57<br>a<sub>5</sub> = 2a<sub>4</sub> + 3<sup>4</sup> = 2 · 57 + 81 = 195<br>a<sub>6</sub> = 2a<sub>5</sub> + 3<sup>5</sup> = 2 · 195 + 243 = 633
+$$
+a_{2} = 2a_{1} + 3^{1} = 2 \cdot 0 + 3 = 3
+$$
+
+
+
+$$
+a_{3} = 2a_{2} + 3^{2} = 2 \cdot 3 + 9 = 15
+$$
+
+
+
+$$
+a_{4} = 2a_{3} + 3^{3} = 2 \cdot 15 + 27 = 57
+$$
+
+
+
+$$
+a_{5} = 2a_{4} + 3^{4} = 2 \cdot 57 + 81 = 195
+$$
+
+
+
+$$
+a_{6} = 2a_{5} + 3^{5} = 2 \cdot 195 + 243 = 633
+$$
 
 <a id="b37"></a>
 
@@ -198,7 +340,39 @@ a<sub>2</sub> = 2a<sub>1</sub> + 3<sup>1</sup> = 2 · 0 + 3 = 3<br>a<sub>3</sub>
 
 <a id="b43"></a>
 
-R<sub>n</sub> = 2(n − 1) + R<sub>n−1</sub><br>= 2(n − 1) + 2(n − 2) + R<sub>n−2</sub><br>= 2(n − 1) + 2(n − 2) + 2(n − 3) + R<sub>n−3</sub><br>⋮<br>= 2(n − 1) + 2(n − 2) + 2(n − 3) + 2 · 1 + R<sub>1</sub><br>= n(n − 1) + 2 = n<sup>2</sup> − n + 2
+$$
+R_{n} = 2(n - 1) + R_{n-1}
+$$
+
+
+
+$$
+= 2(n - 1) + 2(n - 2) + R_{n-2}
+$$
+
+
+
+$$
+= 2(n - 1) + 2(n - 2) + 2(n - 3) + R_{n-3}
+$$
+
+
+
+$$
+⋮
+$$
+
+
+
+$$
+= 2(n - 1) + 2(n - 2) + 2(n - 3) + 2 \cdot 1 + R_{1}
+$$
+
+
+
+$$
+= n(n - 1) + 2 = n^{2} - n + 2
+$$
 
 <a id="b44"></a>
 
@@ -238,11 +412,87 @@ R<sub>n</sub> = 2(n − 1) + R<sub>n−1</sub><br>= 2(n − 1) + 2(n − 2) + R<
 
 <a id="b51"></a>
 
-x<sub>0</sub> · (x<sub>1</sub> · (x<sub>2</sub> · (x<sub>3</sub> · x<sub>4</sub>)))<br>x<sub>0</sub> · (x<sub>1</sub> · ((x<sub>2</sub> · x<sub>3</sub>) · x<sub>4</sub>))
+$$
+x_{0} \cdot (x_{1} \cdot (x_{2} \cdot (x_{3} \cdot x_{4})))
+$$
+
+
+
+$$
+x_{0} \cdot (x_{1} \cdot ((x_{2} \cdot x_{3}) \cdot x_{4}))
+$$
 
 <a id="b52"></a>
 
-x<sub>0</sub> · ((x<sub>1</sub> · x<sub>2</sub>) · (x<sub>3</sub> · x<sub>4</sub>))<br>x<sub>0</sub> · ((x<sub>1</sub> · (x<sub>2</sub> · x<sub>3</sub>)) · x<sub>4</sub>)<br>x<sub>0</sub> · (((x<sub>1</sub> · x<sub>2</sub>) · x<sub>3</sub>) · x<sub>4</sub>)<br>(x<sub>0</sub> · x<sub>1</sub>) · (x<sub>2</sub> · (x<sub>3</sub> · x<sub>4</sub>))<br>(x<sub>0</sub> · x<sub>1</sub>) · ((x<sub>2</sub> · x<sub>3</sub>) · x<sub>4</sub>)<br>(x<sub>0</sub> · (x<sub>1</sub> · x<sub>2</sub>)) · (x<sub>3</sub> · x<sub>4</sub>)<br>((x<sub>0</sub> · x<sub>1</sub>) · x<sub>2</sub>) · (x<sub>3</sub> · x<sub>4</sub>)<br>(x<sub>0</sub> · (x<sub>1</sub> · (x<sub>2</sub> · x<sub>3</sub>))) · x<sub>4</sub><br>(x<sub>0</sub> · ((x<sub>1</sub> · x<sub>2</sub>) · x<sub>3</sub>)) · x<sub>4</sub><br>((x<sub>0</sub> · x<sub>1</sub>) · (x<sub>2</sub> · x<sub>3</sub>)) · x<sub>4</sub><br>((x<sub>0</sub> · (x<sub>1</sub> · x<sub>2</sub>)) · x<sub>3</sub>) · x<sub>4</sub><br>(((x<sub>0</sub> · x<sub>1</sub>) · x<sub>2</sub>) · x<sub>3</sub>) · x<sub>4</sub>
+$$
+x_{0} \cdot ((x_{1} \cdot x_{2}) \cdot (x_{3} \cdot x_{4}))
+$$
+
+
+
+$$
+x_{0} \cdot ((x_{1} \cdot (x_{2} \cdot x_{3})) \cdot x_{4})
+$$
+
+
+
+$$
+x_{0} \cdot (((x_{1} \cdot x_{2}) \cdot x_{3}) \cdot x_{4})
+$$
+
+
+
+$$
+(x_{0} \cdot x_{1}) \cdot (x_{2} \cdot (x_{3} \cdot x_{4}))
+$$
+
+
+
+$$
+(x_{0} \cdot x_{1}) \cdot ((x_{2} \cdot x_{3}) \cdot x_{4})
+$$
+
+
+
+$$
+(x_{0} \cdot (x_{1} \cdot x_{2})) \cdot (x_{3} \cdot x_{4})
+$$
+
+
+
+$$
+((x_{0} \cdot x_{1}) \cdot x_{2}) \cdot (x_{3} \cdot x_{4})
+$$
+
+
+
+$$
+(x_{0} \cdot (x_{1} \cdot (x_{2} \cdot x_{3}))) \cdot x_{4}
+$$
+
+
+
+$$
+(x_{0} \cdot ((x_{1} \cdot x_{2}) \cdot x_{3})) \cdot x_{4}
+$$
+
+
+
+$$
+((x_{0} \cdot x_{1}) \cdot (x_{2} \cdot x_{3})) \cdot x_{4}
+$$
+
+
+
+$$
+((x_{0} \cdot (x_{1} \cdot x_{2})) \cdot x_{3}) \cdot x_{4}
+$$
+
+
+
+$$
+(((x_{0} \cdot x_{1}) \cdot x_{2}) \cdot x_{3}) \cdot x_{4}
+$$
 
 <a id="b53"></a>
 
@@ -363,13 +613,33 @@ x<sub>0</sub> · ((x<sub>1</sub> · x<sub>2</sub>) · (x<sub>3</sub> · x<sub>4<
 
 <a id="b72"></a>
 
-<strong>46. a)</strong> ∇a<sub>n</sub> = 4 − 4 = 0 <strong>b)</strong> ∇a<sub>n</sub> = 2n − 2(n − 1) = 2
+<strong>46. a)</strong>
+
+$$
+\nabla a_{n} = 4 - 4 = 0
+$$
+
+<strong>b)</strong>
+
+$$
+\nabla a_{n} = 2n - 2(n - 1) = 2
+$$
 
 [原题](dm-8-1.md#b208)
 
 <a id="b73"></a>
 
-<strong>c)</strong> ∇a<sub>n</sub> = n<sup>2</sup> − (n − 1)<sup>2</sup> = 2n − 1 <strong>d)</strong> ∇a<sub>n</sub> = 2<sup>n</sup> − 2<sup>n−1</sup> = 2<sup>n−1</sup>
+<strong>c)</strong>
+
+$$
+\nabla a_{n} = n^{2} - (n - 1)^{2} = 2n - 1
+$$
+
+<strong>d)</strong>
+
+$$
+\nabla a_{n} = 2^{n} - 2^{n-1} = 2^{n-1}
+$$
 
 <a id="b74"></a>
 

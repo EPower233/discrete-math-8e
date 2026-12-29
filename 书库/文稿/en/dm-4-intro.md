@@ -2,6 +2,8 @@
 
 原版第 275 页 · [中文](../zh/dm-4-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-4-1-q.md#b0) · [样卷 2](dm-sup-test-4-2-q.md#b0) · [题库](dm-sup-bank-4-q.md#b0) · [教学建议](dm-sup-teaching-4.md#b0)
+
 参校 · 中文第 8 版 · 第 4 章　数论和密码学 · 第 244 页
 
 <a id="b0"></a>

@@ -2,6 +2,8 @@
 
 原版第 9–11 页 · [中文](../zh/dm-sup-teaching-3.md) · [目录](../目录.md)
 
+[教材](dm-3-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> [Section 3.1](dm-3-1.md) introduces the concept of an algorithm. The purpose of this material is to ensure that students understand what an algorithm is and the different ways algorithms are expressed. The section illustrates the concept of an algorithm by covering searching and sorting algorithms. The notion of a greedy algorithm is also introduced. [Section 3.2](dm-3-2.md) introduces asymptotic notations used to describe the growth of functions, including big-O, big-Omega, and big-Theta notations. [Section 3.3](dm-3-3.md) describes how to express the complexity of an algorithm. This is important since later chapters discuss a variety of algorithms and their complexity. The notion of an algorithm paradigm is also discussed in [Section 3.3](dm-3-3.md). Appendices 2 and 3 are relevant to this chapter. In particular, [Appendix 3](dm-app-3.md) introduces pseudocode, which is used throughout the chapter, and [Appendix 2](dm-app-2.md) reviews exponential and logarithmic functions, which are important in the discussions of complexity.

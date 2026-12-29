@@ -50,7 +50,11 @@ $$
 
 <a id="b8"></a>
 
-<strong>a)</strong> p(X = n) = (1 − p)<sup>n−1</sup>p = (5/6)<sup>n−1</sup>(1/6) = 5<sup>n−1</sup>/6<sup>n</sup>
+<strong>a)</strong>
+
+$$
+p(X = n) = (1 - p)^{n-1}p = \left(\frac{5}{6}\right)^{n-1}\left(\frac{1}{6}\right) = \frac{5^{n-1}}{6^{n}}
+$$
 
 <a id="b9"></a>
 
@@ -118,7 +122,15 @@ $$
 
 <a id="b20"></a>
 
-E(X) = p(X = 1) + (p(X = 2) + p(X = 2)) + (p(X = 3) + p(X = 3) + p(X = 3)) + · · ·<br>= (p(X = 1) + p(X = 2) + p(X = 3) + · · · ) + (p(X = 2) + p(X = 3) + · · · ) + (p(X = 3) + · · · ) + · · · .
+$$
+E(X) = p(X = 1) + (p(X = 2) + p(X = 2)) + (p(X = 3) + p(X = 3) + p(X = 3)) + \cdot \cdot \cdot
+$$
+
+
+
+$$
+= (p(X = 1) + p(X = 2) + p(X = 3) + \cdot \cdot \cdot ) + (p(X = 2) + p(X = 3) + \cdot \cdot \cdot ) + (p(X = 3) + \cdot \cdot \cdot ) + \cdot \cdot \cdot .
+$$
 
 <a id="b21"></a>
 
@@ -138,7 +150,33 @@ E(X) = p(X = 1) + (p(X = 2) + p(X = 2)) + (p(X = 3) + p(X = 3) + p(X = 3)) + · 
 
 <a id="b24"></a>
 
-E(X)<sup>2</sup>V (Y ) + V (X)V (Y ) + E(Y )<sup>2</sup>V (X) = V (Y )(E(X)<sup>2</sup> + V (X)) + E(Y )<sup>2</sup>V (X)<br>= (E(Y <sup>2</sup>) − E(Y )<sup>2</sup>)(E(X)<sup>2</sup> + V (X)) + E(Y )<sup>2</sup>V (X)<br>= E(Y <sup>2</sup>)E(X)<sup>2</sup> + E(Y <sup>2</sup>)V (X) − E(Y )<sup>2</sup>E(X)<sup>2</sup><br>= E(Y <sup>2</sup>)E(X)<sup>2</sup> + E(Y <sup>2</sup>)(E(X<sup>2</sup>) − E(X)<sup>2</sup>) − E(Y )<sup>2</sup>E(X)<sup>2</sup><br>= E(Y <sup>2</sup>)E(X<sup>2</sup>) − E(Y )<sup>2</sup>E(X)<sup>2</sup> ,
+$$
+E(X)^{2}V (Y ) + V (X)V (Y ) + E(Y )^{2}V (X) = V (Y )(E(X)^{2} + V (X)) + E(Y )^{2}V (X)
+$$
+
+
+
+$$
+= (E(Y ^{2}) - E(Y )^{2})(E(X)^{2} + V (X)) + E(Y )^{2}V (X)
+$$
+
+
+
+$$
+= E(Y ^{2})E(X)^{2} + E(Y ^{2})V (X) - E(Y )^{2}E(X)^{2}
+$$
+
+
+
+$$
+= E(Y ^{2})E(X)^{2} + E(Y ^{2})(E(X^{2}) - E(X)^{2}) - E(Y )^{2}E(X)^{2}
+$$
+
+
+
+$$
+= E(Y ^{2})E(X^{2}) - E(Y )^{2}E(X)^{2} ,
+$$
 
 <a id="b25"></a>
 
@@ -300,7 +338,15 @@ $$
 
 <a id="b56"></a>
 
-Cov(X, Y ) = E((X − E(X)) · (Y − E(Y ))) = E(XY − Y · E(X) − X · E(Y ) + E(X) · E(Y ))<br>= E(XY ) − E(Y ) · E(X) − E(X) · E(Y ) + E(X) · E(Y ) = E(XY ) − E(X) · E(Y )
+$$
+\mathrm{Cov}(X, Y ) = E((X - E(X)) \cdot (Y - E(Y ))) = E(XY - Y \cdot E(X) - X \cdot E(Y ) + E(X) \cdot E(Y ))
+$$
+
+
+
+$$
+= E(XY ) - E(Y ) \cdot E(X) - E(X) \cdot E(Y ) + E(X) \cdot E(Y ) = E(XY ) - E(X) \cdot E(Y )
+$$
 
 <a id="b57"></a>
 

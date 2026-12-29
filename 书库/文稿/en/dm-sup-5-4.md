@@ -16,7 +16,9 @@
 
 <a id="b2"></a>
 
-mpower(2, 10, 7) = mpower(2, 5, 7)<sup>2</sup> <strong>mod</strong> 7 .
+$$
+\mathrm{mpower}(2, 10, 7) = \mathrm{mpower}(2, 5, 7)^{2} \bmod  7 .
+$$
 
 <a id="b3"></a>
 
@@ -24,7 +26,9 @@ We next use the <strong>else</strong> clause to see that
 
 <a id="b4"></a>
 
-mpower(2, 5, 7) = (mpower(2, 2, 7)<sup>2</sup> <strong>mod</strong> 7 · 2 <strong>mod</strong> 7) <strong>mod</strong> 7 .
+$$
+\mathrm{mpower}(2, 5, 7) = (\mathrm{mpower}(2, 2, 7)^{2} \bmod  7 \cdot 2 \bmod  7) \bmod  7 .
+$$
 
 <a id="b5"></a>
 
@@ -32,7 +36,9 @@ Then we use the <strong>else if</strong> clause again to see that
 
 <a id="b6"></a>
 
-mpower(2, 2, 7) = mpower(2, 1, 7)<sup>2</sup> <strong>mod</strong> 7 .
+$$
+\mathrm{mpower}(2, 2, 7) = \mathrm{mpower}(2, 1, 7)^{2} \bmod  7 .
+$$
 
 <a id="b7"></a>
 
@@ -40,7 +46,9 @@ Using the <strong>else</strong> clause again, we have
 
 <a id="b8"></a>
 
-mpower(2, 1, 7) = (mpower(2, 0, 7)<sup>2</sup> <strong>mod</strong> 7 · 2 <strong>mod</strong> 7) <strong>mod</strong> 7 .
+$$
+\mathrm{mpower}(2, 1, 7) = (\mathrm{mpower}(2, 0, 7)^{2} \bmod  7 \cdot 2 \bmod  7) \bmod  7 .
+$$
 
 <a id="b9"></a>
 

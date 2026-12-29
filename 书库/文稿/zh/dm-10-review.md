@@ -70,15 +70,15 @@
 
 <a id="b16"></a>
 
-𝐝𝐞𝐠 <strong><em>v</em></strong>（无向图中顶点 <strong><em>v</em></strong> 的度）：与 <em>v</em> 关联的边数，其中自环计两次
+$\boldsymbol{\deg v}$（无向图中顶点 <strong><em>v</em></strong> 的度）：与 <em>v</em> 关联的边数，其中自环计两次
 
 <a id="b17"></a>
 
-𝐝𝐞𝐠<sup><strong>−</strong></sup><strong>(</strong><strong><em>v</em></strong>)（有向边图中顶点 <strong><em>v</em></strong> 的入度）：以 <em>v</em> 为终点的边数
+$\deg^{-}(v)$（有向边图中顶点 <strong><em>v</em></strong> 的入度）：以 <em>v</em> 为终点的边数
 
 <a id="b18"></a>
 
-𝐝𝐞𝐠<sup><strong>+</strong></sup> <strong>(</strong><strong><em>v</em></strong>)（有向边图中顶点 <strong><em>v</em></strong> 的出度）：以 <em>v</em> 为起点的边数
+$\deg^{+}(v)$（有向边图中顶点 <strong><em>v</em></strong> 的出度）：以 <em>v</em> 为起点的边数
 
 <a id="b19"></a>
 
@@ -562,15 +562,27 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b136"></a>
 
-<strong>a)</strong> <em>K</em><sub>1</sub><sub>,</sub><sub>2</sub><sub>,</sub><sub>3</sub>
+<strong>a)</strong>
+
+$$
+K_{1, 2, 3}
+$$
 
 <a id="b137"></a>
 
-<strong>b)</strong> <em>K</em><sub>2</sub><sub>,</sub><sub>2</sub><sub>,</sub><sub>2</sub>
+<strong>b)</strong>
+
+$$
+K_{2, 2, 2}
+$$
 
 <a id="b138"></a>
 
-<strong>c)</strong> <em>K</em><sub>1</sub><sub>,</sub><sub>2</sub><sub>,</sub><sub>2</sub><sub>,</sub><sub>3</sub>
+<strong>c)</strong>
+
+$$
+K_{1, 2, 2, 3}
+$$
 
 <a id="b139"></a>
 
@@ -592,7 +604,11 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b142"></a>
 
-<strong>a)</strong> <em>N</em>(<em>A</em> ∪ <em>B</em>) = <em>N</em>(<em>A</em>) ∪ <em>N</em>(<em>B</em>).
+<strong>a)</strong>
+
+$$
+N(A \cup B) = N(A) \cup N(B).
+$$
 
 <a id="b143"></a>
 
@@ -768,6 +784,8 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 ![Figure · PDF 799](../../assets/dm/p0799-fig05.svg)
 
+国际象棋中，后所控制的方格。
+
 <a id="b179"></a>
 
 <strong>25.</strong> 对下列各值，构造表示 <em>n</em> × <em>n</em> 棋盘的简单图，其中边表示皇后对方格的控制关系。
@@ -776,11 +794,19 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b180"></a>
 
-<strong>a)</strong> <em>n</em> = 3.
+<strong>a)</strong>
+
+$$
+n = 3.
+$$
 
 <a id="b181"></a>
 
-<strong>b)</strong> <em>n</em> = 4.
+<strong>b)</strong>
+
+$$
+n = 4.
+$$
 
 <a id="b182"></a>
 
@@ -796,15 +822,27 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b184"></a>
 
-<strong>a)</strong> <em>n</em> = 3.
+<strong>a)</strong>
+
+$$
+n = 3.
+$$
 
 <a id="b185"></a>
 
-<strong>b)</strong> <em>n</em> = 4.
+<strong>b)</strong>
+
+$$
+n = 4.
+$$
 
 <a id="b186"></a>
 
-<strong>c)</strong> <em>n</em> = 5.
+<strong>c)</strong>
+
+$$
+n = 5.
+$$
 
 <a id="b187"></a>
 
@@ -1052,27 +1090,51 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b236"></a>
 
-<strong>a)</strong> <em>K</em><sub>5</sub>
+<strong>a)</strong>
+
+$$
+K_{5}
+$$
 
 <a id="b237"></a>
 
-<strong>b)</strong> <em>K</em><sub>1</sub><sub>,</sub><sub>3</sub>
+<strong>b)</strong>
+
+$$
+K_{1, 3}
+$$
 
 <a id="b238"></a>
 
-<strong>c)</strong> <em>K</em><sub>2</sub><sub>,</sub><sub>3</sub>
+<strong>c)</strong>
+
+$$
+K_{2, 3}
+$$
 
 <a id="b239"></a>
 
-<strong>d)</strong> <em>K</em><sub>3</sub><sub>,</sub><sub>3</sub>
+<strong>d)</strong>
+
+$$
+K_{3, 3}
+$$
 
 <a id="b240"></a>
 
-<strong>e)</strong> <em>Q</em><sub>3</sub>
+<strong>e)</strong>
+
+$$
+Q_{3}
+$$
 
 <a id="b241"></a>
 
-<strong>f)</strong> <em>C</em><sub>5</sub>
+<strong>f)</strong>
+
+$$
+C_{5}
+$$
 
 <a id="b242"></a>
 
@@ -1082,19 +1144,35 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b243"></a>
 
-<strong>a)</strong> <em>K</em><sub>6</sub>.
+<strong>a)</strong>
+
+$$
+K_{6}.
+$$
 
 <a id="b244"></a>
 
-<strong>b)</strong> <em>K</em><sub>4</sub><sub>,</sub><sub>5</sub>.
+<strong>b)</strong>
+
+$$
+K_{4, 5}.
+$$
 
 <a id="b245"></a>
 
-<strong>c)</strong> <em>Q</em><sub>3</sub>.
+<strong>c)</strong>
+
+$$
+Q_{3}.
+$$
 
 <a id="b246"></a>
 
-<strong>d)</strong> <em>C</em><sub>6</sub>.
+<strong>d)</strong>
+
+$$
+C_{6}.
+$$
 
 <a id="b247"></a>
 
@@ -1154,19 +1232,35 @@ Dijkstra 算法：在带权图中寻找两个顶点之间最短路径的过程�
 
 <a id="b257"></a>
 
-<strong>a)</strong> <em>K</em><sub><em>n</em></sub>?
+<strong>a)</strong>
+
+$$
+K_{n}?
+$$
 
 <a id="b258"></a>
 
-<strong>b)</strong> <em>C</em><sub><em>n</em></sub>?
+<strong>b)</strong>
+
+$$
+C_{n}?
+$$
 
 <a id="b259"></a>
 
-<strong>c)</strong> <em>Q</em><sub><em>n</em></sub>?
+<strong>c)</strong>
+
+$$
+Q_{n}?
+$$
 
 <a id="b260"></a>
 
-<strong>d)</strong> <em>K</em><sub><em>m,n</em></sub>?
+<strong>d)</strong>
+
+$$
+K_{m, n}?
+$$
 
 <a id="b261"></a>
 

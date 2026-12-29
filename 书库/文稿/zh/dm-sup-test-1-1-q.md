@@ -2,6 +2,8 @@
 
 原版第 2 页 · [English](../en/dm-sup-test-1-1-q.md) · [目录](../目录.md)
 
+[教材](dm-1-intro.md#b0) · [整卷答案](dm-sup-test-1-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 当 p 和 q 都为假时，(p ∨ q) → (p ∧ q) 的真值是什么？

@@ -2,6 +2,8 @@
 
 原版第 57 页 · [中文](../zh/dm-sup-final-2-q.md) · [目录](../目录.md)
 
+[整卷答案](dm-sup-final-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Prove or disprove that $\overline{(A-B)}=\overline A\cup B$ whenever A and B are sets.

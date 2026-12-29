@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 430 416" width="430" height="416" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">A weighted complete graph on five vertices</title>
+<desc id="desc">The weights of ab, ac, ad, ae, bc, bd, be, cd, ce and de are 3, 8, 4, 7, 10, 9, 2, 6, 5 and 1.</desc>
+<style>
+svg { --ink:#292824; --accent:#087eb4; --muted:#726e67; --tint:#a5dcef; --light:#e8e4db; --paper:#fbf8f2; fill:var(--ink) }
+@media (prefers-color-scheme: dark) {
+ svg { --ink:#e9e7df; --accent:#64c9fc; --muted:#b5afa6; --tint:#195779; --light:#454441; --paper:#242423 }
+}
+text { text-anchor:middle; font:30px 'Times New Roman', 'Liberation Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.var { font-style:italic }
+.zh { font:24px 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.edges { fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round }
+.fare { fill:var(--accent) }
+
+</style>
+<g class="edges">
+<path data-edge="a-b" data-weight="3" d="M105 60 L 325 60"/>
+<path data-edge="a-c" data-weight="8" d="M105 60 L 385 240"/>
+<path data-edge="a-d" data-weight="4" d="M105 60 L 215 355"/>
+<path data-edge="a-e" data-weight="7" d="M105 60 L 45 240"/>
+<path data-edge="b-c" data-weight="10" d="M325 60 L 385 240"/>
+<path data-edge="b-d" data-weight="9" d="M325 60 L 215 355"/>
+<path data-edge="b-e" data-weight="2" d="M325 60 L 45 240"/>
+<path data-edge="c-d" data-weight="6" d="M385 240 L 215 355"/>
+<path data-edge="c-e" data-weight="5" d="M385 240 L 45 240"/>
+<path data-edge="d-e" data-weight="1" d="M215 355 L 45 240"/>
+</g>
+
+<text x="215" y="44">3</text>
+<text x="261" y="142">8</text>
+<text x="177" y="199">4</text>
+<text x="48" y="160">7</text>
+<text x="391" y="160">10</text>
+<text x="253" y="199">9</text>
+<text x="169" y="142">2</text>
+<text x="329" y="332">6</text>
+<text x="215" y="224">5</text>
+<text x="101" y="332">1</text>
+<circle cx="105" cy="60" r="8"/>
+<text x="105" y="36" class="var">a</text>
+<circle cx="325" cy="60" r="8"/>
+<text x="325" y="36" class="var">b</text>
+<circle cx="385" cy="240" r="8"/>
+<text x="411" y="248" class="var">c</text>
+<circle cx="215" cy="355" r="8"/>
+<text x="215" y="395" class="var">d</text>
+<circle cx="45" cy="240" r="8"/>
+<text x="19" y="248" class="var">e</text>
+</svg>

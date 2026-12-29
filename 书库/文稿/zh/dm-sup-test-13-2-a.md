@@ -2,6 +2,8 @@
 
 原版第 53 页 · [English](../en/dm-sup-test-13-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-13-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 这个语言是由一个 0 后接任意多个 1（也可以没有 1）构成的所有串的集合。

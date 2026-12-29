@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 12 章 · 布尔代数 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-teaching-12.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-teaching-12"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-teaching-12">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/dm-sup-teaching-12.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2><a href="dm-sup-teaching.html">教学建议</a></h2><a href="dm-sup-teaching-1.html">第 1 章 · 基础知识——逻辑与证明</a>
+<a href="dm-sup-teaching-2.html">第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a>
+<a href="dm-sup-teaching-3.html">第 3 章 · 算法</a>
+<a href="dm-sup-teaching-4.html">第 4 章 · 数论与密码学</a>
+<a href="dm-sup-teaching-5.html">第 5 章 · 归纳与递归</a>
+<a href="dm-sup-teaching-6.html">第 6 章 · 计数</a>
+<a href="dm-sup-teaching-7.html">第 7 章 · 离散概率</a>
+<a href="dm-sup-teaching-8.html">第 8 章 · 高级计数技巧</a>
+<a href="dm-sup-teaching-9.html">第 9 章 · 关系</a>
+<a href="dm-sup-teaching-10.html">第 10 章 · 图</a>
+<a href="dm-sup-teaching-11.html">第 11 章 · 树</a>
+<a href="dm-sup-teaching-12.html" aria-current="page">第 12 章 · 布尔代数</a>
+<a href="dm-sup-teaching-13.html">第 13 章 · 计算建模</a>
+<a href="dm-sup-teaching-a.html">附录</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b1">12.1 布尔函数</a>
+<a class="depth-h3" href="#b6">12.2 布尔函数的表示</a>
+<a class="depth-h3" href="#b11">12.3 逻辑门</a>
+<a class="depth-h3" href="#b16">12.4 电路最小化</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-teaching-12">← 返回交互阅读版</a>
+<div class="meta">教学建议 · 原版第 37–38 页</div>
+<h1>第 12 章 · 布尔代数</h1>
+<nav class="related"><a href="dm-12-intro.html#b0">教材 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">【概述】本章简要介绍布尔代数。我们不研究一般情形下的布尔代数，而把研究范围限定在集合 <span class="math">{0, 1}<sup>n</sup></span> 以及这个集合上的布尔函数。<a href="dm-12-1.html">第 12.1 节</a>证明布尔函数满足的一些基本恒等式。<a href="dm-12-2.html">第 12.2 节</a>说明如何用积之和展开式表示布尔函数。我们还将证明，某些运算符集合具有功能完备性，也就是说，可以用它们表示所有的布尔表达式。接着，<a href="dm-12-3.html">第 12.3 节</a>说明如何利用布尔代数的规则构造电路，完成一些简单的任务。最后，<a href="dm-12-4.html">第 12.4 节</a>说明如何利用卡诺图和奎因–麦克拉斯基法将积之和展开式化为最简形式。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b0" lang="en">English</a></div>
+<div class="row k-h3" id="b1" data-a="teaching-section12-1"><h3 class="cell">12.1 布尔函数</h3><a class="pair" href="../en/dm-sup-teaching-12.html#b1" lang="en">English</a><nav class="related"><a href="dm-12-1.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b2"><p class="cell">【目标】介绍布尔函数以及涉及布尔函数的重要恒等式。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>和<a href="dm-2-intro.html">第 2 章</a>，以及第 5.1–5.4 节和<a href="dm-6-1.html">第 6.1 节</a>。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">【教学建议】布尔表达式与布尔函数的区别很微妙。学生很难看出 <span class="math">n</span> 元布尔函数共有 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><msup><mn>2</mn><mi>n</mi></msup></msup></mrow><annotation encoding="application/x-tex">2^{2^n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.88em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.88em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7385em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span> 个。例 7 说明了这一点。讨论布尔代数恒等式时，要解释这些法则与命题逻辑等价式和集合恒等式的相应法则相似。如果有兴趣，可以讲授布尔代数的抽象定义这一小节。还可以提及如何用格来定义布尔代数。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">【练习】练习 11 要求证明一条吸收律。<a href="dm-12-3.html">第 12.3 节</a><a href="dm-12-3.html#b21">例 2</a> 将用练习 12 的结果设计一个电路。练习 24 前的说明介绍了布尔运算符异或（XOR），练习 24–27 对它作了研究。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b5" lang="en">English</a></div>
+<div class="row k-h3" id="b6" data-a="teaching-section12-2"><h3 class="cell">12.2 布尔函数的表示</h3><a class="pair" href="../en/dm-sup-teaching-12.html#b6" lang="en">English</a><nav class="related"><a href="dm-12-2.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b7"><p class="cell">【目标】用积之和展开式表示布尔函数，并找出具有功能完备性的运算符集合。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">【预备知识】<a href="dm-12-1.html">第 12.1 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b8" lang="en">English</a></div>
+<div class="row k-p" id="b9"><p class="cell">【教学建议】本节说明如何用积之和展开式表示布尔函数。学生学习这部分内容时不会遇到特别的困难。本节还讨论功能完备性。我们利用德摩根律说明 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">{</mo><mo>+</mo><mo separator="true">,</mo><mover accent="true"><mphantom><mi>x</mi></mphantom><mo stretchy="true">‾</mo></mover><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{+,\overline{\phantom{x}}\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">+</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6306em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="color:transparent;">x</span></span></span><span style="top:-3.5506em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="mclose">}</span></span></span></span></span> 和 <span class="inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">{</mo><mo>⋅</mo><mo separator="true">,</mo><mover accent="true"><mphantom><mi>x</mi></mphantom><mo stretchy="true">‾</mo></mover><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{\cdot ,\overline{\phantom{x}}\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">⋅</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6306em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="color:transparent;">x</span></span></span><span style="top:-3.5506em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="mclose">}</span></span></span></span></span> 都具有功能完备性，然后说明只含一个运算符的集合也可以具有功能完备性，具体说来就是 <span class="math">{ | }</span>。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">【练习】练习 7–11 给出了表示布尔表达式的另一种方式，即和之积展开式。练习 15–16 说明 <span class="math">{ ↓ }</span> 具有功能完备性。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b10" lang="en">English</a></div>
+<div class="row k-h3" id="b11" data-a="teaching-section12-3"><h3 class="cell">12.3 逻辑门</h3><a class="pair" href="../en/dm-sup-teaching-12.html#b11" lang="en">English</a><nav class="related"><a href="dm-12-3.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b12"><p class="cell">【目标】介绍逻辑门，并用这些门构造电路。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">【预备知识】<a href="dm-12-2.html">第 12.2 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">【教学建议】指出同一个电路可以有不同的画法，如图 3 所示。例 2 和例 3 可以选讲一个，也可以都讲，它们说明如何用逻辑门构造投票电路和电灯开关电路。务必讲解半加器和全加器，这能说明如何用逻辑门实现计算机中的算术运算。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">【练习】不妨布置练习 10–11，要求学生构造执行减法运算的电路。建议从练习 15–18 中选几道题，这些题讨论用与非门或或非门构成的电路。练习 19 前的说明定义了多路复用器。不妨布置练习 19，让学生接触电路设计中的这一重要元件。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b15" lang="en">English</a></div>
+<div class="row k-h3" id="b16" data-a="teaching-section12-4"><h3 class="cell">12.4 电路最小化</h3><a class="pair" href="../en/dm-sup-teaching-12.html#b16" lang="en">English</a><nav class="related"><a href="dm-12-4.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b17"><p class="cell">【目标】用卡诺图和奎因–麦克拉斯基法化简积之和展开式。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">【预备知识】<a href="dm-12-3.html">第 12.3 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell">【教学建议】本节介绍如何用尽可能简单的布尔积之和表示布尔表达式。先介绍二变元、三变元和四变元积之和表达式的卡诺图。务必让学生掌握通过合并卡诺图中的相邻方格来合并各项的所有方法。图 6 和图 9 对此作了说明。要强调应优先选用最大的方格组合。讲解例 8，该例说明了无关条件，即卡诺图中的某些方格可以任意选入或排除。最后讲解奎因–麦克拉斯基法。要强调，这是一种可以机械执行的算法，而卡诺图法则依赖目视观察。还要强调，各项的覆盖方式不同，最终答案就可能不止一个。确定这种覆盖是整个过程中的难点，可以用回溯法来完成。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">【练习】不妨布置练习 20，它涉及无关条件。练习 26 讨论如何用卡诺图化简和之积展开式。</p><a class="pair" href="../en/dm-sup-teaching-12.html#b20" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-teaching-11.html" rel="prev"><small>← 上一节</small>第 11 章 · 树</a><a href="dm-sup-teaching-13.html" rel="next"><small>下一节 →</small>第 13 章 · 计算建模</a></nav>
+<footer><a href="../index.html#dm-sup-teaching-12">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

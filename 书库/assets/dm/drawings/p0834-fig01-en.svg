@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="930" height="377" viewBox="0 0 930 377" role="img" aria-labelledby="title desc">
+<title id="title">Preorder traversal and the ordered rooted tree T</title>
+<desc id="desc">Visit root r, then traverse the subtrees in order.</desc>
+<style>
+svg { --ink:#292824; --blue:#087eb4; fill:var(--ink) }
+@media (prefers-color-scheme:dark) { svg { --ink:#e9e7df; --blue:#64c9fc } }
+text { font:20px "Times New Roman","Liberation Serif","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif; text-anchor:middle }
+.math { font-family:"Times New Roman","Liberation Serif",serif; font-style:italic }
+.blue { fill:var(--blue) }
+.edges { stroke:var(--ink); stroke-width:1.6; fill:none; stroke-linejoin:round; stroke-linecap:round }
+text {font-size:20px} .math {font-size:21px} tspan[baseline-shift] {font-size:14px}
+</style>
+<g class="edges" >
+<line x1="228" y1="51" x2="73" y2="185" data-edge="r-T1"/>
+<line x1="228" y1="51" x2="216" y2="185" data-edge="r-T2"/>
+<line x1="228" y1="51" x2="447" y2="185" data-edge="r-Tn"/>
+</g><circle cx="228" cy="51" r="4.6"/><text x="228" y="32" class="math">r</text><text x="371" y="57"><tspan class="blue">Step 1:</tspan> Visit <tspan class="math">r</tspan></text><text x="430" y="116" class="blue">Preorder traversal</text><ellipse class="edges" cx="73" cy="225" rx="33" ry="40"/><text x="73" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="73" y="294" class="blue">Step 2:</text><text x="73" y="320">Visit <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="73" y="351">in preorder</text>
+<ellipse class="edges" cx="216" cy="225" rx="33" ry="40"/><text x="216" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text><text x="216" y="294" class="blue">Step 3:</text><text x="216" y="320">Visit <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text><text x="216" y="351">in preorder</text>
+<ellipse class="edges" cx="447" cy="225" rx="33" ry="40"/><text x="447" y="231"><tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14" class="math">n</tspan></text><text x="447" y="294" class="blue">Step <tspan class="math">n</tspan> + 1:</text><text x="447" y="320">Visit <tspan class="math">T</tspan><tspan baseline-shift="sub" font-size="14" class="math">n</tspan></text><text x="447" y="351">in preorder</text><text x="333" y="230" class="blue">· · ·</text><g class="example" >
+<g class="edges" >
+<line x1="770" y1="47" x2="685" y2="118" data-edge="a-b"/>
+<line x1="770" y1="47" x2="770" y2="118" data-edge="a-c"/>
+<line x1="770" y1="47" x2="855" y2="118" data-edge="a-d"/>
+<line x1="685" y1="118" x2="639" y2="189" data-edge="b-e"/>
+<line x1="685" y1="118" x2="725" y2="189" data-edge="b-f"/>
+<line x1="855" y1="118" x2="815" y2="189" data-edge="d-g"/>
+<line x1="855" y1="118" x2="855" y2="189" data-edge="d-h"/>
+<line x1="855" y1="118" x2="895" y2="189" data-edge="d-i"/>
+<line x1="639" y1="189" x2="600" y2="260" data-edge="e-j"/>
+<line x1="639" y1="189" x2="678" y2="260" data-edge="e-k"/>
+<line x1="815" y1="189" x2="773" y2="260" data-edge="g-l"/>
+<line x1="815" y1="189" x2="857" y2="260" data-edge="g-m"/>
+<line x1="678" y1="260" x2="638" y2="331" data-edge="k-n"/>
+<line x1="678" y1="260" x2="678" y2="331" data-edge="k-o"/>
+<line x1="678" y1="260" x2="718" y2="331" data-edge="k-p"/>
+</g><circle cx="770" cy="47" r="4.6"/><text x="770" y="30" class="math">a</text>
+<circle cx="685" cy="118" r="4.6"/><text x="664" y="120" class="math">b</text>
+<circle cx="770" cy="118" r="4.6"/><text x="770" y="143" class="math">c</text>
+<circle cx="855" cy="118" r="4.6"/><text x="875" y="120" class="math">d</text>
+<circle cx="639" cy="189" r="4.6"/><text x="620" y="191" class="math">e</text>
+<circle cx="725" cy="189" r="4.6"/><text x="725" y="215" class="math">f</text>
+<circle cx="815" cy="189" r="4.6"/><text x="796" y="189" class="math">g</text>
+<circle cx="855" cy="189" r="4.6"/><text x="855" y="215" class="math">h</text>
+<circle cx="895" cy="189" r="4.6"/><text x="895" y="215" class="math">i</text>
+<circle cx="600" cy="260" r="4.6"/><text x="600" y="285" class="math">j</text>
+<circle cx="678" cy="260" r="4.6"/><text x="658" y="258" class="math">k</text>
+<circle cx="773" cy="260" r="4.6"/><text x="773" y="285" class="math">l</text>
+<circle cx="857" cy="260" r="4.6"/><text x="857" y="285" class="math">m</text>
+<circle cx="638" cy="331" r="4.6"/><text x="638" y="357" class="math">n</text>
+<circle cx="678" cy="331" r="4.6"/><text x="678" y="357" class="math">o</text>
+<circle cx="718" cy="331" r="4.6"/><text x="718" y="357" class="math">p</text><text x="881" y="64" class="math blue">T</text>
+</g>
+</svg>

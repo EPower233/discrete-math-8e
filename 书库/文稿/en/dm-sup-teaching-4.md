@@ -2,6 +2,8 @@
 
 原版第 11–14 页 · [中文](../zh/dm-sup-teaching-4.md) · [目录](../目录.md)
 
+[教材](dm-4-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> [Section 4.1](dm-4-1.md) introduces some basic notions of number theory, including divisibility of integers and congruences. [Section 4.2](dm-4-2.md) introduces base b representations of integers (including binary, octal, and hexadecimal) and presents algorithms for integer arithmetic. Primes are discussed in [Section 4.3](dm-4-3.md), including conjectures about primes. [Section 4.3](dm-4-3.md) also introduces greatest common divisors and the Euclidean algorithm. The fundamental theorem of arithmetic is also introduced in [Section 4.3](dm-4-3.md). In [Section 4.4](dm-4-4.md), we see how to solve linear congruences. We also see how to solve systems of linear congruences using the Chinese remainder theorem. [Section 4.5](dm-4-5.md) presents several important applications of congruences, namely pseudorandom number generation, hashing, and check digits. Finally, [Section 4.6](dm-4-6.md) provides an introduction to the basic ideas of cryptography. In this section, both classical and modern cipher systems are studied. Public-key cryptography and two important cryptographic protocols—key exchange and signed messages—are studied.

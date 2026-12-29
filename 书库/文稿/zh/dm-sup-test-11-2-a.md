@@ -2,6 +2,8 @@
 
 原版第 45 页 · [English](../en/dm-sup-test-11-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-11-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) 一棵有 100 个内部顶点的严格 3 叉树有 l = (3 − 1) · 100 + 1 = 201 个叶子。

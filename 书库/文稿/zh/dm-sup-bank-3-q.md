@@ -2,6 +2,8 @@
 
 原版第 30–33 页 · [English](../en/dm-sup-bank-3-q.md) · [目录](../目录.md)
 
+[教材](dm-3-intro.md#b0) · [题库答案](dm-sup-bank-3-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 描述一个算法，输入一个含 n 个整数的表 a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>，求表中大于五的整数个数。
@@ -128,41 +130,67 @@
 
 <a id="b21"></a>
 
-1, log<sub>2</sub> n, n, n log<sub>2</sub> n, n<sup>2</sup>, n<sup>3</sup>, . . . , 2<sup>n</sup>, n!.
+$$
+1, \log _{2} n, n, n \log _{2} n, n^{2}, n^{3}, . . . , 2^{n}, n!.
+$$
 
 <a id="b22"></a>
 
-<strong>21.</strong> f(n) = 1 + 4 + 7 + · · · + (3n + 1)
+<strong>21.</strong>
+
+$$
+f(n) = 1 + 4 + 7 + \cdot \cdot \cdot + (3n + 1)
+$$
 
 [答案](dm-sup-bank-3-a.md#b26)
 
 <a id="b23"></a>
 
-<strong>22.</strong> g(n) = 1 + 3 + 5 + 7 + · · · + (2n − 1)
+<strong>22.</strong>
+
+$$
+g(n) = 1 + 3 + 5 + 7 + \cdot \cdot \cdot + (2n - 1)
+$$
 
 [答案](dm-sup-bank-3-a.md#b27)
 
 <a id="b24"></a>
 
-<strong>23.</strong> $\displaystyle\frac{3-2n^4-4n}{2n^3-3n}$
+<strong>23.</strong>
+
+$$
+\frac{3-2n^4-4n}{2n^3-3n}
+$$
 
 [答案](dm-sup-bank-3-a.md#b28)
 
 <a id="b25"></a>
 
-<strong>24.</strong> f(n) = 1 + 2 + 3 + · · · + (n<sup>2</sup> − 1) + n<sup>2</sup>
+<strong>24.</strong>
+
+$$
+f(n) = 1 + 2 + 3 + \cdot \cdot \cdot + (n^{2} - 1) + n^{2}
+$$
 
 [答案](dm-sup-bank-3-a.md#b29)
 
 <a id="b26"></a>
 
-<strong>25.</strong> ⌈n + 2⌉ · ⌈n/3⌉
+<strong>25.</strong>
+
+$$
+\lceil n + 2\rceil \cdot \left\lceil \frac{n}{3}\right\rceil
+$$
 
 [答案](dm-sup-bank-3-a.md#b30)
 
 <a id="b27"></a>
 
-<strong>26.</strong> 3n<sup>4</sup> + log<sub>2</sub> n<sup>8</sup>
+<strong>26.</strong>
+
+$$
+3n^{4} + \log _{2} n^{8}
+$$
 
 [答案](dm-sup-bank-3-a.md#b31)
 
@@ -244,7 +272,9 @@
 
 <a id="b41"></a>
 
-1, log<sub>2</sub> n, n, n log<sub>2</sub> n, n<sup>2</sup>, n<sup>3</sup>, . . . , 2<sup>n</sup>, n! .
+$$
+1, \log _{2} n, n, n \log _{2} n, n^{2}, n^{3}, . . . , 2^{n}, n! .
+$$
 
 <a id="b42"></a>
 

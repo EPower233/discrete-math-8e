@@ -14,21 +14,37 @@
 
 <a id="b2"></a>
 
-<strong>4. a)</strong> a<sub>0</sub> = (−2)<sup>0</sup> = 1, a<sub>1</sub> = (−2)<sup>1</sup> = −2, a<sub>2</sub> = (−2)<sup>2</sup> = 4, a<sub>3</sub> = (−2)<sup>3</sup> = −8
+<strong>4. a)</strong>
+
+$$
+a_{0} = (-2)^{0} = 1, a_{1} = (-2)^{1} = -2, a_{2} = (-2)^{2} = 4, a_{3} = (-2)^{3} = -8
+$$
 
 [原题](dm-2-4.md#b200)
 
 <a id="b3"></a>
 
-<strong>b)</strong> a<sub>0</sub> = a<sub>1</sub> = a<sub>2</sub> = a<sub>3</sub> = 3
+<strong>b)</strong>
+
+$$
+a_{0} = a_{1} = a_{2} = a_{3} = 3
+$$
 
 <a id="b4"></a>
 
-<strong>c)</strong> a<sub>0</sub> = 7 + 4<sup>0</sup> = 8, a<sub>1</sub> = 7 + 4<sup>1</sup> = 11, a<sub>2</sub> = 7 + 4<sup>2</sup> = 23, a<sub>3</sub> = 7 + 4<sup>3</sup> = 71
+<strong>c)</strong>
+
+$$
+a_{0} = 7 + 4^{0} = 8, a_{1} = 7 + 4^{1} = 11, a_{2} = 7 + 4^{2} = 23, a_{3} = 7 + 4^{3} = 71
+$$
 
 <a id="b5"></a>
 
-<strong>d)</strong> a<sub>0</sub> = 2<sup>0</sup> + (−2)<sup>0</sup> = 2, a<sub>1</sub> = 2<sup>1</sup> + (−2)<sup>1</sup> = 0, a<sub>2</sub> = 2<sup>2</sup> + (−2)<sup>2</sup> = 8, a<sub>3</sub> = 2<sup>3</sup> + (−2)<sup>3</sup> = 0
+<strong>d)</strong>
+
+$$
+a_{0} = 2^{0} + (-2)^{0} = 2, a_{1} = 2^{1} + (-2)^{1} = 0, a_{2} = 2^{2} + (-2)^{2} = 8, a_{3} = 2^{3} + (-2)^{3} = 0
+$$
 
 <a id="b6"></a>
 
@@ -38,7 +54,11 @@
 
 <a id="b7"></a>
 
-<strong>a)</strong> 10, 7, 4, 1, −2, −5, −8, −11, −14, −17
+<strong>a)</strong>
+
+$$
+10, 7, 4, 1, -2, -5, -8, -11, -14, -17
+$$
 
 <a id="b8"></a>
 
@@ -74,37 +94,75 @@
 
 <a id="b15"></a>
 
-<strong>a)</strong> a<sub>0</sub> = −1, a<sub>1</sub> = −2a<sub>0</sub> = 2, a<sub>2</sub> = −2a<sub>1</sub> = −4, a<sub>3</sub> = −2a<sub>2</sub> = 8, a<sub>4</sub> = −2a<sub>3</sub> = −16, a<sub>5</sub> = −2a<sub>4</sub> = 32
+<strong>a)</strong>
+
+$$
+a_{0} = -1, a_{1} = -2a_{0} = 2, a_{2} = -2a_{1} = -4, a_{3} = -2a_{2} = 8, a_{4} = -2a_{3} = -16, a_{5} = -2a_{4} = 32
+$$
 
 <a id="b16"></a>
 
-<strong>b)</strong> a<sub>0</sub> = 2, a<sub>1</sub> = −1, a<sub>2</sub> = a<sub>1</sub> − a<sub>0</sub> = −3, a<sub>3</sub> = a<sub>2</sub> − a<sub>1</sub> = −2, a<sub>4</sub> = a<sub>3</sub> − a<sub>2</sub> = 1, a<sub>5</sub> = a<sub>4</sub> − a<sub>3</sub> = 3
+<strong>b)</strong>
+
+$$
+a_{0} = 2, a_{1} = -1, a_{2} = a_{1} - a_{0} = -3, a_{3} = a_{2} - a_{1} = -2, a_{4} = a_{3} - a_{2} = 1, a_{5} = a_{4} - a_{3} = 3
+$$
 
 <a id="b17"></a>
 
-<strong>c)</strong> <math><msub><mi>a</mi><mn>0</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>1</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msubsup><mi>a</mi><mn>0</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msubsup><mi>a</mi><mn>1</mn><mn>2</mn></msubsup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>27</mn><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>3</mn><mn>3</mn></msup><mo>,</mo></math> <math><msub><mi>a</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msubsup><mi>a</mi><mn>2</mn><mn>2</mn></msubsup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>2187</mn><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>3</mn><mn>7</mn></msup><mo>,</mo></math> <math><msub><mi>a</mi><mn>4</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msubsup><mi>a</mi><mn>3</mn><mn>2</mn></msubsup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>14348907</mn><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>3</mn><mrow><mn>15</mn></mrow></msup></math>, <math><msub><mi>a</mi><mn>5</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msubsup><mi>a</mi><mn>4</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">=</mo></math> <math><mn>617673396283947</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>3</mn><mrow><mn>31</mn></mrow></msup></math>
+<strong>c)</strong>
+
+$$
+{a_{0}=1,} {a_{1}=3a_{0}^{2}=3,} {a_{2}=3a_{1}^{2}} {=27=3^{3},} {a_{3}=3a_{2}^{2}} {=2187=3^{7},} {a_{4}=3a_{3}^{2}} {=14348907=3^{15}}, {a_{5}=3a_{4}^{2}=} {617673396283947} {=3^{31}}
+$$
 
 <a id="b18"></a>
 
-<strong>d)</strong> <math><msub><mi>a</mi><mn>0</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>2</mn><msub><mi>a</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><msubsup><mi>a</mi><mn>0</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">=</mo><mn>1</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msub><mi>a</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><msubsup><mi>a</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>4</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>4</mn><msub><mi>a</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><msubsup><mi>a</mi><mn>2</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">=</mo><mn>13</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>5</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>5</mn><msub><mi>a</mi><mn>4</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><msubsup><mi>a</mi><mn>3</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">=</mo><mn>74</mn></math>
+<strong>d)</strong>
+
+$$
+{a_{0}=-1,} {a_{1}=0,} {a_{2}=2a_{1}+a_{0}^{2}=1,} {a_{3}=3a_{2}+a_{1}^{2}=3,} {a_{4}=4a_{3}+a_{2}^{2}=13,} {a_{5}=5a_{4}+a_{3}^{2}=74}
+$$
 
 <a id="b19"></a>
 
-<strong>e)</strong> a<sub>0</sub> = 1, a<sub>1</sub> = 1, a<sub>2</sub> = 2, a<sub>3</sub> = a<sub>2</sub> − a<sub>1</sub> + a<sub>0</sub> = 2 , a<sub>4</sub> = a<sub>3</sub> − a<sub>2</sub> + a<sub>1</sub> = 1 , a<sub>5</sub> = a<sub>4</sub> − a<sub>3</sub> + a<sub>2</sub> = 1
+<strong>e)</strong>
+
+$$
+a_{0} = 1, a_{1} = 1, a_{2} = 2, a_{3} = a_{2} - a_{1} + a_{0} = 2 , a_{4} = a_{3} - a_{2} + a_{1} = 1 , a_{5} = a_{4} - a_{3} + a_{2} = 1
+$$
 
 <a id="b20"></a>
 
-<strong>12. a)</strong> −3a<sub>n−1</sub> + 4a<sub>n−2</sub> = −3 · 0 + 4 · 0 = 0 = a<sub>n</sub> <strong>b)</strong> −3a<sub>n−1</sub> + 4a<sub>n−2</sub> = −3 · 1 + 4 · 1 = 1 = a<sub>n</sub>
+<strong>12. a)</strong>
+
+$$
+-3a_{n-1} + 4a_{n-2} = -3 \cdot 0 + 4 \cdot 0 = 0 = a_{n}
+$$
+
+<strong>b)</strong>
+
+$$
+-3a_{n-1} + 4a_{n-2} = -3 \cdot 1 + 4 \cdot 1 = 1 = a_{n}
+$$
 
 [原题](dm-2-4.md#b241)
 
 <a id="b21"></a>
 
-<strong>c)</strong> <math><mo lspace=".1em" rspace=".1em">−</mo><mn>3</mn><msub><mi>a</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><msub><mi>a</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>3</mn><mo lspace=".1em" rspace=".1em">·</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><mo lspace=".1em" rspace=".1em">·</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msup></math> <math><mo stretchy="false">(</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>3</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msup><mo lspace=".1em" rspace=".1em">·</mo><mn>16</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msup></math> <math><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">=</mo></math> (−4)<sup>n</sup> = a<sub>n</sub>
+<strong>c)</strong>
+
+$$
+{-3a_{n-1}+4a_{n-2}} {=-3\cdot (-4)^{n-1}} {+4\cdot (-4)^{n-2}} {=(-4)^{n-2}} {((-3)(-4)} {+4)} {=(-4)^{n-2}\cdot 16} {=(-4)^{n-2}} {(-4)^{2}=}\quad (-4)^{n} = a_{n}
+$$
 
 <a id="b22"></a>
 
-<strong>d)</strong> <math><mo lspace=".1em" rspace=".1em">−</mo><mn>3</mn><msub><mi>a</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><msub><mi>a</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>3</mn><mo lspace=".1em" rspace=".1em">·</mo><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><mo lspace=".1em" rspace=".1em">·</mo><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>2</mn></mrow></msup></math> <math><mo stretchy="false">(</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>6</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>4</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mn>4</mn><mo lspace=".1em" rspace=".1em">·</mo><mn>2</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">−</mo><mn>9</mn><mo lspace=".1em" rspace=".1em">+</mo><mn>12</mn><mo lspace=".1em" rspace=".1em">=</mo></math> (−4)<sup>n−2</sup> · 32 + 3 = (−4)<sup>n−2</sup>(−4)<sup>2</sup> · 2 + 3 = 2 · (−4)<sup>n</sup> + 3 = a<sub>n</sub>
+<strong>d)</strong>
+
+$$
+{-3a_{n-1}+4a_{n-2}} {=-3\cdot (2(-4)^{n-1}} {+3)} {+4\cdot (2(-4)^{n-2}} {+3)} {=(-4)^{n-2}} {((-6)(-4)} {+4\cdot 2)} {-9+12=}\quad (-4)^{n-2} \cdot 32 + 3 = (-4)^{n-2}(-4)^{2} \cdot 2 + 3 = 2 \cdot (-4)^{n} + 3 = a_{n}
+$$
 
 <a id="b23"></a>
 
@@ -142,7 +200,11 @@
 
 <a id="b31"></a>
 
-<strong>h)</strong> a<sub>n</sub> = na<sub>n−1</sub>
+<strong>h)</strong>
+
+$$
+a_{n} = na_{n-1}
+$$
 
 <a id="b32"></a>
 
@@ -152,15 +214,27 @@
 
 <a id="b33"></a>
 
-<strong>a)</strong> a<sub>n</sub> = −a<sub>n−1</sub> = (−1)<sup>2</sup>a<sub>n−2</sub> = · · · = (−1)<sup>n</sup>a<sub>n−n</sub> = (−1)<sup>n</sup>a<sub>0</sub> = 5 · (−1)<sup>n</sup>
+<strong>a)</strong>
+
+$$
+a_{n} = -a_{n-1} = (-1)^{2}a_{n-2} = \cdot \cdot \cdot = (-1)^{n}a_{n-n} = (-1)^{n}a_{0} = 5 \cdot (-1)^{n}
+$$
 
 <a id="b34"></a>
 
-<strong>b)</strong> a<sub>n</sub> = 3 + a<sub>n−1</sub> = 3 + 3 + a<sub>n−2</sub> = 2 · 3 + a<sub>n−2</sub> = 3 · 3 + a<sub>n−3</sub> = · · · = n · 3 + a<sub>n−n</sub> = n · 3 + a<sub>0</sub> = 3n + 1
+<strong>b)</strong>
+
+$$
+a_{n} = 3 + a_{n-1} = 3 + 3 + a_{n-2} = 2 \cdot 3 + a_{n-2} = 3 \cdot 3 + a_{n-3} = \cdot \cdot \cdot = n \cdot 3 + a_{n-n} = n \cdot 3 + a_{0} = 3n + 1
+$$
 
 <a id="b35"></a>
 
-<strong>c)</strong> a<sub>n</sub> = −n + a<sub>n−1</sub>
+<strong>c)</strong>
+
+$$
+a_{n} = -n + a_{n-1}
+$$
 
 <a id="b36"></a>
 
@@ -170,23 +244,87 @@ $$
 
 <a id="b37"></a>
 
-<strong>d)</strong> a<sub>n</sub> = −3 + 2a<sub>n−1</sub>
+<strong>d)</strong>
+
+$$
+a_{n} = -3 + 2a_{n-1}
+$$
 
 <a id="b38"></a>
 
-= −3 + 2(−3 + 2a<sub>n−2</sub>) = −3 + 2(−3) + 4a<sub>n−2</sub><br>= −3 + 2(−3) + 4(−3 + 2a<sub>n−3</sub>) = −3 + 2(−3) + 4(−3) + 8a<sub>n−3</sub><br>= −3 + 2(−3) + 4(−3) + 8(−3 + 2a<sub>n−4</sub>) = −3 + 2(−3) + 4(−3) + 8(−3) + 16a<sub>n−4</sub><br>⋮<br>= −3(1 + 2 + 4 + · · · + 2<sup>n−1</sup>) + 2<sup>n</sup>a<sub>n−n</sub> = −3(2<sup>n</sup> − 1) + 2<sup>n</sup>(−1) = −2<sup>n+2</sup> + 3
+$$
+= -3 + 2(-3 + 2a_{n-2}) = -3 + 2(-3) + 4a_{n-2}
+$$
+
+
+
+$$
+= -3 + 2(-3) + 4(-3 + 2a_{n-3}) = -3 + 2(-3) + 4(-3) + 8a_{n-3}
+$$
+
+
+
+$$
+= -3 + 2(-3) + 4(-3) + 8(-3 + 2a_{n-4}) = -3 + 2(-3) + 4(-3) + 8(-3) + 16a_{n-4}
+$$
+
+
+
+$$
+⋮
+$$
+
+
+
+$$
+= -3(1 + 2 + 4 + \cdot \cdot \cdot + 2^{n-1}) + 2^{n}a_{n-n} = -3(2^{n} - 1) + 2^{n}(-1) = -2^{n+2} + 3
+$$
 
 <a id="b39"></a>
 
-<strong>e)</strong> a<sub>n</sub> = (n + 1)a<sub>n−1</sub> = (n + 1)na<sub>n−2</sub>
+<strong>e)</strong>
+
+$$
+a_{n} = (n + 1)a_{n-1} = (n + 1)na_{n-2}
+$$
 
 <a id="b40"></a>
 
-= (n + 1)n(n − 1)a<sub>n−3</sub> = (n + 1)n(n − 1)(n − 2)a<sub>n−4</sub><br>⋮<br>= (n + 1)n(n − 1)(n − 2)(n − 3) · · · (n − (n − 2)) a<sub>n−n</sub><br>= (n + 1)n(n − 1)(n − 2)(n − 3) · · · 2 · a<sub>0</sub><br>= (n + 1)! · 2 = 2(n + 1)!
+$$
+= (n + 1)n(n - 1)a_{n-3} = (n + 1)n(n - 1)(n - 2)a_{n-4}
+$$
+
+
+
+$$
+⋮
+$$
+
+
+
+$$
+= (n + 1)n(n - 1)(n - 2)(n - 3) \cdot \cdot \cdot (n - (n - 2)) a_{n-n}
+$$
+
+
+
+$$
+= (n + 1)n(n - 1)(n - 2)(n - 3) \cdot \cdot \cdot 2 \cdot a_{0}
+$$
+
+
+
+$$
+= (n + 1)! \cdot 2 = 2(n + 1)!
+$$
 
 <a id="b41"></a>
 
-<strong>f)</strong> a<sub>n</sub> = 2na<sub>n−1</sub>
+<strong>f)</strong>
+
+$$
+a_{n} = 2na_{n-1}
+$$
 
 <a id="b42"></a>
 
@@ -196,7 +334,11 @@ $$
 
 <a id="b43"></a>
 
-<strong>g)</strong> a<sub>n</sub> = n − 1 − a<sub>n−1</sub>
+<strong>g)</strong>
+
+$$
+a_{n} = n - 1 - a_{n-1}
+$$
 
 <a id="b44"></a>
 
@@ -268,7 +410,9 @@ $$
 
 <a id="b58"></a>
 
-B(k) = (1 + (r/12))<sup>k</sup>(B(0) − 12P/r) + 12P/r .
+$$
+B(k) = \left(1 + \left(\frac{r}{12}\right)\right)^{k}\left(B(0) - \frac{12P}{r}\right) + \frac{12P}{r} .
+$$
 
 <a id="b59"></a>
 
@@ -277,7 +421,7 @@ B(k) = (1 + (r/12))<sup>k</sup>(B(0) − 12P/r) + 12P/r .
 <a id="b60"></a>
 
 $$
-T=\frac{\log(-12P/(B(0)r-12P))}{\log(1+(r/12))}.
+T=\frac{\log\left(-\frac{12P}{B(0)r-12P}\right)}{\log\left(1+\left(\frac{r}{12}\right)\right)}.
 $$
 
 <a id="b61"></a>
@@ -316,7 +460,9 @@ $$
 
 <a id="b69"></a>
 
+$$
 115792089237316195423570985008687907853269984665640564039457584007913129639936 .
+$$
 
 <a id="b70"></a>
 
@@ -330,13 +476,33 @@ $$
 
 <a id="b72"></a>
 
-<strong>30. a)</strong> 1 + 3 + 5 + 7 = 16 <strong>b)</strong> 1<sup>2</sup> + 3<sup>2</sup> + 5<sup>2</sup> + 7<sup>2</sup> = 84
+<strong>30. a)</strong>
+
+$$
+1 + 3 + 5 + 7 = 16
+$$
+
+<strong>b)</strong>
+
+$$
+1^{2} + 3^{2} + 5^{2} + 7^{2} = 84
+$$
 
 [原题](dm-2-4.md#b334)
 
 <a id="b73"></a>
 
-<strong>c)</strong> (1/1) + (1/3) + (1/5) + (1/7) = 176/105 <strong>d)</strong> 1 + 1 + 1 + 1 = 4
+<strong>c)</strong>
+
+$$
+\left(\frac{1}{1}\right) + \left(\frac{1}{3}\right) + \left(\frac{1}{5}\right) + \left(\frac{1}{7}\right) = \frac{176}{105}
+$$
+
+<strong>d)</strong>
+
+$$
+1 + 1 + 1 + 1 = 4
+$$
 
 <a id="b74"></a>
 
@@ -376,19 +542,35 @@ $$
 
 <a id="b81"></a>
 
-<strong>a)</strong> (1 − 1) + (1 − 2) + (2 − 1) + (2 − 2) + (3 − 1) + (3 − 2) = 3
+<strong>a)</strong>
+
+$$
+(1 - 1) + (1 - 2) + (2 - 1) + (2 - 2) + (3 - 1) + (3 - 2) = 3
+$$
 
 <a id="b82"></a>
 
-<strong>b)</strong> (0 + 0) + (0 + 2) + (0 + 4) + (3 + 0) + (3 + 2) + (3 + 4) + (6 + 0) + (6 + 2) + (6 + 4) + (9 + 0) + (9 + 2) + (9 + 4) = 78
+<strong>b)</strong>
+
+$$
+(0 + 0) + (0 + 2) + (0 + 4) + (3 + 0) + (3 + 2) + (3 + 4) + (6 + 0) + (6 + 2) + (6 + 4) + (9 + 0) + (9 + 2) + (9 + 4) = 78
+$$
 
 <a id="b83"></a>
 
-<strong>c)</strong> (0 + 1 + 2) + (0 + 1 + 2) + (0 + 1 + 2) = 9
+<strong>c)</strong>
+
+$$
+(0 + 1 + 2) + (0 + 1 + 2) + (0 + 1 + 2) = 9
+$$
 
 <a id="b84"></a>
 
-<strong>d)</strong> (0 + 0 + 0 + 0) + (0 + 1 + 8 + 27) + (0 + 4 + 32 + 108) = 180
+<strong>d)</strong>
+
+$$
+(0 + 0 + 0 + 0) + (0 + 1 + 8 + 27) + (0 + 4 + 32 + 108) = 180
+$$
 
 <a id="b85"></a>
 
@@ -464,12 +646,20 @@ $$
 
 <a id="b98"></a>
 
-<strong>46.</strong> $n!=\displaystyle\prod _{i=1}^n i$
+<strong>46.</strong>
+
+$$
+n!=\displaystyle\prod _{i=1}^n i
+$$
 
 [原题](dm-2-4.md#b378)
 
 <a id="b99"></a>
 
-<strong>48.</strong> (0!)(1!)(2!)(3!)(4!) = 1 · 1 · 2 · 6 · 24 = 288
+<strong>48.</strong>
+
+$$
+(0!)(1!)(2!)(3!)(4!) = 1 \cdot 1 \cdot 2 \cdot 6 \cdot 24 = 288
+$$
 
 [原题](dm-2-4.md#b380)

@@ -132,7 +132,45 @@ Since this exercise is similar to previous exercises, we will not go into the de
 
 <a id="b27"></a>
 
-(¬(p ∧ (q ↔ (¬(p ∨ (¬q))))))<br>(¬(p ∧ (q ↔ ((¬p) ∨ (¬q)))))<br>(¬(p ∧ ((q ↔ (¬p)) ∨ (¬q))))<br>(¬((p ∧ q) ↔ (¬(p ∨ (¬q)))))<br>(¬((p ∧ q) ↔ ((¬p) ∨ (¬q))))<br>(¬((p ∧ (q ↔ (¬p))) ∨ (¬q)))<br>(¬(((p ∧ q) ↔ (¬p)) ∨ (¬q)))
+$$
+(\neg (p \land (q \leftrightarrow (\neg (p \lor (\neg q))))))
+$$
+
+
+
+$$
+(\neg (p \land (q \leftrightarrow ((\neg p) \lor (\neg q)))))
+$$
+
+
+
+$$
+(\neg (p \land ((q \leftrightarrow (\neg p)) \lor (\neg q))))
+$$
+
+
+
+$$
+(\neg ((p \land q) \leftrightarrow (\neg (p \lor (\neg q)))))
+$$
+
+
+
+$$
+(\neg ((p \land q) \leftrightarrow ((\neg p) \lor (\neg q))))
+$$
+
+
+
+$$
+(\neg ((p \land (q \leftrightarrow (\neg p))) \lor (\neg q)))
+$$
+
+
+
+$$
+(\neg (((p \land q) \leftrightarrow (\neg p)) \lor (\neg q)))
+$$
 
 <a id="b28"></a>
 
@@ -168,15 +206,27 @@ The infix expressions are therefore ((2 + 3) ↑ (5 − 1)) and ((9/3) ∗ ((2 �
 
 <a id="b35"></a>
 
-<strong>a)</strong> 5 (2 1 −) − 3 1 4 + + ∗ = (5 1 −) 3 1 4 + + ∗ = 4 3 (1 4 +) + ∗ = 4 (3 5 +) ∗ = (4 8 ∗) = 32
+<strong>a)</strong>
+
+$$
+5\;(2\;1\;-)\;-\;3\;1\;4\;+\;+\;\ast\;=\;(5\;1\;-)\;3\;1\;4\;+\;+\;\ast\;=\;4\;3\;(1\;4\;+)\;+\;\ast\;=\;4\;(3\;5\;+)\;\ast\;=\;(4\;8\;\ast )\;=\;32
+$$
 
 <a id="b36"></a>
 
-<strong>b)</strong> (9 3 /) 5 + 7 2 − ∗ = (3 5 +) 7 2 − ∗ = 8 (7 2 −) ∗ = (8 5 ∗) = 40
+<strong>b)</strong>
+
+$$
+(9\;3\;/)\;5\;+\;7\;2\;-\;\ast\;=\;(3\;5\;+)\;7\;2\;-\;\ast\;=\;8\;(7\;2\;-)\;\ast\;=\;(8\;5\;\ast )\;=\;40
+$$
 
 <a id="b37"></a>
 
-<strong>c)</strong> (3 2 ∗) 2 ↑ 5 3 − 8 4 / ∗ − = (6 2 ↑) 5 3 − 8 4 / ∗ − = 36 (5 3 −) 8 4 / ∗ − = 36 2 (8 4 /) ∗ − = 36 (2 2 ∗) − = (36 4 −) = 32
+<strong>c)</strong>
+
+$$
+(3\;2\;\ast )\;2\;\uparrow\;5\;3\;-\;8\;4\;/\;\ast\;-\;=\;(6\;2\;\uparrow )\;5\;3\;-\;8\;4\;/\;\ast\;-\;=\;36\;(5\;3\;-)\;8\;4\;/\;\ast\;-\;=\;36\;2\;(8\;4\;/)\;\ast\;-\;=\;36\;(2\;2\;\ast )\;-\;=\;(36\;4\;-)\;=\;32
+$$
 
 <a id="b38"></a>
 

@@ -110,11 +110,15 @@ The probability of exactly <em>k</em> successes when <em>n</em> independent Bern
 
 <a id="b25"></a>
 
-$p(F\mid E)=\dfrac{p(E\mid F)p(F)}{p(E\mid F)p(F)+p(E\mid\overline F)p(\overline F)}$<em>.</em>
+$$
+p(F\mid E)=\dfrac{p(E\mid F)p(F)}{p(E\mid F)p(F)+p(E\mid\overline F)p(\overline F)}.
+$$
 
 <a id="b26"></a>
 
-$E(X)=\sum_{r\in X(S)}p(X=r)r$.
+$$
+E(X)=\sum_{r\in X(S)}p(X=r)r.
+$$
 
 <a id="b27"></a>
 
@@ -502,7 +506,9 @@ A <strong>dodecahedral die</strong> has 12 faces that are numbered 1 through 12.
 
 <a id="b115"></a>
 
-<em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∩ ⋯ ∩ <em>E</em><sub><em>n</em></sub>) = <em>p</em>(<em>E</em><sub>1</sub>)<em>p</em>(<em>E</em><sub>2</sub> ∣ <em>E</em><sub>1</sub>)<em>p</em>(<em>E</em><sub>3</sub> ∣ <em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub>) ⋯ <em>p</em>(<em>E</em><sub><em>n</em></sub> ∣ <em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∩ ⋯ ∩ <em>E</em><sub><em>n</em></sub><sub>−1</sub>)<em>.</em>
+$$
+p(E_{1} \cap E_{2} \cap \cdots \cap E_{n}) = p(E_{1})p(E_{2} \mid E_{1})p(E_{3} \mid E_{1} \cap E_{2}) \cdots p(E_{n} \mid E_{1} \cap E_{2} \cap \cdots \cap E_{n-1}).
+$$
 
 <a id="b116"></a>
 
@@ -700,7 +706,7 @@ In Exercise 27 we consider the <strong>two children problem</strong>, introduced
 
 <a id="b156"></a>
 
-<strong>e)</strong> Use the approximation $\sum^{n}_{j=1}1/j\approx\ln n+\gamma$, where 𝛾 = 0<em>.</em>57721 … is Euler’s constant, to find the expected number of products that you need to buy to get one card of each type if there are 50 different types of cards.
+<strong>e)</strong> Use the approximation $\sum^{n}_{j=1}1/j\approx\ln n+\gamma$, where 𝛾 = 0.57721 … is Euler’s constant, to find the expected number of products that you need to buy to get one card of each type if there are 50 different types of cards.
 
 <a id="b157"></a>
 
@@ -710,7 +716,9 @@ In Exercise 27 we consider the <strong>two children problem</strong>, introduced
 
 <a id="b158"></a>
 
-(<em>p</em> ∨ <em>q</em>) ∧ (<em>p</em> ∨ ¬<em>q</em>) ∧ (¬<em>p</em> ∨ <em>r</em>) ∧ (¬<em>p</em> ∨ ¬<em>r</em>)
+$$
+(p \lor q) \land (p \lor \neg q) \land (\neg p \lor r) \land (\neg p \lor \neg r)
+$$
 
 <a id="b159"></a>
 
@@ -730,7 +738,7 @@ can be made true by an assignment of truth values to <em>p</em>, <em>q</em>, and
 
 <a id="b163"></a>
 
-<strong>d)</strong> Use part (c) to show that for every compound proposition in conjunctive normal form there is an assignment of truth values to the variables that makes at least 3/4 of the clauses true.
+<strong>d)</strong> Use part (c) to show that for every compound proposition in conjunctive normal form there is an assignment of truth values to the variables that makes at least $3/4$ of the clauses true.
 
 <a id="b164"></a>
 
@@ -830,7 +838,7 @@ can be made true by an assignment of truth values to <em>p</em>, <em>q</em>, and
 
 <a id="b187"></a>
 
-<strong>7.</strong> Simulate the odd-person-out procedure (described in [Exercise 13](dm-7-review.md#b108) of the Supplementary Exercises) for <em>n</em> people with 3 ≤ <em>n</em> ≤ 10. Run a large number of trials for each value of <em>n</em> and use the results to estimate the expected number of flips needed to find the odd person out. Does your result agree with that found in [Exercise 29](dm-7-2.md#b256) in [Section 7.2](dm-7-2.md)? Vary the problem by supposing that exactly one person has a biased coin with probability of heads <em>p</em> ≠ 0<em>.</em>5.
+<strong>7.</strong> Simulate the odd-person-out procedure (described in [Exercise 13](dm-7-review.md#b108) of the Supplementary Exercises) for <em>n</em> people with 3 ≤ <em>n</em> ≤ 10. Run a large number of trials for each value of <em>n</em> and use the results to estimate the expected number of flips needed to find the odd person out. Does your result agree with that found in [Exercise 29](dm-7-2.md#b256) in [Section 7.2](dm-7-2.md)? Vary the problem by supposing that exactly one person has a biased coin with probability of heads <em>p</em> ≠ 0.5.
 
 <a id="b188"></a>
 

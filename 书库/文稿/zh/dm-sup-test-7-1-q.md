@@ -2,6 +2,8 @@
 
 原版第 26 页 · [English](../en/dm-sup-test-7-1-q.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0) · [整卷答案](dm-sup-test-7-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 抛一枚均匀硬币五次，恰有四次正面朝上的概率是多少？

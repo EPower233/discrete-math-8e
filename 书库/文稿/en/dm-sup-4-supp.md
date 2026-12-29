@@ -38,7 +38,21 @@
 
 <a id="b6"></a>
 
-(d<sub>n</sub>d<sub>n−1</sub> . . . d<sub>2</sub>d<sub>1</sub>d<sub>0</sub>)<sub>2</sub> = d<sub>0</sub> + 2d<sub>1</sub> + 2<sup>2</sup>d<sub>2</sub> + 2<sup>3</sup>d<sub>3</sub> + · · · 2<sup>n</sup>d<sub>n</sub><br>= d<sub>0</sub> + (3k<sub>1</sub> − 1)d<sub>1</sub> + (3k<sub>2</sub> + 1)d<sub>2</sub> + (3k<sub>3</sub> − 1)d<sub>3</sub> + · · · + (3k<sub>n</sub> + (−1)<sup>n</sup>)d<sub>n</sub><br>= \[d<sub>0</sub> − d<sub>1</sub> + d<sub>2</sub> − · · · + (−1)<sup>n</sup>d<sub>n</sub>\] + \[3(k<sub>1</sub>d<sub>1</sub> + k<sub>2</sub>d<sub>2</sub> + k<sub>3</sub>d<sub>3</sub> + · · · + k<sub>n</sub>d<sub>n</sub>)\]
+$$
+(d_{n}d_{n-1} . . . d_{2}d_{1}d_{0})_{2} = d_{0} + 2d_{1} + 2^{2}d_{2} + 2^{3}d_{3} + \cdot \cdot \cdot 2^{n}d_{n}
+$$
+
+
+
+$$
+= d_{0} + (3k_{1} - 1)d_{1} + (3k_{2} + 1)d_{2} + (3k_{3} - 1)d_{3} + \cdot \cdot \cdot + (3k_{n} + (-1)^{n})d_{n}
+$$
+
+
+
+$$
+= [d_{0} - d_{1} + d_{2} - \cdot \cdot \cdot + (-1)^{n}d_{n}] + [3(k_{1}d_{1} + k_{2}d_{2} + k_{3}d_{3} + \cdot \cdot \cdot + k_{n}d_{n})]
+$$
 
 <a id="b7"></a>
 
@@ -118,7 +132,51 @@ But the sum of the first and third terms of the right-hand side here is n + 1, s
 
 <a id="b21"></a>
 
-gcd(1202, 4848) = gcd(4848, 1202) = 2 gcd(2424, 601) = 2 gcd(1212, 601) = 2 gcd(606, 601)<br>= 2 gcd(303, 601) = 2 gcd(601, 303) = 2 gcd(298, 303) = 2 gcd(303, 298)<br>= 2 gcd(303, 149) = 2 gcd(154, 149) = 2 gcd(77, 149) = 2 gcd(149, 77)<br>= 2 gcd(72, 77) = 2 gcd(77, 72) = 2 gcd(77, 36) = 2 gcd(77, 18)<br>= 2 gcd(77, 9) = 2 gcd(68, 9) = 2 gcd(34, 9) = 2 gcd(17, 9)<br>= 2 gcd(8, 9) = 2 gcd(9, 8) = 2 gcd(9, 4) = 2 gcd(9, 2)<br>= 2 gcd(9, 1) = 2 gcd(8, 1) = 2 gcd(4, 1) = 2 gcd(2, 1)<br>= 2 gcd(1, 1) = 2
+$$
+\gcd (1202, 4848) = \gcd (4848, 1202) = 2 \gcd (2424, 601) = 2 \gcd (1212, 601) = 2 \gcd (606, 601)
+$$
+
+
+
+$$
+= 2 \gcd (303, 601) = 2 \gcd (601, 303) = 2 \gcd (298, 303) = 2 \gcd (303, 298)
+$$
+
+
+
+$$
+= 2 \gcd (303, 149) = 2 \gcd (154, 149) = 2 \gcd (77, 149) = 2 \gcd (149, 77)
+$$
+
+
+
+$$
+= 2 \gcd (72, 77) = 2 \gcd (77, 72) = 2 \gcd (77, 36) = 2 \gcd (77, 18)
+$$
+
+
+
+$$
+= 2 \gcd (77, 9) = 2 \gcd (68, 9) = 2 \gcd (34, 9) = 2 \gcd (17, 9)
+$$
+
+
+
+$$
+= 2 \gcd (8, 9) = 2 \gcd (9, 8) = 2 \gcd (9, 4) = 2 \gcd (9, 2)
+$$
+
+
+
+$$
+= 2 \gcd (9, 1) = 2 \gcd (8, 1) = 2 \gcd (4, 1) = 2 \gcd (2, 1)
+$$
+
+
+
+$$
+= 2 \gcd (1, 1) = 2
+$$
 
 <a id="b22"></a>
 

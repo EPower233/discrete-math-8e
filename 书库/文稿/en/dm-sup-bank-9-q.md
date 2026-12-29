@@ -2,6 +2,8 @@
 
 原版第 72–75 页 · [中文](../zh/dm-sup-bank-9-q.md) · [目录](../目录.md)
 
+[教材](dm-9-intro.md#b0) · [题库答案](dm-sup-bank-9-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> List all the binary relations on the set {0, 1}.
@@ -216,37 +218,61 @@ Find the combination of relations.
 
 <a id="b39"></a>
 
-<strong>29.</strong> R<sup>2</sup>
+<strong>29.</strong>
+
+$$
+R^{2}
+$$
 
 [答案](dm-sup-bank-9-a.md#b34)
 
 <a id="b40"></a>
 
-<strong>30.</strong> R<sup>3</sup>
+<strong>30.</strong>
+
+$$
+R^{3}
+$$
 
 [答案](dm-sup-bank-9-a.md#b35)
 
 <a id="b41"></a>
 
-<strong>31.</strong> S<sup>2</sup>
+<strong>31.</strong>
+
+$$
+S^{2}
+$$
 
 [答案](dm-sup-bank-9-a.md#b36)
 
 <a id="b42"></a>
 
-<strong>32.</strong> S<sup>3</sup>
+<strong>32.</strong>
+
+$$
+S^{3}
+$$
 
 [答案](dm-sup-bank-9-a.md#b37)
 
 <a id="b43"></a>
 
-<strong>33.</strong> R ◦ S
+<strong>33.</strong>
+
+$$
+R \circ S
+$$
 
 [答案](dm-sup-bank-9-a.md#b38)
 
 <a id="b44"></a>
 
-<strong>34.</strong> S ◦ R
+<strong>34.</strong>
+
+$$
+S \circ R
+$$
 
 [答案](dm-sup-bank-9-a.md#b39)
 
@@ -304,7 +330,9 @@ In questions 35–44 find the matrix that represents the given relation. Use ele
 
 <a id="b54"></a>
 
-R = {(w, w), (w, x), (x, w), (x, x), (x, z), (y, y), (z, y), (z, z)} .
+$$
+R = \{ (w, w), (w, x), (x, w), (x, x), (x, z), (y, y), (z, y), (z, z)\} .
+$$
 
 <a id="b55"></a>
 
@@ -320,11 +348,13 @@ R = {(w, w), (w, x), (x, w), (x, x), (x, z), (y, y), (z, y), (z, z)} .
 
 <a id="b57"></a>
 
-R = {(w, w), (w, x), (x, w), (x, x), (x, z), (y, y), (z, y), (z, z)} .
+$$
+R = \{ (w, w), (w, x), (x, w), (x, x), (x, z), (y, y), (z, y), (z, z)\} .
+$$
 
 <a id="b58"></a>
 
-<strong>45.</strong> Let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-073-005" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msub><mi mathvariant="normal" style="font-weight:bold;font-style:normal">M</mi><mi>R</mi></msub><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>45.</strong> Let ${\mathbf{M}}_{R}=\begin{bmatrix}1&0&1&0\\1&1&0&1\\1&1&1&0\\1&1&0&1\end{bmatrix}$.
 
 [答案](dm-sup-bank-9-a.md#b60)
 
@@ -334,7 +364,7 @@ Determine if R is: (a) reflexive, (b) symmetric, (c) antisymmetric, (d) transiti
 
 <a id="b60"></a>
 
-<strong>46.</strong> Let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-073-006" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msub><mi mathvariant="normal" style="font-weight:bold;font-style:normal">M</mi><mi>R</mi></msub><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>46.</strong> Let ${\mathbf{M}}_{R}=\begin{bmatrix}1&1&1&1\\0&1&1&1\\0&0&1&1\\0&0&0&1\end{bmatrix}$.
 
 [答案](dm-sup-bank-9-a.md#b61)
 
@@ -344,13 +374,13 @@ Determine if R is: (a) reflexive, (b) symmetric, (c) antisymmetric, (d) transiti
 
 <a id="b62"></a>
 
-<strong>47.</strong> Draw the directed graph for the relation defined by the matrix <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-073-007" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>47.</strong> Draw the directed graph for the relation defined by the matrix $\begin{bmatrix}1&0&1&0\\1&1&0&1\\1&1&1&0\\1&1&0&1\end{bmatrix}$.
 
 [答案](dm-sup-bank-9-a.md#b62)
 
 <a id="b63"></a>
 
-<strong>48.</strong> Draw the directed graph for the relation defined by the matrix <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-073-008" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>48.</strong> Draw the directed graph for the relation defined by the matrix $\begin{bmatrix}1&1&1&1\\0&1&1&1\\0&0&1&1\\0&0&0&1\end{bmatrix}$.
 
 [答案](dm-sup-bank-9-a.md#b64)
 
@@ -432,13 +462,13 @@ Determine if R is: (a) reflexive, (b) symmetric, (c) antisymmetric, (d) transiti
 
 <a id="b81"></a>
 
-<strong>53.</strong> Find the transitive closure of R if <strong>M</strong><sub>R</sub> is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-074-002" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>53.</strong> Find the transitive closure of R if <strong>M</strong><sub>R</sub> is $\begin{bmatrix}1&0&0\\0&1&1\\1&0&1\end{bmatrix}$.
 
 [答案](dm-sup-bank-9-a.md#b75)
 
 <a id="b82"></a>
 
-<strong>54.</strong> Find the transitive closure of R if <strong>M</strong><sub>R</sub> is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-074-003" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>54.</strong> Find the transitive closure of R if <strong>M</strong><sub>R</sub> is $\begin{bmatrix}1&0&1&0\\1&0&0&1\\0&1&1&0\\0&1&0&0\end{bmatrix}$.
 
 [答案](dm-sup-bank-9-a.md#b77)
 
@@ -504,7 +534,9 @@ Determine if R is: (a) reflexive, (b) symmetric, (c) antisymmetric, (d) transiti
 
 <a id="b94"></a>
 
-{(Wages, MS410, N507), (Rosen, CS540, N525), (Michaels, CS518, N504), (Michaels, MS410, N510)}
+$$
+\{ (\mathrm{Wages}, MS410, N507), (\mathrm{Rosen}, CS540, N525), (\mathrm{Michaels}, CS518, N504), (\mathrm{Michaels}, MS410, N510)\}
+$$
 
 <a id="b95"></a>
 
@@ -512,7 +544,15 @@ and the 4-ary relation
 
 <a id="b96"></a>
 
-{(MS410, N507, Monday, 6:00), (MS410, N507, Wednesday, 6:00), (CS540, N525, Monday, 7:30),<br>(CS518, N504, Tuesday, 6:00), (CS518, N504, Thursday, 6:00)}
+$$
+\{ (MS410, N507, \mathrm{Monday}, 6:00), (MS410, N507, \mathrm{Wednesday}, 6:00), (CS540, N525, \mathrm{Monday}, 7:30),
+$$
+
+
+
+$$
+(CS518, N504, \mathrm{Tuesday}, 6:00), (CS518, N504, \mathrm{Thursday}, 6:00)\}
+$$
 
 <a id="b97"></a>
 
@@ -532,15 +572,39 @@ with respect to the last two fields of the first relation and the first two fiel
 
 <a id="b100"></a>
 
-(a) {2, 4, 6, 8}, {1, 3, 5, 9}, {7, 10} (b) {1, 2, 4, 8}, {2, 5, 7, 10}, {3, 6, 9}
+(a)
+
+$$
+\{ 2, 4, 6, 8\} , \{ 1, 3, 5, 9\} , \{ 7, 10\}
+$$
+
+(b)
+
+$$
+\{ 1, 2, 4, 8\} , \{ 2, 5, 7, 10\} , \{ 3, 6, 9\}
+$$
 
 <a id="b101"></a>
 
-(c) {3, 8, 10}, {1, 2, 5, 9}, {4, 7, 8} (d) {1}, {2}, . . . , {10}
+(c)
+
+$$
+\{ 3, 8, 10\} , \{ 1, 2, 5, 9\} , \{ 4, 7, 8\}
+$$
+
+(d)
+
+$$
+\{ 1\} , \{ 2\} , . . . , \{ 10\}
+$$
 
 <a id="b102"></a>
 
-(e) {1, 2, . . . , 10}
+(e)
+
+$$
+\{ 1, 2, . . . , 10\}
+$$
 
 <a id="b103"></a>
 

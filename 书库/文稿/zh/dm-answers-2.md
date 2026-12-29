@@ -82,7 +82,23 @@
 
 <a id="b14"></a>
 
-<strong>23.</strong> <strong>a)</strong> {∅, {<em>a</em>}} <strong>b)</strong> {∅, {<em>a</em>}, {<em>b</em>}, {<em>a, b</em>}} <strong>c)</strong> {∅, {∅}, {{∅}}, {∅, {∅}}}
+<strong>23.</strong> <strong>a)</strong>
+
+$$
+\{ \emptyset , \{ a\} \}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ \emptyset , \{ a\} , \{ b\} , \{ a, b\} \}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ \emptyset , \{ \emptyset \} , \{ \{ \emptyset \} \} , \{ \emptyset , \{ \emptyset \} \} \}
+$$
 
 [原题](dm-2-1.md#b241)
 
@@ -124,13 +140,21 @@
 
 <a id="b21"></a>
 
-<strong>37.</strong> <em>mn</em>
+<strong>37.</strong>
+
+$$
+mn
+$$
 
 [原题](dm-2-1.md#b275)
 
 <a id="b22"></a>
 
-<strong>39.</strong> <em>m</em><sup><em>n</em></sup>
+<strong>39.</strong>
+
+$$
+m^{n}
+$$
 
 [原题](dm-2-1.md#b277)
 
@@ -154,7 +178,23 @@
 
 <a id="b26"></a>
 
-<strong>47.</strong> <strong>a)</strong> {−1, 0, 1} <strong>b)</strong> <strong>Z</strong>−{0, 1} <strong>c)</strong> ∅
+<strong>47.</strong> <strong>a)</strong>
+
+$$
+\{ -1, 0, 1\}
+$$
+
+<strong>b)</strong>
+
+$$
+\mathbf{Z}-\{ 0, 1\}
+$$
+
+<strong>c)</strong>
+
+$$
+\emptyset
+$$
 
 [原题](dm-2-1.md#b293)
 
@@ -182,31 +222,87 @@
 
 <a id="b31"></a>
 
-<strong>3.</strong> <strong>a)</strong> {0,1,2,3,4,5,6} <strong>b)</strong> {3} <strong>c)</strong> {1, 2, 4,5} <strong>d)</strong> {0, 6}
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+\{ 0, 1, 2, 3, 4, 5, 6\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 3\}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ 1, 2, 4, 5\}
+$$
+
+<strong>d)</strong>
+
+$$
+\{ 0, 6\}
+$$
 
 [原题](dm-2-2.md#b178)
 
 <a id="b32"></a>
 
-<strong>5.</strong> <math><mover accent="true"><mover accent="true"><mi>A</mi><mo stretchy="true">‾</mo></mover><mo stretchy="true">‾</mo></mover></math> = {<em>x</em> ∣ ¬(<em>x</em> ∈ <span style="text-decoration:overline"><em>A</em></span>)} = {<em>x</em> ∣ ¬(¬<em>x</em> ∈ <em>A</em>)} = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em>} = <em>A</em>
+<strong>5.</strong>
+
+$$
+{\overline{\overline{A}}} = \{ x \mid \neg (x \in \overline{A})\} = \{ x \mid \neg (\neg x \in A)\} = \{ x \mid x \in A\} = A
+$$
 
 [原题](dm-2-2.md#b189)
 
 <a id="b33"></a>
 
-<strong>7.</strong> <strong>a)</strong> <em>A</em> ∪ <em>U</em> = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em> ∨ <em>x</em> ∈ <em>U</em>} = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em> ∨ <strong>T</strong>} = {<em>x</em> ∣ <strong>T</strong>} = <em>U</em> <strong>b)</strong> <em>A</em> ∩ ∅ = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em> ∧ <em>x</em> ∈ ∅} = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em> ∧ <strong>F</strong>} = {<em>x</em> ∣ <strong>F</strong>} = ∅
+<strong>7.</strong> <strong>a)</strong>
+
+$$
+A \cup U = \{ x \mid x \in A \lor x \in U\} = \{ x \mid x \in A \lor \mathbf{T}\} = \{ x \mid \mathbf{T}\} = U
+$$
+
+<strong>b)</strong>
+
+$$
+A \cap \emptyset = \{ x \mid x \in A \land x \in \emptyset \} = \{ x \mid x \in\quad A \land \mathbf{F}\} = \{ x \mid \mathbf{F}\} = \emptyset
+$$
 
 [原题](dm-2-2.md#b193)
 
 <a id="b34"></a>
 
-<strong>9.</strong> <strong>a)</strong> $A\cup\overline{A}=\{x\mid x\in A\vee x\notin A\}=U$ <strong>b)</strong> $A\cap\overline{A}=\{x\mid x\in A\wedge x\notin A\}=\emptyset$
+<strong>9.</strong> <strong>a)</strong>
+
+$$
+A\cup\overline{A}=\{x\mid x\in A\vee x\notin A\}=U
+$$
+
+<strong>b)</strong>
+
+$$
+A\cap\overline{A}=\{x\mid x\in A\wedge x\notin A\}=\emptyset
+$$
 
 [原题](dm-2-2.md#b199)
 
 <a id="b35"></a>
 
-<strong>11.</strong> <strong>a)</strong> <em>A</em> ∪ <em>B</em> = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em> ∨ <em>x</em> ∈ <em>B</em>} = {<em>x</em> ∣ <em>x</em> ∈ <em>B</em> ∨ <em>x</em> ∈ <em>A</em>} = <em>B</em> ∪ <em>A</em> <strong>b)</strong> <em>A</em> ∩ <em>B</em> = {<em>x</em> ∣ <em>x</em> ∈ <em>A</em> ∧ <em>x</em> ∈ <em>B</em>} = {<em>x</em> ∣ <em>x</em> ∈ <em>B</em> ∧ <em>x</em> ∈ <em>A</em>} = <em>B</em> ∩ <em>A</em>
+<strong>11.</strong> <strong>a)</strong>
+
+$$
+A \cup B = \{ x \mid x \in A \lor x \in B\} = \{ x \mid x \in B \lor x \in A\} = B \cup A
+$$
+
+<strong>b)</strong>
+
+$$
+A \cap B = \{ x \mid x \in A \land x \in B\} = \{ x \mid x \in B \land x \in A\} = B \cap A
+$$
 
 [原题](dm-2-2.md#b205)
 
@@ -218,7 +314,11 @@
 
 <a id="b37"></a>
 
-<strong>15.</strong> <strong>a)</strong> <em>x</em> ∈ $\overline{A\cup B}$ ≡ <em>x</em> ∉<em>A</em> ∪ <em>B</em> ≡ ¬(<em>x</em> ∈ <em>A</em> ∨ <em>x</em> ∈ <em>B</em>) ≡ ¬(<em>x</em> ∈ <em>A</em>) ∧ ¬(<em>x</em> ∈ <em>B</em>) ≡ $x\notin A\land x\notin B\equiv x\in\overline A\land x\in\overline B\equiv x\in\overline A\cap\overline B$
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+x\quad \in\quad \overline{A\cup B}\quad \equiv x \notin A \cup B \equiv \neg (x \in A \lor x \in B) \equiv \neg (x \in A) \land \neg (x \in B) \equiv x\notin A\land x\notin B\equiv x\in\overline A\land x\in\overline B\equiv x\in\overline A\cap\overline B
+$$
 
 [原题](dm-2-2.md#b211)
 
@@ -243,7 +343,11 @@
 
 <a id="b41"></a>
 
-<strong>19.</strong> <strong>a)</strong> <em>x</em> ∈ <em>A</em> ∩ <em>B</em> ∩ <em>C</em> ≡ <em>x</em> ∉ <em>A</em> ∩ <em>B</em> ∩ <em>C</em> ≡ <em>x</em> ∉ <em>A</em> ∨ <em>x</em> ∉ <em>B</em> ∨ <em>x</em> ∉ <em>C</em> ≡ <em>x</em> ∈ <em>A</em> ∨ <em>x</em> ∈ <em>B</em> ∨ <em>x</em> ∈ <em>C</em> ≡ <em>x</em> ∈ <em>A</em> ∪ <em>B</em> ∪ <em>C</em>
+<strong>19.</strong> <strong>a)</strong>
+
+$$
+x \in A \cap B \cap C \equiv x \notin A \cap B \cap C \equiv x \notin A \lor x \notin\quad B \lor x \notin C \equiv x \in A \lor x \in B \lor x \in C \equiv x \in A \cup B \cup C
+$$
 
 [原题](dm-2-2.md#b224)
 
@@ -284,7 +388,29 @@
 
 <a id="b47"></a>
 
-<strong>27.</strong> <strong>a)</strong> {4,6} <strong>b)</strong> {0,1,2,3,4,5,6,7,8,9,10} <strong>c)</strong> {4, 5, 6, 8, 10} <strong>d)</strong> {0,2,4,5,6,7,8,9,10}
+<strong>27.</strong> <strong>a)</strong>
+
+$$
+\{ 4, 6\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ 4, 5, 6, 8, 10\}
+$$
+
+<strong>d)</strong>
+
+$$
+\{ 0, 2, 4, 5, 6, 7, 8, 9, 10\}
+$$
 
 [原题](dm-2-2.md#b243)
 
@@ -296,7 +422,7 @@
 
 <a id="b49"></a>
 
-![Venn diagram · PDF 1004](../../assets/dm/p1004-orig01.png)
+![A ∩ (B − C) 的文氏图。交叉阴影表示结果。](../../assets/dm/drawings/p1004-orig01.svg)
 
 <a id="b50"></a>
 
@@ -304,7 +430,7 @@
 
 <a id="b51"></a>
 
-![Venn diagram · PDF 1004](../../assets/dm/p1004-orig02.png)
+![(A ∩ B) ∪ (A ∩ C) 的文氏图。所有阴影区域表示结果。](../../assets/dm/drawings/p1004-orig02.svg)
 
 <a id="b52"></a>
 
@@ -312,7 +438,7 @@
 
 <a id="b53"></a>
 
-![Venn diagram · PDF 1004](../../assets/dm/p1004-orig03.png)
+![(A − B) ∪ (A − C) 的文氏图。所有阴影区域表示结果。](../../assets/dm/drawings/p1004-orig03.svg)
 
 <a id="b54"></a>
 
@@ -322,7 +448,11 @@
 
 <a id="b55"></a>
 
-<strong>33.</strong> <em>A ⊆ B</em> ≡ ∀<em>x</em>(<em>x</em> ∈ <em>A</em> → <em>x</em> ∈ <em>B</em>) ≡ ∀<em>x</em>(<em>x</em> ∉ <em>B</em> → <em>x</em> ∉ <em>A</em>) ≡ ∀<em>x</em>(<em>x</em> ∈ <span style="text-decoration:overline"><em>B</em></span> → <em>x</em> ∈ <span style="text-decoration:overline"><em>A</em></span>) ≡ <span style="text-decoration:overline"><em>B</em></span> ⊆ <span style="text-decoration:overline"><em>A</em></span>
+<strong>33.</strong>
+
+$$
+A \subseteq B \equiv \forall x(x \in A \to x \in B) \equiv \forall x(x \notin B \to x \notin A) \equiv \forall x(x \in \overline{B} \to x \in\quad \overline{A}) \equiv \overline{B} \subseteq \overline{A}
+$$
 
 [原题](dm-2-2.md#b270)
 
@@ -352,13 +482,39 @@
 
 <a id="b60"></a>
 
-<strong>43.</strong> <strong>a)</strong> <em>A ⊕ A</em> = (<em>A</em> − <em>A</em>) ∪ (<em>A</em> − <em>A</em>) = ∅ ∪ ∅ = ∅ <strong>b)</strong> <em>A ⊕</em> ∅ = (<em>A</em> − ∅) ∪ (∅ − <em>A</em>) = <em>A</em> ∪ ∅ = <em>A</em> <strong>c)</strong> <em>A ⊕ U</em> = $(A-U)\cup(U-A)=\emptyset\cup\overline{A}=\overline{A}$ <strong>d)</strong> $A\oplus\overline{A}=(A-\overline{A)}\cup$ $(\overline{A}-A)$ = $A\cup\overline{A}=U$
+<strong>43.</strong> <strong>a)</strong>
+
+$$
+A \oplus A = (A - A) \cup (A - A) = \emptyset \cup \emptyset = \emptyset
+$$
+
+<strong>b)</strong>
+
+$$
+A \oplus \emptyset = (A - \emptyset ) \cup (\emptyset - A) = A \cup \emptyset = A
+$$
+
+<strong>c)</strong>
+
+$$
+A \oplus U = (A-U)\cup(U-A)=\emptyset\cup\overline{A}=\overline{A}
+$$
+
+<strong>d)</strong>
+
+$$
+A\oplus\overline{A}=(A-\overline{A)}\cup (\overline{A}-A) = A\cup\overline{A}=U
+$$
 
 [原题](dm-2-2.md#b285)
 
 <a id="b61"></a>
 
-<strong>45.</strong> <em>B</em> = ∅
+<strong>45.</strong>
+
+$$
+B = \emptyset
+$$
 
 [原题](dm-2-2.md#b293)
 
@@ -382,25 +538,83 @@
 
 <a id="b65"></a>
 
-<strong>53.</strong> <strong>a)</strong> {1, 2, 3, … <em>, n</em>} <strong>b)</strong> {1}
+<strong>53.</strong> <strong>a)</strong>
+
+$$
+\{ 1, 2, 3, \ldots , n\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 1\}
+$$
 
 [原题](dm-2-2.md#b303)
 
 <a id="b66"></a>
 
-<strong>55.</strong> <strong>a)</strong> <em>A</em><sub><em>n</em></sub> <strong>b)</strong> {0, 1}
+<strong>55.</strong> <strong>a)</strong>
+
+$$
+A_{n}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 0, 1\}
+$$
 
 [原题](dm-2-2.md#b309)
 
 <a id="b67"></a>
 
-<strong>57.</strong> <strong>a)</strong> <strong>Z</strong>, {−1, 0, 1} <strong>b)</strong> <strong>Z</strong> − {0}, ∅ <strong>c)</strong> <strong>R</strong>, \[−1, 1\] <strong>d)</strong> \[1, ∞), ∅
+<strong>57.</strong> <strong>a)</strong>
+
+$$
+\mathbf{Z}, \{ -1, 0, 1\}
+$$
+
+<strong>b)</strong>
+
+$$
+\mathbf{Z} - \{ 0\} , \emptyset
+$$
+
+<strong>c)</strong>
+
+$$
+\mathbf{R}, [-1, 1]
+$$
+
+<strong>d)</strong>
+
+$$
+[1, \infty ), \emptyset
+$$
 
 [原题](dm-2-2.md#b317)
 
 <a id="b68"></a>
 
-<strong>59.</strong> <strong>a)</strong> {1, 2, 3, 4, 7, 8, 9, 10} <strong>b)</strong> {2, 4, 5, 6, 7} <strong>c)</strong> {1, 10}
+<strong>59.</strong> <strong>a)</strong>
+
+$$
+\{ 1, 2, 3, 4, 7, 8, 9, 10\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 2, 4, 5, 6, 7\}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ 1, 10\}
+$$
 
 [原题](dm-2-2.md#b326)
 
@@ -412,19 +626,69 @@
 
 <a id="b70"></a>
 
-<strong>63.</strong> a) 11 1110 0000 0000 0000 0000 0000 ∨ 01 1100 1000 0000 0100 0101 0000 = 11 1110 1000 0000 0100 0101 0000，表示 {<em>a, b, c, d, e, g, p, t, v</em>} b) 11 1110 0000 0000 0000 0000 0000 ∧ 01 1100 1000 0000 0100 0101 0000 = 01 1100 0000 0000 0000 0000 0000，表示 {<em>b, c, d</em>} c) (11 1110 0000 0000 0000 0000 0000 ∨ 00 0110 0110 0001 1000 0110 0110) ∧ (01 1100 1000 0000 0100 0101 0000 ∨ 00 1010 0010 0000 1000 0010 0111) = 11 1110 0110 0001 1000 0110 0110 ∧ 01 1110 1010 0000 1100 0111 0111 = 01 1110 0010 0000 1000 0110 0110，表示 {<em>b, c, d, e, i, o, t, u, x, y</em>} d) 11 1110 0000 0000 0000 0000 0000 ∨ 01 1100 1000 0000 0100 0101 0000 ∨ 00 1010 0010 0000 1000 0010 0111 ∨ 00 0110 0110 0001 1000 0110 0110 = 11 1110 1110 0001 1100 0111 0111，表示 {<em>a,b,c,d,e,g,h,i,n,o,p,t,u,v,x,y,z</em>}
+<strong>63.</strong> a) $11\,1110\,0000\,0000\,0000\,0000\,0000 \lor  01\,1100\,1000\,0000\,0100\,0101\,0000 = 11\,1110\,1000\,0000\,0100\,0101\,0000$，表示 {<em>a, b, c, d, e, g, p, t, v</em>} b) $11\,1110\,0000\,0000\,0000\,0000\,0000 \land  01\,1100\,1000\,0000\,0100\,0101\,0000 = 01\,1100\,0000\,0000\,0000\,0000\,0000$，表示 {<em>b, c, d</em>} c) $(11\,1110\,0000\,0000\,0000\,0000\,0000 \lor  00\,0110\,0110\,0001\,1000\,0110\,0110) \land  (01\,1100\,1000\,0000\,0100\,0101\,0000 \lor  00\,1010\,0010\,0000\,1000\,0010\,0111) = 11\,1110\,0110\,0001\,1000\,0110\,0110 \land  01\,1110\,1010\,0000\,1100\,0111\,0111 = 01\,1110\,0010\,0000\,1000\,0110\,0110$，表示 {<em>b, c, d, e, i, o, t, u, x, y</em>} d) $11\,1110\,0000\,0000\,0000\,0000\,0000 \lor  01\,1100\,1000\,0000\,0100\,0101\,0000 \lor  00\,1010\,0010\,0000\,1000\,0010\,0111 \lor  00\,0110\,0110\,0001\,1000\,0110\,0110 = 11\,1110\,1110\,0001\,1100\,0111\,0111$，表示 {<em>a,b,c,d,e,g,h,i,n,o,p,t,u,v,x,y,z</em>}
 
 [原题](dm-2-2.md#b335)
 
 <a id="b71"></a>
 
-<strong>65.</strong> <strong>a)</strong> {1, 2, 3, {1, 2, 3}} <strong>b)</strong> {∅} <strong>c)</strong> {∅, {∅}} <strong>d)</strong> {∅, {∅}, {∅, {∅}}}
+<strong>65.</strong> <strong>a)</strong>
+
+$$
+\{ 1, 2, 3, \{ 1, 2, 3\} \}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ \emptyset \}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ \emptyset , \{ \emptyset \} \}
+$$
+
+<strong>d)</strong>
+
+$$
+\{ \emptyset , \{ \emptyset \} , \{ \emptyset , \{ \emptyset \} \} \}
+$$
 
 [原题](dm-2-2.md#b342)
 
 <a id="b72"></a>
 
-<strong>67.</strong> <strong>a)</strong> {3 ⋅ <em>a,</em> 3 ⋅ <em>b,</em> 1 ⋅ <em>c,</em> 4 ⋅ <em>d</em>} <strong>b)</strong> {2 ⋅ <em>a,</em> 2 ⋅ <em>b</em>} <strong>c)</strong> {1 ⋅ <em>a,</em> 1 ⋅ <em>c</em>} <strong>d)</strong> {1 ⋅ <em>b,</em> 4 ⋅ <em>d</em>} <strong>e)</strong> {5⋅<em>a,</em> 5⋅<em>b,</em> 1⋅<em>c,</em> 4⋅<em>d</em>}
+<strong>67.</strong> <strong>a)</strong>
+
+$$
+\{ 3 \cdot a, 3 \cdot b, 1 \cdot c, 4 \cdot d\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ 2 \cdot a, 2 \cdot b\}
+$$
+
+<strong>c)</strong>
+
+$$
+\{ 1 \cdot a, 1 \cdot c\}
+$$
+
+<strong>d)</strong>
+
+$$
+\{ 1 \cdot b, 4 \cdot d\}
+$$
+
+<strong>e)</strong>
+
+$$
+\{ 5\cdot a, 5\cdot b, 1\cdot c, 4\cdot d\}
+$$
 
 [原题](dm-2-2.md#b348)
 
@@ -436,19 +700,55 @@
 
 <a id="b74"></a>
 
-<strong>71.</strong> <strong>a)</strong> 0, 1 <strong>b)</strong> 1∕3, 2∕3 <strong>c)</strong> 1, 0 <strong>d)</strong> 1∕6, 5∕6
+<strong>71.</strong> <strong>a)</strong>
+
+$$
+0,1
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{1}{3},\frac{2}{3}
+$$
+
+<strong>c)</strong>
+
+$$
+1,0
+$$
+
+<strong>d)</strong>
+
+$$
+\frac{1}{6},\frac{5}{6}
+$$
 
 [原题](dm-2-2.md#b367)
 
 <a id="b75"></a>
 
-<strong>73.</strong> $\overline{F}=\{0$.4 艾丽斯，0.1 布赖恩，0.6 弗雷德，0.9 奥斯卡，0.5 丽塔}，$\overline{R}=\{0$.6 艾丽斯，0.2 布赖恩，0.8 弗雷德，0.1 奥斯卡，0.3 丽塔}
+<strong>73.</strong>
+
+$$
+\overline{F}=\{\text{0.4 艾丽斯},\text{0.1 布赖恩},\text{0.6 弗雷德},\text{0.9 奥斯卡},\text{0.5 丽塔}\},
+$$
+
+
+
+$$
+\overline{R}=\{\text{0.6 艾丽斯},\text{0.2 布赖恩},\text{0.8 弗雷德},\text{0.1 奥斯卡},\text{0.3 丽塔}\}
+$$
 
 [原题](dm-2-2.md#b378)
 
 <a id="b76"></a>
 
-<strong>75.</strong> $\{0$.4 艾丽斯，0.8 布赖恩，0.2 弗雷德，0.1 奥斯卡，0.5 丽塔$\}$
+<strong>75.</strong>
+
+$$
+\{\text{0.4 艾丽斯},\text{0.8 布赖恩},\text{0.2 弗雷德},\text{0.1 奥斯卡},\text{0.5 丽塔}\}
+$$
 
 [原题](dm-2-2.md#b380)
 
@@ -548,7 +848,29 @@
 
 <a id="b93"></a>
 
-<strong>31.</strong> <strong>a)</strong> <em>f</em> (<em>S</em>) = {0, 1, 3} <strong>b)</strong> <em>f</em> (<em>S</em>) = {0, 1, 3, 5, 8} <strong>c)</strong> <em>f</em> (<em>S</em>) = {0, 8, 16, 40} <strong>d)</strong> <em>f</em> (<em>S</em>) = {1, 12, 33, 65}
+<strong>31.</strong> <strong>a)</strong>
+
+$$
+f (S) = \{ 0, 1, 3\}
+$$
+
+<strong>b)</strong>
+
+$$
+f (S) = \{ 0, 1, 3, 5, 8\}
+$$
+
+<strong>c)</strong>
+
+$$
+f (S) = \{ 0, 8, 16, 40\}
+$$
+
+<strong>d)</strong>
+
+$$
+f (S) = \{ 1, 12, 33, 65\}
+$$
 
 [原题](dm-2-3.md#b301)
 
@@ -576,7 +898,11 @@
 
 <a id="b98"></a>
 
-<strong>39.</strong> ( <em>f</em> + <em>g</em>)(<em>x</em>) = <em>x</em><sup>2</sup> + <em>x</em> + 3, (<em>fg</em>)(<em>x</em>) = <em>x</em><sup>3</sup> + 2<em>x</em><sup>2</sup> + <em>x</em> + 2
+<strong>39.</strong>
+
+$$
+( f + g)(x) = x^{2} + x + 3, (fg)(x) = x^{3} + 2x^{2} + x + 2
+$$
 
 [原题](dm-2-3.md#b321)
 
@@ -594,13 +920,33 @@
 
 <a id="b101"></a>
 
-<strong>45.</strong> <strong>a)</strong> {<em>x</em> ∣ 0 ≤ <em>x &lt;</em> 1} <strong>b)</strong> {<em>x</em> ∣ −1 ≤ <em>x &lt;</em> 2} <strong>c)</strong> ∅
+<strong>45.</strong> <strong>a)</strong>
+
+$$
+\{ x \mid 0 \le x < 1\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ x \mid -1 \le x < 2\}
+$$
+
+<strong>c)</strong>
+
+$$
+\emptyset
+$$
 
 [原题](dm-2-3.md#b334)
 
 <a id="b102"></a>
 
-<strong>47.</strong> $f^{-1}(\overline S)=\{x\in A\mid f(x)\notin S\}=\overline{\{x\in A\mid f(x)\in S\}}$ $=\overline{f^{-1}(S)}$
+<strong>47.</strong>
+
+$$
+f^{-1}(\overline S)=\{x\in A\mid f(x)\notin S\}=\overline{\{x\in A\mid f(x)\in S\}} =\overline{f^{-1}(S)}
+$$
 
 [原题](dm-2-3.md#b341)
 
@@ -638,7 +984,11 @@
 
 <a id="b108"></a>
 
-<strong>59.</strong> ⌈<em>b</em>⌉ − ⌊<em>a</em>⌋ − 1
+<strong>59.</strong>
+
+$$
+\lceil b\rceil - \lfloor a\rfloor - 1
+$$
 
 [原题](dm-2-3.md#b357)
 
@@ -690,7 +1040,11 @@
 
 <a id="b118"></a>
 
-<strong>71.</strong> <em>f</em><sup>−1</sup>(<em>y</em>) = (<em>y</em> − 1)<sup>1∕3</sup>
+<strong>71.</strong>
+
+$$
+f^{-1}(y) = (y - 1)^{\frac{1}{3}}
+$$
 
 [原题](dm-2-3.md#b398)
 
@@ -780,13 +1134,81 @@
 
 <a id="b134"></a>
 
-<strong>15.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub><sub>−1</sub> + 2<em>a</em><sub><em>n</em></sub><sub>−2</sub> + 2<em>n</em> − 9 = −(<em>n</em> − 1) + 2 + 2\[−(<em>n</em> − 2) + 2\] + 2<em>n</em> − 9 = −<em>n</em> +2 = <em>a</em><sub><em>n</em></sub> <strong>b)</strong> <em>a</em><sub><em>n</em></sub><sub>−1</sub> + 2<em>a</em><sub><em>n</em></sub><sub>−2</sub> + 2<em>n</em> − 9 = 5(−1)<sup><em>n</em></sup><sup>−1</sup> − (<em>n</em> − 1) + 2 + 2\[5(−1)<sup><em>n</em></sup><sup>−2</sup> − (<em>n</em> − 2) + 2\] + 2<em>n</em> − 9 = 5(−1)<sup><em>n</em></sup><sup>− 2</sup>(−1 + 2) − <em>n</em> + 2 = <em>a</em><sub><em>n</em></sub> <strong>c)</strong> <em>a</em><sub><em>n</em></sub><sub>−1</sub> + 2<em>a</em><sub><em>n</em></sub><sub>−2</sub> + 2<em>n</em> − 9 = 3(−1)<sup><em>n</em></sup><sup>−1</sup>+2<sup><em>n</em></sup><sup>−1</sup> − (<em>n</em> − 1) + 2 + 2\[3(−1)<sup><em>n</em></sup><sup>−2</sup> + 2<sup><em>n</em></sup><sup>−2</sup> − (<em>n</em> − 2) + 2\] + 2<em>n</em> − 9 = 3(−1)<sup><em>n</em></sup><sup>−2</sup> (−1 + 2) + 2<sup><em>n</em></sup><sup>−2</sup> (2 + 2) − <em>n</em> + 2 = <em>a</em><sub><em>n</em></sub> <strong>d)</strong> <em>a</em><sub><em>n</em></sub><sub>−1</sub> + 2<em>a</em><sub><em>n</em></sub><sub>−2</sub> + 2<em>n</em> − 9 = 7 ⋅ 2<sup><em>n</em></sup><sup>−1</sup> − (<em>n</em> − 1) + 2 + 2\[7 ⋅ 2<sup><em>n</em></sup><sup>−2</sup> − (<em>n</em> − 2) + 2\] + 2<em>n</em> − 9 = 2<sup><em>n</em></sup><sup>−2</sup>(7 ⋅ 2 + 2 ⋅ 7) − <em>n</em> + 2 = <em>a</em><sub><em>n</em></sub>
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+a_{n-1} + 2a_{n-2} + 2n - 9 = -(n - 1) + 2 + 2[-(n - 2) + 2] + 2n - 9 = -n +2 = a_{n}
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n-1} + 2a_{n-2} + 2n - 9 = 5(-1)^{n-1} - (n - 1) + 2 + 2[5(-1)^{n-2} - (n - 2) + 2] + 2n - 9 = 5(-1)^{n- 2}(-1 + 2) - n + 2 = a_{n}
+$$
+
+<strong>c)</strong>
+
+$$
+a_{n-1} + 2a_{n-2} + 2n - 9 = 3(-1)^{n-1}+2^{n-1} - (n - 1) + 2 + 2[3(-1)^{n-2} + 2^{n-2} - (n - 2) + 2] + 2n - 9 = 3(-1)^{n-2}\quad (-1 + 2) + 2^{n-2} (2 + 2) - n + 2 = a_{n}
+$$
+
+<strong>d)</strong>
+
+$$
+a_{n-1} + 2a_{n-2} + 2n - 9 = 7 \cdot 2^{n-1} - (n - 1) + 2 + 2[7 \cdot 2^{n-2} - (n - 2) + 2] + 2n - 9 = 2^{n-2}(7 \cdot 2 + 2 \cdot 7) - n + 2 = a_{n}
+$$
 
 [原题](dm-2-4.md#b264)
 
 <a id="b135"></a>
 
-<strong>17.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = 2 ⋅ 3<sup><em>n</em></sup> <strong>b)</strong> <em>a</em><sub><em>n</em></sub> = 2<em>n</em> + 3 <strong>c)</strong> <em>a</em><sub><em>n</em></sub> = 1 + <em>n</em>(<em>n</em> + 1)∕2 <strong>d)</strong> <em>a</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup> + 4<em>n</em> + 4 <strong>e)</strong> <em>a</em><sub><em>n</em></sub> = 1 <strong>f)</strong> <em>a</em><sub><em>n</em></sub> = (3<sup><em>n</em></sup><sup>+1</sup> − 1)∕2 <strong>g)</strong> <em>a</em><sub><em>n</em></sub> = 5<em>n</em>! <strong>h)</strong> <em>a</em><sub><em>n</em></sub> = 2<sup><em>n</em></sup><em>n</em>!
+<strong>17.</strong> <strong>a)</strong>
+
+$$
+a_{n} = 2 \cdot 3^{n}
+$$
+
+<strong>b)</strong>
+
+$$
+a_{n} = 2n + 3
+$$
+
+<strong>c)</strong>
+
+$$
+a_{n} = 1 + \frac{n(n + 1)}{2}
+$$
+
+<strong>d)</strong>
+
+$$
+a_{n} = n^{2} + 4n + 4
+$$
+
+<strong>e)</strong>
+
+$$
+a_{n} = 1
+$$
+
+<strong>f)</strong>
+
+$$
+a_{n} = \frac{3^{n+1} - 1}{2}
+$$
+
+<strong>g)</strong>
+
+$$
+a_{n} = 5n!
+$$
+
+<strong>h)</strong>
+
+$$
+a_{n} = 2^{n}n!
+$$
 
 [原题](dm-2-4.md#b277)
 
@@ -798,13 +1220,33 @@
 
 <a id="b137"></a>
 
-<strong>21.</strong> <strong>a)</strong> <em>a</em><sub><em>n</em></sub> = <em>n</em> + <em>a</em><sub><em>n</em></sub><sub>−1</sub>, <em>a</em><sub>0</sub> = 0 <strong>b)</strong> <em>a</em><sub>12</sub> = 78 <strong>c)</strong> <em>a</em><sub><em>n</em></sub> = <em>n</em>(<em>n</em> + 1)∕2
+<strong>21.</strong> <strong>a)</strong>
+
+$$
+a_{n} = n + a_{n-1}, a_{0} = 0
+$$
+
+<strong>b)</strong>
+
+$$
+a_{12} = 78
+$$
+
+<strong>c)</strong>
+
+$$
+a_{n} = \frac{n(n + 1)}{2}
+$$
 
 [原题](dm-2-4.md#b297)
 
 <a id="b138"></a>
 
-<strong>23.</strong> <em>B</em>(<em>k</em>) = \[1 + (0.07∕12)\]<em>B</em>(<em>k</em> − 1) − 100，其中 <em>B</em>(0) = 5000
+<strong>23.</strong>
+
+$$
+B(k)=\left[1+\left(\frac{0.07}{12}\right)\right]B(k-1)-100,\quad\text{其中 }B(0)=5000
+$$
 
 [原题](dm-2-4.md#b305)
 
@@ -840,13 +1282,27 @@
 
 <a id="b144"></a>
 
-<strong>35.</strong> $\sum^{n}_{j=1}(a_{j}-a_{j-1})=a_{n}-a_{0}$
+<strong>35.</strong>
+
+$$
+\sum^{n}_{j=1}(a_{j}-a_{j-1})=a_{n}-a_{0}
+$$
 
 [原题](dm-2-4.md#b359)
 
 <a id="b145"></a>
 
-<strong>37.</strong> <strong>a)</strong> <em>n</em><sup>2</sup> <strong>b)</strong> <em>n</em>(<em>n</em> + 1)∕2
+<strong>37.</strong> <strong>a)</strong>
+
+$$
+n^{2}
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{n(n + 1)}{2}
+$$
 
 [原题](dm-2-4.md#b361)
 
@@ -1044,7 +1500,11 @@ $$
 
 <a id="b179"></a>
 
-<strong>5.</strong> $\begin{bmatrix}9/5&-6/5\\-1/5&4/5\end{bmatrix}$
+<strong>5.</strong>
+
+$$
+\begin{bmatrix}\frac{9}{5}&-\frac{6}{5}\\-\frac{1}{5}&\frac{4}{5}\end{bmatrix}
+$$
 
 [原题](dm-2-6.md#b103)
 
@@ -1056,7 +1516,11 @@ $$
 
 <a id="b181"></a>
 
-<strong>9.</strong> <strong>A</strong> + (<strong>B</strong> + <strong>C</strong>) = $\left[a_{ij}+(b_{ij}+c_{ij})\right]=\left[(a_{ij}+b_{ij})+c_{ij}\right]=(\mathbf A+\mathbf B)+\mathbf C$
+<strong>9.</strong>
+
+$$
+\mathbf{A} + (\mathbf{B} + \mathbf{C}) = \left[a_{ij}+(b_{ij}+c_{ij})\right]=\left[(a_{ij}+b_{ij})+c_{ij}\right]=(\mathbf A+\mathbf B)+\mathbf C
+$$
 
 [原题](dm-2-6.md#b110)
 
@@ -1068,13 +1532,21 @@ $$
 
 <a id="b183"></a>
 
-<strong>13.</strong> $\mathbf A(\mathbf B\mathbf C)=\left[\sum\nolimits_q a_{iq}\left(\sum\nolimits_r b_{qr}c_{rl}\right)\right]=\left[\sum\nolimits_q\sum\nolimits_r a_{iq}b_{qr}c_{rl}\right]=$ $\left[\sum\nolimits_r\sum\nolimits_q a_{iq}b_{qr}c_{rl}\right]=\left[\sum\nolimits_r\left(\sum\nolimits_q a_{iq}b_{qr}\right)c_{rl}\right]=(\mathbf A\mathbf B)\mathbf C$
+<strong>13.</strong>
+
+$$
+\mathbf A(\mathbf B\mathbf C)=\left[\sum\nolimits_q a_{iq}\left(\sum\nolimits_r b_{qr}c_{rl}\right)\right]=\left[\sum\nolimits_q\sum\nolimits_r a_{iq}b_{qr}c_{rl}\right]= \left[\sum\nolimits_r\sum\nolimits_q a_{iq}b_{qr}c_{rl}\right]=\left[\sum\nolimits_r\left(\sum\nolimits_q a_{iq}b_{qr}\right)c_{rl}\right]=(\mathbf A\mathbf B)\mathbf C
+$$
 
 [原题](dm-2-6.md#b122)
 
 <a id="b184"></a>
 
-<strong>15.</strong> $\mathbf{A}^n=\begin{bmatrix}1&n\\0&1\end{bmatrix}$
+<strong>15.</strong>
+
+$$
+\mathbf{A}^n=\begin{bmatrix}1&n\\0&1\end{bmatrix}
+$$
 
 [原题](dm-2-6.md#b124)
 
@@ -1086,7 +1558,13 @@ $$
 
 <a id="b186"></a>
 
-<strong>19.</strong> 因为 $\begin{bmatrix}a&b\\c&d\end{bmatrix}\begin{bmatrix}d&-b\\-c&a\end{bmatrix}=\begin{bmatrix}ad-bc&0\\0&ad-bc\end{bmatrix}=$ $(ad-bc)\mathbf{I}_2=\begin{bmatrix}d&-b\\-c&a\end{bmatrix}\begin{bmatrix}a&b\\c&d\end{bmatrix}$，所以结论成立。
+<strong>19.</strong> 因为
+
+$$
+\begin{bmatrix}a&b\\c&d\end{bmatrix}\begin{bmatrix}d&-b\\-c&a\end{bmatrix}=\begin{bmatrix}ad-bc&0\\0&ad-bc\end{bmatrix}=(ad-bc)\mathbf{I}_2=\begin{bmatrix}d&-b\\-c&a\end{bmatrix}\begin{bmatrix}a&b\\c&d\end{bmatrix},
+$$
+
+所以结论成立。
 
 [原题](dm-2-6.md#b136)
 
@@ -1104,7 +1582,11 @@ $$
 
 <a id="b189"></a>
 
-<strong>25.</strong> <em>x</em><sub>1</sub> = 1, <em>x</em><sub>2</sub> = −1, <em>x</em><sub>3</sub> = −2
+<strong>25.</strong>
+
+$$
+x_{1} = 1, x_{2} = -1, x_{3} = -2
+$$
 
 [原题](dm-2-6.md#b154)
 
@@ -1134,19 +1616,43 @@ $$
 
 <a id="b194"></a>
 
-<strong>31.</strong> <strong>a)</strong> <strong>A</strong>∨<strong>B</strong> = \[<em>a</em><sub><em>ij</em></sub> ∨ <em>b</em><sub><em>ij</em></sub>\] = \[<em>b</em><sub><em>ij</em></sub> ∨<em>a</em><sub><em>ij</em></sub>\] = <strong>B</strong> ∨ <strong>A</strong> <strong>b)</strong> <strong>A</strong> ∧ <strong>B</strong> = \[<em>a</em><sub><em>ij</em></sub> ∧ <em>b</em><sub><em>ij</em></sub>\] = \[<em>b</em><sub><em>ij</em></sub> ∧ <em>a</em><sub><em>ij</em></sub>\] = <strong>B</strong> ∧ <strong>A</strong>
+<strong>31.</strong> <strong>a)</strong>
+
+$$
+\mathbf{A}\lor \mathbf{B} = [a_{ij} \lor b_{ij}] = [b_{ij} \lor a_{ij}] = \mathbf{B} \lor \mathbf{A}
+$$
+
+<strong>b)</strong>
+
+$$
+\mathbf{A} \land \mathbf{B} = [a_{ij} \land b_{ij}] = [b_{ij} \land a_{ij}] = \mathbf{B} \land \mathbf{A}
+$$
 
 [原题](dm-2-6.md#b181)
 
 <a id="b195"></a>
 
-<strong>33.</strong> <strong>a)</strong> <strong>A</strong> ∨ (<strong>B</strong> ∧ <strong>C</strong>) = \[<em>a</em><sub><em>ij</em></sub>\] ∨ \[<em>b</em><sub><em>ij</em></sub> ∧ <em>c</em><sub><em>ij</em></sub>\] = \[<em>a</em><sub><em>ij</em></sub> ∨ (<em>b</em><sub><em>ij</em></sub> ∧ <em>c</em><sub><em>ij</em></sub>)\] = \[(<em>a</em><sub><em>ij</em></sub> ∨ <em>b</em><sub><em>ij</em></sub>) ∧ (<em>a</em><sub><em>ij</em></sub>∨<em>c</em><sub><em>ij</em></sub>)\] = \[<em>a</em><sub><em>ij</em></sub>∨<em>b</em><sub><em>ij</em></sub>\] ∧\[<em>a</em><sub><em>ij</em></sub>∨<em>c</em><sub><em>ij</em></sub>\] = (<strong>A</strong>∨<strong>B</strong>)∧(<strong>A</strong>∨<strong>C</strong>) <strong>b)</strong> <strong>A</strong>∧(<strong>B</strong>∨ <strong>C</strong>) = \[<em>a</em><sub><em>ij</em></sub>\]∧\[<em>b</em><sub><em>ij</em></sub> ∨<em>c</em><sub><em>ij</em></sub>\] = \[<em>a</em><sub><em>ij</em></sub> ∧(<em>b</em><sub><em>ij</em></sub> ∨<em>c</em><sub><em>ij</em></sub>)\] = \[(<em>a</em><sub><em>ij</em></sub> ∧<em>b</em><sub><em>ij</em></sub>)∨(<em>a</em><sub><em>ij</em></sub> ∧<em>c</em><sub><em>ij</em></sub>)\] = \[<em>a</em><sub><em>ij</em></sub> ∧ <em>b</em><sub><em>ij</em></sub>\] ∨ \[<em>a</em><sub><em>ij</em></sub> ∧ <em>c</em><sub><em>ij</em></sub>\] = (<strong>A</strong> ∧ <strong>B</strong>) ∨ (<strong>A</strong> ∧ <strong>C</strong>)
+<strong>33.</strong> <strong>a)</strong>
+
+$$
+\mathbf{A} \lor (\mathbf{B} \land \mathbf{C}) = [a_{ij}] \lor [b_{ij} \land c_{ij}] = [a_{ij} \lor (b_{ij} \land c_{ij})] = [(a_{ij} \lor b_{ij}) \land (a_{ij}\lor c_{ij})] = [a_{ij}\lor b_{ij}] \land [a_{ij}\lor c_{ij}] = (\mathbf{A}\lor \mathbf{B})\land (\mathbf{A}\lor \mathbf{C})
+$$
+
+<strong>b)</strong>
+
+$$
+\mathbf{A}\land (\mathbf{B}\lor \mathbf{C}) = [a_{ij}]\land [b_{ij} \lor c_{ij}] = [a_{ij} \land (b_{ij} \lor c_{ij})] = [(a_{ij} \land b_{ij})\lor (a_{ij} \land c_{ij})] = [a_{ij} \land b_{ij}] \lor [a_{ij} \land c_{ij}] = (\mathbf{A} \land \mathbf{B}) \lor (\mathbf{A} \land \mathbf{C})
+$$
 
 [原题](dm-2-6.md#b187)
 
 <a id="b196"></a>
 
-<strong>35.</strong> <strong>A</strong> ⊙ (<strong>B</strong> ⊙ <strong>C</strong>) = $\left[\bigvee\nolimits_q a_{iq}\land\left(\bigvee\nolimits_r(b_{qr}\land c_{rl})\right)\right]=\left[\bigvee\nolimits_q\bigvee\nolimits_r(a_{iq}\land b_{qr}\land c_{rl})\right]=$ $\left[\bigvee\nolimits_r\bigvee\nolimits_q(a_{iq}\land b_{qr}\land c_{rl})\right]=\left[\bigvee\nolimits_r\left(\bigvee\nolimits_q(a_{iq}\land b_{qr})\right)\land c_{rl}\right]=$ (<strong>A</strong> ⊙ <strong>B</strong>) ⊙ <strong>C</strong>
+<strong>35.</strong>
+
+$$
+\mathbf{A} \odot (\mathbf{B} \odot \mathbf{C}) = \left[\bigvee\nolimits_q a_{iq}\land\left(\bigvee\nolimits_r(b_{qr}\land c_{rl})\right)\right]=\left[\bigvee\nolimits_q\bigvee\nolimits_r(a_{iq}\land b_{qr}\land c_{rl})\right]= \left[\bigvee\nolimits_r\bigvee\nolimits_q(a_{iq}\land b_{qr}\land c_{rl})\right]=\left[\bigvee\nolimits_r\left(\bigvee\nolimits_q(a_{iq}\land b_{qr})\right)\land c_{rl}\right]= (\mathbf{A} \odot \mathbf{B}) \odot \mathbf{C}
+$$
 
 [原题](dm-2-6.md#b191)
 
@@ -1156,7 +1662,35 @@ $$
 
 <a id="b198"></a>
 
-<strong>1.</strong> <strong>a)</strong> $\overline{A}$ <strong>b)</strong> <em>A</em> ∩ <em>B</em> <strong>c)</strong> <em>A</em> − <em>B</em> <strong>d)</strong> $\overline{A}\cap\overline{B}$ <strong>e)</strong> <em>A ⊕ B</em>
+<strong>1.</strong> <strong>a)</strong>
+
+$$
+\overline{A}
+$$
+
+<strong>b)</strong>
+
+$$
+A \cap B
+$$
+
+<strong>c)</strong>
+
+$$
+A - B
+$$
+
+<strong>d)</strong>
+
+$$
+\overline{A}\cap\overline{B}
+$$
+
+<strong>e)</strong>
+
+$$
+A \oplus B
+$$
 
 [原题](dm-2-review.md#b106)
 
@@ -1168,7 +1702,11 @@ $$
 
 <a id="b200"></a>
 
-<strong>5.</strong> $A-(A-B)=A-(A\cap\overline B)=A\cap\overline{(A\cap\overline B)}=A\cap$ $(\overline A\cup B)=(A\cap\overline A)\cup(A\cap B)=\varnothing\cup(A\cap B)=A\cap B$
+<strong>5.</strong>
+
+$$
+A-(A-B)=A-(A\cap\overline B)=A\cap\overline{(A\cap\overline B)}=A\cap (\overline A\cup B)=(A\cap\overline A)\cup(A\cap B)=\varnothing\cup(A\cap B)=A\cap B
+$$
 
 [原题](dm-2-review.md#b119)
 
@@ -1186,7 +1724,17 @@ $$
 
 <a id="b203"></a>
 
-<strong>11.</strong> <strong>a)</strong> |∅| ≤ |<em>A</em> ∩ <em>B</em>| ≤ |<em>A</em>| ≤ |<em>A</em> ∪ <em>B</em>| ≤ |<em>U</em>| <strong>b)</strong> |∅| ≤ |<em>A</em> − <em>B</em>| ≤ |<em>A ⊕ B</em>| ≤ |<em>A</em> ∪ <em>B</em>| ≤ |<em>A</em>| + |<em>B</em>|
+<strong>11.</strong> <strong>a)</strong>
+
+$$
+|\emptyset | \le |A \cap B| \le |A| \le |A \cup B| \le |U|
+$$
+
+<strong>b)</strong>
+
+$$
+|\emptyset | \le |A - B| \le |A \oplus B| \le |A \cup B| \le |A| + |B|
+$$
 
 [原题](dm-2-review.md#b125)
 
@@ -1268,17 +1816,25 @@ $$
 
 <a id="b216"></a>
 
-<strong>37.</strong> $\mathbf{A}^{4n}=\begin{bmatrix}1&0\\0&1\end{bmatrix},\quad\mathbf{A}^{4n+1}=\begin{bmatrix}0&1\\-1&0\end{bmatrix}$ <em>,</em>
+<strong>37.</strong>
+
+$$
+\mathbf{A}^{4n}=\begin{bmatrix}1&0\\0&1\end{bmatrix},\quad\mathbf{A}^{4n+1}=\begin{bmatrix}0&1\\-1&0\end{bmatrix},
+$$
 
 [原题](dm-2-review.md#b167)
 
 <a id="b217"></a>
 
-当 <em>n</em> ≥ 0 时，$\mathbf A^{4n+2}=\begin{bmatrix}-1&0\\0&-1\end{bmatrix},\ \mathbf A^{4n+3}=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$
+当 <em>n</em> ≥ 0 时，
+
+$$
+\mathbf A^{4n+2}=\begin{bmatrix}-1&0\\0&-1\end{bmatrix},\ \mathbf A^{4n+3}=\begin{bmatrix}0&-1\\1&0\end{bmatrix}
+$$
 
 <a id="b218"></a>
 
-<strong>39.</strong> 假设 $\mathbf{A}=\begin{bmatrix}a&b\\c&d\end{bmatrix}$。令 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1009-in06" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.571em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.571em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.571em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.571em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。由于 <strong>AB</strong> = <strong>BA</strong>，可得 <em>c</em> = 0 和 <em>a</em> = <em>d</em>。令 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="p1009-in07" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:right;padding:0.249em 0.571em 0.249em 0.065em"><mn>0</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.571em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:right;padding:0.249em 0.571em 0.249em 0.065em"><mn>1</mn></mtd><mtd style="text-align:right;padding:0.249em 0.065em 0.249em 0.571em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。由于 <strong>AB</strong> = <strong>BA</strong>，可得 <em>b</em> = 0。因此，$\mathbf{A}=\begin{bmatrix}a&0\\0&a\end{bmatrix}=a\mathbf{I}.$
+<strong>39.</strong> 假设 $\mathbf{A}=\begin{bmatrix}a&b\\c&d\end{bmatrix}$。令 $\mathbf{B}=\begin{bmatrix}0&1\\0&0\end{bmatrix}$。由于 <strong>AB</strong> = <strong>BA</strong>，可得 <em>c</em> = 0 和 <em>a</em> = <em>d</em>。令 $\mathbf{B}=\begin{bmatrix}0&0\\1&0\end{bmatrix}$。由于 <strong>AB</strong> = <strong>BA</strong>，可得 <em>b</em> = 0。因此，$\mathbf{A}=\begin{bmatrix}a&0\\0&a\end{bmatrix}=a\mathbf{I}.$
 
 [原题](dm-2-review.md#b170)
 

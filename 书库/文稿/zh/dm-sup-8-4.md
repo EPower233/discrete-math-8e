@@ -122,7 +122,7 @@ $$
 
 <a id="b25"></a>
 
-<strong>d)</strong> 已知 <math><msup><mi>x</mi><mn>2</mn></msup><mo>/</mo><mo stretchy="false">(</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">−</mo><mi>x</mi><msup><mo stretchy="false">)</mo><mn>3</mn></msup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msup><mi>x</mi><mn>2</mn></msup><msubsup><mo>∑</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn></mrow><mo>∞</mo></msubsup></math> <math><mi>C</mi><mo stretchy="false">(</mo><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo stretchy="false">)</mo><msup><mi>x</mi><mi>n</mi></msup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mo>∑</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn></mrow><mo>∞</mo></msubsup></math> <math><mi>C</mi><mo stretchy="false">(</mo><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo stretchy="false">)</mo><msup><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>2</mn></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mo>∑</mo><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">=</mo><mn>2</mn></mrow><mo>∞</mo></msubsup><mi>C</mi><mo stretchy="false">(</mo><mi>n</mi><mo>,</mo><mn>2</mn><mo stretchy="false">)</mo><msup><mi>x</mi><mi>n</mi></msup></math>。因此，当 n ≥ 2 时有 a<sub>n</sub> = C(n, 2) = n(n− 1)/2，另有 a<sub>0</sub> = a<sub>1</sub> = 0.（事实上，由于 C(0, 2) = C(1, 2) = 0，无须单独说明 n &lt; 2 的情形。）
+<strong>d)</strong> 已知 $x^{2}/(1-x)^{3}$ $=x^{2}\sum_{n=0}^{\infty}$ $C(n+2,2)x^{n}$ $=\sum_{n=0}^{\infty}$ $C(n+2,2)x^{n+2}$ $=\sum_{n=2}^{\infty}C(n,2)x^{n}$。因此，当 n ≥ 2 时有 a<sub>n</sub> = C(n, 2) = n(n− 1)/2，另有 a<sub>0</sub> = a<sub>1</sub> = 0.（事实上，由于 C(0, 2) = C(1, 2) = 0，无须单独说明 n &lt; 2 的情形。）
 
 <a id="b26"></a>
 
@@ -180,7 +180,9 @@ $$
 
 <a id="b38"></a>
 
-x<sup>7</sup>(1 + x<sup>2</sup> + x<sup>3</sup>)(1 + x)(1 + x + x<sup>2</sup> + x<sup>3</sup> + · · · ) ,
+$$
+x^{7}(1 + x^{2} + x^{3})(1 + x)(1 + x + x^{2} + x^{3} + \cdot \cdot \cdot ) ,
+$$
 
 <a id="b39"></a>
 
@@ -298,7 +300,9 @@ $$
 
 <a id="b62"></a>
 
-(x<sup>3</sup> + x<sup>4</sup> + x<sup>5</sup> + · · · )(x + x<sup>2</sup> + x<sup>3</sup> + x<sup>4</sup> + x<sup>5</sup>)(1 + x + x<sup>2</sup> + x<sup>3</sup> + x<sup>4</sup>)(x + x<sup>2</sup> + x<sup>3</sup> + · · · )
+$$
+(x^{3} + x^{4} + x^{5} + \cdot \cdot \cdot )(x + x^{2} + x^{3} + x^{4} + x^{5})(1 + x + x^{2} + x^{3} + x^{4})(x + x^{2} + x^{3} + \cdot \cdot \cdot )
+$$
 
 <a id="b63"></a>
 
@@ -327,7 +331,7 @@ $$
 <a id="b68"></a>
 
 $$
-\begin{aligned}&(1+x^2+x^4+x^6+\cdots)(1+x^7+x^{14}+x^{21}+\cdots)(1+x^{13}+x^{26}+x^{39}+\cdots)(1+x^{32}+x^{64}+x^{96}+\cdots)\\&\qquad=1/\big((1-x^2)(1-x^7)(1-x^{13})(1-x^{32})\big)\\&\qquad=1+x^2+x^4+x^6+x^7+x^8+x^9+x^{10}+x^{11}+x^{12}+2x^{13}+\cdots+12x^{49}+\cdots.\end{aligned}
+\begin{aligned}&(1+x^2+x^4+x^6+\cdots)(1+x^7+x^{14}+x^{21}+\cdots)(1+x^{13}+x^{26}+x^{39}+\cdots)(1+x^{32}+x^{64}+x^{96}+\cdots)\\&\qquad=\frac{1}{(1-x^2)(1-x^7)(1-x^{13})(1-x^{32})}\\&\qquad=1+x^2+x^4+x^6+x^7+x^8+x^9+x^{10}+x^{11}+x^{12}+2x^{13}+\cdots+12x^{49}+\cdots.\end{aligned}
 $$
 
 <a id="b69"></a>
@@ -341,7 +345,7 @@ x<sup>r</sup> 的系数就是在不考虑顺序时，往信封上贴邮票凑出
 <a id="b71"></a>
 
 $$
-\begin{aligned}\sum_{n=0}^{\infty}\left(x^2+x^7+x^{13}+x^{32}\right)^n&=1/\big(1-(x^2+x^7+x^{13}+x^{32})\big)\\&=1+x^2+x^4+x^6+x^7+x^8+2x^9+x^{10}+3x^{11}+x^{12}+5x^{13}+\cdots+3901x^{49}+\cdots.\end{aligned}
+\begin{aligned}\sum_{n=0}^{\infty}\left(x^2+x^7+x^{13}+x^{32}\right)^n&=\frac{1}{1-(x^2+x^7+x^{13}+x^{32})}\\&=1+x^2+x^4+x^6+x^7+x^8+2x^9+x^{10}+3x^{11}+x^{12}+5x^{13}+\cdots+3901x^{49}+\cdots.\end{aligned}
 $$
 
 <a id="b72"></a>
@@ -426,7 +430,9 @@ $$
 
 <a id="b89"></a>
 
-a<sub>0</sub>x + a<sub>1</sub>x<sup>2</sup> + a<sub>2</sub>x<sup>3</sup> + · · · = x(a<sub>0</sub> + a<sub>1</sub>x + a<sub>2</sub>x<sup>2</sup> + · · · ) = xG(x) .
+$$
+a_{0}x + a_{1}x^{2} + a_{2}x^{3} + \cdot \cdot \cdot = x(a_{0} + a_{1}x + a_{2}x^{2} + \cdot \cdot \cdot ) = xG(x) .
+$$
 
 <a id="b90"></a>
 
@@ -505,7 +511,7 @@ $$
 <a id="b105"></a>
 
 $$
-G(x)=\frac{-8/9}{1+x}+\frac{38/9}{1-2x}+\frac{2/3}{(1-2x)^2}=\sum_{k=0}^{\infty}\left(-\frac89(-1)^k+\frac{38}9\cdot2^k+\frac23(k+1)2^k\right)x^k
+G(x)=\frac{-\frac{8}{9}}{1+x}+\frac{\frac{38}{9}}{1-2x}+\frac{\frac{2}{3}}{(1-2x)^2}=\sum_{k=0}^{\infty}\left(-\frac89(-1)^k+\frac{38}9\cdot2^k+\frac23(k+1)2^k\right)x^k
 $$
 
 <a id="b106"></a>
@@ -551,7 +557,7 @@ $$
 <a id="b114"></a>
 
 $$
-G(x)=\frac{16/5}{1-4x}+\frac{-3/2}{1-x}+\frac{31/20}{1+x}+\frac{67/4}{1-3x}=\sum_{k=0}^{\infty}\left(\frac{16}5\cdot4^k-\frac32+\frac{31}{20}(-1)^k+\frac{67}4\cdot3^k\right)x^k
+G(x)=\frac{\frac{16}{5}}{1-4x}+\frac{-\frac{3}{2}}{1-x}+\frac{\frac{31}{20}}{1+x}+\frac{\frac{67}{4}}{1-3x}=\sum_{k=0}^{\infty}\left(\frac{16}5\cdot4^k-\frac32+\frac{31}{20}(-1)^k+\frac{67}4\cdot3^k\right)x^k
 $$
 
 <a id="b115"></a>
@@ -573,7 +579,7 @@ rsolve({a(k)=2*a(k-1)+3*a(k-2)+4^k+6,a(0)=20,a(1)=60},a(k));
 <a id="b118"></a>
 
 $$
-\begin{aligned}\binom{-1/2}{n}&=\frac{(-1/2)(-3/2)(-5/2)\cdots(-(2n-1)/2)}{n!}\\&=(-1)^n\frac{1\cdot3\cdot5\cdots(2n-1)}{2^n\,n!}\\&=(-1)^n\frac{1\cdot3\cdot5\cdots(2n-1)}{2^n\,n!}\cdot\frac{2\cdot4\cdot6\cdot(2n)}{2^n\,n!}\\&=(-1)^n\frac{(2n)!}{n!\,n!\,4^n}\\&=(-1)^n\binom{2n}{n}\frac1{4^n}=\binom{2n}{n}\frac1{(-4)^n}\end{aligned}
+\begin{aligned}\binom{-\frac{1}{2}}{n}&=\frac{\left(-\frac{1}{2}\right)\left(-\frac{3}{2}\right)\left(-\frac{5}{2}\right)\cdots\left(-\frac{2n-1}{2}\right)}{n!}\\&=(-1)^n\frac{1\cdot3\cdot5\cdots(2n-1)}{2^n\,n!}\\&=(-1)^n\frac{1\cdot3\cdot5\cdots(2n-1)}{2^n\,n!}\cdot\frac{2\cdot4\cdot6\cdot(2n)}{2^n\,n!}\\&=(-1)^n\frac{(2n)!}{n!\,n!\,4^n}\\&=(-1)^n\binom{2n}{n}\frac1{4^n}=\binom{2n}{n}\frac1{(-4)^n}\end{aligned}
 $$
 
 > 校注　第 42 题 (a) 第三行的偶数乘积漏了省略号，应为 2 · 4 · 6 ··· (2n) = 2ⁿn!，这样乘入的分数才等于 1。
@@ -585,7 +591,7 @@ $$
 <a id="b120"></a>
 
 $$
-(1-4x)^{-1/2}=\sum_{n=0}^{\infty}\binom{-1/2}{n}(-4x)^n=\sum_{n=0}^{\infty}\frac{\binom{2n}{n}}{(-4)^n}(-4x)^n=\sum_{n=0}^{\infty}\binom{2n}{n}x^n.
+(1-4x)^{-\frac{1}{2}}=\sum_{n=0}^{\infty}\binom{-\frac{1}{2}}{n}(-4x)^n=\sum_{n=0}^{\infty}\frac{\binom{2n}{n}}{(-4)^n}(-4x)^n=\sum_{n=0}^{\infty}\binom{2n}{n}x^n.
 $$
 
 <a id="b121"></a>
@@ -668,11 +674,19 @@ $$
 
 <a id="b136"></a>
 
-<strong>a)</strong> $\displaystyle\sum _{n=0}^\infty \frac{(-2)^n}{n!}x^n=2\sum _{n=0}^\infty \frac1{n!}(-2x)^n=e^{-2x}$
+<strong>a)</strong>
+
+$$
+\sum _{n=0}^\infty \frac{(-2)^n}{n!}x^n=2\sum _{n=0}^\infty \frac1{n!}(-2x)^n=e^{-2x}
+$$
 
 <a id="b137"></a>
 
-<strong>b)</strong> $\displaystyle\sum _{n=0}^\infty \frac{-1}{n!}x^n=-\sum _{n=0}^\infty \frac1{n!}x^n=-e^x$
+<strong>b)</strong>
+
+$$
+\sum _{n=0}^\infty \frac{-1}{n!}x^n=-\sum _{n=0}^\infty \frac1{n!}x^n=-e^x
+$$
 
 <a id="b138"></a>
 
@@ -714,7 +728,11 @@ $$
 
 <a id="b146"></a>
 
-因此 $\displaystyle \sum _{n=0}^\infty \frac1{(n+1)(n+2)}\cdot \frac{x^n}{n!}=(e^x-x-1)/x^2$。
+因此
+
+$$
+\sum _{n=0}^\infty \frac1{(n+1)(n+2)}\cdot \frac{x^n}{n!}=\frac{e^x-x-1}{x^2}.
+$$
 
 <a id="b147"></a>
 
@@ -884,7 +902,7 @@ $$
 <a id="b181"></a>
 
 $$
-A(x)=\frac14+\frac{1/2}{1-2x}+\frac{1/4}{1-4x},
+A(x)=\frac14+\frac{\frac{1}{2}}{1-2x}+\frac{\frac{1}{4}}{1-4x},
 $$
 
 <a id="b182"></a>

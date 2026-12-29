@@ -2,31 +2,57 @@
 
 原版第 7 页 · [English](../en/dm-sup-test-2-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-2-1-q.md#b0)
+
 <a id="b0"></a>
 
-<strong>1.</strong> (a) {a, e, h, k}
+<strong>1.</strong> (a)
+
+$$
+\{ a, e, h, k\}
+$$
 
 [原题](dm-sup-test-2-1-q.md#b0)
 
 <a id="b1"></a>
 
-(b) {a, e}
+(b)
+
+$$
+\{ a, e\}
+$$
 
 <a id="b2"></a>
 
-(c) {a, c, e, h, i, k, m}
+(c)
+
+$$
+\{ a, c, e, h, i, k, m\}
+$$
 
 <a id="b3"></a>
 
-(d) {a, b, c, d, e, h, i, k, l, m}
+(d)
+
+$$
+\{ a, b, c, d, e, h, i, k, l, m\}
+$$
 
 <a id="b4"></a>
 
-(e) {c}
+(e)
+
+$$
+\{ c\}
+$$
 
 <a id="b5"></a>
 
-(f) A − {b, d, h, k, l} = {a, c, e}
+(f)
+
+$$
+A - \{ b, d, h, k, l\} = \{ a, c, e\}
+$$
 
 <a id="b6"></a>
 
@@ -54,16 +80,18 @@
 
 <a id="b10"></a>
 
-<strong>6.</strong> 有 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="19-007-003" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:italic">A</mi><mi mathvariant="normal" style="font-weight:bold;font-style:italic">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>7</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>13</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>8</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>13</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math> 和 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="19-007-004" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:italic">B</mi><mi mathvariant="normal" style="font-weight:bold;font-style:italic">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>11</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.342em 0.330em 0.747em"><mn>4</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>7</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>18</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。显然 <strong>AB</strong> ≠ <strong>BA</strong>，因为它们连大小都不相同。
+<strong>6.</strong> 有 $\boldsymbol{A}\boldsymbol{B}=\begin{bmatrix}7&13\\8&13\end{bmatrix}$ 和 $\boldsymbol{B}\boldsymbol{A}=\begin{bmatrix}1&4&11\\0&1&4\\2&7&18\end{bmatrix}$。显然 <strong>AB</strong> ≠ <strong>BA</strong>，因为它们连大小都不相同。
 
 [原题](dm-sup-test-2-1-q.md#b11)
 
 <a id="b11"></a>
 
-<strong>7.</strong> <strong>A</strong> 与 <strong>B</strong> 的并为 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="19-007-006" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。<strong>A</strong> 与 <strong>B</strong> 的交为 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="19-007-007" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。<strong>A</strong> 与 <strong>B</strong> 的布尔积为
+<strong>7.</strong> <strong>A</strong> 与 <strong>B</strong> 的并为 $\begin{bmatrix}1&1&1\\0&1&1\\1&1&0\end{bmatrix}$。<strong>A</strong> 与 <strong>B</strong> 的交为 $\begin{bmatrix}0&0&0\\0&1&1\\1&0&0\end{bmatrix}$。<strong>A</strong> 与 <strong>B</strong> 的布尔积为
 
 [原题](dm-sup-test-2-1-q.md#b12)
 
 <a id="b12"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="dm-test-2-1-7-product" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>.
+$$
+{\begin{bmatrix}1&1&0\\1&1&1\\0&1&1\end{bmatrix}}.
+$$

@@ -2,6 +2,8 @@
 
 原版第 93–97 页 · [中文](../zh/dm-sup-bank-11-q.md) · [目录](../目录.md)
 
+[教材](dm-11-intro.md#b0) · [题库答案](dm-sup-bank-11-a.md#b0)
+
 <a id="b0"></a>
 
 In questions 1–26 fill in the blanks.

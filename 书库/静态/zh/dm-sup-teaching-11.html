@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 11 章 · 树 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-teaching-11.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-teaching-11"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-teaching-11">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/dm-sup-teaching-11.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2><a href="dm-sup-teaching.html">教学建议</a></h2><a href="dm-sup-teaching-1.html">第 1 章 · 基础知识——逻辑与证明</a>
+<a href="dm-sup-teaching-2.html">第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a>
+<a href="dm-sup-teaching-3.html">第 3 章 · 算法</a>
+<a href="dm-sup-teaching-4.html">第 4 章 · 数论与密码学</a>
+<a href="dm-sup-teaching-5.html">第 5 章 · 归纳与递归</a>
+<a href="dm-sup-teaching-6.html">第 6 章 · 计数</a>
+<a href="dm-sup-teaching-7.html">第 7 章 · 离散概率</a>
+<a href="dm-sup-teaching-8.html">第 8 章 · 高级计数技巧</a>
+<a href="dm-sup-teaching-9.html">第 9 章 · 关系</a>
+<a href="dm-sup-teaching-10.html">第 10 章 · 图</a>
+<a href="dm-sup-teaching-11.html" aria-current="page">第 11 章 · 树</a>
+<a href="dm-sup-teaching-12.html">第 12 章 · 布尔代数</a>
+<a href="dm-sup-teaching-13.html">第 13 章 · 计算建模</a>
+<a href="dm-sup-teaching-a.html">附录</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b2">11.1 树的基本概念</a>
+<a class="depth-h3" href="#b8">11.2 树的应用</a>
+<a class="depth-h3" href="#b16">11.3 树的遍历</a>
+<a class="depth-h3" href="#b21">11.4 生成树</a>
+<a class="depth-h3" href="#b26">11.5 最小生成树</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-teaching-11">← 返回交互阅读版</a>
+<div class="meta">教学建议 · 原版第 34–37 页</div>
+<h1>第 11 章 · 树</h1>
+<nav class="related"><a href="dm-11-intro.html#b0">教材 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">【概述】树的应用极为广泛。在计算机科学的各个领域，人们广泛使用树来构造数据结构、进行编码、研究形式语言，以及进行查找和排序。本章介绍描述树所用的术语、树的基本性质及其若干重要应用。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell"><a href="dm-11-1.html">第 11.1 节</a>介绍基本术语，并建立树中不同类型的顶点数与边数之间的关系。<a href="dm-11-2.html">第 11.2 节</a>介绍树在决策问题、编码、二分查找和博弈研究中的应用。<a href="dm-11-3.html">第 11.3 节</a>介绍树的遍历算法，编译器对表达式求值时会广泛使用这些算法。<a href="dm-11-4.html">第 11.4 节</a>讨论构造生成树的各种方法，如广度优先搜索和回溯法，并给出用回溯法解决各种问题的实例。最后，<a href="dm-11-5.html">第 11.5 节</a>给出构造最小生成树的算法。我建议所有课程都讲授<a href="dm-11-1.html">第 11.1 节</a>，其他各节可根据兴趣和时间选讲。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b1" lang="en">English</a></div>
+<div class="row k-h3" id="b2" data-a="teaching-section11-1"><h3 class="cell">11.1 树的基本概念</h3><a class="pair" href="../en/dm-sup-teaching-11.html#b2" lang="en">English</a><nav class="related"><a href="dm-11-1.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b3"><p class="cell">【目标】介绍树的概念和基本术语，并建立树中各类顶点数与边数之间的关系。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">【预备知识】第 1–3 章和第 4.1、4.3、5.1–5.4、6.1、10.1–10.4 节。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">【教学建议】本节给出了大量术语，不过几乎所有术语都不言自明。先定义无根树，再定义有根树，并说明如何任选一个顶点作为根，将无根树变为有根树。要向学生展示如何通过给每个内部顶点的孩子排序，为有根树增加结构。这里适合告诉学生，在二叉树的许多应用中，除了根之外，每个顶点都明确指定为右孩子或左孩子（讨论二叉搜索树时会用到这一点）。讲解一两个用树建模的实例，例如例 5、6、7 和 8 中讨论的那些例子，它们涉及化学、商业和计算机科学。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">严格 <span class="math">m</span> 叉树的顶点数、内部顶点数和叶子数之间的关系很简单。说明如何用等式 <span class="math">n = mi + 1</span> 和 <span class="math">n = l + i</span> 将 <span class="math">n, l</span> 和 <span class="math">i</span> 中的任意一个用其余两个表示出来。学生有时觉得这些等式应用起来有困难。仔细讲解例 9 会有帮助，该例讨论这些等式在连锁信问题中的一种应用，讲解时要强调如何建立模型。务必讲解定理 5 和推论 1，研究排序算法的复杂度时会用到它们。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">【练习】我推荐练习 11–13，这些题要求确定具有指定顶点数的互不同构的有根树有多少棵。要解决这个问题，需要综合运用不同的概念，如有根树的定义、同构的概念以及不变量的作用。练习 48 给出了有 <span class="math">n</span> 个顶点的二叉树中叶子平均深度的大 Ω 估计，本章后面用树研究排序的复杂度时会用到这个结果。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b7" lang="en">English</a></div>
+<div class="row k-h3" id="b8" data-a="teaching-section11-2"><h3 class="cell">11.2 树的应用</h3><a class="pair" href="../en/dm-sup-teaching-11.html#b8" lang="en">English</a><nav class="related"><a href="dm-11-2.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b9"><p class="cell">【目标】介绍树的几种应用，包括二叉搜索树、决策树、前缀码和博弈树。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">【预备知识】<a href="dm-11-1.html">第 11.1 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">【教学建议】本节介绍树的四种应用。首先是二叉搜索树。结合正文中那样的例子，讲解在二叉搜索树中查找和添加元素的算法。讲解该算法的复杂度分析，并指出已有一些平衡二叉搜索树的方法能使该算法尽可能高效。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">这里引入决策树。例 3 展示如何用决策树找出一枚假币，能让学生初步了解这类树的用法。我们还说明如何用决策树研究排序算法的复杂度，并给出基于两两比较的排序算法在最坏情况和平均情况下的复杂度的大 Ω 估计。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">接下来，介绍用二叉树表示前缀码的方法。由于学生有时难以理解前缀码的概念，要仔细讲解定义和例子。我们介绍用来生成最优前缀码的哈夫曼编码，这是一项关键的数据压缩技术。例 5 说明如何使用这个算法。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">最后，说明如何用树研究博弈。我们介绍极小极大策略，并说明如何用博弈树分析尼姆博弈和井字棋。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">【练习】练习 6–10 讨论如何从一组硬币中找出一枚假币，其中可能事先并不知道假币比真币轻还是重。练习 13–18 研究使用有序二叉树的锦标赛排序。练习 26 说明，对同一组符号和频率，处理相同权值的方式不同，可能得到不同的哈夫曼编码。练习 27 要求根据英语字母在典型英语文本中的出现频率为这些字母构造哈夫曼编码。练习 31 建立斐波那契数与哈夫曼编码之间的联系。练习 33–43 用博弈树研究尼姆博弈和井字棋。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b15" lang="en">English</a></div>
+<div class="row k-h3" id="b16" data-a="teaching-section11-3"><h3 class="cell">11.3 树的遍历</h3><a class="pair" href="../en/dm-sup-teaching-11.html#b16" lang="en">English</a><nav class="related"><a href="dm-11-3.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b17"><p class="cell">【目标】介绍树的遍历算法以及前缀和后缀记法。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">【预备知识】第 1–3 章和第 5.1–5.4、11.1–11.2 节。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell">【教学建议】树的遍历在计算机科学中应用广泛。本节给出了不同的遍历算法。首先，我建议像例 2、3 和 4 那样，根据递归定义直接执行这些遍历算法。然后讲解如何绕树画一条曲线，再按经过各顶点的次数列出顶点，从而快速完成这些遍历（见图 9）。展示如何构造表达式树。定义通过遍历这棵表达式树得到的表达式的中缀、前缀和后缀形式。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">【练习】练习 26–27 要求证明用后缀记法和前缀记法表示的表达式是定义良好的。练习 30 前的说明引入了用前缀记法表示的合式公式，练习 30–31 对其加以研究。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b20" lang="en">English</a></div>
+<div class="row k-h3" id="b21" data-a="teaching-section11-4"><h3 class="cell">11.4 生成树</h3><a class="pair" href="../en/dm-sup-teaching-11.html#b21" lang="en">English</a><nav class="related"><a href="dm-11-4.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b22"><p class="cell">【目标】介绍生成树的概念，给出构造生成树的算法，并说明如何用回溯法解决问题。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">【预备知识】第 1–3 章和第 5.1–5.4、11.1–11.2 节。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">【教学建议】像例 1 那样说明一个简单图可能有许多不同的生成树。展示如何通过删去构成回路的边得到生成树。然后向学生展示如何用广度优先搜索和深度优先搜索构造生成树。定义用深度优先搜索构造的生成树所对应的树边和回边的概念，例 4 对这些概念作了说明。举例说明如何用回溯法这一重要的算法设计范式解决问题，例如给图着色、在棋盘上放置 <span class="math">n</span> 个皇后使它们互不攻击，以及找出元素之和为指定值的子集中的各个元素，分别见例 6、7 和 8。介绍有向图中深度优先搜索的概念，并介绍网络爬虫对深度优先搜索和广度优先搜索的应用（例 10）。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">【练习】练习 30 给出了回溯法的另一项应用，即走迷宫。练习 31–33 引入生成森林。可以考虑讲解有根生成树，这个概念在练习 57–59 中引入。练习 51 介绍如何相对于用深度优先搜索构造的生成树，对有向图的边进行分类。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b25" lang="en">English</a></div>
+<div class="row k-h3" id="b26" data-a="teaching-section11-5"><h3 class="cell">11.5 最小生成树</h3><a class="pair" href="../en/dm-sup-teaching-11.html#b26" lang="en">English</a><nav class="related"><a href="dm-11-5.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b27"><p class="cell">【目标】研究最小生成树，并设计构造最小生成树的算法。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b27" lang="en">English</a></div>
+<div class="row k-p" id="b28"><p class="cell">【预备知识】<a href="dm-11-4.html">第 11.4 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">【教学建议】许多应用都需要构造最小生成树，因此构造最小生成树的算法得到了广泛研究。这里介绍其中最著名的两种算法，即普里姆算法和克鲁斯卡尔算法。两种算法都讲一遍很有好处，可以说明同一个问题有不同的解法。证明普里姆算法能产生一棵生成树的过程相当精妙，讲解时请放慢速度。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b29" lang="en">English</a></div>
+<div class="row k-p" id="b30"><p class="cell">【练习】练习 11–15 讨论最大生成树。逐步推演适用于最大生成树的克鲁斯卡尔算法和普里姆算法的变体，有助于学生理解这些算法。不妨让学生跟随练习 24–31 的安排，逐步构造索林算法。这是为并行处理而设计的算法的一个例子。练习 34 前的说明介绍了构造最小生成树的反向删除算法（由克鲁斯卡尔发明），练习 34 和 35 围绕这一算法展开。</p><a class="pair" href="../en/dm-sup-teaching-11.html#b30" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-teaching-10.html" rel="prev"><small>← 上一节</small>第 10 章 · 图</a><a href="dm-sup-teaching-12.html" rel="next"><small>下一节 →</small>第 12 章 · 布尔代数</a></nav>
+<footer><a href="../index.html#dm-sup-teaching-11">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

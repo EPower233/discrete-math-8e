@@ -2,6 +2,8 @@
 
 原版第 13 页 · [English](../en/dm-sup-test-3-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-3-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) 先比较序列 a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub> 中的第一个和第二个整数，将变量 firstmax 的值设为其中较大者，变量 secondmax 的值设为较小者。对序列中其后的每个整数 a<sub>i</sub>，其中 i = 3, 4, . . . , n，先将它与 firstmax 比较。若 a<sub>i</sub> &gt; firstmax，则执行赋值 secondmax := firstmax 和 firstmax := a<sub>i</sub>。否则，将 a<sub>i</sub> 与 secondmax 比较，若 a<sub>i</sub> &gt; secondmax，则执行赋值 secondmax := a<sub>i</sub>。过程结束时，secondmax 的值就是序列中第二大的整数。

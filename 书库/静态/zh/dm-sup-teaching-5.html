@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 5 章 · 归纳与递归 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-teaching-5.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-teaching-5"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-teaching-5">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/dm-sup-teaching-5.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2><a href="dm-sup-teaching.html">教学建议</a></h2><a href="dm-sup-teaching-1.html">第 1 章 · 基础知识——逻辑与证明</a>
+<a href="dm-sup-teaching-2.html">第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a>
+<a href="dm-sup-teaching-3.html">第 3 章 · 算法</a>
+<a href="dm-sup-teaching-4.html">第 4 章 · 数论与密码学</a>
+<a href="dm-sup-teaching-5.html" aria-current="page">第 5 章 · 归纳与递归</a>
+<a href="dm-sup-teaching-6.html">第 6 章 · 计数</a>
+<a href="dm-sup-teaching-7.html">第 7 章 · 离散概率</a>
+<a href="dm-sup-teaching-8.html">第 8 章 · 高级计数技巧</a>
+<a href="dm-sup-teaching-9.html">第 9 章 · 关系</a>
+<a href="dm-sup-teaching-10.html">第 10 章 · 图</a>
+<a href="dm-sup-teaching-11.html">第 11 章 · 树</a>
+<a href="dm-sup-teaching-12.html">第 12 章 · 布尔代数</a>
+<a href="dm-sup-teaching-13.html">第 13 章 · 计算建模</a>
+<a href="dm-sup-teaching-a.html">附录</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b1">5.1 数学归纳法</a>
+<a class="depth-h3" href="#b9">5.2 强归纳法与良序性</a>
+<a class="depth-h3" href="#b16">5.3 递归定义与结构归纳法</a>
+<a class="depth-h3" href="#b24">5.4 递归算法</a>
+<a class="depth-h3" href="#b32">5.5 程序的正确性</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-teaching-5">← 返回交互阅读版</a>
+<div class="meta">教学建议 · 原版第 15–18 页</div>
+<h1>第 5 章 · 归纳与递归</h1>
+<nav class="related"><a href="dm-5-intro.html#b0">教材 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">【概述】本章专门讨论归纳和递归这两个相互关联的核心概念。<a href="dm-5-1.html">第 5.1 节</a>说明如何用数学归纳法证明各种定理。<a href="dm-5-2.html">第 5.2 节</a>研究强归纳法（有时称为第二数学归纳法），并说明如何在证明中运用正整数集的良序性。<a href="dm-5-3.html">第 5.3 节</a>讨论函数、序列和集合的递归定义，还介绍结构归纳法的概念。这种方法用于证明关于递归定义的集合的结论。<a href="dm-5-4.html">第 5.4 节</a>讨论递归算法，并举例说明如何证明这类算法的正确性。最后，<a href="dm-5-5.html">第 5.5 节</a>通过讨论程序正确性，把计算机程序和证明这两个重要概念联系起来。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b0" lang="en">English</a></div>
+<div class="row k-h3" id="b1" data-a="teaching-section5-1"><h3 class="cell">5.1 数学归纳法</h3><a class="pair" href="../en/dm-sup-teaching-5.html#b1" lang="en">English</a><nav class="related"><a href="dm-5-1.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b2"><p class="cell">【目标】解释如何运用数学归纳法构造各种定理的证明。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b2" lang="en">English</a></div>
+<div class="row k-p" id="b3"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>和<a href="dm-2-intro.html">第 2 章</a>，以及第 4.1–4.3 节。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">【教学建议】数学归纳法可能是本书最重要的课题。用爬一架无限长的梯子来说明数学归纳法，大多数学生都很容易理解。也可以提到推倒一列无限长的多米诺骨牌的情景，让学生从另一个角度理解数学归纳法。仔细讲解数学归纳法证明的各个步骤。解释为什么基础步骤可以从任意一个整数开始。把数学归纳法的证明按一定的结构组织起来，有助于学生理解。首先写出要证明的命题 <span class="math">P(n)</span>。接着完成基础步骤 <span class="math">P(n<sub>0</sub>)</span>，务必明确指出归纳从哪个整数 <span class="math">n<sub>0</sub></span> 开始。然后完成归纳步骤，一开始就要明确说明目标是证明全称量化命题 <span class="math">∀k(P(k) → P(k + 1))</span> 为真。（在写出这一量化命题之前，先把 <span class="math">P(k)</span> 和 <span class="math">P(k + 1)</span> 都写出来会有帮助。）学生有时认为归纳证明是循环论证。务必让他们明白为什么并非如此。指出基础步骤往往是空证明或平凡证明。您不妨介绍本节末尾给出的数学归纳法证明模板。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">告诉学生，数学归纳法不能用来发现公式或提出定理，却可以用来证明公式或定理的正确性。可以顺着课文开头的说明和例 2 的思路来强调这一点。这个例子先说明如何根据最小的几种情形所提供的证据，猜测前 <span class="math">n</span> 个正奇数的求和公式。然后再用数学归纳法证明这个猜想是正确的。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">应让学生看到多种不同类型的定理的归纳证明。例 1–4 说明如何用数学归纳法证明求和公式。向学生演示如何用数学归纳法证明不等式，见例 5–7。令人意外的是，学生常常不知道如何利用归纳假设中的不等式，证明对下一个整数成立的相应不等式。举例说明如何证明有关整除性的结论（见例 8 和例 9）、如何证明有关集合的结论（例 10 用数学归纳法证明有 <span class="math">n</span> 个元素的集合有 <span class="math">2<sup>n</sup></span> 个子集），以及如何证明集合恒等式（见例 11）。例 12 说明如何用数学归纳法证明关于算法的一个有趣结论，即<a href="dm-3-1.html">第 3.1 节</a>给出的安排报告时间的贪心算法总能产生最优安排。例 13 展示了如何在不寻常的情境中用数学归纳法证明一个出人意料的结果。例 14 是数学归纳法的一个格外吸引人的应用，说明如何用数学归纳法证明某些棋盘可以用直角三格板铺满。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">回到正整数集的公理（见<a href="dm-app-1.html">附录 1</a>），解释数学归纳法为什么是一种有效的证明方法。您大概会想讲一讲那一小节关于貌似运用数学归纳法的证明中所犯错误的内容。我强烈建议讲授例 15，它展示了一个这样的错误证明。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b7" lang="en">English</a></div>
+<div class="row k-p" id="b8"><p class="cell">【练习】让学生练习用数学归纳法证明各种结论。练习 3–17 要求证明求和公式，练习 18–29 要求证明不等式，练习 31–37 要求证明有关整除性的结论，练习 38–46 要求证明有关集合的结论。其中练习 38–44 要求证明集合恒等式，练习 45–46 要求证明集合中具有指定大小的子集有一定的数目。练习 49–51 要求学生找出错误的数学归纳法证明中的问题。我建议从练习 52–55、60–65、68 和 72–73 中选一道或多道布置给学生，这些题展示了如何用数学归纳法证明多种多样的结论。练习 69–71 引入了传闲话问题，可以用数学归纳法证明有关这个问题的一项关键结论（见练习 70）。不妨布置练习 74，它介绍了加强归纳假设这一重要思想。练习 85 说明了为什么可以从任意整数开始归纳证明。您可以布置这道题，让学生练习证明不同形式的数学归纳法是等价的。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b8" lang="en">English</a></div>
+<div class="row k-h3" id="b9" data-a="teaching-section5-2"><h3 class="cell">5.2 强归纳法与良序性</h3><a class="pair" href="../en/dm-sup-teaching-5.html#b9" lang="en">English</a><nav class="related"><a href="dm-5-2.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b10"><p class="cell">【目标】讲解如何用强归纳法和良序原理构造各种定理的证明。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>、<a href="dm-2-intro.html">第 2 章</a>和第 4.1、4.3、5.1 节。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">【教学建议】向学生展示如何用强归纳法证明定理。讲解强归纳法的典型例子，即例 2 中每个正整数都是素数乘积的证明。（由于把整数 1 的情形作为基础步骤会让学生难以理解，所以例中以整数 2 的情形作为基础步骤。可以考虑解释为什么也能用整数 1 的情形作为基础步骤，此时素数的乘积是空积。）例 3 很好地说明了如何用强归纳法证明有关尼姆博弈的一个变体的结论。例 4 展示如何用两种方法证明同一个结论，一种使用数学归纳原理，另一种使用强归纳法。我建议介绍计算几何的一些概念，并说明在定理 1 的证明中如何使用强归纳法。该定理表明每个简单多边形都能进行三角剖分。（还可以考虑讨论定理 1 的证明中用到的一个引理，即每个简单多边形都有一条内部对角线。这个引理的证明之难出人意料。）</p><a class="pair" href="../en/dm-sup-teaching-5.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">介绍良序原理，并说明如何直接用它证明例 6 中那样的结论。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">【练习】布置多种练习，让学生用强归纳法证明各种结论。练习 1 和 2 是强归纳法的简单应用。练习 3–8 要求用强归纳法证明，利用某些面额可以凑出所有足够大的金额。练习 9 要求用强归纳法证明 2 的平方根是无理数。练习 10 讨论把一条巧克力掰成若干小块的问题，是强归纳法一个特别引人入胜的应用。练习 14–16 要求用强归纳法证明有关博弈中获胜走法的结论，练习 17–20 要求用强归纳法证明计算几何中的结论。练习 22–23 说明如何将强化归纳命题的技巧与强归纳法结合起来，同样是为了证明计算几何中的一些结论。练习 24 要求学生用强归纳法证明<a href="dm-3-1.html">第 3.1 节</a>练习中介绍的延迟接受算法对求婚者是最优的。练习 29、30 和 32 要求学生找出强归纳法证明中的错误。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b14" lang="en">English</a></div>
+<div class="row k-p" id="b15"><p class="cell">练习 36 用良序原理证明，两个正整数的最大公因数可以写成这两个整数的线性组合。练习 39 提出一个涉及良序原理的、颇具挑战性的悖论。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b15" lang="en">English</a></div>
+<div class="row k-h3" id="b16" data-a="teaching-section5-3"><h3 class="cell">5.3 递归定义与结构归纳法</h3><a class="pair" href="../en/dm-sup-teaching-5.html#b16" lang="en">English</a><nav class="related"><a href="dm-5-3.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b17"><p class="cell">【目标】说明如何递归地定义函数、序列和集合，以及如何用包括结构归纳法在内的各种归纳法证明这些对象的性质。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>、<a href="dm-2-intro.html">第 2 章</a>和第 4.1、4.3、5.1、5.2 节。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell">【教学建议】讲清楚为什么根据数学归纳法可知，递归定义的函数和序列是定义良好的。通过例 4 证明给出欧几里得算法复杂度的拉梅定理。这个定理是计算复杂度方面的一项早期成果，比现代学者开始关注这一课题早了一个世纪。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b19" lang="en">English</a></div>
+<div class="row k-p" id="b20"><p class="cell">介绍如何递归地定义集合和结构，并用例 5 加以说明。解释如何递归地定义串的集合，并讲解例 7，其中说明了如何递归地定义串的长度。讲解例 8 或例 9，它们说明如何定义合式公式。还可以讲解如何定义有根树的集合、扩充二叉树的集合和严格二叉树的集合（定义 3–5），进一步说明集合的递归定义的重要性。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b20" lang="en">English</a></div>
+<div class="row k-p" id="b21"><p class="cell">介绍结构归纳法，并举例说明如何用它证明有关递归定义的集合的结论。结构归纳法证明的好例子有例 11，其中证明了一个有关合式公式的结论，例 12，其中证明两个串连接后的长度等于这两个串的长度之和，以及定理 2，其中证明了一个有关严格二叉树的结论。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">本节最后介绍数学归纳法的一种推广形式，并举例说明如何用广义归纳法证明一个有关非负整数有序对的结论（例 13）。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">【练习】布置一些有关斐波那契数的练习（见练习 12–19）。若要布置一些富有挑战性的练习，可让学生研究一个整数的划分数（见练习 49）或阿克曼函数（见练习 50–57）。练习 23、24、25、30、31 和 33 要求给出集合和串的递归定义，练习 42 要求递归定义所有 0 比 1 多的比特串组成的集合。有关结构归纳法的练习，见练习 34、35、38、45 和 46。练习 47 和 48 涉及广义归纳法。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b23" lang="en">English</a></div>
+<div class="row k-h3" id="b24" data-a="teaching-section5-4"><h3 class="cell">5.4 递归算法</h3><a class="pair" href="../en/dm-sup-teaching-5.html#b24" lang="en">English</a><nav class="related"><a href="dm-5-4.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b25"><p class="cell">【目标】介绍递归算法的概念，构造一些算法的递归版本，并说明如何证明递归算法的正确性。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b25" lang="en">English</a></div>
+<div class="row k-p" id="b26"><p class="cell">【预备知识】第 1–3 章和第 4.1、4.3、5.1–5.3 节。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b26" lang="en">English</a></div>
+<div class="row k-p" id="b27"><p class="cell">【教学建议】递归算法的概念极其重要，但学生很难掌握。学生可能已在计算机科学课程中学过这个专题，所以这里着重讨论递归与一些已学算法之间的联系，并比较使用递归和迭代时的复杂度。选讲例 1–6 中的若干例子，它们给出了多种递归算法，分别用于计算阶乘、实数的幂、模幂和最大公因数，以及进行线性查找和二分查找。务必讲解例 4，其中给出了一种高效的模幂运算递归算法。学生会乐于看到该算法计算某个具体值的执行过程。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b27" lang="en">English</a></div>
+<div class="row k-p" id="b28"><p class="cell">证明递归算法的正确性是强归纳法的一项重要应用。为介绍这项应用，讲解例 7 和例 8，前者展示如何证明一个简单的递归算法正确，后者证明例 4 中给出的高效模幂运算递归算法正确。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">花些时间讲解迭代算法和递归算法的区别。然后比较计算斐波那契数的迭代方法和递归方法的异同，由此说明递归的效率有时比迭代低得多。一旦理解了递归算法的概念，描述递归算法可能很简单，但实际计算却可能极为费力。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b29" lang="en">English</a></div>
+<div class="row k-p" id="b30"><p class="cell">务必介绍归并排序算法，如果时间允许，还可以讲解如何估计它的计算复杂度（定理 1）。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b30" lang="en">English</a></div>
+<div class="row k-p" id="b31"><p class="cell">【练习】练习 1–6 要求跟踪递归算法在给定输入值下的执行过程。若学生难以理解递归算法的工作原理，可以考虑布置这些练习。练习 7–15、17、23 和 24 要求学生自行设计递归算法。务必从练习 18–22 中选取若干题，这些题要求学生证明递归算法的正确性。练习 29–31 让学生有机会针对一个与斐波那契数列类似的序列，具体探讨递归和迭代的取舍问题。练习 37–38 要求给出求一个串的逆串和 <span class="math">i</span> 次幂的递归算法，练习 39–40 要求学生证明这些算法正确。练习 50–55 介绍并研究快速排序。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b31" lang="en">English</a></div>
+<div class="row k-h3" id="b32" data-a="teaching-section5-5"><h3 class="cell">5.5 程序的正确性</h3><a class="pair" href="../en/dm-sup-teaching-5.html#b32" lang="en">English</a><nav class="related"><a href="dm-5-5.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b33"><p class="cell">【目标】介绍程序正确性的概念，并展示如何证明程序正确。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b33" lang="en">English</a></div>
+<div class="row k-p" id="b34"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>、<a href="dm-2-intro.html">第 2 章</a>和第 3.1、5.1–5.4 节。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b34" lang="en">English</a></div>
+<div class="row k-p" id="b35"><p class="cell">【教学建议】将算法与证明联系起来，能让那些对计算机科学感兴趣却轻视证明价值的学生体会到数学推理为何重要。本节介绍一种基于前置断言和后置断言概念的程序正确性证明方法，并给出一些用于证明程序正确的基本推理规则。例子虽然简单，却说明了这一专题的主要思想。我们引入循环不变式的概念，并在例 4 中用数学归纳法展示如何验证循环不变式。在例 5 中，我们说明如何综合运用各种推理规则验证程序的正确性。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b35" lang="en">English</a></div>
+<div class="row k-p" id="b36"><p class="cell">【练习】练习 1–4 要求证明一些简单程序的正确性。练习 5 要求学生为含有一个或多个 else <span class="math">. . .</span> if 子句的条件语句设计一条推理规则，练习 6 要求用这条推理规则验证一个程序。练习 7 要求学生用循环不变式验证一个程序的正确性。</p><a class="pair" href="../en/dm-sup-teaching-5.html#b36" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-teaching-4.html" rel="prev"><small>← 上一节</small>第 4 章 · 数论与密码学</a><a href="dm-sup-teaching-6.html" rel="next"><small>下一节 →</small>第 6 章 · 计数</a></nav>
+<footer><a href="../index.html#dm-sup-teaching-5">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

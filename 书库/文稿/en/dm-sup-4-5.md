@@ -80,7 +80,11 @@ for i := 1 to n
 
 <a id="b13"></a>
 
-<strong>a)</strong> Q + 1 + 2 + 2 + 3 + 1 + 3 + 9 + 7 + 8 ≡ 4 (mod 9) ⇒ Q ≡ 4 (mod 9) ⇒ Q = 4
+<strong>a)</strong>
+
+$$
+Q + 1 + 2 + 2 + 3 + 1 + 3 + 9 + 7 + 8 \equiv 4 (\mathrm{mod}\,9) \Rightarrow Q \equiv 4 (\mathrm{mod}\,9) \Rightarrow Q = 4
+$$
 
 <a id="b14"></a>
 
@@ -92,7 +96,11 @@ for i := 1 to n
 
 <a id="b16"></a>
 
-<strong>d)</strong> 2 + 1 + 3 + 2 + 7 + 9 + 0 + 3 + 2 + Q ≡ 1 (mod 9) ⇒ Q + 2 ≡ 1 (mod 9) ⇒ Q ≡ 8 (mod 9) ⇒ Q = 8
+<strong>d)</strong>
+
+$$
+2 + 1 + 3 + 2 + 7 + 9 + 0 + 3 + 2 + Q \equiv 1 (\mathrm{mod}\,9) \Rightarrow Q + 2 \equiv 1 (\mathrm{mod}\,9) \Rightarrow Q \equiv 8 (\mathrm{mod}\,9) \Rightarrow Q = 8
+$$
 
 <a id="b17"></a>
 
@@ -108,19 +116,35 @@ for i := 1 to n
 
 <a id="b19"></a>
 
-<strong>a)</strong> 3 · 7 + 3 + 3 · 2 + 3 + 3 · 2 + 1 + 3 · 8 + 4 + 3 · 4 + 3 + 3 · 4 + x<sub>12</sub> ≡ 0 (mod 10) ⇒ x<sub>12</sub> = 5
+<strong>a)</strong>
+
+$$
+3 \cdot 7 + 3 + 3 \cdot 2 + 3 + 3 \cdot 2 + 1 + 3 \cdot 8 + 4 + 3 \cdot 4 + 3 + 3 \cdot 4 + x_{12} \equiv 0 (\mathrm{mod}\,10) \Rightarrow x_{12} = 5
+$$
 
 <a id="b20"></a>
 
-<strong>b)</strong> 3 · 6 + 3 + 3 · 6 + 2 + 3 · 3 + 9 + 3 · 9 + 1 + 3 · 3 + 4 + 3 · 6 + x<sub>12</sub> ≡ 0 (mod 10) ⇒ x<sub>12</sub> = 2
+<strong>b)</strong>
+
+$$
+3 \cdot 6 + 3 + 3 \cdot 6 + 2 + 3 \cdot 3 + 9 + 3 \cdot 9 + 1 + 3 \cdot 3 + 4 + 3 \cdot 6 + x_{12} \equiv 0 (\mathrm{mod}\,10) \Rightarrow x_{12} = 2
+$$
 
 <a id="b21"></a>
 
-<strong>c)</strong> 3 · 0 + 4 + 3 · 5 + 8 + 3 · 7 + 3 + 3 · 2 + 0 + 3 · 7 + 2 + 3 · 0 + x<sub>12</sub> ≡ 0 (mod 10) ⇒ x<sub>12</sub> = 0
+<strong>c)</strong>
+
+$$
+3 \cdot 0 + 4 + 3 \cdot 5 + 8 + 3 \cdot 7 + 3 + 3 \cdot 2 + 0 + 3 \cdot 7 + 2 + 3 \cdot 0 + x_{12} \equiv 0 (\mathrm{mod}\,10) \Rightarrow x_{12} = 0
+$$
 
 <a id="b22"></a>
 
-<strong>d)</strong> 3 · 9 + 3 + 3 · 7 + 6 + 3 · 4 + 3 + 3 · 2 + 3 + 3 · 3 + 4 + 3 · 1 + x<sub>12</sub> ≡ 0 (mod 10) ⇒ x<sub>12</sub> = 3
+<strong>d)</strong>
+
+$$
+3 \cdot 9 + 3 + 3 \cdot 7 + 6 + 3 \cdot 4 + 3 + 3 \cdot 2 + 3 + 3 \cdot 3 + 4 + 3 \cdot 1 + x_{12} \equiv 0 (\mathrm{mod}\,10) \Rightarrow x_{12} = 3
+$$
 
 <a id="b23"></a>
 
@@ -136,11 +160,31 @@ for i := 1 to n
 
 <a id="b25"></a>
 
-<strong>a)</strong> 10237424413392 <strong>mod</strong> 7 = 1 <strong>b)</strong> 00032781811234 <strong>mod</strong> 7 = 4
+<strong>a)</strong>
+
+$$
+10237424413392 \bmod  7 = 1
+$$
+
+<strong>b)</strong>
+
+$$
+00032781811234 \bmod  7 = 4
+$$
 
 <a id="b26"></a>
 
-<strong>c)</strong> 00611232134231 <strong>mod</strong> 7 = 5 <strong>d)</strong> 00193222543435 <strong>mod</strong> 7 = 5
+<strong>c)</strong>
+
+$$
+00611232134231 \bmod  7 = 5
+$$
+
+<strong>d)</strong>
+
+$$
+00193222543435 \bmod  7 = 5
+$$
 
 <a id="b27"></a>
 
@@ -156,7 +200,11 @@ for i := 1 to n
 
 <a id="b29"></a>
 
-<strong>a)</strong> 3 · 1 + 4 · 5 + 5 · 7 + 6 · 0 + 7 · 8 + 8 · 6 + 9 · 8 <strong>mod</strong> 11 = 3
+<strong>a)</strong>
+
+$$
+3 \cdot 1 + 4 \cdot 5 + 5 \cdot 7 + 6 \cdot 0 + 7 \cdot 8 + 8 \cdot 6 + 9 \cdot 8 \bmod  11 = 3
+$$
 
 <a id="b30"></a>
 
@@ -164,11 +212,19 @@ for i := 1 to n
 
 <a id="b31"></a>
 
-<strong>c)</strong> 3 · 1 + 4 · 0 + 5 · 8 + 6 · 9 + 7 · 7 + 8 · 0 + 9 · 8 <strong>mod</strong> 11 = 9
+<strong>c)</strong>
+
+$$
+3 \cdot 1 + 4 \cdot 0 + 5 \cdot 8 + 6 \cdot 9 + 7 \cdot 7 + 8 \cdot 0 + 9 \cdot 8 \bmod  11 = 9
+$$
 
 <a id="b32"></a>
 
-<strong>d)</strong> 3 · 1 + 4 · 3 + 5 · 8 + 6 · 3 + 7 · 8 + 8 · 1 + 9 · 1 <strong>mod</strong> 11 = 3
+<strong>d)</strong>
+
+$$
+3 \cdot 1 + 4 \cdot 3 + 5 \cdot 8 + 6 \cdot 3 + 7 \cdot 8 + 8 \cdot 1 + 9 \cdot 1 \bmod  11 = 3
+$$
 
 <a id="b33"></a>
 

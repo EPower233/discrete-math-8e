@@ -2,6 +2,8 @@
 
 原版第 48 页 · [中文](../zh/dm-sup-test-12-2-q.md) · [目录](../目录.md)
 
+[教材](dm-12-intro.md#b0) · [整卷答案](dm-sup-test-12-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Prove or disprove that x + x y + x y z = x whenever x, y, and z are Boolean variables.

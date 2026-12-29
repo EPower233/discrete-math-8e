@@ -10,7 +10,33 @@
 
 <a id="b1"></a>
 
-1<sup>3</sup> + 3<sup>3</sup> + · · · + (2n + 1)<sup>3</sup> + (2n + 3)<sup>3</sup> = (n + 1)<sup>2</sup>(2n<sup>2</sup> + 4n + 1) + (2n + 3)<sup>3</sup><br>= 2n<sup>4</sup> + 8n<sup>3</sup> + 11n<sup>2</sup> + 6n + 1 + 8n<sup>3</sup> + 36n<sup>2</sup> + 54n + 27<br>= 2n<sup>4</sup> + 16n<sup>3</sup> + 47n<sup>2</sup> + 60n + 28<br>= (n + 2)<sup>2</sup>(2n<sup>2</sup> + 8n + 7)<br>= (n + 2)<sup>2</sup>(2(n + 1)<sup>2</sup> + 4(n + 1) + 1) .
+$$
+1^{3} + 3^{3} + \cdot \cdot \cdot + (2n + 1)^{3} + (2n + 3)^{3} = (n + 1)^{2}(2n^{2} + 4n + 1) + (2n + 3)^{3}
+$$
+
+
+
+$$
+= 2n^{4} + 8n^{3} + 11n^{2} + 6n + 1 + 8n^{3} + 36n^{2} + 54n + 27
+$$
+
+
+
+$$
+= 2n^{4} + 16n^{3} + 47n^{2} + 60n + 28
+$$
+
+
+
+$$
+= (n + 2)^{2}(2n^{2} + 8n + 7)
+$$
+
+
+
+$$
+= (n + 2)^{2}(2(n + 1)^{2} + 4(n + 1) + 1) .
+$$
 
 <a id="b2"></a>
 
@@ -156,7 +182,7 @@ $$
 <a id="b28"></a>
 
 $$
-\cos x=\frac{\cos x\sin(x/2)}{\sin(x/2)}.
+\cos x=\frac{\cos x\sin\left(\frac{x}{2}\right)}{\sin\left(\frac{x}{2}\right)}.
 $$
 
 <a id="b29"></a>
@@ -166,7 +192,7 @@ $$
 <a id="b30"></a>
 
 $$
-\sum_{j=1}^n\cos jx=\frac{\cos((n+1)x/2)\sin(nx/2)}{\sin(x/2)}
+\sum_{j=1}^n\cos jx=\frac{\cos\left(\frac{(n+1)x}{2}\right)\sin\left(\frac{nx}{2}\right)}{\sin\left(\frac{x}{2}\right)}
 $$
 
 <a id="b31"></a>
@@ -176,7 +202,7 @@ $$
 <a id="b32"></a>
 
 $$
-\cos(n+1)x+\frac{\cos((n+1)x/2)\sin(nx/2)}{\sin(x/2)}=\frac{\cos((n+2)x/2)\sin((n+1)x/2)}{\sin(x/2)},
+\cos(n+1)x+\frac{\cos\left(\frac{(n+1)x}{2}\right)\sin\left(\frac{nx}{2}\right)}{\sin\left(\frac{x}{2}\right)}=\frac{\cos\left(\frac{(n+2)x}{2}\right)\sin\left(\frac{(n+1)x}{2}\right)}{\sin\left(\frac{x}{2}\right)},
 $$
 
 <a id="b33"></a>
@@ -185,7 +211,9 @@ $$
 
 <a id="b34"></a>
 
-sin(x/2) cos(n + 1)x + cos((n + 1)x/2) sin(nx/2) = cos((n + 2)x/2) sin((n + 1)x/2) .
+$$
+\sin \left(\frac{x}{2}\right) \cos (n + 1)x + \cos \left(\frac{(n + 1)x}{2}\right) \sin \left(\frac{nx}{2}\right) = \cos \left(\frac{(n + 2)x}{2}\right) \sin \left(\frac{(n + 1)x}{2}\right) .
+$$
 
 <a id="b35"></a>
 
@@ -194,7 +222,7 @@ sin(x/2) cos(n + 1)x + cos((n + 1)x/2) sin(nx/2) = cos((n + 2)x/2) sin((n + 1)x/
 <a id="b36"></a>
 
 $$
-\frac{\sin((2n+3)x/2)-\sin(x/2)}2.
+\frac{\sin\left(\frac{(2n+3)x}{2}\right)-\sin\left(\frac{x}{2}\right)}2.
 $$
 
 <a id="b37"></a>
@@ -227,7 +255,9 @@ $$
 
 <a id="b43"></a>
 
-<math><msup><mi>b</mi><mi>j</mi></msup><mo stretchy="false">(</mo><mo stretchy="false">(</mo><msub><mi>a</mi><mi>k</mi></msub><mo lspace=".1em" rspace=".1em">−</mo><msub><mi>c</mi><mi>k</mi></msub><mo stretchy="false">)</mo><msup><mi>b</mi><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mi>j</mi></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><msub><mi>a</mi><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">−</mo><msub><mi>c</mi><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo><msup><mi>b</mi><mrow><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mi>j</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msup></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo>⋯</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><msub><mi>a</mi><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">−</mo><msub><mi>c</mi><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo><mi>b</mi></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><msub><mi>a</mi><mi>j</mi></msub><mo lspace=".1em" rspace=".1em">−</mo><msub><mi>c</mi><mi>j</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn><mo>,</mo></math>
+$$
+b^{j}((a_{k}-c_{k})b^{k-j}\quad +(a_{k-1}-c_{k-1})b^{k-j-1}\quad +\cdots\quad +(a_{j+1}-c_{j+1})b\quad +(a_{j}-c_{j}))=0,
+$$
 
 <a id="b44"></a>
 
@@ -235,7 +265,9 @@ $$
 
 <a id="b45"></a>
 
-(a<sub>k</sub> − c<sub>k</sub>)b<sup>k−j</sup> + (a<sub>k−1</sub> − c<sub>k−1</sub>)b<sup>k−j−1</sup> + · · · + (a<sub>j+1</sub> − c<sub>j+1</sub>)b + (a<sub>j</sub> − c<sub>j</sub>) = 0 .
+$$
+(a_{k} - c_{k})b^{k-j} + (a_{k-1} - c_{k-1})b^{k-j-1} + \cdot \cdot \cdot + (a_{j+1} - c_{j+1})b + (a_{j} - c_{j}) = 0 .
+$$
 
 <a id="b46"></a>
 
@@ -291,7 +323,9 @@ $$
 
 <a id="b56"></a>
 
-<math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mi>n</mi><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">≥</mo><mo stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mn>2</mn></msub><msub><mi>x</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><msub><mi>x</mi><mi>n</mi></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mi>n</mi></msub><msub><mi>x</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>.</mo></math>
+$$
+(x_{1}^{2}+1)\quad (x_{2}^{2}+1)\cdots\quad (x_{n}^{2}+1)\quad \ge (x_{1}x_{2}+1)\quad (x_{2}x_{3}+1)\cdots\quad (x_{n-1}x_{n}+1)\quad (x_{n}x_{1}+1).
+$$
 
 <a id="b57"></a>
 
@@ -309,7 +343,9 @@ $$
 
 <a id="b60"></a>
 
-<math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mi>n</mi><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">≥</mo><mo stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mn>2</mn></msub><msub><mi>x</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><msub><mi>x</mi><mi>n</mi></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mi>n</mi></msub><msub><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><msub><mi>x</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>.</mo></math>
+$$
+(x_{1}^{2}+1)\quad (x_{2}^{2}+1)\cdots\quad (x_{n}^{2}+1)\quad (x_{n+1}^{2}+1)\quad \ge (x_{1}x_{2}+1)\quad (x_{2}x_{3}+1)\cdots\quad (x_{n-1}x_{n}+1)\quad (x_{n}x_{n+1}+1)\quad (x_{n+1}x_{1}+1).
+$$
 
 <a id="b61"></a>
 
@@ -317,7 +353,9 @@ $$
 
 <a id="b62"></a>
 
-<math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mi>n</mi><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">≥</mo><mo stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mn>2</mn></msub><msub><mi>x</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msub><msub><mi>x</mi><mi>n</mi></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msub><mi>x</mi><mi>n</mi></msub><msub><mi>x</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo stretchy="false">(</mo><msubsup><mi>x</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>,</mo></math>
+$$
+(x_{1}^{2}+1)\quad (x_{2}^{2}+1)\cdots\quad (x_{n}^{2}+1)\quad (x_{n+1}^{2}+1)\quad \ge (x_{1}x_{2}+1)\quad (x_{2}x_{3}+1)\cdots\quad (x_{n-1}x_{n}+1)\quad (x_{n}x_{1}+1)\quad (x_{n+1}^{2}+1),
+$$
 
 <a id="b63"></a>
 
@@ -353,7 +391,9 @@ $$
 
 <a id="b69"></a>
 
-c<sup>3</sup> = c · c<sup>2</sup> = c(a<sup>2</sup> + b<sup>2</sup>) = c · a<sup>2</sup> + c · b<sup>2</sup> &gt; a · a<sup>2</sup> + b · b<sup>2</sup> = a<sup>3</sup> + b<sup>3</sup> .
+$$
+c^{3} = c \cdot c^{2} = c(a^{2} + b^{2}) = c \cdot a^{2} + c \cdot b^{2} > a \cdot a^{2} + b \cdot b^{2} = a^{3} + b^{3} .
+$$
 
 <a id="b70"></a>
 
@@ -361,7 +401,9 @@ c<sup>3</sup> = c · c<sup>2</sup> = c(a<sup>2</sup> + b<sup>2</sup>) = c · a<s
 
 <a id="b71"></a>
 
-c<sup>k+1</sup> = c · c<sup>k</sup> &gt; c(a<sup>k</sup> + b<sup>k</sup>) = c · a<sup>k</sup> + c · b<sup>k</sup> &gt; a · a<sup>k</sup> + b · b<sup>k</sup> = a<sup>k+1</sup> + b<sup>k+1</sup> .
+$$
+c^{k+1} = c \cdot c^{k} > c(a^{k} + b^{k}) = c \cdot a^{k} + c \cdot b^{k} > a \cdot a^{k} + b \cdot b^{k} = a^{k+1} + b^{k+1} .
+$$
 
 <a id="b72"></a>
 
@@ -369,7 +411,9 @@ c<sup>k+1</sup> = c · c<sup>k</sup> &gt; c(a<sup>k</sup> + b<sup>k</sup>) = c �
 
 <a id="b73"></a>
 
-c<sup>n</sup> = c<sup>2</sup> · c<sup>n−2</sup> = (a<sup>2</sup> + b<sup>2</sup>) · c<sup>n−2</sup> = a<sup>2</sup> · c<sup>n−2</sup> + b<sup>2</sup> · c<sup>n−2</sup> &gt; a<sup>2</sup> · a<sup>n−2</sup> + b<sup>2</sup> · b<sup>n−2</sup> = a<sup>n</sup> + b<sup>n</sup>
+$$
+c^{n} = c^{2} \cdot c^{n-2} = (a^{2} + b^{2}) \cdot c^{n-2} = a^{2} \cdot c^{n-2} + b^{2} \cdot c^{n-2} > a^{2} \cdot a^{n-2} + b^{2} \cdot b^{n-2} = a^{n} + b^{n}
+$$
 
 <a id="b74"></a>
 
@@ -389,7 +433,15 @@ c<sup>n</sup> = c<sup>2</sup> · c<sup>n−2</sup> = (a<sup>2</sup> + b<sup>2</s
 
 <a id="b77"></a>
 
-M(100) = M(M(100 + 11)) = M(M(111))<br>= M(111 − 10) = M(101) = 91 .
+$$
+M(100) = M(M(100 + 11)) = M(M(111))
+$$
+
+
+
+$$
+= M(111 - 10) = M(101) = 91 .
+$$
 
 <a id="b78"></a>
 
@@ -397,7 +449,15 @@ M(100) = M(M(100 + 11)) = M(M(111))<br>= M(111 − 10) = M(101) = 91 .
 
 <a id="b79"></a>
 
-M(99) = M(M(99 + 11)) = M(M(110))<br>= M(110 − 10) = M(100) = 91 ,
+$$
+M(99) = M(M(99 + 11)) = M(M(110))
+$$
+
+
+
+$$
+= M(110 - 10) = M(100) = 91 ,
+$$
 
 <a id="b80"></a>
 
@@ -405,7 +465,15 @@ M(99) = M(M(99 + 11)) = M(M(110))<br>= M(110 − 10) = M(100) = 91 ,
 
 <a id="b81"></a>
 
-M(91) = M(M(91 + 11)) = M(M(102))<br>= M(102 − 10) = M(92) = 91 .
+$$
+M(91) = M(M(91 + 11)) = M(M(102))
+$$
+
+
+
+$$
+= M(102 - 10) = M(92) = 91 .
+$$
 
 <a id="b82"></a>
 
@@ -413,7 +481,9 @@ M(91) = M(M(91 + 11)) = M(M(102))<br>= M(102 − 10) = M(92) = 91 .
 
 <a id="b83"></a>
 
+$$
 M(n) = M(M(n + 11)) = M(91) = 91
+$$
 
 <a id="b84"></a>
 
@@ -463,7 +533,9 @@ $$
 
 <a id="b93"></a>
 
-gcd(a<sub>n−1</sub>, a<sub>n</sub>) = c<sub>n−1</sub>a<sub>n−1</sub> + c<sub>n</sub>a<sub>n</sub> .
+$$
+\gcd (a_{n-1}, a_{n}) = c_{n-1}a_{n-1} + c_{n}a_{n} .
+$$
 
 <a id="b94"></a>
 
@@ -471,7 +543,9 @@ gcd(a<sub>n−1</sub>, a<sub>n</sub>) = c<sub>n−1</sub>a<sub>n−1</sub> + c<s
 
 <a id="b95"></a>
 
-gcd(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n−2</sub>, gcd(a<sub>n−1</sub>, a<sub>n</sub>)) = c<sub>1</sub>a<sub>1</sub> + c<sub>2</sub>a<sub>2</sub> + · · · + c<sub>n−2</sub>a<sub>n−2</sub> + Q · gcd(a<sub>n−1</sub>, a<sub>n</sub>)
+$$
+\gcd (a_{1}, a_{2}, . . . , a_{n-2}, \gcd (a_{n-1}, a_{n})) = c_{1}a_{1} + c_{2}a_{2} + \cdot \cdot \cdot + c_{n-2}a_{n-2} + Q \cdot \gcd (a_{n-1}, a_{n})
+$$
 
 <a id="b96"></a>
 
@@ -479,7 +553,21 @@ gcd(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n−2</sub>, gcd(a<sub>n−1</su
 
 <a id="b97"></a>
 
-gcd(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>) = gcd(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n−2</sub>, gcd(a<sub>n−1</sub>, a<sub>n</sub>))<br>= c<sub>1</sub>a<sub>1</sub> + c<sub>2</sub>a<sub>2</sub> + · · · + c<sub>n−2</sub>a<sub>n−2</sub> + Q(c<sub>n−1</sub>a<sub>n−1</sub> + c<sub>n</sub>a<sub>n</sub>)<br>= c<sub>1</sub>a<sub>1</sub> + c<sub>2</sub>a<sub>2</sub> + · · · + c<sub>n−2</sub>a<sub>n−2</sub> + Qc<sub>n−1</sub>a<sub>n−1</sub> + Qc<sub>n</sub>a<sub>n</sub>
+$$
+\gcd (a_{1}, a_{2}, . . . , a_{n}) = \gcd (a_{1}, a_{2}, . . . , a_{n-2}, \gcd (a_{n-1}, a_{n}))
+$$
+
+
+
+$$
+= c_{1}a_{1} + c_{2}a_{2} + \cdot \cdot \cdot + c_{n-2}a_{n-2} + Q(c_{n-1}a_{n-1} + c_{n}a_{n})
+$$
+
+
+
+$$
+= c_{1}a_{1} + c_{2}a_{2} + \cdot \cdot \cdot + c_{n-2}a_{n-2} + Qc_{n-1}a_{n-1} + Qc_{n}a_{n}
+$$
 
 <a id="b98"></a>
 
@@ -550,17 +638,73 @@ else return gcd(a, b − a)
 
 <a id="b109"></a>
 
-a(0) = 0<br>a(1) = 1 − a(a(0)) = 1 − a(0) = 1 − 0 = 1<br>a(2) = 2 − a(a(1)) = 2 − a(1) = 2 − 1 = 1<br>a(3) = 3 − a(a(2)) = 3 − a(1) = 3 − 1 = 2<br>a(4) = 4 − a(a(3)) = 4 − a(2) = 4 − 1 = 3<br>a(5) = 5 − a(a(4)) = 5 − a(3) = 5 − 2 = 3<br>a(6) = 6 − a(a(5)) = 6 − a(3) = 6 − 2 = 4<br>a(7) = 7 − a(a(6)) = 7 − a(4) = 7 − 3 = 4<br>a(8) = 8 − a(a(7)) = 8 − a(4) = 8 − 3 = 5<br>a(9) = 9 − a(a(8)) = 9 − a(5) = 9 − 3 = 6
+$$
+a(0) = 0
+$$
+
+
+
+$$
+a(1) = 1 - a(a(0)) = 1 - a(0) = 1 - 0 = 1
+$$
+
+
+
+$$
+a(2) = 2 - a(a(1)) = 2 - a(1) = 2 - 1 = 1
+$$
+
+
+
+$$
+a(3) = 3 - a(a(2)) = 3 - a(1) = 3 - 1 = 2
+$$
+
+
+
+$$
+a(4) = 4 - a(a(3)) = 4 - a(2) = 4 - 1 = 3
+$$
+
+
+
+$$
+a(5) = 5 - a(a(4)) = 5 - a(3) = 5 - 2 = 3
+$$
+
+
+
+$$
+a(6) = 6 - a(a(5)) = 6 - a(3) = 6 - 2 = 4
+$$
+
+
+
+$$
+a(7) = 7 - a(a(6)) = 7 - a(4) = 7 - 3 = 4
+$$
+
+
+
+$$
+a(8) = 8 - a(a(7)) = 8 - a(4) = 8 - 3 = 5
+$$
+
+
+
+$$
+a(9) = 9 - a(a(8)) = 9 - a(5) = 9 - 3 = 6
+$$
 
 <a id="b110"></a>
 
-<strong>72.</strong> 按照提示进行证明。首先注意，由代数运算可知 µ<sup>2</sup> = 1 − µ，且 µ ≈ 0.618。由于 µn 是无理数，因而不是整数，故有 (µn − ⌊µn⌋) + (µ<sup>2</sup>n − ⌊µ<sup>2</sup>n⌋) = µn − ⌊µn⌋ + (1 − µ)n − ⌊(1 − µ)n⌋ = µn − ⌊µn⌋ + n − µn − ⌊n − µn⌋ = µn−⌊µn⌋+n−µn−n−⌊−µn⌋ = −⌊µn⌋−(−⌈µn⌉) = −⌊µn⌋+⌈µn⌉ = 1。（这里用到了[第 2.3 节](dm-2-3.md)[表 1](dm-2-3.md#b159) 中向下取整函数和向上取整函数的一些性质。）接下来，继续按照提示，假设 0 ≤ α &lt; 1 − µ，考察 ⌊(1 + µ)(1 − α)⌋ + ⌊α + µ⌋。由于 α &lt; 1−µ，第二个向下取整项为 0。乘积 (1 + µ)(1−α) 大于 (1 + µ)µ = µ + µ<sup>2</sup> = 1 且小于 (1 + 1 − α)(1 − α) &lt; 2 · 1 = 2，所以整个和等于 1，即得所证。对于另一种情形，假设 1 − µ &lt; α &lt; 1，再次考察 ⌊(1 + µ)(1 − α)⌋ + ⌊α + µ⌋。此时 α + µ 介于 1 和 2 之间，且 (1 + µ)(1 − α) &lt; 1，所以和仍为 1。
+<strong>72.</strong> 按照提示进行证明。首先注意，由代数运算可知 μ<sup>2</sup> = 1 − μ，且 μ ≈ 0.618。由于 μn 是无理数，因而不是整数，故有 (μn − ⌊μn⌋) + (μ<sup>2</sup>n − ⌊μ<sup>2</sup>n⌋) = μn − ⌊μn⌋ + (1 − μ)n − ⌊(1 − μ)n⌋ = μn − ⌊μn⌋ + n − μn − ⌊n − μn⌋ = μn−⌊μn⌋+n−μn−n−⌊−μn⌋ = −⌊μn⌋−(−⌈μn⌉) = −⌊μn⌋+⌈μn⌉ = 1。（这里用到了[第 2.3 节](dm-2-3.md)[表 1](dm-2-3.md#b159) 中向下取整函数和向上取整函数的一些性质。）接下来，继续按照提示，假设 0 ≤ α &lt; 1 − μ，考察 ⌊(1 + μ)(1 − α)⌋ + ⌊α + μ⌋。由于 α &lt; 1−μ，第二个向下取整项为 0。乘积 (1 + μ)(1−α) 大于 (1 + μ)μ = μ + μ<sup>2</sup> = 1 且小于 (1 + 1 − α)(1 − α) &lt; 2 · 1 = 2，所以整个和等于 1，即得所证。对于另一种情形，假设 1 − μ &lt; α &lt; 1，再次考察 ⌊(1 + μ)(1 − α)⌋ + ⌊α + μ⌋。此时 α + μ 介于 1 和 2 之间，且 (1 + μ)(1 − α) &lt; 1，所以和仍为 1。
 
 [原题](dm-5-review.md#b181)
 
 <a id="b111"></a>
 
-证明的剩余部分是相当繁琐的代数运算。由练习 71 已知，对所有 n ≥ 1 的递推关系 a(n) = n − a(a(n − 1)) 和初始条件 a(0) = 0 给出了函数 a(n) 的良好定义，因此只需证明 ⌊(n + 1)µ⌋ 满足这些等式。由于 0 &lt; µ &lt; 1，它显然满足第二个等式。因此，必须证明对所有 n ≥ 1 都有 ⌊(n + 1)µ⌋ = n − ⌊(⌊nµ⌋ + 1)µ⌋。令 α = nµ − ⌊nµ⌋，则 0 ≤ α &lt; 1，且由于 µ 是无理数，有 α ≠ 1 − µ。先考察 ⌊(⌊nµ⌋ + 1)µ⌋。根据上面证明的第一个事实，它等于 ⌊µ(1 + µn − α)⌋ = ⌊µ + µ<sup>2</sup>n − αµ⌋ = ⌊µ + 1 − α + ⌊µ<sup>2</sup>n⌋ − αµ⌋。由于 ⌊µ<sup>2</sup>n⌋ 是整数，这又等于 ⌊µ<sup>2</sup>n⌋ + ⌊µ + 1 − α − αµ⌋ = ⌊µ<sup>2</sup>n⌋ + ⌊(1 + µ)(1 − α)⌋ = µ<sup>2</sup>n − 1 + α + ⌊(1 + µ)(1 − α)⌋。再考察 ⌊(n + 1)µ⌋，它等于 ⌊µn + µ⌋ = ⌊⌊µn⌋ + α + µ⌋ = ⌊µn⌋ + ⌊α + µ⌋ = µn − α + ⌊α + µ⌋。合并以上结果，得到 ⌊(⌊nµ⌋ + 1)µ⌋ + ⌊(n + 1)µ⌋ − n = µ<sup>2</sup>n − 1 + α + ⌊(1 + µ)(1 − α)⌋ + µn − α + ⌊α + µ⌋ − n = (µ<sup>2</sup> + µ − 1)n − 1 + ⌊(1 + µ)(1 − α)⌋ + ⌊α + µ⌋，利用 µ 的定义及上面证明的第二个事实可知，这等于 0 − 1 + 1 = 0。这与所要证明的结论等价。
+证明的剩余部分是相当繁琐的代数运算。由练习 71 已知，对所有 n ≥ 1 的递推关系 a(n) = n − a(a(n − 1)) 和初始条件 a(0) = 0 给出了函数 a(n) 的良好定义，因此只需证明 ⌊(n + 1)μ⌋ 满足这些等式。由于 0 &lt; μ &lt; 1，它显然满足第二个等式。因此，必须证明对所有 n ≥ 1 都有 ⌊(n + 1)μ⌋ = n − ⌊(⌊nμ⌋ + 1)μ⌋。令 α = nμ − ⌊nμ⌋，则 0 ≤ α &lt; 1，且由于 μ 是无理数，有 α ≠ 1 − μ。先考察 ⌊(⌊nμ⌋ + 1)μ⌋。根据上面证明的第一个事实，它等于 ⌊μ(1 + μn − α)⌋ = ⌊μ + μ<sup>2</sup>n − αμ⌋ = ⌊μ + 1 − α + ⌊μ<sup>2</sup>n⌋ − αμ⌋。由于 ⌊μ<sup>2</sup>n⌋ 是整数，这又等于 ⌊μ<sup>2</sup>n⌋ + ⌊μ + 1 − α − αμ⌋ = ⌊μ<sup>2</sup>n⌋ + ⌊(1 + μ)(1 − α)⌋ = μ<sup>2</sup>n − 1 + α + ⌊(1 + μ)(1 − α)⌋。再考察 ⌊(n + 1)μ⌋，它等于 ⌊μn + μ⌋ = ⌊⌊μn⌋ + α + μ⌋ = ⌊μn⌋ + ⌊α + μ⌋ = μn − α + ⌊α + μ⌋。合并以上结果，得到 ⌊(⌊nμ⌋ + 1)μ⌋ + ⌊(n + 1)μ⌋ − n = μ<sup>2</sup>n − 1 + α + ⌊(1 + μ)(1 − α)⌋ + μn − α + ⌊α + μ⌋ − n = (μ<sup>2</sup> + μ − 1)n − 1 + ⌊(1 + μ)(1 − α)⌋ + ⌊α + μ⌋，利用 μ 的定义及上面证明的第二个事实可知，这等于 0 − 1 + 1 = 0。这与所要证明的结论等价。
 
 <a id="b112"></a>
 
@@ -570,7 +714,63 @@ a(0) = 0<br>a(1) = 1 − a(a(0)) = 1 − a(0) = 1 − 0 = 1<br>a(2) = 2 − a(a(
 
 <a id="b113"></a>
 
-a(0) = 0<br>a(1) = 1 − a(a(a(0))) = 1 − a(a(0)) = 1 − a(0) = 1 − 0 = 1<br>a(2) = 2 − a(a(a(1))) = 2 − a(a(1)) = 2 − a(1) = 2 − 1 = 1<br>a(3) = 3 − a(a(a(2))) = 3 − a(a(1)) = 3 − a(1) = 3 − 1 = 2<br>a(4) = 4 − a(a(a(3))) = 4 − a(a(2)) = 4 − a(1) = 4 − 1 = 3<br>a(5) = 5 − a(a(a(4))) = 5 − a(a(3)) = 5 − a(2) = 5 − 1 = 4<br>a(6) = 6 − a(a(a(5))) = 6 − a(a(4)) = 6 − a(3) = 6 − 2 = 4<br>a(7) = 7 − a(a(a(6))) = 7 − a(a(4)) = 7 − a(3) = 7 − 2 = 5<br>a(8) = 8 − a(a(a(7))) = 8 − a(a(5)) = 8 − a(4) = 8 − 3 = 5<br>a(9) = 9 − a(a(a(8))) = 9 − a(a(5)) = 9 − a(4) = 9 − 3 = 6
+$$
+a(0) = 0
+$$
+
+
+
+$$
+a(1) = 1 - a(a(a(0))) = 1 - a(a(0)) = 1 - a(0) = 1 - 0 = 1
+$$
+
+
+
+$$
+a(2) = 2 - a(a(a(1))) = 2 - a(a(1)) = 2 - a(1) = 2 - 1 = 1
+$$
+
+
+
+$$
+a(3) = 3 - a(a(a(2))) = 3 - a(a(1)) = 3 - a(1) = 3 - 1 = 2
+$$
+
+
+
+$$
+a(4) = 4 - a(a(a(3))) = 4 - a(a(2)) = 4 - a(1) = 4 - 1 = 3
+$$
+
+
+
+$$
+a(5) = 5 - a(a(a(4))) = 5 - a(a(3)) = 5 - a(2) = 5 - 1 = 4
+$$
+
+
+
+$$
+a(6) = 6 - a(a(a(5))) = 6 - a(a(4)) = 6 - a(3) = 6 - 2 = 4
+$$
+
+
+
+$$
+a(7) = 7 - a(a(a(6))) = 7 - a(a(4)) = 7 - a(3) = 7 - 2 = 5
+$$
+
+
+
+$$
+a(8) = 8 - a(a(a(7))) = 8 - a(a(5)) = 8 - a(4) = 8 - 3 = 5
+$$
+
+
+
+$$
+a(9) = 9 - a(a(a(8))) = 9 - a(a(5)) = 9 - a(4) = 9 - 3 = 6
+$$
 
 <a id="b114"></a>
 
@@ -578,7 +778,63 @@ a(0) = 0<br>a(1) = 1 − a(a(a(0))) = 1 − a(a(0)) = 1 − a(0) = 1 − 0 = 1<b
 
 <a id="b115"></a>
 
-a(0) = 0<br>a(1) = 1 − a(a(a(a(0)))) = 1 − a(a(a(0))) = 1 − a(a(0)) = 1 − a(0) = 1 − 0 = 1<br>a(2) = 2 − a(a(a(a(1)))) = 2 − a(a(a(1))) = 2 − a(a(1)) = 2 − a(1) = 2 − 1 = 1<br>a(3) = 3 − a(a(a(a(2)))) = 3 − a(a(a(1))) = 3 − a(a(1)) = 3 − a(1) = 3 − 1 = 2<br>a(4) = 4 − a(a(a(a(3)))) = 4 − a(a(a(2))) = 4 − a(a(1)) = 4 − a(1) = 4 − 1 = 3<br>a(5) = 5 − a(a(a(a(4)))) = 5 − a(a(a(3))) = 5 − a(a(2)) = 5 − a(1) = 5 − 1 = 4<br>a(6) = 6 − a(a(a(a(5)))) = 6 − a(a(a(4))) = 6 − a(a(3)) = 6 − a(2) = 6 − 1 = 5<br>a(7) = 7 − a(a(a(a(6)))) = 7 − a(a(a(5))) = 7 − a(a(4)) = 7 − a(3) = 7 − 2 = 5<br>a(8) = 8 − a(a(a(a(7)))) = 8 − a(a(a(5))) = 8 − a(a(4)) = 8 − a(3) = 8 − 2 = 6<br>a(9) = 9 − a(a(a(a(8)))) = 9 − a(a(a(6))) = 9 − a(a(5)) = 9 − a(4) = 9 − 3 = 6
+$$
+a(0) = 0
+$$
+
+
+
+$$
+a(1) = 1 - a(a(a(a(0)))) = 1 - a(a(a(0))) = 1 - a(a(0)) = 1 - a(0) = 1 - 0 = 1
+$$
+
+
+
+$$
+a(2) = 2 - a(a(a(a(1)))) = 2 - a(a(a(1))) = 2 - a(a(1)) = 2 - a(1) = 2 - 1 = 1
+$$
+
+
+
+$$
+a(3) = 3 - a(a(a(a(2)))) = 3 - a(a(a(1))) = 3 - a(a(1)) = 3 - a(1) = 3 - 1 = 2
+$$
+
+
+
+$$
+a(4) = 4 - a(a(a(a(3)))) = 4 - a(a(a(2))) = 4 - a(a(1)) = 4 - a(1) = 4 - 1 = 3
+$$
+
+
+
+$$
+a(5) = 5 - a(a(a(a(4)))) = 5 - a(a(a(3))) = 5 - a(a(2)) = 5 - a(1) = 5 - 1 = 4
+$$
+
+
+
+$$
+a(6) = 6 - a(a(a(a(5)))) = 6 - a(a(a(4))) = 6 - a(a(3)) = 6 - a(2) = 6 - 1 = 5
+$$
+
+
+
+$$
+a(7) = 7 - a(a(a(a(6)))) = 7 - a(a(a(5))) = 7 - a(a(4)) = 7 - a(3) = 7 - 2 = 5
+$$
+
+
+
+$$
+a(8) = 8 - a(a(a(a(7)))) = 8 - a(a(a(5))) = 8 - a(a(4)) = 8 - a(3) = 8 - 2 = 6
+$$
+
+
+
+$$
+a(9) = 9 - a(a(a(a(8)))) = 9 - a(a(a(6))) = 9 - a(a(5)) = 9 - a(4) = 9 - 3 = 6
+$$
 
 <a id="b116"></a>
 
@@ -586,11 +842,63 @@ a(0) = 0<br>a(1) = 1 − a(a(a(a(0)))) = 1 − a(a(a(0))) = 1 − a(a(0)) = 1 �
 
 <a id="b117"></a>
 
+$$
 a(1) = 1
+$$
 
 <a id="b118"></a>
 
-a(2) = 1<br>a(3) = a(3 − a(2)) + a(3 − a(1)) = a(3 − 1) + a(3 − 1) = a(2) + a(2) = 1 + 1 = 2<br>a(4) = a(4 − a(3)) + a(4 − a(2)) = a(4 − 2) + a(4 − 1) = a(2) + a(3) = 1 + 2 = 3<br>a(5) = a(5 − a(4)) + a(5 − a(3)) = a(5 − 3) + a(5 − 2) = a(2) + a(3) = 1 + 2 = 3<br>a(6) = a(6 − a(5)) + a(6 − a(4)) = a(6 − 3) + a(6 − 3) = a(3) + a(3) = 2 + 2 = 4<br>a(7) = a(7 − a(6)) + a(7 − a(5)) = a(7 − 4) + a(7 − 3) = a(3) + a(4) = 2 + 3 = 5<br>a(8) = a(8 − a(7)) + a(8 − a(6)) = a(8 − 5) + a(8 − 4) = a(3) + a(4) = 2 + 3 = 5<br>a(9) = a(9 − a(8)) + a(9 − a(7)) = a(9 − 5) + a(9 − 5) = a(4) + a(4) = 3 + 3 = 6<br>a(10) = a(10 − a(9)) + a(10 − a(8)) = a(10 − 6) + a(10 − 5) = a(4) + a(5) = 3 + 3 = 6
+$$
+a(2) = 1
+$$
+
+
+
+$$
+a(3) = a(3 - a(2)) + a(3 - a(1)) = a(3 - 1) + a(3 - 1) = a(2) + a(2) = 1 + 1 = 2
+$$
+
+
+
+$$
+a(4) = a(4 - a(3)) + a(4 - a(2)) = a(4 - 2) + a(4 - 1) = a(2) + a(3) = 1 + 2 = 3
+$$
+
+
+
+$$
+a(5) = a(5 - a(4)) + a(5 - a(3)) = a(5 - 3) + a(5 - 2) = a(2) + a(3) = 1 + 2 = 3
+$$
+
+
+
+$$
+a(6) = a(6 - a(5)) + a(6 - a(4)) = a(6 - 3) + a(6 - 3) = a(3) + a(3) = 2 + 2 = 4
+$$
+
+
+
+$$
+a(7) = a(7 - a(6)) + a(7 - a(5)) = a(7 - 4) + a(7 - 3) = a(3) + a(4) = 2 + 3 = 5
+$$
+
+
+
+$$
+a(8) = a(8 - a(7)) + a(8 - a(6)) = a(8 - 5) + a(8 - 4) = a(3) + a(4) = 2 + 3 = 5
+$$
+
+
+
+$$
+a(9) = a(9 - a(8)) + a(9 - a(7)) = a(9 - 5) + a(9 - 5) = a(4) + a(4) = 3 + 3 = 6
+$$
+
+
+
+$$
+a(10) = a(10 - a(9)) + a(10 - a(8)) = a(10 - 6) + a(10 - 5) = a(4) + a(5) = 3 + 3 = 6
+$$
 
 <a id="b119"></a>
 
@@ -600,4 +908,6 @@ a(2) = 1<br>a(3) = a(3 − a(2)) + a(3 − a(1)) = a(3 − 1) + a(3 − 1) = a(2
 
 <a id="b120"></a>
 
+$$
 1, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8
+$$

@@ -46,7 +46,21 @@
 
 <a id="b9"></a>
 
-x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x̅<sub>5</sub> + x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x̅<sub>4</sub> x<sub>5</sub> + x<sub>1</sub> x<sub>2</sub> x̅<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x<sub>1</sub> x̅<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x̅<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub><br>+ x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x̅<sub>4</sub> x̅<sub>5</sub> + x<sub>1</sub> x<sub>2</sub> x̅<sub>3</sub> x<sub>4</sub> x̅<sub>5</sub> + x<sub>1</sub> x<sub>2</sub> x̅<sub>3</sub> x̅<sub>4</sub> x<sub>5</sub> + x<sub>1</sub> x̅<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x̅<sub>5</sub> + x<sub>1</sub> x̅<sub>2</sub> x<sub>3</sub> x̅<sub>4</sub> x<sub>5</sub><br>+ x<sub>1</sub> x̅<sub>2</sub> x̅<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x̅<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x̅<sub>5</sub> + x̅<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x̅<sub>4</sub> x<sub>5</sub> + x̅<sub>1</sub> x<sub>2</sub> x̅<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x̅<sub>1</sub> x̅<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub> .
+$$
+x_{1} x_{2} x_{3} x_{4} x_{5} + x_{1} x_{2} x_{3} x_{4} \bar{x}_{5} + x_{1} x_{2} x_{3} \bar{x}_{4} x_{5} + x_{1} x_{2} \bar{x}_{3} x_{4} x_{5} + x_{1} \bar{x}_{2} x_{3} x_{4} x_{5} + \bar{x}_{1} x_{2} x_{3} x_{4} x_{5}
+$$
+
+
+
+$$
++ x_{1} x_{2} x_{3} \bar{x}_{4} \bar{x}_{5} + x_{1} x_{2} \bar{x}_{3} x_{4} \bar{x}_{5} + x_{1} x_{2} \bar{x}_{3} \bar{x}_{4} x_{5} + x_{1} \bar{x}_{2} x_{3} x_{4} \bar{x}_{5} + x_{1} \bar{x}_{2} x_{3} \bar{x}_{4} x_{5}
+$$
+
+
+
+$$
++ x_{1} \bar{x}_{2} \bar{x}_{3} x_{4} x_{5} + \bar{x}_{1} x_{2} x_{3} x_{4} \bar{x}_{5} + \bar{x}_{1} x_{2} x_{3} \bar{x}_{4} x_{5} + \bar{x}_{1} x_{2} \bar{x}_{3} x_{4} x_{5} + \bar{x}_{1} \bar{x}_{2} x_{3} x_{4} x_{5} .
+$$
 
 <a id="b10"></a>
 
@@ -68,7 +82,17 @@ x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x<sub>1<
 
 <a id="b13"></a>
 
-<strong>a)</strong> $(x+y)+z=\overline{(\overline{(x+y)}\,\overline{z})}=\overline{(\overline{x}\,\overline{y}\,\overline{z})}$ <strong>b)</strong> $x+\overline{y}(\overline{x}+z)=\overline{(\overline{x}\,\overline{(\overline{y}(\overline{x}+z))})}=\overline{(\overline{x}\,\overline{(\overline{y}\,\overline{(x\overline{z})})})}$
+<strong>a)</strong>
+
+$$
+(x+y)+z=\overline{(\overline{(x+y)}\,\overline{z})}=\overline{(\overline{x}\,\overline{y}\,\overline{z})}
+$$
+
+<strong>b)</strong>
+
+$$
+x+\overline{y}(\overline{x}+z)=\overline{(\overline{x}\,\overline{(\overline{y}(\overline{x}+z))})}=\overline{(\overline{x}\,\overline{(\overline{y}\,\overline{(x\overline{z})})})}
+$$
 
 <a id="b14"></a>
 
@@ -124,11 +148,19 @@ x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x<sub>1<
 
 <a id="b23"></a>
 
-<strong>a)</strong> (x + y) + z = ((x + y) ↓ z) ↓ ((x + y) ↓ z) = (((x ↓ y) ↓ (x ↓ y)) ↓ z) ↓ (((x ↓ y) ↓ (x ↓ y)) ↓ z)
+<strong>a)</strong>
+
+$$
+(x + y) + z = ((x + y) \downarrow z) \downarrow ((x + y) \downarrow z) = (((x \downarrow y) \downarrow (x \downarrow y)) \downarrow z) \downarrow (((x \downarrow y) \downarrow (x \downarrow y)) \downarrow z)
+$$
 
 <a id="b24"></a>
 
-<strong>b)</strong> (x + z)y = ((x + z) ↓ (x + z)) ↓ (y ↓ y) = (((x ↓ z) ↓ (x ↓ z)) ↓ ((x ↓ z) ↓ (x ↓ z))) ↓ (y ↓ y)
+<strong>b)</strong>
+
+$$
+(x + z)y = ((x + z) \downarrow (x + z)) \downarrow (y \downarrow y) = (((x \downarrow z) \downarrow (x \downarrow z)) \downarrow ((x \downarrow z) \downarrow (x \downarrow z))) \downarrow (y \downarrow y)
+$$
 
 <a id="b25"></a>
 
@@ -136,7 +168,11 @@ x<sub>1</sub> x<sub>2</sub> x<sub>3</sub> x<sub>4</sub> x<sub>5</sub> + x<sub>1<
 
 <a id="b26"></a>
 
-<strong>d)</strong> xy̅ = (x ↓ x) ↓ (y̅ ↓ y̅) = (x ↓ x) ↓ ((y ↓ y) ↓ (y ↓ y))
+<strong>d)</strong>
+
+$$
+x\bar{y} = (x \downarrow x) \downarrow (\bar{y} \downarrow \bar{y}) = (x \downarrow x) \downarrow ((y \downarrow y) \downarrow (y \downarrow y))
+$$
 
 <a id="b27"></a>
 

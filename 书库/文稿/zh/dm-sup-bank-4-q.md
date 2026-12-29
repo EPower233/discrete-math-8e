@@ -2,6 +2,8 @@
 
 原版第 35–40 页 · [English](../en/dm-sup-bank-4-q.md) · [目录](../目录.md)
 
+[教材](dm-4-intro.md#b0) · [题库答案](dm-sup-bank-4-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 一个以 60 秒为一周期的秒表显示 27 秒，再过 82 秒会显示多少秒？
@@ -20,25 +22,41 @@
 
 <a id="b3"></a>
 
-<strong>3.</strong> c ≡ 3a (mod 7)
+<strong>3.</strong>
+
+$$
+c \equiv 3a (\mathrm{mod}\,7)
+$$
 
 [答案](dm-sup-bank-4-a.md#b2)
 
 <a id="b4"></a>
 
-<strong>4.</strong> c ≡ 5b (mod 7)
+<strong>4.</strong>
+
+$$
+c \equiv 5b (\mathrm{mod}\,7)
+$$
 
 [答案](dm-sup-bank-4-a.md#b3)
 
 <a id="b5"></a>
 
-<strong>5.</strong> c ≡ 2a + 4b (mod 7)
+<strong>5.</strong>
+
+$$
+c \equiv 2a + 4b (\mathrm{mod}\,7)
+$$
 
 [答案](dm-sup-bank-4-a.md#b4)
 
 <a id="b6"></a>
 
-<strong>6.</strong> c ≡ a<sup>2</sup> − b<sup>2</sup> (mod 7)
+<strong>6.</strong>
+
+$$
+c \equiv a^{2} - b^{2} (\mathrm{mod}\,7)
+$$
 
 [答案](dm-sup-bank-4-a.md#b5)
 
@@ -324,25 +342,41 @@
 
 <a id="b54"></a>
 
-<strong>53.</strong> (123 <strong>mod</strong> 19 + 342 <strong>mod</strong> 19) <strong>mod</strong> 19
+<strong>53.</strong>
+
+$$
+(123 \bmod  19 + 342 \bmod  19) \bmod  19
+$$
 
 [答案](dm-sup-bank-4-a.md#b52)
 
 <a id="b55"></a>
 
-<strong>54.</strong> (123 <strong>mod</strong> 19 · 342 <strong>mod</strong> 19) <strong>mod</strong> 19
+<strong>54.</strong>
+
+$$
+(123 \bmod  19 \cdot 342 \bmod  19) \bmod  19
+$$
 
 [答案](dm-sup-bank-4-a.md#b53)
 
 <a id="b56"></a>
 
-<strong>55.</strong> (12<sup>2</sup> <strong>mod</strong> 17)<sup>3</sup> <strong>mod</strong> 11
+<strong>55.</strong>
+
+$$
+(12^{2} \bmod  17)^{3} \bmod  11
+$$
 
 [答案](dm-sup-bank-4-a.md#b54)
 
 <a id="b57"></a>
 
-<strong>56.</strong> (5<sup>4</sup> <strong>mod</strong> 7)<sup>3</sup> <strong>mod</strong> 13
+<strong>56.</strong>
+
+$$
+(5^{4} \bmod  7)^{3} \bmod  13
+$$
 
 [答案](dm-sup-bank-4-a.md#b55)
 
@@ -510,13 +544,21 @@
 
 <a id="b86"></a>
 
-<strong>82.</strong> (10 1011)<sub>2</sub>, (110 1011)<sub>2</sub>
+<strong>82.</strong>
+
+$$
+(10\, 1011)_{2}, (110\, 1011)_{2}
+$$
 
 [答案](dm-sup-bank-4-a.md#b81)
 
 <a id="b87"></a>
 
-<strong>83.</strong> (110 1011 1100)<sub>2</sub>, (111 0111 0111)<sub>2</sub>
+<strong>83.</strong>
+
+$$
+(110\, 1011\, 1100)_{2}, (111\, 0111\, 0111)_{2}
+$$
 
 [答案](dm-sup-bank-4-a.md#b82)
 
@@ -526,13 +568,21 @@
 
 <a id="b89"></a>
 
-<strong>84.</strong> (202)<sub>3</sub>, (122)<sub>3</sub>
+<strong>84.</strong>
+
+$$
+(202)_{3}, (122)_{3}
+$$
 
 [答案](dm-sup-bank-4-a.md#b83)
 
 <a id="b90"></a>
 
-<strong>85.</strong> (21202)<sub>3</sub>, (12212)<sub>3</sub>
+<strong>85.</strong>
+
+$$
+(21202)_{3}, (12212)_{3}
+$$
 
 [答案](dm-sup-bank-4-a.md#b84)
 
@@ -542,13 +592,21 @@
 
 <a id="b92"></a>
 
-<strong>86.</strong> (371)<sub>8</sub>, (624)<sub>8</sub>
+<strong>86.</strong>
+
+$$
+(371)_{8}, (624)_{8}
+$$
 
 [答案](dm-sup-bank-4-a.md#b85)
 
 <a id="b93"></a>
 
-<strong>87.</strong> (4274)<sub>8</sub>, (5366)<sub>8</sub>
+<strong>87.</strong>
+
+$$
+(4274)_{8}, (5366)_{8}
+$$
 
 [答案](dm-sup-bank-4-a.md#b86)
 
@@ -558,7 +616,11 @@
 
 <a id="b95"></a>
 
-<strong>88.</strong> (2A)<sub>16</sub>, (BF)<sub>16</sub>
+<strong>88.</strong>
+
+$$
+(2A)_{16}, (BF)_{16}
+$$
 
 [答案](dm-sup-bank-4-a.md#b87)
 

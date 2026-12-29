@@ -2,6 +2,8 @@
 
 原版第 35 页 · [English](../en/dm-sup-test-9-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-9-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 这个关系中的有序对为 (3, 1), (4, 1) 和 (4, 2)。

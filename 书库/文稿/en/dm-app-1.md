@@ -2,6 +2,8 @@
 
 原版第 967–972 页 · [中文](../zh/dm-app-1.md) · [目录](../目录.md)
 
+[教学建议](dm-sup-teaching-a.md#b0)
+
 参校 · 中文第 8 版 · 附录 A 实数和正整数的公理 · 第 833 页
 
 <a id="b0"></a>
@@ -106,7 +108,9 @@ The final algebraic axioms for real numbers are the <em>distributive laws</em>, 
 
 <a id="b25"></a>
 
-(<em>x</em> + <em>y</em>) ⋅ <em>z</em> = <em>x</em> ⋅ <em>z</em> + <em>y</em> ⋅ <em>z</em>.
+$$
+(x + y) \cdot z = x \cdot z + y \cdot z.
+$$
 
 <a id="b26"></a>
 
@@ -146,7 +150,9 @@ We also have two <em>compatibility laws</em>, which tell us that when we add a n
 
 <a id="b35"></a>
 
-then <em>x</em> ⋅ <em>z &gt; y</em> ⋅ <em>z</em><em>.</em>
+$$
+\ \text{then}\ x \cdot z > y \cdot z.
+$$
 
 <a id="b36"></a>
 
@@ -186,23 +192,43 @@ The axioms we have listed can be used to prove many properties that are often us
 
 <a id="b45"></a>
 
-<em>y</em> = 0 + <em>y</em> by the additive identity law
+$$
+y = 0 + y
+$$
+
+by the additive identity law
 
 <a id="b46"></a>
 
-= (<em>z</em> + <em>x</em>) + <em>y</em> because <em>z</em> is an additive inverse of <em>x</em>
+$$
+= (z + x) + y
+$$
+
+because $z$ is an additive inverse of $x$
 
 <a id="b47"></a>
 
-= <em>z</em> + (<em>x</em> + <em>y</em>) by the associative law for addition
+$$
+= z + (x + y)
+$$
+
+by the associative law for addition
 
 <a id="b48"></a>
 
-= <em>z</em> + 0 because <em>y</em> is an additive inverse of <em>x</em>
+$$
+= z + 0
+$$
+
+because $y$ is an additive inverse of $x$
 
 <a id="b49"></a>
 
-= <em>z</em> by the additive identity law.
+$$
+= z
+$$
+
+by the additive identity law.
 
 <a id="b50"></a>
 
@@ -230,7 +256,9 @@ Theorems 1 and 2 tell us that the additive identity and additive inverses are un
 
 <a id="b56"></a>
 
-0 = <em>x</em> ⋅ 0 + <em>y</em> = (<em>x</em> ⋅ 0 + <em>x</em> ⋅ 0) + <em>y</em><em>.</em>
+$$
+0 = x \cdot 0 + y = (x \cdot 0 + x \cdot 0) + y.
+$$
 
 <a id="b57"></a>
 
@@ -238,7 +266,9 @@ Next, note that by the associative law for addition and because <em>x</em> ⋅ 0
 
 <a id="b58"></a>
 
-(<em>x</em> ⋅ 0 + <em>x</em> ⋅ 0) + <em>y</em> = <em>x</em> ⋅ 0 + (<em>x</em> ⋅ 0 + <em>y</em>) = <em>x</em> ⋅ 0 + 0<em>.</em>
+$$
+(x \cdot 0 + x \cdot 0) + y = x \cdot 0 + (x \cdot 0 + y) = x \cdot 0 + 0.
+$$
 
 <a id="b59"></a>
 

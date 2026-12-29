@@ -2,6 +2,8 @@
 
 原版第 15 页 · [English](../en/dm-sup-test-4-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-4-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 有 175 − 22 = 153，且 17 | 153，因为 153 = 17 · 9。因此 175 ≡ 22 (mod 17)。

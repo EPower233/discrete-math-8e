@@ -10,7 +10,23 @@
 
 <a id="b1"></a>
 
-<strong>a)</strong> x y + x̅ y + x̅ y̅ <strong>b)</strong> x y + x y̅ <strong>c)</strong> x y + x y̅ + x̅ y + x̅ y̅
+<strong>a)</strong>
+
+$$
+x y + \bar{x} y + \bar{x} \bar{y}
+$$
+
+<strong>b)</strong>
+
+$$
+x y + x \bar{y}
+$$
+
+<strong>c)</strong>
+
+$$
+x y + x \bar{y} + \bar{x} y + \bar{x} \bar{y}
+$$
 
 <a id="b2"></a>
 

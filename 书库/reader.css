@@ -5,7 +5,6 @@
 :root[data-face=sans]{--reading:var(--sans)}
 :root[data-width=narrow]{--measure:635px;--paired:1110px}
 :root[data-width=broad]{--measure:935px;--paired:1660px}
-:root[data-tone=cream]{--page:#f9f4e8;--bar:#f9f4e8f5;--lift:#fffbf3;--pane:#f3eddf;--line:#e2d9c8;--lite:#eee7d9;--body:#362e23;--ink:#31281e;--code:#efe8d9;--mint:#e6eadd}
 :root[data-tone=dark]{
  color-scheme:dark;--page:#191c21;--bar:#191c21f5;--pane:#15181d;--lift:#22262c;--ink:#f0f2f4;--body:#e0e3e6;--dim:#adb6bd;--soft:#9da8b1;--line:#333b43;--lite:#272e36;--green:#77dbc4;--green2:#a1e9d8;--mint:#1d3936;--accent:#8ec6fa;--warn:#e6bd77;--warnbg:#392e23;--code:#20262d;--rule:#355750;--shadow:0 18px 60px #0005
 }
@@ -46,7 +45,7 @@ kbd{font:11px/1.5 var(--sans);border:1px solid var(--line);border-bottom-width:2
 .skip{position:absolute;top:-100px;z-index:88}
 .skip:focus{top:0;background:var(--lift);padding:12px}
 #progress{position:fixed;top:calc(var(--head) - 2px);height:2px;background:var(--green);transform:scaleX(0);transform-origin:left;left:0;right:0;z-index:31}
-.loading,.empty,.error{margin:56px auto;text-align:center;color:var(--dim);max-width:560px;padding:20px}
+.loading,:is(#content,#modal) .empty,.error{margin:56px auto;text-align:center;color:var(--dim);max-width:560px;padding:20px}
 .error h2{margin-bottom:10px}
 .error a{color:var(--green);display:inline-block;margin-top:1em}
 .shelf-wrap,.book-view{width:min(1116px,100% - 100px);margin:0 auto;padding-bottom:34px}
@@ -272,12 +271,18 @@ sub{bottom:-.22em}
 .cell img.paper{mix-blend-mode:multiply}
 [data-tone=dark] .cell img.paper{filter:invert(.93) hue-rotate(180deg);mix-blend-mode:screen}
 [data-tone=dark] .cell img.natural{filter:brightness(.9)}
-.cell img[src$=".svg"]{background:#fff}
-.k-caption{margin:1.15em 0 1.5em;font-family:var(--sans);font-size:.88em;line-height:1.62}
+.cell img[src$=".svg"]:not(.adaptive){background:#fff}
+:root img.adaptive,#viewer-img.adaptive{color-scheme:light;background:transparent;filter:none;mix-blend-mode:normal}
+@media screen {
+  :root[data-tone="dark"] img.adaptive,:root[data-tone="dark"] #viewer-img.adaptive{color-scheme:dark}
+}
+.k-caption{margin:1.15em 0 1.65em;font-family:var(--sans);font-size:.9em;line-height:1.68}
 .k-caption .cell{text-align:center;color:var(--dim);text-wrap:pretty}
 .k-caption .cell strong{color:var(--body)}
-.k-figure+.k-caption,.k-caption+.k-figure{margin-top:-.9em}
-.k-table+.k-caption,.k-caption+.k-table{margin-top:-.85em}
+/* A figure's caption follows its plate. A numbered table's title precedes it. */
+.k-figure+.k-caption[data-a^="figure-"]{margin-top:-.9em}
+.k-table+.k-caption[data-a^="figure-"],.k-caption:not([data-a^="figure-"])+.k-table{margin-top:-.85em}
+.k-caption+.k-figure,.k-table+.k-caption:not([data-a^="figure-"]){margin-top:1.65em}
 .k-table,.k-code{margin:1.42em 0}
 .table-view,.k-code pre{overflow:auto;max-width:100%;min-width:0;scrollbar-width:thin;overscroll-behavior-x:contain}
 .table-view{padding-bottom:.25em}
@@ -605,7 +610,7 @@ td .math.conclusion{display:inline-block;width:100%}
 /* Keep the three logic symbols the same size and on matching stock. */
 #flow table:has(> caption > .logic-gate) { min-width: 8.5em }
 #flow table caption .logic-gate { display: block; margin: .25em auto .45em; mix-blend-mode: normal }
-[data-tone=dark] #flow table caption .logic-gate { filter: brightness(.9) }
+[data-tone=dark] #flow table caption .logic-gate:not(.adaptive) { filter: brightness(.9) }
 
 /* The pivot is a separate state inside the yellow candidate set. */
 #flow table td.yellow mark { color: #fff; background: #904408; font-weight: 700; padding: .05em .16em }
@@ -653,7 +658,8 @@ td .math.conclusion{display:inline-block;width:100%}
 
 #flow .pan {scrollbar-color:var(--rule) transparent;scrollbar-width:thin}
 #flow .pan:focus-visible {outline:1px solid var(--green);outline-offset:-1px}
-#flow .pan:is(.eq-pan,.production.steps,.cell) {
+#flow .pan:is(.eq-pan,.production.steps,.cell,.katex-display),
+.preview-body .pan.katex-display {
  background:
  linear-gradient(to right,var(--page) 70%,transparent) left center,
  linear-gradient(to left,var(--page) 70%,transparent) right center,

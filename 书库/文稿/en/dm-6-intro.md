@@ -2,6 +2,8 @@
 
 原版第 429 页 · [中文](../zh/dm-6-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-6-1-q.md#b0) · [样卷 2](dm-sup-test-6-2-q.md#b0) · [题库](dm-sup-bank-6-q.md#b0) · [教学建议](dm-sup-teaching-6.md#b0)
+
 参校 · 中文第 8 版 · 第 6 章　计数 · 第 373 页
 
 <a id="b0"></a>

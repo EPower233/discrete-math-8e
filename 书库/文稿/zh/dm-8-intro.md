@@ -2,6 +2,8 @@
 
 原版第 551 页 · [English](../en/dm-8-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-8-1-q.md#b0) · [样卷 2](dm-sup-test-8-2-q.md#b0) · [题库](dm-sup-bank-8-q.md#b0) · [教学建议](dm-sup-teaching-8.md#b0)
+
 参校 · 中文第 8 版 · 第 8 章　高级计数技术 · 第 473 页
 
 <a id="b0"></a>

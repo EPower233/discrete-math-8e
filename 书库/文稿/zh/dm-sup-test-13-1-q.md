@@ -2,6 +2,8 @@
 
 原版第 50 页 · [English](../en/dm-sup-test-13-1-q.md) · [目录](../目录.md)
 
+[教材](dm-13-intro.md#b0) · [整卷答案](dm-sup-test-13-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 某短语结构文法的产生式为 S → S1, S → 0A 和 A → 1。找出 0111 的一个推导。

@@ -2,6 +2,8 @@
 
 原版第 15–18 页 · [中文](../zh/dm-sup-teaching-5.md) · [目录](../目录.md)
 
+[教材](dm-5-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> This chapter is devoted to two interrelated core concepts, induction and recursion. In [Section 5.1](dm-5-1.md) we show how to prove a variety of theorems using mathematical induction. In [Section 5.2](dm-5-2.md) we study strong induction (sometimes called the second principle of mathematical induction), and we show how to use the well-ordering property of the set of positive integers in proofs. [Section 5.3](dm-5-3.md) discusses recursive definitions of functions, sequences, and sets, as well as introducing the notion of structural induction, which is used to prove results about recursively defined sets. In [Section 5.4](dm-5-4.md) we deal with recursive algorithms and illustrate how to prove that they are correct. Finally, [Section 5.5](dm-5-5.md) ties together some important concepts, namely computer programs and proofs, with a discussion of program correctness.

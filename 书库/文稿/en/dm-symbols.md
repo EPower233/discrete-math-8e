@@ -168,9 +168,9 @@
 |   | <em>F</em><sup><em>d</em></sup> | dual of <em>F</em> | [852](dm-12-1.md#b59) |
 |   | <em>x</em> ∣ <em>y</em> | <em>x</em> <em>NAND</em> <em>y</em> | [857](dm-12-2.md#b26) |
 |   | <em>x</em> ↓ <em>y</em> | <em>x</em> <em>NOR</em> <em>y</em> | [857](dm-12-2.md#b26) |
-|   | <img src="../../assets/dm/p1119-eq151.svg" alt="x x" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | inverter | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
-|   | <img src="../../assets/dm/p1119-eq152.svg" alt="x y x + y" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | OR gate | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
-|   | <img src="../../assets/dm/p1119-eq153.svg" alt="x y xy" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | AND gate | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
+|   | <img src="../../assets/dm/p1119-eq151.svg" alt="NOT gate (inverter) · NOT x" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | inverter | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
+|   | <img src="../../assets/dm/p1119-eq152.svg" alt="OR gate · x + y" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | OR gate | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
+|   | <img src="../../assets/dm/p1119-eq153.svg" alt="AND gate · xy" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | AND gate | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
 | LANGUAGES AND FINITE-STATE MACHINES | 𝜆 | empty string | [166](dm-2-4.md#b14), [887](dm-13-1.md#b24) |
 |   | <em>xy</em> | concatenation of <em>x</em> and <em>y</em> | [371](dm-5-3.md#b71) |
 |   | <em>l</em>(<em>x</em>) | length of string <em>x</em> | [371](dm-5-3.md#b71) |

@@ -186,7 +186,41 @@
 
 <a id="b42"></a>
 
-<strong>16. a)</strong> r ∧ ¬q <strong>b)</strong> p ∧ q ∧ r <strong>c)</strong> r → p <strong>d)</strong> p ∧ ¬q ∧ r <strong>e)</strong> (p ∧ q) → r <strong>f)</strong> r ↔ (q ∨ p)
+<strong>16. a)</strong>
+
+$$
+r \land \neg q
+$$
+
+<strong>b)</strong>
+
+$$
+p \land q \land r
+$$
+
+<strong>c)</strong>
+
+$$
+r \to p
+$$
+
+<strong>d)</strong>
+
+$$
+p \land \neg q \land r
+$$
+
+<strong>e)</strong>
+
+$$
+(p \land q) \to r
+$$
+
+<strong>f)</strong>
+
+$$
+r \leftrightarrow (q \lor p)
+$$
 
 [原题](dm-1-1.md#b294)
 
@@ -356,7 +390,29 @@
 
 <a id="b80"></a>
 
-<strong>a)</strong> 2<sup>2</sup> = 4 <strong>b)</strong> 2<sup>3</sup> = 8 <strong>c)</strong> 2<sup>6</sup> = 64 <strong>d)</strong> 2<sup>5</sup> = 32
+<strong>a)</strong>
+
+$$
+2^{2} = 4
+$$
+
+<strong>b)</strong>
+
+$$
+2^{3} = 8
+$$
+
+<strong>c)</strong>
+
+$$
+2^{6} = 64
+$$
+
+<strong>d)</strong>
+
+$$
+2^{5} = 32
+$$
 
 <a id="b81"></a>
 
@@ -565,21 +621,37 @@
 
 <a id="b110"></a>
 
-<strong>48. a)</strong> 1 1000 ∧ (0 1011 ∨ 1 1011) = 1 1000 ∧ 1 1011 = 1 1000
+<strong>48. a)</strong>
+
+$$
+1\, 1000 \land (0\, 1011 \lor 1\, 1011) = 1\, 1000 \land 1\, 1011 = 1\, 1000
+$$
 
 [原题](dm-1-1.md#b464)
 
 <a id="b111"></a>
 
-<strong>b)</strong> (0 1111 ∧ 1 0101) ∨ 0 1000 = 0 0101 ∨ 0 1000 = 0 1101
+<strong>b)</strong>
+
+$$
+(0\, 1111 \land 1\, 0101) \lor 0\, 1000 = 0\, 0101 \lor 0\, 1000 = 0\, 1101
+$$
 
 <a id="b112"></a>
 
-<strong>c)</strong> (0 1010 ⊕ 1 1011) ⊕ 0 1000 = 1 0001 ⊕ 0 1000 = 1 1001
+<strong>c)</strong>
+
+$$
+(0\, 1010 \oplus 1\, 1011) \oplus 0\, 1000 = 1\, 0001 \oplus 0\, 1000 = 1\, 1001
+$$
 
 <a id="b113"></a>
 
-<strong>d)</strong> (1 1011 ∨ 0 1010) ∧ (1 0001 ∨ 1 1011) = 1 1011 ∧ 1 1011 = 1 1011
+<strong>d)</strong>
+
+$$
+(1\, 1011 \lor 0\, 1010) \land (1\, 0001 \lor 1\, 1011) = 1\, 1011 \land 1\, 1011 = 1\, 1011
+$$
 
 <a id="b114"></a>
 

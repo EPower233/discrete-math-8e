@@ -2,6 +2,8 @@
 
 原版第 3 页 · [English](../en/dm-sup-test-1-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-1-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 当 p 和 q 都为假时，(p ∨ q) 和 (p ∧ q) 也都为假。因此 (p ∨ q) → (p ∧ q) 为真。

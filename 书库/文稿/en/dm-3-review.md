@@ -434,7 +434,7 @@ The <strong>shaker sort</strong> (or <strong>bidirectional bubble sort</strong>)
 
 <a id="b95"></a>
 
-<strong>∗25.</strong> Arrange the functions <em>n</em><sup><em>n</em></sup>, (log <em>n</em>)<sup>2</sup>, <em>n</em><sup>1</sup><sup>.</sup><sup>0001</sup>, (1<em>.</em>0001)<sup><em>n</em></sup>, $2^{\sqrt{\log_{2}n}}$, and <em>n</em>(log <em>n</em>)<sup>1001</sup> in a list so that each function is big-<em>O</em> of the next function. \[<em>Hint:</em> To determine the relative size of some of these functions, take logarithms.\]
+<strong>∗25.</strong> Arrange the functions <em>n</em><sup><em>n</em></sup>, (log <em>n</em>)<sup>2</sup>, <em>n</em><sup>1</sup><sup>.</sup><sup>0001</sup>, (1.0001)<sup><em>n</em></sup>, $2^{\sqrt{\log_{2}n}}$, and <em>n</em>(log <em>n</em>)<sup>1001</sup> in a list so that each function is big-<em>O</em> of the next function. \[<em>Hint:</em> To determine the relative size of some of these functions, take logarithms.\]
 
 [答案](dm-answers-3.md#b153)
 

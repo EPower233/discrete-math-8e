@@ -70,7 +70,11 @@
 
 <a id="b15"></a>
 
-<strong>b)</strong> <strong>001</strong><sup>∗</sup><strong>0</strong>
+<strong>b)</strong>
+
+$$
+\mathbf{001}^{\ast }\mathbf{0}
+$$
 
 <a id="b16"></a>
 

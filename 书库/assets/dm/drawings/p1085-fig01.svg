@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 807 738" width="807" height="738" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Derivation trees for three strings of balanced parentheses</title>
+<desc id="desc">The leaves of the three trees read (()), ()(()) and ((()())) from left to right.</desc>
+<style>
+svg { --ink:#292824; --accent:#087eb4; --muted:#726e67; --tint:#a5dcef; --light:#e8e4db; --paper:#fbf8f2; fill:var(--ink) }
+@media (prefers-color-scheme: dark) {
+ svg { --ink:#e9e7df; --accent:#64c9fc; --muted:#b5afa6; --tint:#195779; --light:#454441; --paper:#242423 }
+}
+text { text-anchor:middle; font:30px 'Times New Roman', 'Liberation Serif', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.var { font-style:italic }
+.zh { font:24px 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif }
+.edges { fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round }
+.fare { fill:var(--accent) }
+
+</style>
+<g class="edges">
+<path d="M84 47 L84 91" />
+</g><text x="84" y="37" class="var">S</text><g class="edges">
+<path d="M84 131 L84 175" />
+</g><text x="84" y="121" class="var">A</text><g class="edges">
+<path d="M84 215 L44 259" />
+<path d="M84 215 L84 259" />
+<path d="M84 215 L124 259" />
+</g><text x="84" y="205" class="var">B</text><g class="edges">
+
+</g><text x="27" y="289">(</text>
+<g class="edges">
+<path d="M84 299 L84 343" />
+</g><text x="84" y="289" class="var">A</text><g class="edges">
+<path d="M84 383 L44 427" />
+<path d="M84 383 L124 427" />
+</g><text x="84" y="373" class="var">B</text><g class="edges">
+
+</g><text x="27" y="457">(</text>
+<g class="edges">
+
+</g><text x="141" y="457">)</text>
+<g class="edges">
+
+</g><text x="141" y="289">)</text><g class="edges">
+<path d="M343 47 L343 91" />
+</g><text x="343" y="37" class="var">S</text><g class="edges">
+<path d="M343 131 L291 175" />
+<path d="M343 131 L395 175" />
+</g><text x="343" y="121" class="var">A</text><g class="edges">
+<path d="M270 215 L270 259" />
+</g><text x="270" y="205" class="var">A</text><g class="edges">
+<path d="M270 299 L230 343" />
+<path d="M270 299 L310 343" />
+</g><text x="270" y="289" class="var">B</text><g class="edges">
+
+</g><text x="213" y="373">(</text>
+<g class="edges">
+
+</g><text x="327" y="373">)</text>
+<g class="edges">
+<path d="M416 215 L376 259" />
+<path d="M416 215 L416 259" />
+<path d="M416 215 L456 259" />
+</g><text x="416" y="205" class="var">B</text><g class="edges">
+
+</g><text x="359" y="289">(</text>
+<g class="edges">
+<path d="M416 299 L416 343" />
+</g><text x="416" y="289" class="var">A</text><g class="edges">
+<path d="M416 383 L376 427" />
+<path d="M416 383 L456 427" />
+</g><text x="416" y="373" class="var">B</text><g class="edges">
+
+</g><text x="359" y="457">(</text>
+<g class="edges">
+
+</g><text x="473" y="457">)</text>
+<g class="edges">
+
+</g><text x="473" y="289">)</text><g class="edges">
+<path d="M650 47 L650 91" />
+</g><text x="650" y="37" class="var">S</text><g class="edges">
+<path d="M650 131 L650 175" />
+</g><text x="650" y="121" class="var">A</text><g class="edges">
+<path d="M650 215 L610 259" />
+<path d="M650 215 L650 259" />
+<path d="M650 215 L690 259" />
+</g><text x="650" y="205" class="var">B</text><g class="edges">
+
+</g><text x="593" y="289">(</text>
+<g class="edges">
+<path d="M650 299 L650 343" />
+</g><text x="650" y="289" class="var">A</text><g class="edges">
+<path d="M650 383 L610 427" />
+<path d="M650 383 L650 427" />
+<path d="M650 383 L690 427" />
+</g><text x="650" y="373" class="var">B</text><g class="edges">
+
+</g><text x="593" y="457">(</text>
+<g class="edges">
+<path d="M650 467 L598 511" />
+<path d="M650 467 L702 511" />
+</g><text x="650" y="457" class="var">A</text><g class="edges">
+<path d="M577 551 L577 595" />
+</g><text x="577" y="541" class="var">A</text><g class="edges">
+<path d="M577 635 L537 679" />
+<path d="M577 635 L617 679" />
+</g><text x="577" y="625" class="var">B</text><g class="edges">
+
+</g><text x="520" y="709">(</text>
+<g class="edges">
+
+</g><text x="634" y="709">)</text>
+<g class="edges">
+<path d="M723 551 L683 595" />
+<path d="M723 551 L763 595" />
+</g><text x="723" y="541" class="var">B</text><g class="edges">
+
+</g><text x="666" y="625">(</text>
+<g class="edges">
+
+</g><text x="780" y="625">)</text>
+<g class="edges">
+
+</g><text x="707" y="457">)</text>
+<g class="edges">
+
+</g><text x="707" y="289">)</text>
+</svg>

@@ -2,6 +2,8 @@
 
 原版第 33 页 · [中文](../zh/dm-sup-test-8-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-8-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) Let a<sub>n</sub> be the number of ways to climb n stairs. Suppose that n ≥ 4. Then a<sub>n</sub> = a<sub>n−2</sub> + a<sub>n−3</sub>, since n stairs can be climbed by going up n − 2 stairs followed by a step of 2 stairs or by going up n − 3 stairs followed by a step of 3 stairs.
@@ -24,7 +26,11 @@
 
 <a id="b4"></a>
 
-<strong>3.</strong> We have f(64) = 3f(16) + 64<sup>2</sup>/8 = 3f(16) + 512 = 3(3f(4) + 16<sup>2</sup>/8) + 512 = 9f(4) + 608 = 9(3f(1) + 4<sup>2</sup>/8) + 608 = 27f(1) + 626 = 27 · 2 + 626 = 680.
+<strong>3.</strong> We have
+
+$$
+f(64)=3f(16)+\frac{64^2}{8}=3f(16)+512=3\left(3f(4)+\frac{16^2}{8}\right)+512=9f(4)+608=9\left(3f(1)+\frac{4^2}{8}\right)+608=27f(1)+626=27\cdot2+626=680.
+$$
 
 [原题](dm-sup-test-8-2-q.md#b4)
 

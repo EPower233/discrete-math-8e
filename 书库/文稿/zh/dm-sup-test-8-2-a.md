@@ -2,6 +2,8 @@
 
 原版第 33 页 · [English](../en/dm-sup-test-8-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-8-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) 设 a<sub>n</sub> 为上 n 级台阶的方法数。假设 n ≥ 4，则 a<sub>n</sub> = a<sub>n−2</sub> + a<sub>n−3</sub>，因为上 n 级台阶时，可以先上 n − 2 级，最后一步上 2 级，也可以先上 n − 3 级，最后一步上 3 级。
@@ -24,7 +26,11 @@
 
 <a id="b4"></a>
 
-<strong>3.</strong> 有 f(64) = 3f(16) + 64<sup>2</sup>/8 = 3f(16) + 512 = 3(3f(4) + 16<sup>2</sup>/8) + 512 = 9f(4) + 608 = 9(3f(1) + 4<sup>2</sup>/8) + 608 = 27f(1) + 626 = 27 · 2 + 626 = 680。
+<strong>3.</strong> 有
+
+$$
+f(64)=3f(16)+\frac{64^2}{8}=3f(16)+512=3\left(3f(4)+\frac{16^2}{8}\right)+512=9f(4)+608=9\left(3f(1)+\frac{4^2}{8}\right)+608=27f(1)+626=27\cdot2+626=680.
+$$
 
 [原题](dm-sup-test-8-2-q.md#b4)
 

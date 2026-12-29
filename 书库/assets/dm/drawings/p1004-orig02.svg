@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="189" height="158" viewBox="0 0 189 158" role="img" xml:lang="en" aria-labelledby="p1004-orig02-title p1004-orig02-desc">
+  <title id="p1004-orig02-title">(A ∩ B) ∪ (A ∩ C)</title>
+  <desc id="p1004-orig02-desc">Horizontal hatching marks A ∩ B and vertical hatching marks A ∩ C. All shaded regions belong to the union.</desc>
+  <style>
+    svg { --ink:#292824; --accent:#087eb4; --hatch:#46ace1; --gray:#898e92 }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e9e7df; --accent:#64c9fc; --hatch:#529ac4; --gray:#a2a7aa }
+    }
+    text { text-anchor:middle; font-family:"Times New Roman","Liberation Serif","Noto Serif CJK SC","Songti SC","SimSun",serif; fill:var(--ink) }
+    .var { font-style:italic }
+    .edge { fill:none; stroke:var(--ink); stroke-width:2.1; stroke-linejoin:round }
+    .lead { stroke-width:1.85; stroke-linecap:round }
+    .set { fill:var(--accent); font-style:italic }
+  </style>
+  <defs>
+    <pattern id="v1004-2-horizontal" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(90)">
+      <path d="M2.5 -1V6" stroke="var(--ink)" stroke-width="1.12"/>
+    </pattern>
+    <pattern id="v1004-2-vertical" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <path d="M2.5 -1V6" stroke="var(--ink)" stroke-width="1.12"/>
+    </pattern>
+    <clipPath id="v1004-2-horizontal-limit"><circle cx="113.5" cy="59.5" r="44"/></clipPath>
+    <clipPath id="v1004-2-vertical-limit"><circle cx="91" cy="104" r="44"/></clipPath>
+  </defs>
+  <circle cx="69" cy="59.5" r="44" fill="url(#v1004-2-horizontal)" clip-path="url(#v1004-2-horizontal-limit)"/>
+  <circle cx="69" cy="59.5" r="44" fill="url(#v1004-2-vertical)" clip-path="url(#v1004-2-vertical-limit)"/>
+  <g class="edge" style="stroke-width:1.9">
+    <rect x="6" y="6" width="177" height="146.5"/>
+    <circle cx="69" cy="59.5" r="44"/>
+    <circle cx="113.5" cy="59.5" r="44"/>
+    <circle cx="91" cy="104" r="44"/>
+  </g>
+  <text x="21" y="27" font-size="26" class="set">A</text>
+  <text x="161" y="28" font-size="26" class="set">B</text>
+  <text x="142" y="141" font-size="26" class="set">C</text>
+</svg>

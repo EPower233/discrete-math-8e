@@ -66,7 +66,7 @@
 
 <a id="b11"></a>
 
-<strong>20.</strong> 如定义 1 所述，密码系统是一个五元组 <img src="../../assets/dm-sup/08-023-001.svg" alt="Formula" width="102" style="width: 6.0123em; height: auto; vertical-align: -0.301em; max-width: 100%;">。我们沿用例 7 的讨论。与例中一样，<img src="../../assets/dm-sup/08-023-002.svg" alt="Formula" width="14" style="width: 0.8137em; height: auto; vertical-align: -0.1em; max-width: 100%;"> 和 <img src="../../assets/dm-sup/08-023-003.svg" alt="Formula" width="11" style="width: 0.6232em; height: auto; vertical-align: -0.075em; max-width: 100%;"> 都是由 <strong>Z</strong><sub>26</sub> 中的元素组成的串。密钥集也由 <strong>Z</strong><sub>26</sub> 上的串组成。加密函数集由练习 18 题干中所述的函数组成。解密函数集与加密函数集相同，因为用串 a-b-c-… 解密等同于用串 (−a)-(−b)-(−c)-… 加密。
+<strong>20.</strong> 如定义 1 所述，密码系统是一个五元组 $(\mathcal{P},\mathcal{C},\mathcal{K},\mathcal{E},\mathcal{D})$。我们沿用例 7 的讨论。与例中一样，$\mathcal P$ 和 $\mathcal C$ 都是由 <strong>Z</strong><sub>26</sub> 中的元素组成的串。密钥集也由 <strong>Z</strong><sub>26</sub> 上的串组成。加密函数集由练习 18 题干中所述的函数组成。解密函数集与加密函数集相同，因为用串 a-b-c-… 解密等同于用串 (−a)-(−b)-(−c)-… 加密。
 
 [原题](dm-4-6.md#b190)
 
@@ -96,7 +96,9 @@
 
 <a id="b16"></a>
 
-![Formula · 4.6 Cryptography · p. 23](../../assets/dm-sup/08-023-004.svg)
+$$
+C^d\equiv M^{de}\equiv M^{1+k(p-1)(q-1)}\equiv M\cdot M({}^{q-1})^{k(p-1)}\equiv M\cdot1\equiv M\pmod q
+$$
 
 <a id="b17"></a>
 
@@ -122,7 +124,9 @@
 
 <a id="b21"></a>
 
-![Formula · 4.6 Cryptography · p. 24](../../assets/dm-sup/08-024-001.svg)
+$$
+\gcd\left(\frac{g^\lambda\ \mathbf{mod}\ n^2-1}{n},n\right)=1.
+$$
 
 <a id="b22"></a>
 
@@ -134,4 +138,8 @@
 
 <a id="b24"></a>
 
-<strong>b)</strong> 5<sup>67</sup>81<sup>26671</sup> <strong>mod</strong> 26671<sup>2</sup> = 577656191
+<strong>b)</strong>
+
+$$
+5^{67}81^{26671} \bmod  26671^{2} = 577656191
+$$

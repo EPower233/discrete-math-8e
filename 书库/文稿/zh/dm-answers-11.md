@@ -102,7 +102,11 @@
 
 <a id="b17"></a>
 
-<strong>31.</strong> <em>n</em> − <em>t</em>
+<strong>31.</strong>
+
+$$
+n - t
+$$
 
 [原题](dm-11-1.md#b166)
 
@@ -309,7 +313,11 @@ for i := 1 to n
 
 <a id="b50"></a>
 
-<strong>31.</strong> <em>n</em>
+<strong>31.</strong>
+
+$$
+n
+$$
 
 [原题](dm-11-2.md#b162)
 
@@ -379,6 +387,8 @@ for i := 1 to n
 
 ![Solution · PDF 1063](../../assets/dm/p1063-fig03.svg)
 
+$0<1<1.1<1.2<2<3$
+
 **图中表格**
 
 | 次序 | 顶点 |
@@ -399,6 +409,8 @@ for i := 1 to n
 <a id="b65"></a>
 
 ![Solution · PDF 1063](../../assets/dm/p1063-fig04.svg)
+
+$0<1<1.1<1.2$ ${}<1.2.1<1.2.1.1$ ${}<1.2.1.2<1.2.2$ ${}<1.2.3<1.2.3.1$ ${}<1.2.3.2<1.2.3.2.1$ ${}<1.2.3.2.2<1.2.3.3$ ${}<2<2.1$
 
 **图中表格**
 
@@ -429,31 +441,51 @@ for i := 1 to n
 
 <a id="b67"></a>
 
-<strong>7.</strong> <em>a, b, d, e, f, g, c</em>
+<strong>7.</strong>
+
+$$
+a, b, d, e, f, g, c
+$$
 
 [原题](dm-11-3.md#b124)
 
 <a id="b68"></a>
 
-<strong>9.</strong> <em>a, b, e, k, l, m, f, g, n, r</em><em>,</em> <em>s, c, d, h, o, i, j, p, q</em>
+<strong>9.</strong>
+
+$$
+a, b, e, k, l, m, f, g, n, r, s, c, d, h, o, i, j, p, q
+$$
 
 [原题](dm-11-3.md#b128)
 
 <a id="b69"></a>
 
-<strong>11.</strong> <em>d, b, i, e, m, j, n, o, a, f, c, g, k</em><em>,</em> <em>h, p, l</em>
+<strong>11.</strong>
+
+$$
+d, b, i, e, m, j, n, o, a, f, c, g, k, h, p, l
+$$
 
 [原题](dm-11-3.md#b131)
 
 <a id="b70"></a>
 
-<strong>13.</strong> <em>d, f, g, e, b, c, a</em>
+<strong>13.</strong>
+
+$$
+d, f, g, e, b, c, a
+$$
 
 [原题](dm-11-3.md#b133)
 
 <a id="b71"></a>
 
-<strong>15.</strong> <em>k, l, m, e, f, r, s, n, g, b</em><em>,</em> <em>c, o, h, i, p, q, j, d, a</em>
+<strong>15.</strong>
+
+$$
+k, l, m, e, f, r, s, n, g, b, c, o, h, i, p, q, j, d, a
+$$
 
 [原题](dm-11-3.md#b135)
 
@@ -541,7 +573,11 @@ for i := 1 to n
 
 <a id="b86"></a>
 
-<strong>1.</strong> <em>m</em> − <em>n</em> + 1
+<strong>1.</strong>
+
+$$
+m - n + 1
+$$
 
 [原题](dm-11-4.md#b98)
 
@@ -686,7 +722,11 @@ c)
 
 <a id="b109"></a>
 
-<strong>33.</strong> <em>m</em> − <em>n</em> + <em>c</em>
+<strong>33.</strong>
+
+$$
+m - n + c
+$$
 
 [原题](dm-11-4.md#b171)
 
@@ -790,7 +830,11 @@ c)
 
 <a id="b127"></a>
 
-<strong>3.</strong> {<em>e, f</em> }, {<em>c, f</em> }, {<em>e, h</em>}, {<em>h, i</em>}, {<em>b, c</em>}, {<em>b, d</em>}, {<em>a, d</em>}, {<em>g, h</em>}
+<strong>3.</strong>
+
+$$
+\{ e, f \} , \{ c, f \} , \{ e, h\} , \{ h, i\}, \{ b, c\} , \{ b, d\} , \{ a, d\} , \{ g, h\}
+$$
 
 [原题](dm-11-5.md#b51)
 
@@ -806,7 +850,11 @@ c)
 
 <a id="b130"></a>
 
-<strong>7.</strong> {<em>e, f</em> }, {<em>a, d</em>}, {<em>h, i</em>}, {<em>b, d</em>}, {<em>c, f</em> }, {<em>e, h</em>}, {<em>b, c</em>}, {<em>g, h</em>}
+<strong>7.</strong>
+
+$$
+\{ e, f \} , \{ a, d\} , \{ h, i\} , \{ b, d\} , \{ c, f \} , \{ e, h\} , \{ b, c\} , \{ g, h\}
+$$
 
 [原题](dm-11-5.md#b57)
 
@@ -934,7 +982,11 @@ c)
 
 <a id="b153"></a>
 
-<strong>5.</strong> 2<em>n</em> − 2
+<strong>5.</strong>
+
+$$
+2n - 2
+$$
 
 [原题](dm-11-review.md#b93)
 

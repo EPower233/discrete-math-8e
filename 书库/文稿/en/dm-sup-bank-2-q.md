@@ -2,6 +2,8 @@
 
 原版第 16–23 页 · [中文](../zh/dm-sup-bank-2-q.md) · [目录](../目录.md)
 
+[教材](dm-2-intro.md#b0) · [题库答案](dm-sup-bank-2-a.md#b0)
+
 <a id="b0"></a>
 
 For each of the pairs of sets in 1–3 determine whether the first is a subset of the second, the second is a subset of the first, or neither is a subset of the other.
@@ -96,25 +98,41 @@ In questions 15–18 use a Venn diagram to determine which relationship, ⊆, =,
 
 <a id="b16"></a>
 
-<strong>15.</strong> A ∪ B, A ∪ (B − A)
+<strong>15.</strong>
+
+$$
+A \cup B, A \cup (B - A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b16)
 
 <a id="b17"></a>
 
-<strong>16.</strong> A ∪ (B ∩ C), (A ∪ B) ∩ C
+<strong>16.</strong>
+
+$$
+A \cup (B \cap C), (A \cup B) \cap C
+$$
 
 [答案](dm-sup-bank-2-a.md#b17)
 
 <a id="b18"></a>
 
-<strong>17.</strong> (A − B) ∪ (A − C), A − (B ∩ C)
+<strong>17.</strong>
+
+$$
+(A - B) \cup (A - C), A - (B \cap C)
+$$
 
 [答案](dm-sup-bank-2-a.md#b18)
 
 <a id="b19"></a>
 
-<strong>18.</strong> (A − C) − (B − C), A − B
+<strong>18.</strong>
+
+$$
+(A - C) - (B - C), A - B
+$$
 
 [答案](dm-sup-bank-2-a.md#b19)
 
@@ -124,35 +142,57 @@ In questions 19–23 determine whether the given set is the power set of some se
 
 <a id="b21"></a>
 
-<strong>19.</strong> {∅, {∅}, {a}, {{a}}, {{{a}}}, {∅, a}, {∅, {a}}, {∅, {{a}}}, {a, {a}}, {a, {{a}}}, {{a}, {{a}}},
+<strong>19.</strong>
+
+$$
+\{ \emptyset , \{ \emptyset \} , \{ a\} , \{ \{ a\} \} , \{ \{ \{ a\} \} \} , \{ \emptyset , a\} , \{ \emptyset , \{ a\} \} , \{ \emptyset , \{ \{ a\} \} \} , \{ a, \{ a\} \} , \{ a, \{ \{ a\} \} \} , \{ \{ a\} , \{ \{ a\} \} \} ,
+$$
 
 [答案](dm-sup-bank-2-a.md#b20)
 
 <a id="b22"></a>
 
-{∅, a, {a}}, {∅, a, {{a}}}, {∅, {a}, {{a}}}, {a, {a}, {{a}}}, {∅, a, {a}, {{a}}}}
+$$
+\{ \emptyset , a, \{ a\} \} , \{ \emptyset , a, \{ \{ a\} \} \} , \{ \emptyset , \{ a\} , \{ \{ a\} \} \} , \{ a, \{ a\} , \{ \{ a\} \} \} , \{ \emptyset , a, \{ a\} , \{ \{ a\} \} \} \}
+$$
 
 <a id="b23"></a>
 
-<strong>20.</strong> {∅, {a}}
+<strong>20.</strong>
+
+$$
+\{ \emptyset , \{ a\} \}
+$$
 
 [答案](dm-sup-bank-2-a.md#b21)
 
 <a id="b24"></a>
 
-<strong>21.</strong> {∅, {a}, {∅, a}}
+<strong>21.</strong>
+
+$$
+\{ \emptyset , \{ a\} , \{ \emptyset , a\} \}
+$$
 
 [答案](dm-sup-bank-2-a.md#b22)
 
 <a id="b25"></a>
 
-<strong>22.</strong> {∅, {a}, {∅}, {a, ∅}}
+<strong>22.</strong>
+
+$$
+\{ \emptyset , \{ a\} , \{ \emptyset \} , \{ a, \emptyset \} \}
+$$
 
 [答案](dm-sup-bank-2-a.md#b23)
 
 <a id="b26"></a>
 
-<strong>23.</strong> {∅, {a, ∅}}
+<strong>23.</strong>
+
+$$
+\{ \emptyset , \{ a, \emptyset \} \}
+$$
 
 [答案](dm-sup-bank-2-a.md#b24)
 
@@ -168,31 +208,51 @@ In 25–35 mark each statement TRUE or FALSE. Assume that the statement applies 
 
 <a id="b29"></a>
 
-<strong>25.</strong> A − (B − C) = (A − B) − C
+<strong>25.</strong>
+
+$$
+A - (B - C) = (A - B) - C
+$$
 
 [答案](dm-sup-bank-2-a.md#b26)
 
 <a id="b30"></a>
 
-<strong>26.</strong> (A − C) − (B − C) = A − B
+<strong>26.</strong>
+
+$$
+(A - C) - (B - C) = A - B
+$$
 
 [答案](dm-sup-bank-2-a.md#b27)
 
 <a id="b31"></a>
 
-<strong>27.</strong> A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)
+<strong>27.</strong>
+
+$$
+A \cup (B \cap C) = (A \cup B) \cap (A \cup C)
+$$
 
 [答案](dm-sup-bank-2-a.md#b28)
 
 <a id="b32"></a>
 
-<strong>28.</strong> A ∩ (B ∪ C) = (A ∪ B) ∩ (A ∪ C)
+<strong>28.</strong>
+
+$$
+A \cap (B \cup C) = (A \cup B) \cap (A \cup C)
+$$
 
 [答案](dm-sup-bank-2-a.md#b29)
 
 <a id="b33"></a>
 
-<strong>29.</strong> $\overline{A\cup \overline B}\cup \overline A=\overline A$
+<strong>29.</strong>
+
+$$
+\overline{A\cup \overline B}\cup \overline A=\overline A
+$$
 
 [答案](dm-sup-bank-2-a.md#b30)
 
@@ -228,7 +288,11 @@ In 25–35 mark each statement TRUE or FALSE. Assume that the statement applies 
 
 <a id="b39"></a>
 
-<strong>35.</strong> A ⊕ A = A
+<strong>35.</strong>
+
+$$
+A \oplus A = A
+$$
 
 [答案](dm-sup-bank-2-a.md#b36)
 
@@ -240,7 +304,11 @@ In 25–35 mark each statement TRUE or FALSE. Assume that the statement applies 
 
 <a id="b41"></a>
 
-<strong>37.</strong> Find $\displaystyle\bigcup _{i=1}^{+\infty }[-1/i,1/i]$.
+<strong>37.</strong> Find
+
+$$
+\bigcup_{i=1}^{+\infty}\left[-\frac{1}{i},\frac{1}{i}\right].
+$$
 
 [答案](dm-sup-bank-2-a.md#b38)
 
@@ -280,25 +348,41 @@ In questions 43–46 suppose A = {x, y} and B = {x, {x}}. Mark the statement TRU
 
 <a id="b48"></a>
 
-<strong>43.</strong> x ⊆ B
+<strong>43.</strong>
+
+$$
+x \subseteq B
+$$
 
 [答案](dm-sup-bank-2-a.md#b44)
 
 <a id="b49"></a>
 
-<strong>44.</strong> $\emptyset \in \mathcal P(B)$
+<strong>44.</strong>
+
+$$
+\emptyset \in \mathcal P(B)
+$$
 
 [答案](dm-sup-bank-2-a.md#b45)
 
 <a id="b50"></a>
 
-<strong>45.</strong> {x} ⊆ A − B
+<strong>45.</strong>
+
+$$
+\{ x\} \subseteq A - B
+$$
 
 [答案](dm-sup-bank-2-a.md#b46)
 
 <a id="b51"></a>
 
-<strong>46.</strong> $|\mathcal P(A)|=4$
+<strong>46.</strong>
+
+$$
+|\mathcal P(A)|=4
+$$
 
 [答案](dm-sup-bank-2-a.md#b47)
 
@@ -308,49 +392,81 @@ In questions 47–54 suppose A = {a, b, c}. Mark the statement TRUE or FALSE.
 
 <a id="b53"></a>
 
-<strong>47.</strong> $\{b,c\}\in \mathcal P(A)$
+<strong>47.</strong>
+
+$$
+\{b,c\}\in \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b48)
 
 <a id="b54"></a>
 
-<strong>48.</strong> $\{\{a\}\}\subseteq \mathcal P(A)$
+<strong>48.</strong>
+
+$$
+\{\{a\}\}\subseteq \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b49)
 
 <a id="b55"></a>
 
-<strong>49.</strong> ∅ ⊆ A
+<strong>49.</strong>
+
+$$
+\emptyset \subseteq A
+$$
 
 [答案](dm-sup-bank-2-a.md#b50)
 
 <a id="b56"></a>
 
-<strong>50.</strong> $\{\emptyset \}\subseteq \mathcal P(A)$
+<strong>50.</strong>
+
+$$
+\{\emptyset \}\subseteq \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b51)
 
 <a id="b57"></a>
 
-<strong>51.</strong> ∅ ⊆ A × A
+<strong>51.</strong>
+
+$$
+\emptyset \subseteq A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b52)
 
 <a id="b58"></a>
 
-<strong>52.</strong> {a, c} ∈ A
+<strong>52.</strong>
+
+$$
+\{ a, c\} \in A
+$$
 
 [答案](dm-sup-bank-2-a.md#b53)
 
 <a id="b59"></a>
 
-<strong>53.</strong> {a, b} ∈ A × A
+<strong>53.</strong>
+
+$$
+\{ a, b\} \in A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b54)
 
 <a id="b60"></a>
 
-<strong>54.</strong> (c, c) ∈ A × A
+<strong>54.</strong>
+
+$$
+(c, c) \in A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b55)
 
@@ -360,49 +476,81 @@ In questions 55–62 suppose A = {1, 2, 3, 4, 5}. Mark the statement TRUE or FAL
 
 <a id="b62"></a>
 
-<strong>55.</strong> $\{1\}\in \mathcal P(A)$
+<strong>55.</strong>
+
+$$
+\{1\}\in \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b56)
 
 <a id="b63"></a>
 
-<strong>56.</strong> $\{\{3\}\}\subseteq \mathcal P(A)$
+<strong>56.</strong>
+
+$$
+\{\{3\}\}\subseteq \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b57)
 
 <a id="b64"></a>
 
-<strong>57.</strong> ∅ ⊆ A
+<strong>57.</strong>
+
+$$
+\emptyset \subseteq A
+$$
 
 [答案](dm-sup-bank-2-a.md#b58)
 
 <a id="b65"></a>
 
-<strong>58.</strong> $\{\emptyset \}\subseteq \mathcal P(A)$
+<strong>58.</strong>
+
+$$
+\{\emptyset \}\subseteq \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b59)
 
 <a id="b66"></a>
 
-<strong>59.</strong> $\emptyset \subseteq \mathcal P(A)$
+<strong>59.</strong>
+
+$$
+\emptyset \subseteq \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b60)
 
 <a id="b67"></a>
 
-<strong>60.</strong> {2, 4} ∈ A × A
+<strong>60.</strong>
+
+$$
+\{ 2, 4\} \in A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b61)
 
 <a id="b68"></a>
 
-<strong>61.</strong> $\{\emptyset \}\in \mathcal P(A)$
+<strong>61.</strong>
+
+$$
+\{\emptyset \}\in \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b62)
 
 <a id="b69"></a>
 
-<strong>62.</strong> (1, 1) ∈ A × A
+<strong>62.</strong>
+
+$$
+(1, 1) \in A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b63)
 
@@ -412,7 +560,15 @@ In questions 63–66, suppose the following are multisets:
 
 <a id="b71"></a>
 
-S = {6 · a, 3 · b, 2 · c, 5 · d},<br>T = {2 · a, 4 · b, 2 · c}
+$$
+S = \{ 6 \cdot a, 3 \cdot b, 2 \cdot c, 5 \cdot d\} ,
+$$
+
+
+
+$$
+T = \{ 2 \cdot a, 4 \cdot b, 2 \cdot c\}
+$$
 
 <a id="b72"></a>
 
@@ -444,7 +600,15 @@ In questions 67–69 suppose the following are fuzzy sets:
 
 <a id="b77"></a>
 
-F = {0.7 Ann, 0.1 Bill, 0.8 Fran, 0.3 Olive, 0.5 Tom},<br>R = {0.4 Ann, 0.9 Bill, 0.9 Fran, 0.6 Olive, 0.7 Tom}
+$$
+F = \{ 0.7 \mathrm{Ann}, 0.1 \mathrm{Bill}, 0.8 \mathrm{Fran}, 0.3 \mathrm{Olive}, 0.5 \mathrm{Tom}\} ,
+$$
+
+
+
+$$
+R = \{ 0.4 \mathrm{Ann}, 0.9 \mathrm{Bill}, 0.9 \mathrm{Fran}, 0.6 \mathrm{Olive}, 0.7 \mathrm{Tom}\}
+$$
 
 <a id="b78"></a>
 
@@ -470,61 +634,101 @@ In questions 70–79, suppose A = {a, b, c} and B = {b, {c}}. Mark the statement
 
 <a id="b82"></a>
 
-<strong>70.</strong> c ∈ A − B
+<strong>70.</strong>
+
+$$
+c \in A - B
+$$
 
 [答案](dm-sup-bank-2-a.md#b71)
 
 <a id="b83"></a>
 
-<strong>71.</strong> $|\mathcal P(A\times B)|=64$
+<strong>71.</strong>
+
+$$
+|\mathcal P(A\times B)|=64
+$$
 
 [答案](dm-sup-bank-2-a.md#b72)
 
 <a id="b84"></a>
 
-<strong>72.</strong> $\emptyset \in \mathcal P(B)$
+<strong>72.</strong>
+
+$$
+\emptyset \in \mathcal P(B)
+$$
 
 [答案](dm-sup-bank-2-a.md#b73)
 
 <a id="b85"></a>
 
-<strong>73.</strong> B ⊆ A
+<strong>73.</strong>
+
+$$
+B \subseteq A
+$$
 
 [答案](dm-sup-bank-2-a.md#b74)
 
 <a id="b86"></a>
 
-<strong>74.</strong> {c} ⊆ B
+<strong>74.</strong>
+
+$$
+\{ c\} \subseteq B
+$$
 
 [答案](dm-sup-bank-2-a.md#b75)
 
 <a id="b87"></a>
 
-<strong>75.</strong> {a, b} ∈ A × A
+<strong>75.</strong>
+
+$$
+\{ a, b\} \in A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b76)
 
 <a id="b88"></a>
 
-<strong>76.</strong> $\{b,c\}\in \mathcal P(A)$
+<strong>76.</strong>
+
+$$
+\{b,c\}\in \mathcal P(A)
+$$
 
 [答案](dm-sup-bank-2-a.md#b77)
 
 <a id="b89"></a>
 
-<strong>77.</strong> $\{b,\{c\}\}\in \mathcal P(B)$
+<strong>77.</strong>
+
+$$
+\{b,\{c\}\}\in \mathcal P(B)
+$$
 
 [答案](dm-sup-bank-2-a.md#b78)
 
 <a id="b90"></a>
 
-<strong>78.</strong> ∅ ⊆ A × A
+<strong>78.</strong>
+
+$$
+\emptyset \subseteq A \times A
+$$
 
 [答案](dm-sup-bank-2-a.md#b79)
 
 <a id="b91"></a>
 
-<strong>79.</strong> $\{\{\{c\}\}\}\subseteq \mathcal P(B)$
+<strong>79.</strong>
+
+$$
+\{\{\{c\}\}\}\subseteq \mathcal P(B)
+$$
 
 [答案](dm-sup-bank-2-a.md#b80)
 
@@ -552,7 +756,11 @@ In questions 81–93 determine whether the set is finite or infinite. If the set
 
 <a id="b96"></a>
 
-<strong>83.</strong> {1, 3, 5, 7, . . .}
+<strong>83.</strong>
+
+$$
+\{ 1, 3, 5, 7, . . .\}
+$$
 
 [答案](dm-sup-bank-2-a.md#b84)
 
@@ -600,7 +808,11 @@ In questions 81–93 determine whether the set is finite or infinite. If the set
 
 <a id="b104"></a>
 
-<strong>91.</strong> {1, 10, 100, 1000, . . .}
+<strong>91.</strong>
+
+$$
+\{ 1, 10, 100, 1000, . . .\}
+$$
 
 [答案](dm-sup-bank-2-a.md#b92)
 
@@ -742,7 +954,11 @@ $$
 
 <a id="b129"></a>
 
-<strong>110.</strong> G: <strong>Q</strong> → <strong>Q</strong>, where G(p/q) = q
+<strong>110.</strong> G: <strong>Q</strong> → <strong>Q</strong>, where
+
+$$
+G\left(\frac{p}{q}\right)=q
+$$
 
 [答案](dm-sup-bank-2-a.md#b112)
 
@@ -1082,19 +1298,31 @@ In questions 157–161 for each partial function, determine its domain, codomain
 
 <a id="b190"></a>
 
-<strong>157.</strong> f : <strong>Z</strong> → <strong>R</strong>, where f(n) = 1/n
+<strong>157.</strong> f : <strong>Z</strong> → <strong>R</strong>, where
+
+$$
+f(n)=\frac{1}{n}
+$$
 
 [答案](dm-sup-bank-2-a.md#b180)
 
 <a id="b191"></a>
 
-<strong>158.</strong> f : <strong>Z</strong> → <strong>Z</strong>, where f(n) = ⌈n/2⌉
+<strong>158.</strong> f : <strong>Z</strong> → <strong>Z</strong>, where
+
+$$
+f(n)=\left\lceil\frac{n}{2}\right\rceil
+$$
 
 [答案](dm-sup-bank-2-a.md#b181)
 
 <a id="b192"></a>
 
-<strong>159.</strong> f : <strong>Z</strong> × <strong>Z</strong> → <strong>Q</strong>, where f(m, n) = m/n
+<strong>159.</strong> f : <strong>Z</strong> × <strong>Z</strong> → <strong>Q</strong>, where
+
+$$
+f(m,n)=\frac{m}{n}
+$$
 
 [答案](dm-sup-bank-2-a.md#b182)
 
@@ -1136,43 +1364,71 @@ In questions 164–170 find a formula that generates the following sequence a<su
 
 <a id="b200"></a>
 
-<strong>164.</strong> 5, 9, 13, 17, 21, . . .
+<strong>164.</strong>
+
+$$
+5, 9, 13, 17, 21, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b188)
 
 <a id="b201"></a>
 
-<strong>165.</strong> 3, 3, 3, 3, 3, . . .
+<strong>165.</strong>
+
+$$
+3, 3, 3, 3, 3, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b189)
 
 <a id="b202"></a>
 
-<strong>166.</strong> 15, 20, 25, 30, 35, . . .
+<strong>166.</strong>
+
+$$
+15, 20, 25, 30, 35, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b190)
 
 <a id="b203"></a>
 
-<strong>167.</strong> 1, 0.9, 0.8, 0.7, 0.6, . . .
+<strong>167.</strong>
+
+$$
+1, 0.9, 0.8, 0.7, 0.6, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b191)
 
 <a id="b204"></a>
 
-<strong>168.</strong> 1, 1/3, 1/5, 1/7, 1/9, . . .
+<strong>168.</strong>
+
+$$
+1, \frac{1}{3}, \frac{1}{5}, \frac{1}{7}, \frac{1}{9}, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b192)
 
 <a id="b205"></a>
 
-<strong>169.</strong> 2, 0, 2, 0, 2, 0, 2, . . .
+<strong>169.</strong>
+
+$$
+2, 0, 2, 0, 2, 0, 2, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b193)
 
 <a id="b206"></a>
 
-<strong>170.</strong> 0, 2, 0, 2, 0, 2, 0, . . .
+<strong>170.</strong>
+
+$$
+0, 2, 0, 2, 0, 2, 0, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b194)
 
@@ -1182,7 +1438,11 @@ In questions 171–182, describe each sequence recursively. Include initial cond
 
 <a id="b208"></a>
 
-<strong>171.</strong> a<sub>n</sub> = 5<sup>n</sup>
+<strong>171.</strong>
+
+$$
+a_{n} = 5^{n}
+$$
 
 [答案](dm-sup-bank-2-a.md#b195)
 
@@ -1194,49 +1454,81 @@ In questions 171–182, describe each sequence recursively. Include initial cond
 
 <a id="b210"></a>
 
-<strong>173.</strong> 0, 1, 0, 1, 0, 1, . . .
+<strong>173.</strong>
+
+$$
+0, 1, 0, 1, 0, 1, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b197)
 
 <a id="b211"></a>
 
-<strong>174.</strong> a<sub>n</sub> = 1 + 2 + 3 + · · · + n
+<strong>174.</strong>
+
+$$
+a_{n} = 1 + 2 + 3 + \cdot \cdot \cdot + n
+$$
 
 [答案](dm-sup-bank-2-a.md#b198)
 
 <a id="b212"></a>
 
-<strong>175.</strong> 3, 2, 1, 0, −1, −2, . . .
+<strong>175.</strong>
+
+$$
+3, 2, 1, 0, -1, -2, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b199)
 
 <a id="b213"></a>
 
-<strong>176.</strong> a<sub>n</sub> = n!
+<strong>176.</strong>
+
+$$
+a_{n} = n!
+$$
 
 [答案](dm-sup-bank-2-a.md#b200)
 
 <a id="b214"></a>
 
-<strong>177.</strong> 1/2, 1/3, 1/4, 1/5, . . .
+<strong>177.</strong>
+
+$$
+\frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \frac{1}{5}, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b201)
 
 <a id="b215"></a>
 
-<strong>178.</strong> 0.1, 0.11, 0.111, 0.1111, . . .
+<strong>178.</strong>
+
+$$
+0.1, 0.11, 0.111, 0.1111, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b202)
 
 <a id="b216"></a>
 
-<strong>179.</strong> 1<sup>2</sup>, 2<sup>2</sup>, 3<sup>2</sup>, 4<sup>2</sup>, . . .
+<strong>179.</strong>
+
+$$
+1^{2}, 2^{2}, 3^{2}, 4^{2}, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b203)
 
 <a id="b217"></a>
 
-<strong>180.</strong> 1, 111, 11111, 1111111, . . .
+<strong>180.</strong>
+
+$$
+1, 111, 11111, 1111111, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b204)
 
@@ -1248,7 +1540,11 @@ In questions 171–182, describe each sequence recursively. Include initial cond
 
 <a id="b219"></a>
 
-<strong>182.</strong> 1, 101, 10101, 1010101, . . .
+<strong>182.</strong>
+
+$$
+1, 101, 10101, 1010101, . . .
+$$
 
 [答案](dm-sup-bank-2-a.md#b206)
 
@@ -1288,31 +1584,51 @@ In questions 188–192 find a recurrence relation with initial condition(s) sati
 
 <a id="b226"></a>
 
-<strong>188.</strong> a<sub>n</sub> = 2<sup>n</sup>
+<strong>188.</strong>
+
+$$
+a_{n} = 2^{n}
+$$
 
 [答案](dm-sup-bank-2-a.md#b212)
 
 <a id="b227"></a>
 
-<strong>189.</strong> a<sub>n</sub> = 2<sup>n</sup> + 1
+<strong>189.</strong>
+
+$$
+a_{n} = 2^{n} + 1
+$$
 
 [答案](dm-sup-bank-2-a.md#b213)
 
 <a id="b228"></a>
 
-<strong>190.</strong> a<sub>n</sub> = (−1)<sup>n</sup>
+<strong>190.</strong>
+
+$$
+a_{n} = (-1)^{n}
+$$
 
 [答案](dm-sup-bank-2-a.md#b214)
 
 <a id="b229"></a>
 
-<strong>191.</strong> a<sub>n</sub> = 3n − 1
+<strong>191.</strong>
+
+$$
+a_{n} = 3n - 1
+$$
 
 [答案](dm-sup-bank-2-a.md#b215)
 
 <a id="b230"></a>
 
-<strong>192.</strong> $a_n=\sqrt 2$
+<strong>192.</strong>
+
+$$
+a_n=\sqrt 2
+$$
 
 [答案](dm-sup-bank-2-a.md#b216)
 
@@ -1416,7 +1732,7 @@ In questions 188–192 find a recurrence relation with initial condition(s) sati
 
 <a id="b250"></a>
 
-<strong>204.</strong> Find a 2 × 2 matrix $\mathbf A\ne \begin{pmatrix}0&0\\0&0\end{pmatrix}$ such that <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-003" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msup><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mn>2</mn></msup><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>204.</strong> Find a 2 × 2 matrix $\mathbf A\ne \begin{bmatrix}0&0\\0&0\end{bmatrix}$ such that ${\mathbf{A}}^{2}=\begin{bmatrix}0&0\\0&0\end{bmatrix}$.
 
 [答案](dm-sup-bank-2-a.md#b229)
 
@@ -1428,25 +1744,25 @@ In questions 188–192 find a recurrence relation with initial condition(s) sati
 
 <a id="b252"></a>
 
-<strong>206.</strong> Let $\mathbf A=\begin{pmatrix}1&m\\0&1\end{pmatrix}$. Find <strong>A</strong><sup>n</sup> where n is a positive integer.
+<strong>206.</strong> Let $\mathbf A=\begin{bmatrix}1&m\\0&1\end{bmatrix}$. Find <strong>A</strong><sup>n</sup> where n is a positive integer.
 
 [答案](dm-sup-bank-2-a.md#b231)
 
 <a id="b253"></a>
 
-<strong>207.</strong> Suppose <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-005" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>3</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>5</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>4</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-006" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">C</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>6</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>. Find a matrix <strong>B</strong> such that <strong>AB</strong> = <strong>C</strong> or prove that no such matrix exists.
+<strong>207.</strong> Suppose $\mathbf{A}=\begin{bmatrix}3&5\\2&4\end{bmatrix}$ and $\mathbf{C}=\begin{bmatrix}2&1\\0&6\end{bmatrix}$. Find a matrix <strong>B</strong> such that <strong>AB</strong> = <strong>C</strong> or prove that no such matrix exists.
 
 [答案](dm-sup-bank-2-a.md#b233)
 
 <a id="b254"></a>
 
-<strong>208.</strong> Suppose <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-007" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>3</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>5</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>4</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-008" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">C</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>6</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>. Find a matrix <strong>A</strong> such that <strong>AB</strong> = <strong>C</strong> or prove that no such matrix exists.
+<strong>208.</strong> Suppose $\mathbf{B}=\begin{bmatrix}3&5\\2&4\end{bmatrix}$ and $\mathbf{C}=\begin{bmatrix}2&1\\0&6\end{bmatrix}$. Find a matrix <strong>A</strong> such that <strong>AB</strong> = <strong>C</strong> or prove that no such matrix exists.
 
 [答案](dm-sup-bank-2-a.md#b235)
 
 <a id="b255"></a>
 
-<strong>209.</strong> Suppose <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-009" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>6</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>2</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>3</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-010" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">C</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>6</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>. Find a matrix <strong>A</strong> such that <strong>AB</strong> = <strong>C</strong> or prove that no such matrix exists.
+<strong>209.</strong> Suppose $\mathbf{B}=\begin{bmatrix}6&2\\3&1\end{bmatrix}$ and $\mathbf{C}=\begin{bmatrix}2&1\\0&6\end{bmatrix}$. Find a matrix <strong>A</strong> such that <strong>AB</strong> = <strong>C</strong> or prove that no such matrix exists.
 
 [答案](dm-sup-bank-2-a.md#b237)
 
@@ -1462,13 +1778,13 @@ In questions 210–216 determine whether the statement is true or false.
 
 <a id="b258"></a>
 
-<strong>211.</strong> If <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-011" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>3</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>5</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-012" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msup><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.439em 0.330em 0.844em"><mn>5</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>211.</strong> If $\mathbf{A}=\begin{bmatrix}3&5\\1&2\end{bmatrix}$, then ${\mathbf{A}}^{-1}=\begin{bmatrix}2&5\\1&-3\end{bmatrix}$.
 
 [答案](dm-sup-bank-2-a.md#b239)
 
 <a id="b259"></a>
 
-<strong>212.</strong> If <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-013" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>3</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-014" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msup><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mn>2</mn></msup><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.747em 0.330em 0.342em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>9</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>25</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>4</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>212.</strong> If $\mathbf{A}=\begin{bmatrix}1&3\\-5&2\end{bmatrix}$, then ${\mathbf{A}}^{2}=\begin{bmatrix}1&9\\25&4\end{bmatrix}$.
 
 [答案](dm-sup-bank-2-a.md#b240)
 
@@ -1480,7 +1796,7 @@ In questions 210–216 determine whether the statement is true or false.
 
 <a id="b261"></a>
 
-<strong>214.</strong> If <strong>A</strong> and <strong>B</strong> are 2 × 2 matrices such that <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-015" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-016" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math> or <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-017" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>.
+<strong>214.</strong> If <strong>A</strong> and <strong>B</strong> are 2 × 2 matrices such that $\mathbf{A}\mathbf{B}=\begin{bmatrix}0&0\\0&0\end{bmatrix}$, then $\mathbf{A}=\begin{bmatrix}0&0\\0&0\end{bmatrix}$ or $\mathbf{B}=\begin{bmatrix}0&0\\0&0\end{bmatrix}$.
 
 [答案](dm-sup-bank-2-a.md#b242)
 
@@ -1498,7 +1814,7 @@ In questions 210–216 determine whether the statement is true or false.
 
 <a id="b264"></a>
 
-<strong>217.</strong> Suppose <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-018" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="23-023-019" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:normal">B</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">(</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">)</mo></mrow></mrow></math>. Find
+<strong>217.</strong> Suppose $\mathbf{A}=\begin{bmatrix}1&0&1\\0&1&1\\1&1&0\end{bmatrix}$ and $\mathbf{B}=\begin{bmatrix}0&1&0\\0&1&1\\1&0&0\end{bmatrix}$. Find
 
 [答案](dm-sup-bank-2-a.md#b245)
 

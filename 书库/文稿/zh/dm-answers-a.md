@@ -78,13 +78,45 @@
 
 <a id="b13"></a>
 
-<strong>1.</strong> <strong>a)</strong> 2<sup>3</sup> <strong>b)</strong> 2<sup>6</sup> <strong>c)</strong> 2<sup>4</sup>
+<strong>1.</strong> <strong>a)</strong>
+
+$$
+2^{3}
+$$
+
+<strong>b)</strong>
+
+$$
+2^{6}
+$$
+
+<strong>c)</strong>
+
+$$
+2^{4}
+$$
 
 [原题](dm-app-2.md#b44)
 
 <a id="b14"></a>
 
-<strong>3.</strong> <strong>a)</strong> 2<em>y</em> <strong>b)</strong> 2<em>y</em>∕3 <strong>c)</strong> <em>y</em>∕2
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+2y
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{2y}{3}
+$$
+
+<strong>c)</strong>
+
+$$
+\frac{y}{2}
+$$
 
 [原题](dm-app-2.md#b52)
 

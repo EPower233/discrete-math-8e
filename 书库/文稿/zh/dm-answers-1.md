@@ -44,19 +44,133 @@
 
 <a id="b7"></a>
 
-<strong>13.</strong> <strong>a)</strong> <em>p</em> ∧ <em>q</em> <strong>b)</strong> <em>p</em> ∧ ¬<em>q</em> <strong>c)</strong> ¬<em>p</em> ∧ ¬<em>q</em> <strong>d)</strong> <em>p</em> ∨ <em>q</em> <strong>e)</strong> <em>p</em> → <em>q</em> <strong>f)</strong> (<em>p</em> ∨ <em>q</em>) ∧ (<em>p</em> →¬<em>q</em>) <strong>g)</strong> <em>q</em> ↔ <em>p</em>
+<strong>13.</strong> <strong>a)</strong>
+
+$$
+p \land q
+$$
+
+<strong>b)</strong>
+
+$$
+p \land \neg q
+$$
+
+<strong>c)</strong>
+
+$$
+\neg p \land \neg q
+$$
+
+<strong>d)</strong>
+
+$$
+p \lor q
+$$
+
+<strong>e)</strong>
+
+$$
+p \to q
+$$
+
+<strong>f)</strong>
+
+$$
+(p \lor q) \land (p \to \neg q)
+$$
+
+<strong>g)</strong>
+
+$$
+q \leftrightarrow p
+$$
 
 [原题](dm-1-1.md#b271)
 
 <a id="b8"></a>
 
-<strong>15.</strong> <strong>a)</strong> ¬<em>p</em> <strong>b)</strong> <em>p</em> ∧ ¬<em>q</em> <strong>c)</strong> <em>p</em> → <em>q</em> <strong>d)</strong> ¬<em>p</em> → ¬<em>q</em> <strong>e)</strong> <em>p</em> → <em>q</em> <strong>f)</strong> <em>q</em> ∧ ¬<em>p</em> <strong>g)</strong> <em>q</em> → <em>p</em>
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+\neg p
+$$
+
+<strong>b)</strong>
+
+$$
+p \land \neg q
+$$
+
+<strong>c)</strong>
+
+$$
+p \to q
+$$
+
+<strong>d)</strong>
+
+$$
+\neg p \to \neg q
+$$
+
+<strong>e)</strong>
+
+$$
+p \to q
+$$
+
+<strong>f)</strong>
+
+$$
+q \land \neg p
+$$
+
+<strong>g)</strong>
+
+$$
+q \to p
+$$
 
 [原题](dm-1-1.md#b286)
 
 <a id="b9"></a>
 
-<strong>17.</strong> <strong>a)</strong> <em>r</em> ∧ ¬<em>p</em> <strong>b)</strong> ¬<em>p</em> ∧ <em>q</em> ∧ <em>r</em> <strong>c)</strong> <em>r</em> → (<em>q</em> ↔ ¬<em>p</em>) <strong>d)</strong> ¬ <em>q</em>∧ ¬<em>p</em> ∧ <em>r</em> <strong>e)</strong> (<em>q</em> →(¬<em>r</em> ∧ ¬<em>p</em>)) ∧ ¬((¬<em>r</em> ∧ ¬<em>p</em>) → <em>q</em>) <strong>f)</strong> (<em>p</em> ∧ <em>r</em>) → ¬<em>q</em>
+<strong>17.</strong> <strong>a)</strong>
+
+$$
+r \land \neg p
+$$
+
+<strong>b)</strong>
+
+$$
+\neg p \land q \land r
+$$
+
+<strong>c)</strong>
+
+$$
+r \to (q \leftrightarrow \neg p)
+$$
+
+<strong>d)</strong>
+
+$$
+\neg q\land \neg p \land r
+$$
+
+<strong>e)</strong>
+
+$$
+(q \to (\neg r \land \neg p)) \land \neg ((\neg r \land \neg p) \to q)
+$$
+
+<strong>f)</strong>
+
+$$
+(p \land r) \to \neg q
+$$
 
 [原题](dm-1-1.md#b301)
 
@@ -279,7 +393,11 @@
 
 <a id="b40"></a>
 
-<strong>45.</strong> $\Bigl(\bigwedge\nolimits_{i=1}^{n-1}\bigwedge\nolimits_{j=i+1}^{n}(\neg p_i\lor\neg p_j)\Bigr)\land$ $\big(\bigvee^{n}_{i=1}p_{i}\big)$
+<strong>45.</strong>
+
+$$
+\Bigl(\bigwedge\nolimits_{i=1}^{n-1}\bigwedge\nolimits_{j=i+1}^{n}(\neg p_i\lor\neg p_j)\Bigr)\land \big(\bigvee^{n}_{i=1}p_{i}\big)
+$$
 
 [原题](dm-1-1.md#b452)
 
@@ -313,25 +431,59 @@
 
 <a id="b46"></a>
 
-<strong>1.</strong> <em>e</em> → <em>a</em>
+<strong>1.</strong>
+
+$$
+e \to a
+$$
 
 [原题](dm-1-2.md#b74)
 
 <a id="b47"></a>
 
-<strong>3.</strong> <em>g</em> → (<em>r</em> ∧ (¬<em>m</em>) ∧ (¬<em>b</em>))
+<strong>3.</strong>
+
+$$
+g \to (r \land (\neg m) \land (\neg b))
+$$
 
 [原题](dm-1-2.md#b77)
 
 <a id="b48"></a>
 
-<strong>5.</strong> <em>e</em> → (<em>a</em> ∧ (<em>b</em> ∨ <em>p</em>) ∧ <em>r</em>)
+<strong>5.</strong>
+
+$$
+e \to (a \land (b \lor p) \land r)
+$$
 
 [原题](dm-1-2.md#b79)
 
 <a id="b49"></a>
 
-<strong>7.</strong> <strong>a)</strong> <em>q</em> → <em>p</em> <strong>b)</strong> <em>q</em> ∧ ¬<em>p</em> <strong>c)</strong> <em>q</em> → <em>p</em> <strong>d)</strong> ¬<em>q</em> → ¬<em>p</em>
+<strong>7.</strong> <strong>a)</strong>
+
+$$
+q \to p
+$$
+
+<strong>b)</strong>
+
+$$
+q \land \neg p
+$$
+
+<strong>c)</strong>
+
+$$
+q \to p
+$$
+
+<strong>d)</strong>
+
+$$
+\neg q \to \neg p
+$$
 
 [原题](dm-1-2.md#b82)
 
@@ -445,7 +597,17 @@
 
 <a id="b68"></a>
 
-<strong>45.</strong> <strong>a)</strong> ¬(<em>p</em> ∧ (<em>q</em> ∨ ¬<em>r</em>)) <strong>b)</strong> ((¬<em>p</em>) ∧ (¬<em>q</em>)) ∨ (<em>p</em> ∧ <em>r</em>)
+<strong>45.</strong> <strong>a)</strong>
+
+$$
+\neg (p \land (q \lor \neg r))
+$$
+
+<strong>b)</strong>
+
+$$
+((\neg p) \land (\neg q)) \lor (p \land r)
+$$
 
 [原题](dm-1-2.md#b149)
 
@@ -531,7 +693,23 @@
 
 <a id="b81"></a>
 
-<strong>9.</strong> <strong>a)</strong> ¬<em>p</em> ∨ ¬<em>q</em> <strong>b)</strong> (<em>p</em> ∧ ¬<em>q</em>) ∨ <em>r</em> <strong>c)</strong> ¬<em>p</em> ∨ ¬<em>q</em>
+<strong>9.</strong> <strong>a)</strong>
+
+$$
+\neg p \lor \neg q
+$$
+
+<strong>b)</strong>
+
+$$
+(p \land \neg q) \lor r
+$$
+
+<strong>c)</strong>
+
+$$
+\neg p \lor \neg q
+$$
 
 [原题](dm-1-3.md#b170)
 
@@ -623,7 +801,41 @@
 
 <a id="b95"></a>
 
-<strong>15.</strong> <strong>a)</strong> (<em>p</em> ∧ <em>q</em>) → <em>p</em> ≡ ¬(<em>p</em> ∧ <em>q</em>) ∨ <em>p</em> ≡ ¬<em>p</em> ∨ ¬<em>q</em> ∨ <em>p</em> ≡ (<em>p</em> ∨ ¬<em>p</em>) ∨ ¬<em>q</em> ≡ <strong>T</strong> ∨ ¬<em>q</em> ≡ <strong>T</strong> <strong>b)</strong> <em>p</em> → (<em>p</em> ∨ <em>q</em>) ≡ ¬<em>p</em> ∨ (<em>p</em> ∨ <em>q</em>) ≡ (¬<em>p</em> ∨ <em>p</em>) ∨ <em>q</em> ≡ <strong>T</strong> ∨ <em>q</em> ≡ <strong>T</strong> <strong>c)</strong> ¬<em>p</em> → (<em>p</em> → <em>q</em>) ≡ <em>p</em>∨ (<em>p</em> → <em>q</em>) ≡ <em>p</em>∨(¬<em>p</em>∨<em>q</em>) ≡ (<em>p</em>∨¬<em>p</em>)∨<em>q</em> ≡ <strong>T</strong> ∨ <em>q</em> ≡ <strong>T</strong> <strong>d)</strong> (<em>p</em> ∧ <em>q</em>) → (<em>p</em> → <em>q</em>) ≡ ¬(<em>p</em> ∧ <em>q</em>) ∨ (¬<em>p</em> ∨ <em>q</em>) ≡ ¬<em>p</em>∨¬<em>q</em>∨¬<em>p</em>∨<em>q</em> ≡ (¬<em>p</em>∨¬<em>p</em>)∨(¬<em>q</em>∨<em>q</em>) ≡ ¬<em>p</em>∨<strong>T</strong> ≡ <strong>T</strong> <strong>e)</strong> ¬(<em>p</em> → <em>q</em>) → <em>p</em> ≡ (<em>p</em> → <em>q</em>)∨<em>p</em> ≡ ¬<em>p</em>∨<em>q</em>∨<em>p</em> ≡ (¬<em>p</em>∨<em>p</em>)∨<em>q</em> ≡ <strong>T</strong>∨<em>q</em> ≡ <strong>T</strong> <strong>f)</strong> ¬(<em>p</em> → <em>q</em>) → ¬<em>q</em> ≡ (<em>p</em> → <em>q</em>)∨¬<em>q</em> ≡ ¬<em>p</em>∨<em>q</em>∨¬<em>q</em> ≡ ¬<em>p</em>∨<strong>T</strong> ≡ <strong>T</strong>
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+(p \land q) \to p \equiv \neg (p \land q) \lor p \equiv \neg p \lor \neg q \lor p \equiv (p \lor \neg p) \lor \neg q \equiv \mathbf{T} \lor \neg q \equiv \mathbf{T}
+$$
+
+<strong>b)</strong>
+
+$$
+p \to (p \lor q) \equiv \neg p \lor (p \lor q) \equiv (\neg p \lor p) \lor q \equiv \mathbf{T} \lor q \equiv \mathbf{T}
+$$
+
+<strong>c)</strong>
+
+$$
+\neg p \to (p \to q) \equiv p\lor (p \to q) \equiv p\lor (\neg p\lor q) \equiv (p\lor \neg p)\lor q \equiv \mathbf{T} \lor q \equiv \mathbf{T}
+$$
+
+<strong>d)</strong>
+
+$$
+(p \land q) \to (p \to q) \equiv \neg (p \land q) \lor (\neg p \lor q) \equiv \neg p\lor \neg q\lor \neg p\lor q \equiv (\neg p\lor \neg p)\lor (\neg q\lor q) \equiv \neg p\lor \mathbf{T} \equiv \mathbf{T}
+$$
+
+<strong>e)</strong>
+
+$$
+\neg (p \to q) \to p \equiv (p \to q)\lor p \equiv \neg p\lor q\lor p \equiv (\neg p\lor p)\lor q \equiv \mathbf{T}\lor q \equiv \mathbf{T}
+$$
+
+<strong>f)</strong>
+
+$$
+\neg (p \to q) \to \neg q \equiv (p \to q)\lor \neg q \equiv \neg p\lor q\lor \neg q \equiv \neg p\lor \mathbf{T} \equiv \mathbf{T}
+$$
 
 [原题](dm-1-3.md#b192)
 
@@ -717,7 +929,23 @@
 
 <a id="b109"></a>
 
-<strong>39.</strong> <strong>a)</strong> <em>p</em> ∨ ¬<em>q</em> ∨ ¬<em>r</em> <strong>b)</strong> (<em>p</em> ∨ <em>q</em> ∨ <em>r</em>) ∧ <em>s</em> <strong>c)</strong> (<em>p</em> ∧ <strong>T</strong>) ∨ (<em>q</em> ∧ <strong>F</strong>)
+<strong>39.</strong> <strong>a)</strong>
+
+$$
+p \lor \neg q \lor \neg r
+$$
+
+<strong>b)</strong>
+
+$$
+(p \lor q \lor r) \land s
+$$
+
+<strong>c)</strong>
+
+$$
+(p \land \mathbf{T}) \lor (q \land \mathbf{F})
+$$
 
 [原题](dm-1-3.md#b223)
 
@@ -735,7 +963,11 @@
 
 <a id="b112"></a>
 
-<strong>45.</strong> (<em>p</em> ∧ <em>q</em> ∧ ¬<em>r</em>) ∨ (<em>p</em> ∧ ¬<em>q</em> ∧ <em>r</em>) ∨ (¬<em>p</em> ∧ <em>q</em> ∧ <em>r</em>)
+<strong>45.</strong>
+
+$$
+(p \land q \land \neg r) \lor (p \land \neg q \land r) \lor (\neg p \land q \land r)
+$$
 
 [原题](dm-1-3.md#b232)
 
@@ -765,7 +997,11 @@
 
 <a id="b117"></a>
 
-<strong>55.</strong> ((<em>p</em> ↓ <em>p</em>) ↓ <em>q</em>) ↓ ((<em>p</em> ↓ <em>p</em>) ↓ <em>q</em>)
+<strong>55.</strong>
+
+$$
+((p \downarrow p) \downarrow q) \downarrow ((p \downarrow p) \downarrow q)
+$$
 
 [原题](dm-1-3.md#b247)
 
@@ -801,17 +1037,39 @@
 
 <a id="b123"></a>
 
-<strong>67.</strong> a) $\Bigl(\bigwedge\nolimits_{i=1}^2\bigvee\nolimits_{j=1}^2 p(i,j)\Bigr)\land\Bigl(\bigwedge\nolimits_{i=1}^2\bigwedge\nolimits_{j=1}^1\bigwedge\nolimits_{k=j+1}^2$ $(\neg p(i,j)\lor\neg p(i,k))\Bigr)\land\Bigl(\bigwedge\nolimits_{j=1}^2\bigwedge\nolimits_{i=1}^1\bigwedge\nolimits_{k=i+1}^2(\neg p(i,j)\lor$ $\neg p(k,j))\Bigr)\land\Bigl(\bigwedge\nolimits_{i=2}^2\bigwedge\nolimits_{j=1}^1\bigwedge\nolimits_{k=1}^{\min(i-1,2-j)}(\neg p(i,j)\lor\neg p(i-k,$ $k+j))\Bigr)\land\Bigl(\bigwedge\nolimits_{i=1}^1\bigwedge\nolimits_{j=1}^1\bigwedge\nolimits_{k=1}^{\min(2-i,2-j)}(\neg p(i,j)\lor\neg p(i+k,$ $j+k))\Big)$。无解。 b) $\Big(\bigwedge^{3}_{i=1}\bigvee^{3}_{j=1}p(i,j)\Big)\wedge$ $\Bigl(\bigwedge\nolimits_{i=1}^3\bigwedge\nolimits_{j=1}^2\bigwedge\nolimits_{k=j+1}^3(\neg p(i,j)\lor\neg p(i,k))\Bigr)\land\Bigl(\bigwedge\nolimits_{j=1}^3\bigwedge\nolimits_{i=1}^2\bigwedge\nolimits_{k=i+1}^3$ $(\neg p(i,j)\lor\neg p(k,j))\Bigr)\land\Bigl(\bigwedge\nolimits_{i=2}^3\bigwedge\nolimits_{j=1}^2\bigwedge\nolimits_{k=1}^{\min(i-1,3-j)}(\neg p(i,j)\lor$ $\neg p(i-k,k+j))\Bigr)\land\Bigl(\bigwedge\nolimits_{i=1}^2\bigwedge\nolimits_{j=1}^2\bigwedge\nolimits_{k=1}^{\min(3-i,3-j)}(\neg p(i,j)\lor\neg p(i+k,$ $j+k))\Big)$。无解。 c) $\Big(\bigwedge^{4}_{i=1}\bigvee^{4}_{j=1}p(i,j)\Big)\wedge$ $\Bigl(\bigwedge\nolimits_{i=1}^4\bigwedge\nolimits_{j=1}^3\bigwedge\nolimits_{k=j+1}^4(\neg p(i,j)\lor\neg p(i,k))\Bigr)\land\Bigl(\bigwedge\nolimits_{j=1}^4\bigwedge\nolimits_{i=1}^3\bigwedge\nolimits_{k=i+1}^4$ $(\neg p(i,j)\lor\neg p(k,j))\Bigr)\land\Bigl(\bigwedge\nolimits_{i=2}^4\bigwedge\nolimits_{j=1}^3\bigwedge\nolimits_{k=1}^{\min(i-1,4-j)}(\neg p(i,j)\lor$ $\neg p(i-k,k+j))\Bigr)\land\Bigl(\bigwedge\nolimits_{i=1}^3\bigwedge\nolimits_{j=1}^3\bigwedge\nolimits_{k=1}^{\min(4-i,4-j)}(\neg p(i,j)\lor$
+<strong>67.</strong> <strong>a)</strong>
+
+$$
+\Bigl(\bigwedge_{i=1}^2\bigvee_{j=1}^2 p(i,j)\Bigr)\land\Bigl(\bigwedge_{i=1}^2\bigwedge_{j=1}^1\bigwedge_{k=j+1}^2 (\neg p(i,j)\lor\neg p(i,k))\Bigr)\land\Bigl(\bigwedge_{j=1}^2\bigwedge_{i=1}^1\bigwedge_{k=i+1}^2(\neg p(i,j)\lor \neg p(k,j))\Bigr)\land\Bigl(\bigwedge_{i=2}^2\bigwedge_{j=1}^1\bigwedge_{k=1}^{\min(i-1,2-j)}(\neg p(i,j)\lor\neg p(i-k, k+j))\Bigr)\land\Bigl(\bigwedge_{i=1}^1\bigwedge_{j=1}^1\bigwedge_{k=1}^{\min(2-i,2-j)}(\neg p(i,j)\lor\neg p(i+k, j+k))\Big).
+$$
+
+无解。<strong>b)</strong>
+
+$$
+\Big(\bigwedge^{3}_{i=1}\bigvee^{3}_{j=1}p(i,j)\Big)\wedge \Bigl(\bigwedge_{i=1}^3\bigwedge_{j=1}^2\bigwedge_{k=j+1}^3(\neg p(i,j)\lor\neg p(i,k))\Bigr)\land\Bigl(\bigwedge_{j=1}^3\bigwedge_{i=1}^2\bigwedge_{k=i+1}^3 (\neg p(i,j)\lor\neg p(k,j))\Bigr)\land\Bigl(\bigwedge_{i=2}^3\bigwedge_{j=1}^2\bigwedge_{k=1}^{\min(i-1,3-j)}(\neg p(i,j)\lor \neg p(i-k,k+j))\Bigr)\land\Bigl(\bigwedge_{i=1}^2\bigwedge_{j=1}^2\bigwedge_{k=1}^{\min(3-i,3-j)}(\neg p(i,j)\lor\neg p(i+k, j+k))\Big).
+$$
+
+无解。<strong>c)</strong>
+
+$$
+\Big(\bigwedge^{4}_{i=1}\bigvee^{4}_{j=1}p(i,j)\Big)\wedge \Bigl(\bigwedge_{i=1}^4\bigwedge_{j=1}^3\bigwedge_{k=j+1}^4(\neg p(i,j)\lor\neg p(i,k))\Bigr)\land\Bigl(\bigwedge_{j=1}^4\bigwedge_{i=1}^3\bigwedge_{k=i+1}^4 (\neg p(i,j)\lor\neg p(k,j))\Bigr)\land\Bigl(\bigwedge_{i=2}^4\bigwedge_{j=1}^3\bigwedge_{k=1}^{\min(i-1,4-j)}(\neg p(i,j)\lor \neg p(i-k,k+j))\Bigr)\land\Bigl(\bigwedge_{i=1}^3\bigwedge_{j=1}^3\bigwedge_{k=1}^{\min(4-i,4-j)}(\neg p(i,j)\lor \neg p(i+k,j+k))\Big);
+$$
 
 [原题](dm-1-3.md#b265)
 
 <a id="b124"></a>
 
-$\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3, 4), (4, 2)
+$$
+(1, 2), (2, 4), (3, 1), (4, 3)\quad\text{或}\quad (1, 3), (2, 1), (3, 4), (4, 2)
+$$
 
 <a id="b125"></a>
 
-<strong>69.</strong> 采用正文中为 9 × 9 数独给出的命题，把变元的下标范围从 1 到 9 改为 1 到 4，并对 2 × 2 宫所对应的命题作类似改动，得到 $\bigwedge\nolimits_{r=0}^1\bigwedge\nolimits_{s=0}^1\bigwedge\nolimits_{n=1}^4\bigvee\nolimits_{i=1}^2\bigvee\nolimits_{j=1}^2 p(2r+i,2s+j,n)$。
+<strong>69.</strong> 采用正文中为 9 × 9 数独给出的命题，把变元的下标范围从 1 到 9 改为 1 到 4，并对 2 × 2 宫所对应的命题作类似改动，得到
+
+$$
+\bigwedge_{r=0}^1\bigwedge_{s=0}^1\bigwedge_{n=1}^4\bigvee_{i=1}^2\bigvee_{j=1}^2 p(2r+i,2s+j,n).
+$$
 
 [原题](dm-1-3.md#b270)
 
@@ -851,7 +1109,29 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b132"></a>
 
-<strong>9.</strong> <strong>a)</strong> ∃<em>x</em>(<em>P</em>(<em>x</em>) ∧ <em>Q</em>(<em>x</em>)) <strong>b)</strong> ∃<em>x</em>(<em>P</em>(<em>x</em>) ∧ ¬<em>Q</em>(<em>x</em>)) <strong>c)</strong> ∀<em>x</em>(<em>P</em>(<em>x</em>)∨<em>Q</em>(<em>x</em>)) <strong>d)</strong> ∀<em>x</em>¬(<em>P</em>(<em>x</em>) ∨ <em>Q</em>(<em>x</em>))
+<strong>9.</strong> <strong>a)</strong>
+
+$$
+\exists x(P(x) \land Q(x))
+$$
+
+<strong>b)</strong>
+
+$$
+\exists x(P(x) \land \neg Q(x))
+$$
+
+<strong>c)</strong>
+
+$$
+\forall x(P(x)\lor Q(x))
+$$
+
+<strong>d)</strong>
+
+$$
+\forall x\neg (P(x) \lor Q(x))
+$$
 
 [原题](dm-1-4.md#b299)
 
@@ -917,7 +1197,29 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b143"></a>
 
-<strong>31.</strong> <strong>a)</strong> <em>Q</em>(0, 0, 0) ∧ <em>Q</em>(0, 1, 0) <strong>b)</strong> <em>Q</em>(0, 1, 1) ∨ <em>Q</em>(1, 1, 1) ∨ <em>Q</em>(2, 1, 1) <strong>c)</strong> ¬<em>Q</em>(0, 0, 0) ∨ ¬<em>Q</em>(0, 0, 1) <strong>d)</strong> ¬<em>Q</em>(0, 0, 1) ∨ ¬<em>Q</em>(1, 0, 1) ∨ ¬<em>Q</em>(2, 0, 1)
+<strong>31.</strong> <strong>a)</strong>
+
+$$
+Q(0, 0, 0) \land Q(0, 1, 0)
+$$
+
+<strong>b)</strong>
+
+$$
+Q(0, 1, 1) \lor Q(1, 1, 1) \lor Q(2, 1, 1)
+$$
+
+<strong>c)</strong>
+
+$$
+\neg Q(0, 0, 0) \lor \neg Q(0, 0, 1)
+$$
+
+<strong>d)</strong>
+
+$$
+\neg Q(0, 0, 1) \lor \neg Q(1, 0, 1) \lor \neg Q(2, 0, 1)
+$$
 
 [原题](dm-1-4.md#b428)
 
@@ -1119,7 +1421,29 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b176"></a>
 
-<strong>31.</strong> <strong>a)</strong> ∃<em>x</em>∀<em>y</em>∃<em>z</em> ¬<em>T</em> (<em>x, y, z</em>) <strong>b)</strong> ∃<em>x</em>∀<em>y</em>¬<em>P</em>(<em>x, y</em>) ∧ ∃<em>x</em>∀<em>y</em> ¬ <em>Q</em>(<em>x, y</em>) <strong>c)</strong> ∃<em>x</em>∀<em>y</em> (¬<em>P</em>(<em>x, y</em>) ∨ ∀<em>z</em> ¬<em>R</em>(<em>x, y, z</em>)) <strong>d)</strong> ∃<em>x</em>∀<em>y</em>(<em>P</em>(<em>x, y</em>) ∧ ¬<em>Q</em>(<em>x, y</em>))
+<strong>31.</strong> <strong>a)</strong>
+
+$$
+\exists x\forall y\exists z \neg T\quad (x, y, z)
+$$
+
+<strong>b)</strong>
+
+$$
+\exists x\forall y\neg P(x, y) \land \exists x\forall y \neg Q(x, y)
+$$
+
+<strong>c)</strong>
+
+$$
+\exists x\forall y\quad (\neg P(x, y) \lor \forall z \neg R(x, y, z))
+$$
+
+<strong>d)</strong>
+
+$$
+\exists x\forall y(P(x, y) \land \neg Q(x, y))
+$$
 
 [原题](dm-1-5.md#b338)
 
@@ -1143,13 +1467,33 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b180"></a>
 
-<strong>39.</strong> <strong>a)</strong> <em>x</em> = 2, <em>y</em> = −2 <strong>b)</strong> <em>x</em> = −4 <strong>c)</strong> <em>x</em> = 17<em>, y</em> = −1
+<strong>39.</strong> <strong>a)</strong>
+
+$$
+x = 2, y = -2
+$$
+
+<strong>b)</strong>
+
+$$
+x = -4
+$$
+
+<strong>c)</strong>
+
+$$
+x = 17, y = -1
+$$
 
 [原题](dm-1-5.md#b372)
 
 <a id="b181"></a>
 
-<strong>41.</strong> ∀<em>x</em> ∀<em>y</em> ∀ <em>z</em>((<em>x</em>⋅<em>y</em>) ⋅<em>z</em> = <em>x</em> ⋅ (<em>y</em> ⋅ <em>z</em>))
+<strong>41.</strong>
+
+$$
+\forall x \forall y \forall z((x\cdot y) \cdot z = x \cdot (y \cdot z))
+$$
 
 [原题](dm-1-5.md#b380)
 
@@ -1167,7 +1511,11 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b184"></a>
 
-<strong>47.</strong> ¬(∃<em>x</em>∀<em>yP</em>(<em>x, y</em>)) ↔ ∀<em>x</em>(¬∀<em>yP</em>(<em>x, y</em>)) ↔ ∀<em>x</em>∃<em>y</em>¬<em>P</em>(<em>x,y</em>)
+<strong>47.</strong>
+
+$$
+\neg (\exists x\forall yP(x, y)) \leftrightarrow \forall x(\neg \forall yP(x, y)) \leftrightarrow\quad \forall x\exists y\neg P(x, y)
+$$
 
 [原题](dm-1-5.md#b392)
 
@@ -1636,7 +1984,29 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b259"></a>
 
-<strong>1.</strong> <strong>a)</strong> <em>q</em> → <em>p</em> <strong>b)</strong> <em>q</em> ∧ <em>p</em> <strong>c)</strong> ¬<em>q</em> ∨ ¬<em>p</em> <strong>d)</strong> <em>q</em> ↔ <em>p</em>
+<strong>1.</strong> <strong>a)</strong>
+
+$$
+q \to p
+$$
+
+<strong>b)</strong>
+
+$$
+q \land p
+$$
+
+<strong>c)</strong>
+
+$$
+\neg q \lor \neg p
+$$
+
+<strong>d)</strong>
+
+$$
+q \leftrightarrow p
+$$
 
 [原题](dm-1-review.md#b103)
 
@@ -1690,7 +2060,11 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b268"></a>
 
-<strong>19.</strong> 采用与 1.3 节中 9 × 9 数独相同的命题，把变量下标的范围从 1 到 9 改为 1 到 16，并对涉及 4 × 4 小方块的命题作类似改动，即 $\bigwedge\nolimits_{r=0}^3\bigwedge\nolimits_{s=0}^3\bigwedge\nolimits_{n=1}^{16}\bigvee\nolimits_{i=1}^4\bigvee\nolimits_{j=1}^4 p(4r+i,4s+j,n)$。
+<strong>19.</strong> 采用与 1.3 节中 9 × 9 数独相同的命题，把变量下标的范围从 1 到 9 改为 1 到 16，并对涉及 4 × 4 小方块的命题作类似改动，即
+
+$$
+\bigwedge_{r=0}^3\bigwedge_{s=0}^3\bigwedge_{n=1}^{16}\bigvee_{i=1}^4\bigvee_{j=1}^4 p(4r+i,4s+j,n).
+$$
 
 [原题](dm-1-review.md#b134)
 
@@ -1708,7 +2082,11 @@ $\neg p(i+k,j+k))\Big)$；(1, 2), (2, 4), (3, 1), (4, 3) 或 (1, 3), (2, 1), (3,
 
 <a id="b271"></a>
 
-<strong>25.</strong> ∀<em>x</em>∃<em>y</em>∃<em>z</em> (<em>y</em> ≠ <em>z</em> ∧ ∀<em>w</em>(<em>P</em>(<em>w, x</em>) ↔ (<em>w</em> = <em>y</em> ∨ <em>w</em> = <em>z</em>)))
+<strong>25.</strong>
+
+$$
+\forall x\exists y\exists z (y \ne z \land \forall w(P(w, x) \leftrightarrow (w = y \lor w = z)))
+$$
 
 [原题](dm-1-review.md#b152)
 

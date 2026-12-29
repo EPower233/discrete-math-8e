@@ -2,6 +2,8 @@
 
 原版第 33–35 页 · [English](../en/dm-sup-bank-3-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-3-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong>
@@ -165,7 +167,11 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b20"></a>
 
-<strong>15.</strong> 1<sup>2</sup> + 2<sup>2</sup> + · · · + n<sup>2</sup> ≤ n<sup>2</sup> + n<sup>2</sup> + · · · + n<sup>2</sup> = n · n<sup>2</sup> = n<sup>3</sup>
+<strong>15.</strong>
+
+$$
+1^{2} + 2^{2} + \cdot \cdot \cdot + n^{2} \le n^{2} + n^{2} + \cdot \cdot \cdot + n^{2} = n \cdot n^{2} = n^{3}
+$$
 
 [原题](dm-sup-bank-3-q.md#b14)
 
@@ -177,7 +183,11 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b22"></a>
 
-<strong>17.</strong> 1<sup>3</sup> + 2<sup>3</sup> + · · · + n<sup>3</sup> ≤ n<sup>3</sup> + n<sup>3</sup> + · · · + n<sup>3</sup> = n · n<sup>3</sup> = n<sup>4</sup>
+<strong>17.</strong>
+
+$$
+1^{3} + 2^{3} + \cdot \cdot \cdot + n^{3} \le n^{3} + n^{3} + \cdot \cdot \cdot + n^{3} = n \cdot n^{3} = n^{4}
+$$
 
 [原题](dm-sup-bank-3-q.md#b16)
 
@@ -189,7 +199,11 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b24"></a>
 
-<strong>19.</strong> 1 · 2 + 2 · 3 + · · · + (n − 1) · n ≤ (n − 1) · n + (n − 1) · n + · · · + (n − 1) · n = (n − 1)<sup>2</sup> · n ≤ n<sup>3</sup>
+<strong>19.</strong>
+
+$$
+1 \cdot 2 + 2 \cdot 3 + \cdot \cdot \cdot + (n - 1) \cdot n \le (n - 1) \cdot n + (n - 1) \cdot n + \cdot \cdot \cdot + (n - 1) \cdot n = (n - 1)^{2} \cdot n \le n^{3}
+$$
 
 [原题](dm-sup-bank-3-q.md#b18)
 
@@ -201,43 +215,71 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b26"></a>
 
-<strong>21.</strong> n<sup>2</sup>
+<strong>21.</strong>
+
+$$
+n^{2}
+$$
 
 [原题](dm-sup-bank-3-q.md#b22)
 
 <a id="b27"></a>
 
-<strong>22.</strong> n<sup>2</sup>
+<strong>22.</strong>
+
+$$
+n^{2}
+$$
 
 [原题](dm-sup-bank-3-q.md#b23)
 
 <a id="b28"></a>
 
-<strong>23.</strong> n
+<strong>23.</strong>
+
+$$
+n
+$$
 
 [原题](dm-sup-bank-3-q.md#b24)
 
 <a id="b29"></a>
 
-<strong>24.</strong> n<sup>4</sup>
+<strong>24.</strong>
+
+$$
+n^{4}
+$$
 
 [原题](dm-sup-bank-3-q.md#b25)
 
 <a id="b30"></a>
 
-<strong>25.</strong> n<sup>2</sup>
+<strong>25.</strong>
+
+$$
+n^{2}
+$$
 
 [原题](dm-sup-bank-3-q.md#b26)
 
 <a id="b31"></a>
 
-<strong>26.</strong> n<sup>4</sup>
+<strong>26.</strong>
+
+$$
+n^{4}
+$$
 
 [原题](dm-sup-bank-3-q.md#b27)
 
 <a id="b32"></a>
 
-<strong>27.</strong> $\displaystyle\sum _{j=1}^n(j^3+j)\le \sum _{j=1}^n(n^3+n^3)=n\cdot 2n^3=2n^4$
+<strong>27.</strong>
+
+$$
+\sum _{j=1}^n(j^3+j)\le \sum _{j=1}^n(n^3+n^3)=n\cdot 2n^3=2n^4
+$$
 
 [原题](dm-sup-bank-3-q.md#b28)
 
@@ -249,13 +291,21 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b34"></a>
 
-<strong>29.</strong> n<sup>3</sup>
+<strong>29.</strong>
+
+$$
+n^{3}
+$$
 
 [原题](dm-sup-bank-3-q.md#b30)
 
 <a id="b35"></a>
 
-<strong>30.</strong> x<sup>2</sup>
+<strong>30.</strong>
+
+$$
+x^{2}
+$$
 
 [原题](dm-sup-bank-3-q.md#b31)
 
@@ -281,25 +331,41 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b39"></a>
 
-<strong>34.</strong> log(n!), log(n<sup>n</sup>), n<sup>3/2</sup>, (n<sup>100</sup>)<sup>n</sup>
+<strong>34.</strong>
+
+$$
+\log (n!), \log (n^{n}), n^{\frac{3}{2}}, (n^{100})^{n}
+$$
 
 [原题](dm-sup-bank-3-q.md#b35)
 
 <a id="b40"></a>
 
-<strong>35.</strong> 10000, log n<sup>4</sup>, n<sup>2</sup> log n, n<sup>3</sup> + 88n<sup>2</sup> + 3, n · 2<sup>n</sup>, 3<sup>n</sup>
+<strong>35.</strong>
+
+$$
+10000, \log n^{4}, n^{2} \log n, n^{3} + 88n^{2} + 3, n \cdot 2^{n}, 3^{n}
+$$
 
 [原题](dm-sup-bank-3-q.md#b36)
 
 <a id="b41"></a>
 
-<strong>36.</strong> log log n, log n<sup>2</sup>, log(n<sup>2</sup> + 1), log 2<sup>n</sup>, n log n
+<strong>36.</strong>
+
+$$
+\log \log n, \log n^{2}, \log (n^{2} + 1), \log 2^{n}, n \log n
+$$
 
 [原题](dm-sup-bank-3-q.md#b37)
 
 <a id="b42"></a>
 
-<strong>37.</strong> (100n<sup>3</sup> + n<sup>2</sup>,n<sup>2</sup> + n<sup>3</sup>), (3n<sup>3</sup> + 2<sup>n</sup>, n<sup>2</sup> + 2<sup>n</sup>)
+<strong>37.</strong>
+
+$$
+(100n^{3} + n^{2}, n^{2} + n^{3}), (3n^{3} + 2^{n}, n^{2} + 2^{n})
+$$
 
 [原题](dm-sup-bank-3-q.md#b38)
 
@@ -311,55 +377,91 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b44"></a>
 
-<strong>39.</strong> log<sub>2</sub> n
+<strong>39.</strong>
+
+$$
+\log _{2} n
+$$
 
 [原题](dm-sup-bank-3-q.md#b42)
 
 <a id="b45"></a>
 
-<strong>40.</strong> n
+<strong>40.</strong>
+
+$$
+n
+$$
 
 [原题](dm-sup-bank-3-q.md#b43)
 
 <a id="b46"></a>
 
-<strong>41.</strong> n!
+<strong>41.</strong>
+
+$$
+n!
+$$
 
 [原题](dm-sup-bank-3-q.md#b44)
 
 <a id="b47"></a>
 
-<strong>42.</strong> 2<sup>n</sup>
+<strong>42.</strong>
+
+$$
+2^{n}
+$$
 
 [原题](dm-sup-bank-3-q.md#b45)
 
 <a id="b48"></a>
 
-<strong>43.</strong> n<sup>2</sup>
+<strong>43.</strong>
+
+$$
+n^{2}
+$$
 
 [原题](dm-sup-bank-3-q.md#b46)
 
 <a id="b49"></a>
 
-<strong>44.</strong> log<sub>2</sub> n
+<strong>44.</strong>
+
+$$
+\log _{2} n
+$$
 
 [原题](dm-sup-bank-3-q.md#b48)
 
 <a id="b50"></a>
 
-<strong>45.</strong> n
+<strong>45.</strong>
+
+$$
+n
+$$
 
 [原题](dm-sup-bank-3-q.md#b50)
 
 <a id="b51"></a>
 
-<strong>46.</strong> n
+<strong>46.</strong>
+
+$$
+n
+$$
 
 [原题](dm-sup-bank-3-q.md#b51)
 
 <a id="b52"></a>
 
-<strong>47.</strong> n<sup>3</sup>
+<strong>47.</strong>
+
+$$
+n^{3}
+$$
 
 [原题](dm-sup-bank-3-q.md#b52)
 
@@ -371,19 +473,31 @@ return largestproduct {largestproduct is the largest product of two numbers in t
 
 <a id="b54"></a>
 
-<strong>49.</strong> n
+<strong>49.</strong>
+
+$$
+n
+$$
 
 [原题](dm-sup-bank-3-q.md#b54)
 
 <a id="b55"></a>
 
-<strong>50.</strong> O(n<sup>2</sup>)
+<strong>50.</strong>
+
+$$
+O(n^{2})
+$$
 
 [原题](dm-sup-bank-3-q.md#b55)
 
 <a id="b56"></a>
 
-<strong>51.</strong> O(n<sup>2</sup>)
+<strong>51.</strong>
+
+$$
+O(n^{2})
+$$
 
 [原题](dm-sup-bank-3-q.md#b57)
 

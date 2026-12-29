@@ -2,6 +2,8 @@
 
 原版第 43 页 · [中文](../zh/dm-sup-test-11-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-11-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> The graph in part (a) is not connected, so it is not a tree. The graph in part (b) is a tree since it is connected and contains no simple circuits. The graph in part (c) is not a tree since it contains a simple circuit.

@@ -2,6 +2,8 @@
 
 原版第 54 页 · [中文](../zh/dm-sup-final-1-q.md) · [目录](../目录.md)
 
+[整卷答案](dm-sup-final-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Prove or disprove that if A and B are sets then A ∩ (A ∪ B) = A.

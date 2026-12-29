@@ -126,13 +126,27 @@ The solution to the original problem is then $a_n=2^{b_n}$.
 
 <a id="b24"></a>
 
-<strong>26. a)</strong> ∆a<sub>n</sub> = 3 − 3 = 0 <strong>b)</strong> ∆a<sub>n</sub> = 4(n + 1) + 7 − (4n + 7) = 4
+<strong>26. a)</strong>
+
+$$
+\Delta a_{n} = 3 - 3 = 0
+$$
+
+<strong>b)</strong>
+
+$$
+\Delta a_{n} = 4(n + 1) + 7 - (4n + 7) = 4
+$$
 
 [原题](dm-8-review.md#b118)
 
 <a id="b25"></a>
 
-<strong>c)</strong> $\Delta a_n=((n+1)^2+(n+1)+1)-(n^2+n+1)=2n+2$
+<strong>c)</strong>
+
+$$
+\Delta a_n=((n+1)^2+(n+1)+1)-(n^2+n+1)=2n+2
+$$
 
 <a id="b26"></a>
 
@@ -162,7 +176,11 @@ $$
 
 <a id="b31"></a>
 
-<strong>32.</strong> 14 + 18 − 22 = 10
+<strong>32.</strong>
+
+$$
+14 + 18 - 22 = 10
+$$
 
 [原题](dm-8-review.md#b134)
 
@@ -186,11 +204,19 @@ $$
 
 <a id="b35"></a>
 
-<strong>a)</strong> ⌊M/2⌋ + ⌊M/3⌋ + ⌊M/5⌋ − ⌊M/(2 · 3)⌋ − ⌊M/(2 · 5)⌋ − ⌊M/(3 · 5)⌋ + ⌊M/(2 · 3 · 5)⌋ = 733,334
+<strong>a)</strong>
+
+$$
+\left\lfloor \frac{M}{2}\right\rfloor + \left\lfloor \frac{M}{3}\right\rfloor + \left\lfloor \frac{M}{5}\right\rfloor - \left\lfloor \frac{M}{2 \cdot 3}\right\rfloor - \left\lfloor \frac{M}{2 \cdot 5}\right\rfloor - \left\lfloor \frac{M}{3 \cdot 5}\right\rfloor + \left\lfloor \frac{M}{2 \cdot 3 \cdot 5}\right\rfloor = 733{,}334
+$$
 
 <a id="b36"></a>
 
-<strong>b)</strong> M −⌊M/7⌋−⌊M/11⌋−⌊M/13⌋ + ⌊M/(7·11)⌋ + ⌊M/(7·13)⌋ + ⌊M/(11·13)⌋−⌊M/(7·11·13)⌋ = 719,281
+<strong>b)</strong>
+
+$$
+M -\left\lfloor \frac{M}{7}\right\rfloor -\left\lfloor \frac{M}{11}\right\rfloor -\left\lfloor \frac{M}{13}\right\rfloor + \left\lfloor \frac{M}{7\cdot 11}\right\rfloor + \left\lfloor \frac{M}{7\cdot 13}\right\rfloor + \left\lfloor \frac{M}{11\cdot 13}\right\rfloor -\left\lfloor \frac{M}{7\cdot 11\cdot 13}\right\rfloor = 719{,}281
+$$
 
 <a id="b37"></a>
 

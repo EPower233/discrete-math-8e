@@ -2,6 +2,8 @@
 
 原版第 48 页 · [English](../en/dm-sup-test-12-2-q.md) · [目录](../目录.md)
 
+[教材](dm-12-intro.md#b0) · [整卷答案](dm-sup-test-12-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 证明或否证以下命题。只要 x, y 和 z 是布尔变元，就有 x + x y + x y z = x。

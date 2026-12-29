@@ -2,6 +2,8 @@
 
 原版第 34–37 页 · [中文](../zh/dm-sup-teaching-11.md) · [目录](../目录.md)
 
+[教材](dm-11-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> Trees have a tremendous variety of applications. They are used extensively throughout computer science to build data structures, to perform encoding, to study formal languages, and in searching and sorting. This chapter introduces the terminology used to describe trees, their basic properties, and some of their important applications.

@@ -2,6 +2,8 @@
 
 原版第 8 页 · [English](../en/dm-sup-test-2-2-q.md) · [目录](../目录.md)
 
+[教材](dm-2-intro.md#b0) · [整卷答案](dm-sup-test-2-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 设 A, B 和 C 是集合。证明或否证 A − (B ∩ C) = (A − B) ∪ (A − C)。

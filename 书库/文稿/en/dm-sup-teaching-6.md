@@ -2,6 +2,8 @@
 
 原版第 19–21 页 · [中文](../zh/dm-sup-teaching-6.md) · [目录](../目录.md)
 
+[教材](dm-6-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> The goal of [Chapter 6](dm-6-intro.md) is to present a rich set of basic counting techniques. We begin with the product and sum rules, as well as a brief mention of inclusion–exclusion; most counting methods are based on these fundamental principles. We stress throughout the chapter that finding an appropriate technique and model is the substantial part of the solution of a counting problem; applying the appropriate formula once this has been done is the easy part. We introduce the pigeonhole principle and show how it can be used to prove a variety of results. Permutations and combinations are studied formally in [Section 6.3](dm-6-3.md), with [Section 6.4](dm-6-4.md) devoted specifically to the binomial coefficients. We generalize to counting problems with repetitions allowed and to counting the ways to distribute objects into boxes in [Section 6.5](dm-6-5.md). Finally, in the concluding section of the chapter, we discuss algorithms for generating some of the combinatorial objects we have studied.

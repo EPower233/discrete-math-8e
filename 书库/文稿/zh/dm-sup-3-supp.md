@@ -191,7 +191,9 @@ $$
 
 <a id="b23"></a>
 
-<math><mo form="prefix" lspace=".15em" rspace=".15em">log</mo><mi>n</mi><mo form="prefix" lspace=".15em" rspace=".15em">log</mo><mo form="prefix" lspace=".15em" rspace=".15em">log</mo><mi>n</mi><mo>,</mo></math> <math><mo stretchy="false">(</mo><mo form="prefix" lspace=".15em" rspace=".15em">log</mo><mi>n</mi><msup><mo stretchy="false">)</mo><mrow><mn>3</mn><mo>/</mo><mn>2</mn></mrow></msup><mo>,</mo></math> <math><msup><mi>n</mi><mrow><mn>4</mn><mo>/</mo><mn>3</mn></mrow></msup><mo stretchy="false">(</mo><mo form="prefix" lspace=".15em" rspace=".15em">log</mo><mi>n</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>,</mo></math> <math><msup><mi>n</mi><mrow><mn>3</mn><mo>/</mo><mn>2</mn></mrow></msup><mo>,</mo></math> <math><msup><mi>n</mi><mrow><mo form="prefix" lspace=".15em" rspace=".15em">log</mo><mi>n</mi></mrow></msup><mo>,</mo></math> <math><msup><mn>2</mn><mrow><mn>100</mn><mi>n</mi></mrow></msup><mo>,</mo></math> <math><msup><mn>2</mn><mrow><msup><mi>n</mi><mn>2</mn></msup></mrow></msup><mo>,</mo></math> <math><msup><mn>2</mn><mrow><msup><mn>2</mn><mi>n</mi></msup></mrow></msup><mo>,</mo></math> <math><msup><mn>2</mn><mrow><mi>n</mi><mo>!</mo></mrow></msup><mo>.</mo></math>
+$$
+\log n\log \log n,\quad (\log n)^{\frac{3}{2}},\quad n^{\frac{4}{3}}(\log n)^{2},\quad n^{\frac{3}{2}},\quad n^{\log n},\quad 2^{100n},\quad 2^{n^{2}},\quad 2^{2^{n}},\quad 2^{n!}.
+$$
 
 <a id="b24"></a>
 

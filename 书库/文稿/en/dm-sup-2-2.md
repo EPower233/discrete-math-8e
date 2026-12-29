@@ -16,7 +16,17 @@
 
 <a id="b2"></a>
 
-<strong>a)</strong> {a, b, c, d, e, f, g, h} = B <strong>b)</strong> {a, b, c, d, e} = A
+<strong>a)</strong>
+
+$$
+\{ a, b, c, d, e, f, g, h\} = B
+$$
+
+<strong>b)</strong>
+
+$$
+\{ a, b, c, d, e\} = A
+$$
 
 <a id="b3"></a>
 
@@ -24,33 +34,57 @@
 
 <a id="b4"></a>
 
-<strong>6. a)</strong> A ∪ ∅ = { x | x ∈ A ∨ x ∈ ∅ } = { x | x ∈ A ∨ <strong>F</strong> } = { x | x ∈ A } = A
+<strong>6. a)</strong>
+
+$$
+A \cup \emptyset = \{ x | x \in A \lor x \in \emptyset \} = \{ x | x \in A \lor \mathbf{F} \} = \{ x | x \in A \} = A
+$$
 
 [原题](dm-2-2.md#b190)
 
 <a id="b5"></a>
 
-<strong>b)</strong> A ∩ U = { x | x ∈ A ∧ x ∈ U } = { x | x ∈ A ∧ <strong>T</strong> } = { x | x ∈ A } = A
+<strong>b)</strong>
+
+$$
+A \cap U = \{ x | x \in A \land x \in U \} = \{ x | x \in A \land \mathbf{T} \} = \{ x | x \in A \} = A
+$$
 
 <a id="b6"></a>
 
-<strong>8. a)</strong> A ∪ A = { x | x ∈ A ∨ x ∈ A } = { x | x ∈ A } = A
+<strong>8. a)</strong>
+
+$$
+A \cup A = \{ x | x \in A \lor x \in A \} = \{ x | x \in A \} = A
+$$
 
 [原题](dm-2-2.md#b196)
 
 <a id="b7"></a>
 
-<strong>b)</strong> A ∩ A = { x | x ∈ A ∧ x ∈ A } = { x | x ∈ A } = A
+<strong>b)</strong>
+
+$$
+A \cap A = \{ x | x \in A \land x \in A \} = \{ x | x \in A \} = A
+$$
 
 <a id="b8"></a>
 
-<strong>10. a)</strong> A − ∅ = { x | x ∈ A ∧ x ∉ ∅ } = { x | x ∈ A ∧ <strong>T</strong> } = { x | x ∈ A } = A
+<strong>10. a)</strong>
+
+$$
+A - \emptyset = \{ x | x \in A \land x \notin \emptyset \} = \{ x | x \in A \land \mathbf{T} \} = \{ x | x \in A \} = A
+$$
 
 [原题](dm-2-2.md#b202)
 
 <a id="b9"></a>
 
-<strong>b)</strong> ∅ − A = { x | x ∈ ∅ ∧ x ∉ A } = { x | <strong>F</strong> ∧ x ∉ A } = { x | <strong>F</strong> } = ∅
+<strong>b)</strong>
+
+$$
+\emptyset - A = \{ x | x \in \emptyset \land x \notin A \} = \{ x | \mathbf{F} \land x \notin A \} = \{ x | \mathbf{F} \} = \emptyset
+$$
 
 <a id="b10"></a>
 
@@ -198,7 +232,9 @@ We can now shade in the appropriate regions for each of the expressions in this 
 
 <a id="b40"></a>
 
-(A − B) ∩ (B − C) ∩ (A − C) = (A ∩ B̅) ∩ (B ∩ C̅) ∩ (A ∩ C̅) = A ∩ (B ∩ B̅) ∩ C̅.
+$$
+(A - B) \cap (B - C) \cap (A - C) = (A \cap \bar{B}) \cap (B \cap \bar{C}) \cap (A \cap \bar{C}) = A \cap (B \cap \bar{B}) \cap \bar{C}.
+$$
 
 <a id="b41"></a>
 
@@ -278,7 +314,17 @@ By the complement law, the term in parentheses is ∅, so by the domination law,
 
 <a id="b55"></a>
 
-<strong>a)</strong> A<sub>n</sub> = {. . . , −2, −1, 0, 1, . . . , n} <strong>b)</strong> A<sub>1</sub> = {. . . , −2, −1, 0, 1}
+<strong>a)</strong>
+
+$$
+A_{n} = \{ . . . , -2, -1, 0, 1, . . . , n\}
+$$
+
+<strong>b)</strong>
+
+$$
+A_{1} = \{ . . . , -2, -1, 0, 1\}
+$$
 
 <a id="b56"></a>
 

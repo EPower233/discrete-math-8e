@@ -2,6 +2,8 @@
 
 原版第 18 页 · [English](../en/dm-sup-test-5-1-q.md) · [目录](../目录.md)
 
+[教材](dm-5-intro.md#b0) · [整卷答案](dm-sup-test-5-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 用数学归纳法证明，只要 n 是非负整数，就有 $\displaystyle \sum_{j=0}^n(j+1)=(n+1)(n+2)/2$。

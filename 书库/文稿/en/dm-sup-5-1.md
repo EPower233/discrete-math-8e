@@ -68,7 +68,15 @@ as desired.
 
 <a id="b13"></a>
 
-1 · 1! + 2 · 2! + · · · + k · k! + (k + 1) · (k + 1)! = (k + 1)! − 1 + (k + 1) · (k + 1)!<br>= (k + 1)!(1 + k + 1) − 1 = (k + 2)! − 1 ,
+$$
+1 \cdot 1! + 2 \cdot 2! + \cdot \cdot \cdot + k \cdot k! + (k + 1) \cdot (k + 1)! = (k + 1)! - 1 + (k + 1) \cdot (k + 1)!
+$$
+
+
+
+$$
+= (k + 1)!(1 + k + 1) - 1 = (k + 2)! - 1 ,
+$$
 
 <a id="b14"></a>
 
@@ -250,7 +258,11 @@ $$
 
 <a id="b49"></a>
 
-<strong>e)</strong> (k + 1)! = (k + 1)k! &lt; (k + 1)k<sup>k</sup> &lt; (k + 1)(k + 1)<sup>k</sup> = (k + 1)<sup>k+1</sup>
+<strong>e)</strong>
+
+$$
+(k + 1)! = (k + 1)k! < (k + 1)k^{k} < (k + 1)(k + 1)^{k} = (k + 1)^{k+1}
+$$
 
 <a id="b50"></a>
 
@@ -270,7 +282,27 @@ $$
 
 <a id="b53"></a>
 
-n<sup>2</sup> + 2n + 1 ≤ n! + 2n + 1<br>≤ n! + 2n + n = n! + 3n<br>≤ n! + n · n ≤ n! + n · n!<br>= (n + 1)n! = (n + 1)!
+$$
+n^{2} + 2n + 1 \le n! + 2n + 1
+$$
+
+
+
+$$
+\le n! + 2n + n = n! + 3n
+$$
+
+
+
+$$
+\le n! + n \cdot n \le n! + n \cdot n!
+$$
+
+
+
+$$
+= (n + 1)n! = (n + 1)!
+$$
 
 <a id="b54"></a>
 
@@ -292,7 +324,21 @@ $$
 
 <a id="b57"></a>
 
-(k + 1)a<sup>k</sup>(a − b) = k · a · a<sup>k−1</sup>(a − b) + a<sup>k</sup>(a − b)<br>≥ a(a<sup>k</sup> − b<sup>k</sup>) + a<sup>k</sup>(a − b)<br>= a<sup>k+1</sup> − ab<sup>k</sup> + a<sup>k+1</sup> − ba<sup>k</sup> .
+$$
+(k + 1)a^{k}(a - b) = k \cdot a \cdot a^{k-1}(a - b) + a^{k}(a - b)
+$$
+
+
+
+$$
+\ge a(a^{k} - b^{k}) + a^{k}(a - b)
+$$
+
+
+
+$$
+= a^{k+1} - ab^{k} + a^{k+1} - ba^{k} .
+$$
 
 <a id="b58"></a>
 
@@ -350,7 +396,21 @@ That these two expressions are equal was precisely what we had to prove.
 
 <a id="b68"></a>
 
-4<sup>(n+1)+1</sup> + 5<sup>2(n+1)−1</sup> = 4 · 4<sup>n+1</sup> + 25 · 5<sup>2n−1</sup><br>= 4 · 4<sup>n+1</sup> + (4 + 21) · 5<sup>2n−1</sup><br>= 4(4<sup>n+1</sup> + 5<sup>2n−1</sup>) + 21 · 5<sup>2n−1</sup> .
+$$
+4^{(n+1)+1} + 5^{2(n+1)-1} = 4 \cdot 4^{n+1} + 25 \cdot 5^{2n-1}
+$$
+
+
+
+$$
+= 4 \cdot 4^{n+1} + (4 + 21) \cdot 5^{2n-1}
+$$
+
+
+
+$$
+= 4(4^{n+1} + 5^{2n-1}) + 21 \cdot 5^{2n-1} .
+$$
 
 <a id="b69"></a>
 
@@ -374,7 +434,9 @@ This is really easier to do directly than by using the principle of mathematical
 
 <a id="b73"></a>
 
-(A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub>) ∪ B = (A<sub>1</sub> ∪ B) ∩ (A<sub>2</sub> ∪ B) ∩ · · · ∩ (A<sub>n</sub> ∪ B) ;
+$$
+(A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n}) \cup B = (A_{1} \cup B) \cap (A_{2} \cup B) \cap \cdot \cdot \cdot \cap (A_{n} \cup B) ;
+$$
 
 <a id="b74"></a>
 
@@ -382,7 +444,9 @@ we must show that
 
 <a id="b75"></a>
 
-(A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub> ∩ A<sub>n+1</sub>) ∪ B = (A<sub>1</sub> ∪ B) ∩ (A<sub>2</sub> ∪ B) ∩ · · · ∩ (A<sub>n</sub> ∪ B) ∩ (A<sub>n+1</sub> ∪ B) .
+$$
+(A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n} \cap A_{n+1}) \cup B = (A_{1} \cup B) \cap (A_{2} \cup B) \cap \cdot \cdot \cdot \cap (A_{n} \cup B) \cap (A_{n+1} \cup B) .
+$$
 
 <a id="b76"></a>
 
@@ -390,7 +454,21 @@ We have
 
 <a id="b77"></a>
 
-(A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub> ∩ A<sub>n+1</sub>) ∪ B = ((A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub>) ∩ A<sub>n+1</sub>) ∪ B<br>= ((A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub>) ∪ B) ∩ (A<sub>n+1</sub> ∪ B)<br>= (A<sub>1</sub> ∪ B) ∩ (A<sub>2</sub> ∪ B) ∩ · · · ∩ (A<sub>n</sub> ∪ B) ∩ (A<sub>n+1</sub> ∪ B) .
+$$
+(A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n} \cap A_{n+1}) \cup B = ((A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n}) \cap A_{n+1}) \cup B
+$$
+
+
+
+$$
+= ((A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n}) \cup B) \cap (A_{n+1} \cup B)
+$$
+
+
+
+$$
+= (A_{1} \cup B) \cap (A_{2} \cup B) \cap \cdot \cdot \cdot \cap (A_{n} \cup B) \cap (A_{n+1} \cup B) .
+$$
 
 <a id="b78"></a>
 
@@ -404,7 +482,9 @@ The second line follows from the distributive law, and the third line follows fr
 
 <a id="b80"></a>
 
-(A<sub>1</sub> − B) ∩ (A<sub>2</sub> − B) ∩ · · · ∩ (A<sub>n</sub> − B) = (A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub>) − B ;
+$$
+(A_{1} - B) \cap (A_{2} - B) \cap \cdot \cdot \cdot \cap (A_{n} - B) = (A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n}) - B ;
+$$
 
 <a id="b81"></a>
 
@@ -412,7 +492,9 @@ we must show that
 
 <a id="b82"></a>
 
-(A<sub>1</sub> − B) ∩ (A<sub>2</sub> − B) ∩ · · · ∩ (A<sub>n</sub> − B) ∩ (A<sub>n+1</sub> − B) = (A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub> ∩ A<sub>n+1</sub>) − B .
+$$
+(A_{1} - B) \cap (A_{2} - B) \cap \cdot \cdot \cdot \cap (A_{n} - B) \cap (A_{n+1} - B) = (A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n} \cap A_{n+1}) - B .
+$$
 
 <a id="b83"></a>
 
@@ -420,7 +502,29 @@ We have
 
 <a id="b84"></a>
 
-(A<sub>1</sub> − B) ∩ (A<sub>2</sub> − B) ∩ · · · ∩ (A<sub>n</sub> − B) ∩ (A<sub>n+1</sub> − B)<br>= ((A<sub>1</sub> − B) ∩ (A<sub>2</sub> − B) ∩ · · · ∩ (A<sub>n</sub> − B)) ∩ (A<sub>n+1</sub> − B)<br>= ((A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub>) − B) ∩ (A<sub>n+1</sub>) − B)<br>= (A<sub>1</sub> ∩ A<sub>2</sub> ∩ · · · ∩ A<sub>n</sub> ∩ A<sub>n+1</sub>) − B .
+$$
+(A_{1} - B) \cap (A_{2} - B) \cap \cdot \cdot \cdot \cap (A_{n} - B) \cap (A_{n+1} - B)
+$$
+
+
+
+$$
+= ((A_{1} - B) \cap (A_{2} - B) \cap \cdot \cdot \cdot \cap (A_{n} - B)) \cap (A_{n+1} - B)
+$$
+
+
+
+$$
+= ((A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n}) - B) \cap (A_{n+1}) - B)
+$$
+
+
+
+$$
+= (A_{1} \cap A_{2} \cap \cdot \cdot \cdot \cap A_{n} \cap A_{n+1}) - B .
+$$
+
+> 校注　教师手册第 122 页第 42 题第三行末项中，右圆括号在减号前后各出现了一次。依上一行的分组，减号前的右圆括号应略去。此处保留原式。
 
 <a id="b85"></a>
 
@@ -434,7 +538,9 @@ The third line follows from the inductive hypothesis, and the fourth line follow
 
 <a id="b87"></a>
 
-(A<sub>1</sub> − B) ∪ (A<sub>2</sub> − B) ∪ · · · ∪ (A<sub>n</sub> − B) = (A<sub>1</sub> ∪ A<sub>2</sub> ∪ · · · ∪ A<sub>n</sub>) − B ;
+$$
+(A_{1} - B) \cup (A_{2} - B) \cup \cdot \cdot \cdot \cup (A_{n} - B) = (A_{1} \cup A_{2} \cup \cdot \cdot \cdot \cup A_{n}) - B ;
+$$
 
 <a id="b88"></a>
 
@@ -442,7 +548,9 @@ we must show that
 
 <a id="b89"></a>
 
-(A<sub>1</sub> − B) ∪ (A<sub>2</sub> − B) ∪ · · · ∪ (A<sub>n</sub> − B) ∪ (A<sub>n+1</sub> − B) = (A<sub>1</sub> ∪ A<sub>2</sub> ∪ · · · ∪ A<sub>n</sub> ∪ A<sub>n+1</sub>) − B .
+$$
+(A_{1} - B) \cup (A_{2} - B) \cup \cdot \cdot \cdot \cup (A_{n} - B) \cup (A_{n+1} - B) = (A_{1} \cup A_{2} \cup \cdot \cdot \cdot \cup A_{n} \cup A_{n+1}) - B .
+$$
 
 <a id="b90"></a>
 
@@ -450,7 +558,29 @@ We have
 
 <a id="b91"></a>
 
-(A<sub>1</sub> − B) ∪ (A<sub>2</sub> − B) ∪ · · · ∪ (A<sub>n</sub> − B) ∪ (A<sub>n+1</sub> − B)<br>= ((A<sub>1</sub> − B) ∪ (A<sub>2</sub> − B) ∪ · · · ∪ (A<sub>n</sub> − B)) ∪ (A<sub>n+1</sub> − B)<br>= ((A<sub>1</sub> ∪ A<sub>2</sub> ∪ · · · ∪ A<sub>n</sub>) − B) ∪ (A<sub>n+1</sub>) − B)<br>= (A<sub>1</sub> ∪ A<sub>2</sub> ∪ · · · ∪ A<sub>n</sub> ∪ A<sub>n+1</sub>) − B .
+$$
+(A_{1} - B) \cup (A_{2} - B) \cup \cdot \cdot \cdot \cup (A_{n} - B) \cup (A_{n+1} - B)
+$$
+
+
+
+$$
+= ((A_{1} - B) \cup (A_{2} - B) \cup \cdot \cdot \cdot \cup (A_{n} - B)) \cup (A_{n+1} - B)
+$$
+
+
+
+$$
+= ((A_{1} \cup A_{2} \cup \cdot \cdot \cdot \cup A_{n}) - B) \cup (A_{n+1}) - B)
+$$
+
+
+
+$$
+= (A_{1} \cup A_{2} \cup \cdot \cdot \cdot \cup A_{n} \cup A_{n+1}) - B .
+$$
+
+> 校注　教师手册第 122 页第 44 题第三行末项中，右圆括号在减号前后各出现了一次。依上一行的分组，减号前的右圆括号应略去。此处保留原式。
 
 <a id="b92"></a>
 
@@ -586,7 +716,9 @@ A little algebraic manipulation shows that this is equivalent to
 
 <a id="b115"></a>
 
-12n<sup>3</sup> + 28n<sup>2</sup> + 19n + 4 &lt; 12n<sup>3</sup> + 28n<sup>2</sup> + 20n + 4 ,
+$$
+12n^{3} + 28n^{2} + 19n + 4 < 12n^{3} + 28n^{2} + 20n + 4 ,
+$$
 
 <a id="b116"></a>
 

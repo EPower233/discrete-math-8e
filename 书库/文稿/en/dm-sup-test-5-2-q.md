@@ -2,6 +2,8 @@
 
 原版第 20 页 · [中文](../zh/dm-sup-test-5-2-q.md) · [目录](../目录.md)
 
+[教材](dm-5-intro.md#b0) · [整卷答案](dm-sup-test-5-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> What is wrong with the following proof that every positive integer equals the next larger positive integer? “Proof.” Let P(n) be the proposition that n = n + 1. Assume that P(k) is true, so that k = k + 1. Add 1 to both sides of this equation to obtain k + 1 = k + 2. Since this is the statement P(k + 1), it follows that P(n) is true for all positive integers n.

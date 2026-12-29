@@ -2,6 +2,8 @@
 
 原版第 22 页 · [中文](../zh/dm-sup-test-6-1-q.md) · [目录](../目录.md)
 
+[教材](dm-6-intro.md#b0) · [整卷答案](dm-sup-test-6-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Each locker in an airport is labeled with an uppercase letter followed by three digits. How many different labels for lockers are there?
@@ -22,19 +24,35 @@
 
 <a id="b3"></a>
 
-(a) C(5, 4)
+(a)
+
+$$
+C(5, 4)
+$$
 
 <a id="b4"></a>
 
-(b) C(5, 0)
+(b)
+
+$$
+C(5, 0)
+$$
 
 <a id="b5"></a>
 
-(c) P(5, 1)
+(c)
+
+$$
+P(5, 1)
+$$
 
 <a id="b6"></a>
 
-(d) P(5, 5)
+(d)
+
+$$
+P(5, 5)
+$$
 
 <a id="b7"></a>
 

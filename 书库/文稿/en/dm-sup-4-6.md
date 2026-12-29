@@ -66,7 +66,7 @@
 
 <a id="b11"></a>
 
-<strong>20.</strong> A cryptosystem is a 5-tuple <img src="../../assets/dm-sup/08-023-001.svg" alt="Formula" width="102" style="width: 6.0123em; height: auto; vertical-align: -0.301em; max-width: 100%;">, as explained in Definition 1. We follow the discussion of Example 7. As there, <img src="../../assets/dm-sup/08-023-002.svg" alt="Formula" width="14" style="width: 0.8137em; height: auto; vertical-align: -0.1em; max-width: 100%;"> and <img src="../../assets/dm-sup/08-023-003.svg" alt="Formula" width="11" style="width: 0.6232em; height: auto; vertical-align: -0.075em; max-width: 100%;"> are strings of elements of <strong>Z</strong><sub>26</sub>. The set of keys is the set of strings over <strong>Z</strong><sub>26</sub> as well. The set of encryption functions is the set of functions described in the preamble to Exercise 18. The set of decryption functions is the same, because decrypting with the string a-b-c-... is the same as encrypting with the string (−a)-(−b)-(−c)-...
+<strong>20.</strong> A cryptosystem is a 5-tuple $(\mathcal{P},\mathcal{C},\mathcal{K},\mathcal{E},\mathcal{D})$, as explained in Definition 1. We follow the discussion of Example 7. As there, $\mathcal P$ and $\mathcal C$ are strings of elements of <strong>Z</strong><sub>26</sub>. The set of keys is the set of strings over <strong>Z</strong><sub>26</sub> as well. The set of encryption functions is the set of functions described in the preamble to Exercise 18. The set of decryption functions is the same, because decrypting with the string a-b-c-... is the same as encrypting with the string (−a)-(−b)-(−c)-...
 
 [原题](dm-4-6.md#b190)
 
@@ -96,7 +96,9 @@
 
 <a id="b16"></a>
 
-![Formula · 4.6 Cryptography · p. 23](../../assets/dm-sup/08-023-004.svg)
+$$
+C^d\equiv M^{de}\equiv M^{1+k(p-1)(q-1)}\equiv M\cdot M({}^{q-1})^{k(p-1)}\equiv M\cdot1\equiv M\pmod q
+$$
 
 <a id="b17"></a>
 
@@ -122,7 +124,9 @@ by Fermat’s little theorem. Thus by the Chinese remainder theorem, C<sup>d</su
 
 <a id="b21"></a>
 
-![Formula · 4.6 Cryptography · p. 24](../../assets/dm-sup/08-024-001.svg)
+$$
+\gcd\left(\frac{g^\lambda\ \mathbf{mod}\ n^2-1}{n},n\right)=1.
+$$
 
 <a id="b22"></a>
 
@@ -134,4 +138,8 @@ Then for a message m ∈ <strong>Z</strong><sub>n</sub> and a selected nonzero r
 
 <a id="b24"></a>
 
-<strong>b)</strong> 5<sup>67</sup>81<sup>26671</sup> <strong>mod</strong> 26671<sup>2</sup> = 577656191
+<strong>b)</strong>
+
+$$
+5^{67}81^{26671} \bmod  26671^{2} = 577656191
+$$

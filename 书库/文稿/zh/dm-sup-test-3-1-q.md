@@ -2,6 +2,8 @@
 
 原版第 10 页 · [English](../en/dm-sup-test-3-1-q.md) · [目录](../目录.md)
 
+[教材](dm-3-intro.md#b0) · [整卷答案](dm-sup-test-3-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 描述一个算法，找出有限整数序列中最小的整数。

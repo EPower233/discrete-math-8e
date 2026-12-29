@@ -2,6 +2,8 @@
 
 原版第 32 页 · [English](../en/dm-sup-test-8-2-q.md) · [目录](../目录.md)
 
+[教材](dm-8-intro.md#b0) · [整卷答案](dm-sup-test-8-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) 如果每次可以上两级或三级台阶，求上 n 级台阶的方法数所满足的递推关系。

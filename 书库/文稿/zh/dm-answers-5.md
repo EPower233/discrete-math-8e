@@ -212,7 +212,11 @@
 
 <a id="b35"></a>
 
-<strong>69.</strong> <em>G</em>(1) = 0, <em>G</em>(2) = 1, <em>G</em>(3) = 3, <em>G</em>(4) = 4
+<strong>69.</strong>
+
+$$
+G(1) = 0, G(2) = 1, G(3) = 3, G(4) = 4
+$$
 
 [原题](dm-5-1.md#b397)
 
@@ -432,7 +436,29 @@
 
 <a id="b74"></a>
 
-<strong>3.</strong> <strong>a)</strong> <em>f</em> (2) = −1, <em>f</em> (3) = 5, <em>f</em> (4) = 2, <em>f</em> (5) = 17 <strong>b)</strong> <em>f</em> (2) = −4, <em>f</em> (3) = 32, <em>f</em> (4) = −4096, <em>f</em> (5) = 536,870,912 <strong>c)</strong> <em>f</em> (2) = 8, <em>f</em> (3) = 176, <em>f</em> (4) = 92,672, <em>f</em> (5) = 25,764,174,848 <strong>d)</strong> $f(2)=-\tfrac12,f(3)=-4,f(4)=\tfrac18,f(5)=-32$
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+f (2) = -1, f (3) = 5, f (4) = 2, f (5) = 17
+$$
+
+<strong>b)</strong>
+
+$$
+f (2) = -4, f (3) = 32, f (4) = -4096, f (5) = 536, 870, 912
+$$
+
+<strong>c)</strong>
+
+$$
+f (2) = 8, f (3) = 176, f (4) = 92, 672, f (5) = 25, 764, 174, 848
+$$
+
+<strong>d)</strong>
+
+$$
+f(2)=-\tfrac12,f(3)=-4,f(4)=\tfrac18,f(5)=-32
+$$
 
 [原题](dm-5-3.md#b182)
 
@@ -456,7 +482,11 @@
 
 <a id="b78"></a>
 
-<strong>11.</strong> <em>P</em><sub><em>m</em></sub>(0) = 0<em>, P</em><sub><em>m</em></sub>(<em>n</em> + 1) = <em>P</em><sub><em>m</em></sub>(<em>n</em>) + <em>m</em>
+<strong>11.</strong>
+
+$$
+P_{m}(0) = 0, P_{m}(n + 1) = P_{m}(n) + m
+$$
 
 [原题](dm-5-3.md#b216)
 
@@ -620,7 +650,11 @@
 
 <a id="b105"></a>
 
-<strong>65.</strong> $f^{\ast}_{0}(n)=\lceil n/a\rceil$
+<strong>65.</strong>
+
+$$
+f^{\ast}_{0}(n)=\left\lceil \frac{n}{a}\right\rceil
+$$
 
 [原题](dm-5-3.md#b355)
 
@@ -642,13 +676,13 @@
 
 <a id="b109"></a>
 
-<strong>3.</strong> 对这个输入，算法执行 else 子句，得到 gcd(8, 13) = gcd(13 𝐦𝐨𝐝 8, 8) = gcd(5, 8)。再次执行该子句，得到 gcd(5, 8) = gcd(8 𝐦𝐨𝐝 5, 5) = gcd(3, 5)，然后依次得到 gcd(3, 5) = gcd(5 𝐦𝐨𝐝 3, 3) = gcd(2, 3) 和 gcd(2, 3) = gcd(3 𝐦𝐨𝐝 2, 2) = gcd(1, 2)，再执行一次，得到 gcd(1, 2) = gcd(2 𝐦𝐨𝐝 1, 1) = gcd(0, 1)。最后，为求 gcd(0, 1)，在 <em>a</em> = 0 时执行第一步，得到 gcd(0, 1) = 1。于是，算法求得 gcd(8, 13) = 1。
+<strong>3.</strong> 对这个输入，算法执行 else 子句，得到 $\gcd(8, 13) = \gcd(13 \mathbin{\mathbf{mod}} 8, 8) = \gcd(5, 8)$。再次执行该子句，得到 $\gcd(5, 8) = \gcd(8 \mathbin{\mathbf{mod}} 5, 5) = \gcd(3, 5)$，然后依次得到 $\gcd(3, 5) = \gcd(5 \mathbin{\mathbf{mod}} 3, 3) = \gcd(2, 3)$ 和 $\gcd(2, 3) = \gcd(3 \mathbin{\mathbf{mod}} 2, 2) = \gcd(1, 2)$，再执行一次，得到 $\gcd(1, 2) = \gcd(2 \mathbin{\mathbf{mod}} 1, 1) = \gcd(0, 1)$。最后，为求 gcd(0, 1)，在 <em>a</em> = 0 时执行第一步，得到 gcd(0, 1) = 1。于是，算法求得 gcd(8, 13) = 1。
 
 [原题](dm-5-4.md#b119)
 
 <a id="b110"></a>
 
-<strong>5.</strong> 首先，因为 <em>n</em> = 11 是奇数，执行 else 子句得到 mpower(3, 11, 5) = (mpower (3, 5, 5)<sup>2</sup> 𝐦𝐨𝐝 5 ⋅ 3 𝐦𝐨𝐝 5) 𝐦𝐨𝐝 5。接着再次执行 else 子句，得到 mpower(3, 5, 5) = (mpower (3, 2, 5)<sup>2</sup> 𝐦𝐨𝐝 5 ⋅ 3 <strong>mod</strong> 5) 𝐦𝐨𝐝 5。然后执行 else if 子句，得到 mpower(3, 2, 5) = mpower (3, 1, 5)<sup>2</sup> 𝐦𝐨𝐝 5。再次执行 else 子句，得到 mpower(3, 1, 5) = (mpower (3, 0, 5)<sup>2</sup> 𝐦𝐨𝐝 5 ⋅ 3 𝐦𝐨𝐝 5) 𝐦𝐨𝐝 5。最后执行 if 子句，得到 mpower(3, 0, 5) = 1。逐步回代，可得 mpower(3, 1, 5) = (1<sup>2</sup> 𝐦𝐨𝐝 5 ⋅ 3 𝐦𝐨𝐝 5) 𝐦𝐨𝐝 5 = 3，mpower (3, 2, 5) = 3<sup>2</sup> <strong>mod</strong> 5 = 4，mpower(3, 5, 5) = (4<sup>2</sup> 𝐦𝐨𝐝 5⋅3 𝐦𝐨𝐝 5) 𝐦𝐨𝐝 5 = 3，最后得到 mpower(3, 11, 5) = (3<sup>2</sup> 𝐦𝐨𝐝 5 ⋅ 3 𝐦𝐨𝐝 5) 𝐦𝐨𝐝 5 = 2。由此得出 3<sup>11</sup> 𝐦𝐨𝐝 5 = 2。
+<strong>5.</strong> 首先，因为 <em>n</em> = 11 是奇数，执行 else 子句得到 $\mathit{mpower}(3, 11, 5) = (\mathit{mpower} (3, 5, 5)^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5$。接着再次执行 else 子句，得到 $\mathit{mpower}(3, 5, 5) = (\mathit{mpower} (3, 2, 5)^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5$。然后执行 else if 子句，得到 $\mathit{mpower}(3, 2, 5) = \mathit{mpower} (3, 1, 5)^{2} \mathbin{\mathbf{mod}} 5$。再次执行 else 子句，得到 $\mathit{mpower}(3, 1, 5) = (\mathit{mpower} (3, 0, 5)^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5$。最后执行 if 子句，得到 $\mathit{mpower}(3, 0, 5) = 1$。逐步回代，可得 $\mathit{mpower}(3, 1, 5) = (1^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5 = 3$，$\mathit{mpower} (3, 2, 5) = 3^{2} \mathbin{\mathbf{mod}} 5 = 4$，$\mathit{mpower}(3, 5, 5) = (4^{2} \mathbin{\mathbf{mod}} 5\cdot 3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5 = 3$，最后得到 $\mathit{mpower}(3, 11, 5) = (3^{2} \mathbin{\mathbf{mod}} 5 \cdot  3 \mathbin{\mathbf{mod}} 5) \mathbin{\mathbf{mod}} 5 = 2$。由此得出 $3^{11} \mathbin{\mathbf{mod}} 5 = 2$。
 
 [原题](dm-5-4.md#b121)
 
@@ -726,7 +760,7 @@ else return
 
 ```
 procedure gcd(a, b: nonnegative integers)
- assumed to hold
+\{a<b assumed to hold\}
 if a = 0 then return b
 else if a = b − a then return a
 else if a < b − a then return gcd(a, b − a)
@@ -751,7 +785,7 @@ else return 2 ⋅ multiply (x, (y−1)∕2) + x
 
 <a id="b124"></a>
 
-<strong>19.</strong> 对 <em>a</em> 使用强归纳法。基础步骤：若 <em>a</em> = 0，则已知对所有 <em>b &gt;</em> 0 都有 gcd(0<em>, b</em>) = <em>b</em>，if 子句恰好给出这一结果。归纳步骤：固定 <em>k &gt;</em> 0，作出归纳假设，即当第一个参数取小于 <em>k</em> 的任意值时，算法都能正确运行。考虑输入为 (<em>k, b</em>) 的情形，其中 <em>k &lt; b</em>。因为 <em>k &gt;</em> 0，所以执行 else 子句，所得答案就是算法对输入 (<em>b</em> 𝐦𝐨𝐝 <em>k, k</em>) 的输出。由于 <em>b</em> 𝐦𝐨𝐝 <em>k &lt; k</em>，这对输入有效。由归纳假设，输出确为 gcd(<em>b</em> 𝐦𝐨𝐝 <em>k, k</em>)，根据[第 4.3 节](dm-4-3.md)[引理 1](dm-4-3.md#b145)，这等于 gcd(<em>k, b</em>)。
+<strong>19.</strong> 对 <em>a</em> 使用强归纳法。基础步骤：若 <em>a</em> = 0，则已知对所有 <em>b &gt;</em> 0 都有 gcd(0<em>, b</em>) = <em>b</em>，if 子句恰好给出这一结果。归纳步骤：固定 <em>k &gt;</em> 0，作出归纳假设，即当第一个参数取小于 <em>k</em> 的任意值时，算法都能正确运行。考虑输入为 (<em>k, b</em>) 的情形，其中 <em>k &lt; b</em>。因为 <em>k &gt;</em> 0，所以执行 else 子句，所得答案就是算法对输入 $(b \mathbin{\mathbf{mod}} k, k)$ 的输出。由于 $b \mathbin{\mathbf{mod}} k < k$，这对输入有效。由归纳假设，输出确为 $\gcd(b \mathbin{\mathbf{mod}} k, k)$，根据[第 4.3 节](dm-4-3.md)[引理 1](dm-4-3.md#b145)，这等于 gcd(<em>k, b</em>)。
 
 [原题](dm-5-4.md#b135)
 
@@ -838,7 +872,7 @@ else
 x := y
    y := z
    z := w
-return  is the nth term of the sequence
+return z\{z is the nth term of the sequence\}
 ```
 
 <a id="b137"></a>
@@ -870,7 +904,7 @@ else
    x := y
    y := z
    z := w
-return  is the nth term of the sequence
+return z\{z is the nth term of the sequence\}
 ```
 
 <a id="b140"></a>
@@ -947,7 +981,11 @@ else return A(m − 1, A(m, n − 1))
 
 <a id="b151"></a>
 
-<strong>51.</strong> <em>O</em>(<em>n</em>)
+<strong>51.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-5-4.md#b175)
 
@@ -959,7 +997,11 @@ else return A(m − 1, A(m, n − 1))
 
 <a id="b153"></a>
 
-<strong>55.</strong> <em>O</em>(<em>n</em><sup>2</sup>)
+<strong>55.</strong>
+
+$$
+O(n^{2})
+$$
 
 [原题](dm-5-4.md#b179)
 
@@ -1127,7 +1169,7 @@ $$
 
 <a id="b180"></a>
 
-<strong>33.</strong> 设 <em>P</em>(<em>n</em>) 为 <strong>B</strong><sup><em>k</em></sup> = <strong>MA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup>。基础步骤 这是已知条件的一部分。归纳步骤 设归纳假设成立。则 <strong>B</strong><sup><em>k</em></sup><sup>+1</sup> = <strong>BB</strong><sup><em>k</em></sup> = MAM<sup>−1</sup><strong>B</strong><sup><em>k</em></sup> = MAM<sup>−1</sup><strong>MA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup>（由归纳假设）= MAIA<sup><em>k</em></sup><strong>M</strong><sup>−1</sup> = MAA<sup><em>k</em></sup><strong>M</strong><sup>−1</sup> = <strong>MA</strong><sup><em>k</em></sup><sup>+1</sup><strong>M</strong><sup>−1</sup>。
+<strong>33.</strong> 设 <em>P</em>(<em>n</em>) 为 <strong>B</strong><sup><em>k</em></sup> = <strong>MA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup>。基础步骤 这是已知条件的一部分。归纳步骤 设归纳假设成立。则 <strong>B</strong><sup><em>k</em></sup><sup>+1</sup> = <strong>BB</strong><sup><em>k</em></sup> = <strong>MAM</strong><sup>−1</sup><strong>B</strong><sup><em>k</em></sup> = <strong>MAM</strong><sup>−1</sup><strong>MA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup>（由归纳假设）= <strong>MAIA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup> = <strong>MAA</strong><sup><em>k</em></sup><strong>M</strong><sup>−1</sup> = <strong>MA</strong><sup><em>k</em></sup><sup>+1</sup><strong>M</strong><sup>−1</sup>。
 
 > 校注　第 5 章补充练习 33 中，n 是矩阵的阶数，归纳变量是指数 k。开头应写成“设 P(k) 为 Bᵏ = MAᵏM⁻¹”，与后面从 k 到 k + 1 的推导一致。
 
@@ -1217,7 +1259,11 @@ $$
 
 <a id="b194"></a>
 
-<strong>61.</strong> 𝜆, (), (()), ()()
+<strong>61.</strong>
+
+$$
+\lambda , (), (()), ()()
+$$
 
 [原题](dm-5-review.md#b163)
 

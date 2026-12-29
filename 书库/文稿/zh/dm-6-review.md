@@ -110,11 +110,15 @@
 
 <a id="b26"></a>
 
-$P(n,r)=\dfrac{n!}{(n-r)!}$
+$$
+P(n,r)=\dfrac{n!}{(n-r)!}
+$$
 
 <a id="b27"></a>
 
-$C(n,r)=\dbinom{n}{r}=\dfrac{n!}{r!(n-r)!}$
+$$
+C(n,r)=\dbinom{n}{r}=\dfrac{n!}{r!(n-r)!}
+$$
 
 <a id="b28"></a>
 
@@ -562,15 +566,27 @@ $C(n,r)=\dbinom{n}{r}=\dfrac{n!}{r!(n-r)!}$
 
 <a id="b127"></a>
 
-<strong>a)</strong> <em>P</em>(<em>n,</em> 2) = 110.
+<strong>a)</strong>
+
+$$
+P(n, 2) = 110.
+$$
 
 <a id="b128"></a>
 
-<strong>b)</strong> <em>P</em>(<em>n, n</em>) = 5040.
+<strong>b)</strong>
+
+$$
+P(n, n) = 5040.
+$$
 
 <a id="b129"></a>
 
-<strong>c)</strong> <em>P</em>(<em>n,</em> 4) = 12<em>P</em>(<em>n,</em> 2).
+<strong>c)</strong>
+
+$$
+P(n, 4) = 12P(n, 2).
+$$
 
 <a id="b130"></a>
 
@@ -580,15 +596,27 @@ $C(n,r)=\dbinom{n}{r}=\dfrac{n!}{r!(n-r)!}$
 
 <a id="b131"></a>
 
-<strong>a)</strong> <em>C</em>(<em>n,</em> 2) = 45.
+<strong>a)</strong>
+
+$$
+C(n, 2) = 45.
+$$
 
 <a id="b132"></a>
 
-<strong>b)</strong> <em>C</em>(<em>n,</em> 3) = <em>P</em>(<em>n,</em> 2).
+<strong>b)</strong>
+
+$$
+C(n, 3) = P(n, 2).
+$$
 
 <a id="b133"></a>
 
-<strong>c)</strong> <em>C</em>(<em>n,</em> 5) = <em>C</em>(<em>n,</em> 2).
+<strong>c)</strong>
+
+$$
+C(n, 5) = C(n, 2).
+$$
 
 <a id="b134"></a>
 
@@ -616,7 +644,9 @@ $C(n,r)=\dbinom{n}{r}=\dfrac{n!}{r!(n-r)!}$
 
 <a id="b138"></a>
 
-<em>C</em>(<em>n, r</em> − 1) = <em>C</em>(<em>n</em> + 2<em>, r</em> + 1) − 2<em>C</em>(<em>n</em> + 1<em>, r</em> + 1) + <em>C</em>(<em>n, r</em> + 1)<em>.</em>
+$$
+C(n, r - 1) = C(n + 2, r + 1) - 2C(n + 1, r + 1) + C(n, r + 1).
+$$
 
 <a id="b139"></a>
 
@@ -632,7 +662,9 @@ $C(n,r)=\dbinom{n}{r}=\dfrac{n!}{r!(n-r)!}$
 
 <a id="b141"></a>
 
-$\sum\limits^{n}_{k=0}3^{k}\dbinom{n}{k}=4^{n}$<em>.</em>
+$$
+\sum\limits^{n}_{k=0}3^{k}\dbinom{n}{k}=4^{n}.
+$$
 
 <a id="b142"></a>
 
@@ -670,11 +702,15 @@ $\sum\limits^{n}_{k=0}3^{k}\dbinom{n}{k}=4^{n}$<em>.</em>
 
 <a id="b149"></a>
 
-$\displaystyle\sum_{k=1}^n k^2=2C(n+1,3)+C(n+1,2)$
+$$
+\sum_{k=1}^n k^2=2C(n+1,3)+C(n+1,2)
+$$
 
 <a id="b150"></a>
 
-= <em>n</em>(<em>n</em> + 1)(2<em>n</em> + 1)∕6<em>.</em>
+$$
+= \frac{n(n + 1)(2n + 1)}{6}.
+$$
 
 <a id="b151"></a>
 
@@ -844,19 +880,35 @@ $\displaystyle\sum_{k=1}^n k^2=2C(n+1,3)+C(n+1,2)$
 
 <a id="b185"></a>
 
-<strong>a)</strong> <em>c</em>(3, 2)
+<strong>a)</strong>
+
+$$
+c(3, 2)
+$$
 
 <a id="b186"></a>
 
-<strong>b)</strong> <em>c</em>(4, 2)
+<strong>b)</strong>
+
+$$
+c(4, 2)
+$$
 
 <a id="b187"></a>
 
-<strong>c)</strong> <em>c</em>(4, 3)
+<strong>c)</strong>
+
+$$
+c(4, 3)
+$$
 
 <a id="b188"></a>
 
-<strong>d)</strong> <em>c</em>(5, 4)
+<strong>d)</strong>
+
+$$
+c(5, 4)
+$$
 
 <a id="b189"></a>
 

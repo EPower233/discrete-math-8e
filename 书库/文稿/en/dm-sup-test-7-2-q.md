@@ -2,6 +2,8 @@
 
 原版第 28 页 · [中文](../zh/dm-sup-test-7-2-q.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0) · [整卷答案](dm-sup-test-7-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> A computer picks out at random a sequence of six digits.

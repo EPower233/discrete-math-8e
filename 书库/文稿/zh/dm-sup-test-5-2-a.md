@@ -2,6 +2,8 @@
 
 原版第 21 页 · [English](../en/dm-sup-test-5-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-5-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 错误在于没有完成基础步骤。
@@ -16,7 +18,7 @@
 
 <a id="b2"></a>
 
-由此得 <math><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msubsup><mo stretchy="false">(</mo><mn>2</mn><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mi>k</mi></mrow><mrow><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></mrow></msubsup><mo stretchy="false">(</mo><mn>2</mn><mi>j</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">−</mo><mo stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><msup><mi>k</mi><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">+</mo><mn>6</mn><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>3</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><mo stretchy="false">(</mo><mi>k</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></math>。证明完毕。
+由此得 $\sum_{j=k+1}^{2(k+1)-1}(2j+1)$ $=\sum_{j=k}^{2k-1}(2j+1)$ $-(2k+1)$ $+(4k+1)$ $+(4k+3)$ $=3k^{2}+6k+3$ $=3(k+1)^{2}$。证明完毕。
 
 <a id="b3"></a>
 

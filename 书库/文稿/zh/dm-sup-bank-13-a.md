@@ -2,6 +2,8 @@
 
 原版第 114–116 页 · [English](../en/dm-sup-bank-13-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-13-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> A<sup>∗</sup> 由所有用 0 和 1 组成的串构成，包括空串。
@@ -10,73 +12,121 @@
 
 <a id="b1"></a>
 
-<strong>2.</strong> S ⇒ A1 ⇒ 01
+<strong>2.</strong>
+
+$$
+S \Rightarrow A1 \Rightarrow 01
+$$
 
 [原题](dm-sup-bank-13-q.md#b1)
 
 <a id="b2"></a>
 
-<strong>3.</strong> S ⇒ S0 ⇒ S00 ⇒ A100 ⇒ 0100
+<strong>3.</strong>
+
+$$
+S \Rightarrow S0 \Rightarrow S00 \Rightarrow A100 \Rightarrow 0100
+$$
 
 [原题](dm-sup-bank-13-q.md#b2)
 
 <a id="b3"></a>
 
-<strong>4.</strong> S ⇒ S0 ⇒ A10 ⇒ 010
+<strong>4.</strong>
+
+$$
+S \Rightarrow S0 \Rightarrow A10 \Rightarrow 010
+$$
 
 [原题](dm-sup-bank-13-q.md#b3)
 
 <a id="b4"></a>
 
-<strong>5.</strong> S ⇒ 0A ⇒ 00
+<strong>5.</strong>
+
+$$
+S \Rightarrow 0A \Rightarrow 00
+$$
 
 [原题](dm-sup-bank-13-q.md#b4)
 
 <a id="b5"></a>
 
-<strong>6.</strong> S ⇒ 1S0 ⇒ 10A0 ⇒ 1000
+<strong>6.</strong>
+
+$$
+S \Rightarrow 1S0 \Rightarrow 10A0 \Rightarrow 1000
+$$
 
 [原题](dm-sup-bank-13-q.md#b5)
 
 <a id="b6"></a>
 
-<strong>7.</strong> S ⇒ 1S0 ⇒ 11S00 ⇒ 110A00 ⇒ 110000
+<strong>7.</strong>
+
+$$
+S \Rightarrow 1S0 \Rightarrow 11S00 \Rightarrow 110A00 \Rightarrow 110000
+$$
 
 [原题](dm-sup-bank-13-q.md#b6)
 
 <a id="b7"></a>
 
-<strong>8.</strong> S ⇒ A1 ⇒ 01
+<strong>8.</strong>
+
+$$
+S \Rightarrow A1 \Rightarrow 01
+$$
 
 [原题](dm-sup-bank-13-q.md#b7)
 
 <a id="b8"></a>
 
-<strong>9.</strong> S ⇒ S11 ⇒ 0A11 ⇒ 0011
+<strong>9.</strong>
+
+$$
+S \Rightarrow S11 \Rightarrow 0A11 \Rightarrow 0011
+$$
 
 [原题](dm-sup-bank-13-q.md#b8)
 
 <a id="b9"></a>
 
-<strong>10.</strong> S ⇒ S11 ⇒ S1111 ⇒ A11111 ⇒ 011111
+<strong>10.</strong>
+
+$$
+S \Rightarrow S11 \Rightarrow S1111 \Rightarrow A11111 \Rightarrow 011111
+$$
 
 [原题](dm-sup-bank-13-q.md#b9)
 
 <a id="b10"></a>
 
-<strong>11.</strong> A → 0
+<strong>11.</strong>
+
+$$
+A \to 0
+$$
 
 [原题](dm-sup-bank-13-q.md#b10)
 
 <a id="b11"></a>
 
-<strong>12.</strong> A → 0
+<strong>12.</strong>
+
+$$
+A \to 0
+$$
 
 [原题](dm-sup-bank-13-q.md#b11)
 
 <a id="b12"></a>
 
-<strong>13.</strong> S → S11, S → 11
+<strong>13.</strong>
+
+$$
+S \to S11, S \to 11
+$$
 
 [原题](dm-sup-bank-13-q.md#b12)
 
@@ -106,13 +156,21 @@
 
 <a id="b17"></a>
 
-<strong>18.</strong> S → Aa, A → a, S → a
+<strong>18.</strong>
+
+$$
+S \to Aa, A \to a, S \to a
+$$
 
 [原题](dm-sup-bank-13-q.md#b17)
 
 <a id="b18"></a>
 
-<strong>19.</strong> S → Aa, A → a, S → aA, A → ab
+<strong>19.</strong>
+
+$$
+S \to Aa, A \to a, S \to aA, A \to ab
+$$
 
 [原题](dm-sup-bank-13-q.md#b18)
 
@@ -142,37 +200,61 @@
 
 <a id="b23"></a>
 
-<strong>24.</strong> i
+<strong>24.</strong>
+
+$$
+i
+$$
 
 [原题](dm-sup-bank-13-q.md#b24)
 
 <a id="b24"></a>
 
-<strong>25.</strong> iii
+<strong>25.</strong>
+
+$$
+\mathrm{iii}
+$$
 
 [原题](dm-sup-bank-13-q.md#b25)
 
 <a id="b25"></a>
 
-<strong>26.</strong> i
+<strong>26.</strong>
+
+$$
+i
+$$
 
 [原题](dm-sup-bank-13-q.md#b26)
 
 <a id="b26"></a>
 
-<strong>27.</strong> iv
+<strong>27.</strong>
+
+$$
+iv
+$$
 
 [原题](dm-sup-bank-13-q.md#b27)
 
 <a id="b27"></a>
 
-<strong>28.</strong> ii
+<strong>28.</strong>
+
+$$
+ii
+$$
 
 [原题](dm-sup-bank-13-q.md#b28)
 
 <a id="b28"></a>
 
-<strong>29.</strong> iv
+<strong>29.</strong>
+
+$$
+iv
+$$
 
 [原题](dm-sup-bank-13-q.md#b29)
 
@@ -185,6 +267,8 @@
 <a id="b30"></a>
 
 ![Diagram · Answers for Chapter 13 · p. 115](../../assets/dm-sup/23-115-001.svg)
+
+$b$ 表示按钮，$n$ 表示无输出，$OJ$ 表示橙汁。
 
 <a id="b31"></a>
 
@@ -204,13 +288,21 @@
 
 <a id="b34"></a>
 
-<strong>33.</strong> AB = {10, 110, 1110, 010, 0110}
+<strong>33.</strong>
+
+$$
+AB = \{ 10, 110, 1110, 010, 0110\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b34)
 
 <a id="b35"></a>
 
-<strong>34.</strong> BA = {01, 011, 001, 101, 1011, 1001}
+<strong>34.</strong>
+
+$$
+BA = \{ 01, 011, 001, 101, 1011, 1001\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b35)
 
@@ -264,37 +356,61 @@
 
 <a id="b44"></a>
 
-<strong>43.</strong> {0, 00, 10}
+<strong>43.</strong>
+
+$$
+\{ 0, 00, 10\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b49)
 
 <a id="b45"></a>
 
-<strong>44.</strong> {1, 01<sup>n</sup>0, 1<sup>n</sup>0 | n ≥ 0}
+<strong>44.</strong>
+
+$$
+\{ 1, 01^{n}0, 1^{n}0 | n \ge 0\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b51)
 
 <a id="b46"></a>
 
-<strong>45.</strong> {00, 011, 110, 1111}
+<strong>45.</strong>
+
+$$
+\{ 00, 011, 110, 1111\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b53)
 
 <a id="b47"></a>
 
-<strong>46.</strong> {000, 0011, 01111, 0110, 1100, 11011, 11110, 111111}
+<strong>46.</strong>
+
+$$
+\{ 000, 0011, 01111, 0110, 1100, 11011, 11110, 111111\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b54)
 
 <a id="b48"></a>
 
-<strong>47.</strong> {1<sup>n</sup> | n = 0, 1, 2, . . .}
+<strong>47.</strong>
+
+$$
+\{ 1^{n} | n = 0, 1, 2, . . .\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b55)
 
 <a id="b49"></a>
 
-<strong>48.</strong> {0<sup>2n</sup> | n = 0, 1, 2, . . .}
+<strong>48.</strong>
+
+$$
+\{ 0^{2n} | n = 0, 1, 2, . . .\}
+$$
 
 [原题](dm-sup-bank-13-q.md#b56)
 
@@ -404,7 +520,7 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 0 | 0 | 0 | 1 | 1 | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 0 | 0 | 0 | 1 | 1 | 0 | B | B | $\cdots$ |
 
 <a id="b69"></a>
 
@@ -416,7 +532,7 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 1 | 1 | 0 | 0 | 1 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 1 | 1 | 0 | 0 | 1 | B | B | $\cdots$ |
 
 <a id="b71"></a>
 
@@ -428,7 +544,7 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 1 | 0 | 1 | B | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 1 | 0 | 1 | B | 0 | B | B | $\cdots$ |
 
 <a id="b73"></a>
 
@@ -440,7 +556,7 @@
 
 |   |   |   |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 1 | 0 | 1 | 1 | 0 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 1 | 0 | 1 | 1 | 0 | B | B | $\cdots$ |
 
 <a id="b75"></a>
 
@@ -452,7 +568,7 @@
 
 |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 0 | 1 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 0 | 1 | B | B | $\cdots$ |
 
 <a id="b77"></a>
 
@@ -464,7 +580,7 @@
 
 |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 1 | 1 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 1 | 1 | B | B | $\cdots$ |
 
 <a id="b79"></a>
 
@@ -476,16 +592,24 @@
 
 |   |   |   |   |   |   |   |   |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ⋯ | B | B | 1 | 0 | 1 | B | B | ⋯ |
+| $\cdots$ | B | B | 1 | 0 | 1 | B | B | $\cdots$ |
 
 <a id="b81"></a>
 
-<strong>70.</strong> (s<sub>0</sub>, 1, s<sub>1</sub>, 1, R), (s<sub>1</sub>, 1, s<sub>1</sub>, 1, R), (s<sub>1</sub>, B, s<sub>2</sub>, 1, R), (s<sub>2</sub>, B, s<sub>3</sub>, 1, R)
+<strong>70.</strong>
+
+$$
+(s_{0}, 1, s_{1}, 1, R), (s_{1}, 1, s_{1}, 1, R), (s_{1}, B, s_{2}, 1, R), (s_{2}, B, s_{3}, 1, R)
+$$
 
 [原题](dm-sup-bank-13-q.md#b97)
 
 <a id="b82"></a>
 
-<strong>71.</strong> (s<sub>0</sub>, 1, s<sub>1</sub>, B, R), (s<sub>1</sub>, 1, s<sub>1</sub>, B, R), (s<sub>1</sub>, ∗, s<sub>2</sub>, 1, R)
+<strong>71.</strong>
+
+$$
+(s_{0}, 1, s_{1}, B, R), (s_{1}, 1, s_{1}, B, R), (s_{1}, \ast , s_{2}, 1, R)
+$$
 
 [原题](dm-sup-bank-13-q.md#b98)

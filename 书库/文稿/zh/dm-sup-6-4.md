@@ -14,25 +14,41 @@
 
 <a id="b2"></a>
 
-<strong>4.</strong> $\binom{13}8=1287$
+<strong>4.</strong>
+
+$$
+\binom{13}8=1287
+$$
 
 [原题](dm-6-4.md#b106)
 
 <a id="b3"></a>
 
-<strong>6.</strong> $\binom{11}7 1^4=330$
+<strong>6.</strong>
+
+$$
+\binom{11}7 1^4=330
+$$
 
 [原题](dm-6-4.md#b108)
 
 <a id="b4"></a>
 
-<strong>8.</strong> $\binom{17}9 3^8 2^9=24310\cdot 6561\cdot 512=81{,}662{,}929{,}920$
+<strong>8.</strong>
+
+$$
+\binom{17}9 3^8 2^9=24310\cdot 6561\cdot 512=81{,}662{,}929{,}920
+$$
 
 [原题](dm-6-4.md#b110)
 
 <a id="b5"></a>
 
-<strong>10.</strong> <math style="padding-block:.18em"><mo stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo lspace=".1em" rspace=".1em">−</mo><msup><mi>y</mi><mn>2</mn></msup><msup><mo stretchy="false">)</mo><mn>4</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mo>∑</mo><mrow><mi>j</mi><mo lspace=".1em" rspace=".1em">=</mo><mn>0</mn></mrow><mn>4</mn></msubsup><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mn>4</mn></mrow><mrow><mi>j</mi></mrow></mfrac><mo>)</mo></mrow><mo stretchy="false">(</mo><mn>3</mn><mi>x</mi><msup><mo stretchy="false">)</mo><mrow><mn>4</mn><mo lspace=".1em" rspace=".1em">−</mo><mi>j</mi></mrow></msup></math> <math style="padding-block:.18em"><mo stretchy="false">(</mo><mo lspace=".1em" rspace=".1em">−</mo><msup><mi>y</mi><mn>2</mn></msup><msup><mo stretchy="false">)</mo><mi>j</mi></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">=</mo><mn>81</mn><msup><mi>x</mi><mn>4</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">−</mo><mn>108</mn><msup><mi>x</mi><mn>3</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><mn>54</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>4</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">−</mo><mn>12</mn><mi>x</mi><msup><mi>y</mi><mn>6</mn></msup></math> <math style="padding-block:.18em"><mo lspace=".1em" rspace=".1em">+</mo><msup><mi>y</mi><mn>8</mn></msup></math>
+<strong>10.</strong>
+
+$$
+{(3x-y^{2})^{4}} {=\sum_{j=0}^{4}\binom{4}{j}(3x)^{4-j}} {(-y^{2})^{j}} {=81x^{4}} {-108x^{3}y^{2}} {+54x^{2}y^{4}} {-12xy^{6}} {+y^{8}}
+$$
 
 [原题](dm-6-4.md#b112)
 
@@ -44,11 +60,19 @@
 
 <a id="b7"></a>
 
-<strong>a)</strong> $\binom63(5x^2)^{6-3}(2y^3)^3=20{,}000$
+<strong>a)</strong>
+
+$$
+\binom63(5x^2)^{6-3}(2y^3)^3=20{,}000
+$$
 
 <a id="b8"></a>
 
-<strong>b)</strong> $\binom65(5x^2)^{6-5}(2y^3)^5=960$
+<strong>b)</strong>
+
+$$
+\binom65(5x^2)^{6-5}(2y^3)^5=960
+$$
 
 <a id="b9"></a>
 
@@ -56,7 +80,11 @@
 
 <a id="b10"></a>
 
-<strong>d)</strong> $\binom60(5x^2)^{6-0}(2y^3)^0=15{,}625$
+<strong>d)</strong>
+
+$$
+\binom60(5x^2)^{6-0}(2y^3)^0=15{,}625
+$$
 
 <a id="b11"></a>
 
@@ -76,7 +104,9 @@
 
 <a id="b14"></a>
 
-1 11 55 165 330 462 462 330 165 55 11 1
+$$
+1\quad 11\quad 55\quad 165\quad 330\quad 462\quad 462\quad 330\quad 165\quad 55\quad 11\quad 1
+$$
 
 <a id="b15"></a>
 
@@ -173,7 +203,7 @@ $$
 <a id="b32"></a>
 
 $$
-2\binom n2+n^2=n(n-1)+n^2=2n^2-n=n(2n-1)=2n(2n-1)/2=\binom{2n}2
+2\binom n2+n^2=n(n-1)+n^2=2n^2-n=n(2n-1)=\frac{2n(2n-1)}{2}=\binom{2n}2
 $$
 
 <a id="b33"></a>

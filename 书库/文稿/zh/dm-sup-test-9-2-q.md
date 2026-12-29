@@ -2,6 +2,8 @@
 
 原版第 36 页 · [English](../en/dm-sup-test-9-2-q.md) · [目录](../目录.md)
 
+[教材](dm-9-intro.md#b0) · [整卷答案](dm-sup-test-9-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 考虑正整数集上的下列关系。
@@ -42,7 +44,9 @@ R<sub>1</sub> = { (x, y) | x + y &gt; 10 } <br> R<sub>2</sub> = { (x, y) | y 整
 
 <a id="b8"></a>
 
-{(Lewis, MS410, N507), (Rosen, CS540, N525), (Smith, CS518, N504), (Smith, MS410, N510)}
+$$
+\{ (\mathrm{Lewis}, MS410, N507), (\mathrm{Rosen}, CS540, N525), (\mathrm{Smith}, CS518, N504), (\mathrm{Smith}, MS410, N510)\}
+$$
 
 <a id="b9"></a>
 
@@ -50,7 +54,15 @@ R<sub>1</sub> = { (x, y) | x + y &gt; 10 } <br> R<sub>2</sub> = { (x, y) | y 整
 
 <a id="b10"></a>
 
-{(MS410, N507, Monday, 6:00), (MS410, N507, Wednesday, 6:00), (CS540, N525, Monday, 7:30),<br>(CS518, N504, Tuesday, 6:00), (CS518, N504, Thursday, 6:00)}
+$$
+\{ (MS410, N507, \mathrm{Monday}, 6:00), (MS410, N507, \mathrm{Wednesday}, 6:00), (CS540, N525, \mathrm{Monday}, 7:30),
+$$
+
+
+
+$$
+(CS518, N504, \mathrm{Tuesday}, 6:00), (CS518, N504, \mathrm{Thursday}, 6:00)\}
+$$
 
 <a id="b11"></a>
 

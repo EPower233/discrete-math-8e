@@ -14,7 +14,17 @@
 
 <a id="b2"></a>
 
-<strong>3.</strong> <strong>a)</strong> 4<sup>10</sup> <strong>b)</strong> 5<sup>10</sup>
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+4^{10}
+$$
+
+<strong>b)</strong>
+
+$$
+5^{10}
+$$
 
 [原题](dm-6-1.md#b140)
 
@@ -26,7 +36,11 @@
 
 <a id="b4"></a>
 
-<strong>7.</strong> 26<sup>3</sup>
+<strong>7.</strong>
+
+$$
+26^{3}
+$$
 
 [原题](dm-6-1.md#b146)
 
@@ -38,7 +52,11 @@
 
 <a id="b6"></a>
 
-<strong>11.</strong> 2<sup>8</sup>
+<strong>11.</strong>
+
+$$
+2^{8}
+$$
 
 [原题](dm-6-1.md#b150)
 
@@ -86,7 +104,11 @@
 
 <a id="b14"></a>
 
-<strong>27.</strong> 3<sup>50</sup>
+<strong>27.</strong>
+
+$$
+3^{50}
+$$
 
 [原题](dm-6-1.md#b210)
 
@@ -122,7 +144,11 @@
 
 <a id="b20"></a>
 
-<strong>39.</strong> (<em>n</em> + 1)<sup><em>m</em></sup>
+<strong>39.</strong>
+
+$$
+(n + 1)^{m}
+$$
 
 [原题](dm-6-1.md#b253)
 
@@ -176,13 +202,29 @@
 
 <a id="b29"></a>
 
-<strong>57.</strong> <strong>a)</strong> 9,920,671,339,261,325,541,376 ≈ 9<em>.</em>9 × 10<sup>21</sup><br><strong>b)</strong> 6,641,514,961,387,068,437,760 ≈ 6<em>.</em>6 × 10<sup>21</sup><br><strong>c)</strong> About 314<em>,</em>000 years
+<strong>57.</strong> <strong>a)</strong>
+
+$$
+9{,}920{,}671{,}339{,}261{,}325{,}541{,}376\approx 9.9\times10^{21}
+$$
+
+<strong>b)</strong>
+
+$$
+6{,}641{,}514{,}961{,}387{,}068{,}437{,}760\approx 6.6\times10^{21}
+$$
+
+<strong>c)</strong> About 314<em>,</em>000 years
 
 [原题](dm-6-1.md#b285)
 
 <a id="b30"></a>
 
-<strong>59.</strong> 54(64<sup>65536</sup> − 1)∕63
+<strong>59.</strong>
+
+$$
+\frac{54(64^{65536} - 1)}{63}
+$$
 
 [原题](dm-6-1.md#b290)
 
@@ -194,7 +236,11 @@
 
 <a id="b32"></a>
 
-<strong>63.</strong> 16<sup>10</sup>+16<sup>26</sup>+16<sup>58</sup>
+<strong>63.</strong>
+
+$$
+16^{10}+16^{26}+16^{58}
+$$
 
 [原题](dm-6-1.md#b294)
 
@@ -224,7 +270,11 @@
 
 <a id="b37"></a>
 
-<strong>73.</strong> 2<em>n</em> − 2, 2<em>n</em> − 1
+<strong>73.</strong>
+
+$$
+2n - 2, 2n - 1
+$$
 
 [原题](dm-6-1.md#b306)
 
@@ -236,7 +286,11 @@
 
 <a id="b39"></a>
 
-<strong>77.</strong> <em>n</em>(<em>n</em> − 3)∕2
+<strong>77.</strong>
+
+$$
+\frac{n(n - 3)}{2}
+$$
 
 [原题](dm-6-1.md#b310)
 
@@ -465,7 +519,11 @@ for i := 1 to 2^{n}
 
 <a id="b75"></a>
 
-<strong>13.</strong> 2(<em>n</em>!)<sup>2</sup>
+<strong>13.</strong>
+
+$$
+2(n!)^{2}
+$$
 
 [原题](dm-6-3.md#b127)
 
@@ -477,7 +535,11 @@ for i := 1 to 2^{n}
 
 <a id="b77"></a>
 
-<strong>17.</strong> 2<sup>100</sup> −5051
+<strong>17.</strong>
+
+$$
+2^{100} -5051
+$$
 
 [原题](dm-6-3.md#b131)
 
@@ -583,13 +645,21 @@ $$
 
 <a id="b95"></a>
 
-<strong>1.</strong> <em>x</em><sup>4</sup> + 4<em>x</em><sup>3</sup><em>y</em> + 6<em>x</em><sup>2</sup><em>y</em><sup>2</sup> + 4<em>xy</em><sup>3</sup> + <em>y</em><sup>4</sup>
+<strong>1.</strong>
+
+$$
+x^{4} + 4x^{3}y + 6x^{2}y^{2} + 4xy^{3} + y^{4}
+$$
 
 [原题](dm-6-4.md#b99)
 
 <a id="b96"></a>
 
-<strong>3.</strong> <em>x</em><sup>6</sup> + 6<em>x</em><sup>5</sup><em>y</em> + 15<em>x</em><sup>4</sup><em>y</em><sup>2</sup> + 20<em>x</em><sup>3</sup><em>y</em><sup>3</sup>+15<em>x</em><sup>2</sup><em>y</em><sup>4</sup>+6<em>xy</em><sup>5</sup>+<em>y</em><sup>6</sup>
+<strong>3.</strong>
+
+$$
+x^{6} + 6x^{5}y + 15x^{4}y^{2} + 20x^{3}y^{3}+15x^{2}y^{4}+6xy^{5}+y^{6}
+$$
 
 [原题](dm-6-4.md#b105)
 
@@ -601,19 +671,31 @@ $$
 
 <a id="b98"></a>
 
-<strong>7.</strong> $-2^{10}\binom{19}{9}=-94,595,072$
+<strong>7.</strong>
+
+$$
+-2^{10}\binom{19}{9}=-94,595,072
+$$
 
 [原题](dm-6-4.md#b109)
 
 <a id="b99"></a>
 
-<strong>9.</strong> $-2^{101}3^{99}\binom{200}{99}$
+<strong>9.</strong>
+
+$$
+-2^{101}3^{99}\binom{200}{99}
+$$
 
 [原题](dm-6-4.md#b111)
 
 <a id="b100"></a>
 
-<strong>11.</strong> $\sum\nolimits_{j=0}^5\binom5j(3x^4)^{5-j}(-2y^3)^j=243x^{20}-$ 810<em>x</em><sup>16</sup><em>y</em><sup>3</sup> + 1080<em>x</em><sup>12</sup><em>y</em><sup>6</sup> − 720<em>x</em><sup>8</sup><em>y</em><sup>9</sup> + 240<em>x</em><sup>4</sup><em>y</em><sup>12</sup> − 32<em>y</em><sup>15</sup>
+<strong>11.</strong>
+
+$$
+\sum\nolimits_{j=0}^5\binom5j(3x^4)^{5-j}(-2y^3)^j=243x^{20}- 810x^{16}y^{3} + 1080x^{12}y^{6} - 720x^{8}y^{9} + 240x^{4}y^{12} - 32y^{15}
+$$
 
 [原题](dm-6-4.md#b113)
 
@@ -643,13 +725,21 @@ $$
 
 <a id="b105"></a>
 
-<strong>21.</strong> $\binom nk=\frac{n(n-1)(n-2)\cdots(n-k+1)}{k(k-1)(k-2)\cdots2}\le\frac{n\cdot n\cdot\cdots\cdot n}{2\cdot2\cdot\cdots\cdot2}=n^k/2^{k-1}$
+<strong>21.</strong>
+
+$$
+\binom nk=\frac{n(n-1)(n-2)\cdots(n-k+1)}{k(k-1)(k-2)\cdots2}\le\frac{n\cdot n\cdot\cdots\cdot n}{2\cdot2\cdot\cdots\cdot2}=\frac{n^k}{2^{k-1}}
+$$
 
 [原题](dm-6-4.md#b137)
 
 <a id="b106"></a>
 
-<strong>23.</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo>(</mo><mfrac linethickness="0"><mrow><mi>n</mi></mrow><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo><mo rspace="0.22em">+</mo><mo>(</mo><mfrac linethickness="0"><mrow><mi>n</mi></mrow><mrow><mi>k</mi></mrow></mfrac><mo>)</mo></mstyle></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo rspace="0.22em">=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo>(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>!</mo><mo>(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>!</mo></mrow></mfrac></mstyle></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo rspace="0.22em">+</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mi>k</mi><mo>!</mo><mo>(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>)</mo><mo>!</mo></mrow></mfrac></mstyle></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo rspace="0.22em">=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mi>k</mi><mo>!</mo><mo>(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>!</mo></mrow></mfrac></mstyle></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo rspace="0.22em">⋅</mo><mrow><mo>[</mo><mi>k</mi><mo>+</mo><mo>(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>]</mo></mrow></mstyle></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo rspace="0.22em">=</mo><mfrac><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>!</mo></mrow><mrow><mi>k</mi><mo>!</mo><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>−</mo><mi>k</mi><mo>)</mo><mo>!</mo></mrow></mfrac></mstyle></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" style="font-family:Cambria Math,STIX Two Math,math"><mstyle displaystyle="true"><mo rspace="0.22em">=</mo><mo>(</mo><mfrac linethickness="0"><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>k</mi></mrow></mfrac><mo>)</mo></mstyle></math>
+<strong>23.</strong>
+
+$$
+\binom{n}{k-1}+\binom{n}{k} =\frac{n!}{(k-1)!(n-k+1)!} +\frac{n!}{k!(n-k)!} =\frac{n!}{k!(n-k+1)!} \cdot [k+(n-k+1)] =\frac{(n+1)!}{k!(n+1-k)!} =\binom{n+1}{k}
+$$
 
 [原题](dm-6-4.md#b140)
 
@@ -667,7 +757,9 @@ $$
 
 <a id="b109"></a>
 
-$\binom{n+1}{k}=\frac{(n+1)!}{k!(n+1-k)!}=\frac{(n+1)}{k}\frac{n!}{(k-1)![n-(k-1)]!}=(n+1)$ $\binom{n}{k-1}/k.$
+$$
+\binom{n+1}{k}=\frac{(n+1)!}{k!(n+1-k)!}=\frac{(n+1)}{k}\frac{n!}{(k-1)![n-(k-1)]!}=(n+1)\quad \frac{\binom{n}{k-1}}{k}.
+$$
 
 <a id="b110"></a>
 
@@ -675,7 +767,11 @@ This identity together with $\binom{n}{0}=1$ gives a recursive definition.
 
 <a id="b111"></a>
 
-<strong>29.</strong> $\binom{2n}{n+1}+\binom{2n}{n}$ = $\binom{2n+1}{n+1}=\frac{1}{2}\Big[\binom{2n+1}{n+1}+$ $\binom{2n+1}{n+1}\Big]$ = $\frac12\left[\binom{2n+1}{n+1}+\binom{2n+1}{n}\right]=\frac12\binom{2n+2}{n+1}$
+<strong>29.</strong>
+
+$$
+\binom{2n}{n+1}+\binom{2n}{n} = \binom{2n+1}{n+1}=\frac{1}{2}\Big[\binom{2n+1}{n+1}+ \binom{2n+1}{n+1}\Big] = \frac12\left[\binom{2n+1}{n+1}+\binom{2n+1}{n}\right]=\frac12\binom{2n+2}{n+1}
+$$
 
 [原题](dm-6-4.md#b154)
 
@@ -733,7 +829,11 @@ This identity together with $\binom{n}{0}=1$ gives a recursive definition.
 
 <a id="b121"></a>
 
-<strong>3.</strong> 26<sup>6</sup>
+<strong>3.</strong>
+
+$$
+26^{6}
+$$
 
 [原题](dm-6-5.md#b120)
 
@@ -853,19 +953,33 @@ This identity together with $\binom{n}{0}=1$ gives a recursive definition.
 
 <a id="b141"></a>
 
-<strong>43.</strong> 52!∕(7!<sup>5</sup>17!)
+<strong>43.</strong>
+
+$$
+\frac{52!}{7!^{5}17!}
+$$
 
 [原题](dm-6-5.md#b193)
 
 <a id="b142"></a>
 
-<strong>45.</strong> Approximately 6<em>.</em>5 × 10<sup>32</sup>
+<strong>45.</strong> Approximately 6.5 × 10<sup>32</sup>
 
 [原题](dm-6-5.md#b195)
 
 <a id="b143"></a>
 
-<strong>47.</strong> <strong>a)</strong> <em>C</em>(<em>k</em> + <em>n</em> − 1<em>, n</em>) <strong>b)</strong> (<em>k</em> + <em>n</em> − 1)!∕(<em>k</em> − 1)!
+<strong>47.</strong> <strong>a)</strong>
+
+$$
+C(k+n-1,n)
+$$
+
+<strong>b)</strong>
+
+$$
+\frac{(k+n-1)!}{(k-1)!}
+$$
 
 [原题](dm-6-5.md#b199)
 
@@ -959,7 +1073,11 @@ This identity together with $\binom{n}{0}=1$ gives a recursive definition.
 
 <a id="b159"></a>
 
-<strong>9.</strong> {1, 2, 3}, {1, 2, 4}, {1, 2, 5}, {1, 3, 4}, {1, 3, 5}, {1, 4, 5}, {2, 3, 4}, {2, 3, 5}, {2, 4, 5}, {3, 4, 5}
+<strong>9.</strong>
+
+$$
+\{ 1, 2, 3\} , \{ 1, 2, 4\} , \{ 1, 2, 5\} , \{ 1, 3, 4\}, \{ 1, 3, 5\} , \{ 1, 4, 5\} , \{ 2, 3, 4\} , \{ 2, 3, 5\} , \{ 2, 4, 5\} , \{ 3, 4, 5\}
+$$
 
 [原题](dm-6-6.md#b52)
 
@@ -1031,7 +1149,11 @@ p_{h} := 1
 
 <a id="b168"></a>
 
-<strong>3.</strong> 3<sup>100</sup>
+<strong>3.</strong>
+
+$$
+3^{100}
+$$
 
 [原题](dm-6-review.md#b85)
 
@@ -1073,7 +1195,7 @@ p_{h} := 1
 
 <a id="b175"></a>
 
-<strong>17.</strong> Let <em>a</em><sub>1</sub><em>, a</em><sub>2</sub>, … <em>, a</em><sub><em>m</em></sub> be the integers, and let $d_{i}=\sum^{i}_{j=1}a_{j}$. If <em>d</em><sub><em>i</em></sub> ≡ 0 (mod <em>m</em>) for some <em>i</em>, we are done. Otherwise <em>d</em><sub>1</sub> <strong>𝐦𝐨𝐝</strong> <em>m</em>, <em>d</em><sub>2</sub> <strong>𝐦𝐨𝐝</strong> <em>m,</em> … <em>, d</em><sub><em>m</em></sub> <strong>𝐦𝐨𝐝</strong> <em>m</em> are <em>m</em> integers with values in {1, 2, … <em>, m</em> − 1}. By the pigeonhole principle <em>d</em><sub><em>k</em></sub> = <em>d</em><sub><em>l</em></sub> for some 1 ≤ <em>k &lt; l</em> ≤ <em>m</em>. Then $\sum^{l}_{j=k+1}a_{j}$ = <em>d</em><sub><em>l</em></sub> − <em>d</em><sub><em>k</em></sub> ≡ 0 (mod <em>m</em>).
+<strong>17.</strong> Let <em>a</em><sub>1</sub><em>, a</em><sub>2</sub>, … <em>, a</em><sub><em>m</em></sub> be the integers, and let $d_{i}=\sum^{i}_{j=1}a_{j}$. If <em>d</em><sub><em>i</em></sub> ≡ 0 (mod <em>m</em>) for some <em>i</em>, we are done. Otherwise $d_{1} \mathbin{\mathbf{mod}} m, d_{2} \mathbin{\mathbf{mod}} m, \ldots  , d_{m} \mathbin{\mathbf{mod}} m$ are <em>m</em> integers with values in {1, 2, … <em>, m</em> − 1}. By the pigeonhole principle <em>d</em><sub><em>k</em></sub> = <em>d</em><sub><em>l</em></sub> for some 1 ≤ <em>k &lt; l</em> ≤ <em>m</em>. Then $\sum^{l}_{j=k+1}a_{j}$ = <em>d</em><sub><em>l</em></sub> − <em>d</em><sub><em>k</em></sub> ≡ 0 (mod <em>m</em>).
 
 > 校注　第 6 章补充练习 17 中，鸽巢原理保证相等的是两个部分和除以 m 的余数。因此应把 dₖ = dₗ 改为 dₖ ≡ dₗ (mod m)，这已足以推出 dₗ − dₖ 能被 m 整除。
 
@@ -1101,7 +1223,11 @@ p_{h} := 1
 
 <a id="b179"></a>
 
-<strong>25.</strong> 3<sup><em>n</em></sup>
+<strong>25.</strong>
+
+$$
+3^{n}
+$$
 
 [原题](dm-6-review.md#b135)
 
@@ -1125,7 +1251,11 @@ p_{h} := 1
 
 <a id="b183"></a>
 
-<strong>33.</strong> <em>C</em>(<em>n</em> + 1, 5)
+<strong>33.</strong>
+
+$$
+C(n + 1, 5)
+$$
 
 [原题](dm-6-review.md#b151)
 
@@ -1137,7 +1267,11 @@ p_{h} := 1
 
 <a id="b185"></a>
 
-<strong>37.</strong> 5<sup>24</sup>
+<strong>37.</strong>
+
+$$
+5^{24}
+$$
 
 [原题](dm-6-review.md#b157)
 

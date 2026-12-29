@@ -2,6 +2,8 @@
 
 原版第 59–62 页 · [中文](../zh/dm-sup-bank-7-q.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0) · [题库答案](dm-sup-bank-7-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> What is the probability that a card chosen from an ordinary deck of 52 cards is an ace?

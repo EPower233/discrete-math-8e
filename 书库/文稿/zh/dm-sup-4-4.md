@@ -26,7 +26,45 @@
 
 <a id="b4"></a>
 
-89 = 2 · 34 + 21<br>34 = 21 + 13<br>21 = 13 + 8<br>13 = 8 + 5<br>8 = 5 + 3<br>5 = 3 + 2<br>3 = 2 + 1
+$$
+89 = 2 \cdot 34 + 21
+$$
+
+
+
+$$
+34 = 21 + 13
+$$
+
+
+
+$$
+21 = 13 + 8
+$$
+
+
+
+$$
+13 = 8 + 5
+$$
+
+
+
+$$
+8 = 5 + 3
+$$
+
+
+
+$$
+5 = 3 + 2
+$$
+
+
+
+$$
+3 = 2 + 1
+$$
 
 <a id="b5"></a>
 
@@ -34,7 +72,45 @@
 
 <a id="b6"></a>
 
-1 = 3 − 2<br>= 3 − (5 − 3) = 2 · 3 − 5<br>= 2 · (8 − 5) − 5 = 2 · 8 − 3 · 5<br>= 2 · 8 − 3 · (13 − 8) = 5 · 8 − 3 · 13<br>= 5 · (21 − 13) − 3 · 13 = 5 · 21 − 8 · 13<br>= 5 · 21 − 8 · (34 − 21) = 13 · 21 − 8 · 34<br>= 13 · (89 − 2 · 34) − 8 · 34 = 13 · 89 − 34 · 34
+$$
+1 = 3 - 2
+$$
+
+
+
+$$
+= 3 - (5 - 3) = 2 \cdot 3 - 5
+$$
+
+
+
+$$
+= 2 \cdot (8 - 5) - 5 = 2 \cdot 8 - 3 \cdot 5
+$$
+
+
+
+$$
+= 2 \cdot 8 - 3 \cdot (13 - 8) = 5 \cdot 8 - 3 \cdot 13
+$$
+
+
+
+$$
+= 5 \cdot (21 - 13) - 3 \cdot 13 = 5 \cdot 21 - 8 \cdot 13
+$$
+
+
+
+$$
+= 5 \cdot 21 - 8 \cdot (34 - 21) = 13 \cdot 21 - 8 \cdot 34
+$$
+
+
+
+$$
+= 13 \cdot (89 - 2 \cdot 34) - 8 \cdot 34 = 13 \cdot 89 - 34 \cdot 34
+$$
 
 <a id="b7"></a>
 
@@ -46,7 +122,63 @@
 
 <a id="b9"></a>
 
-233 = 144 + 89<br>144 = 89 + 55<br>89 = 55 + 34<br>55 = 34 + 21<br>34 = 21 + 13<br>21 = 13 + 8<br>13 = 8 + 5<br>8 = 5 + 3<br>5 = 3 + 2<br>3 = 2 + 1
+$$
+233 = 144 + 89
+$$
+
+
+
+$$
+144 = 89 + 55
+$$
+
+
+
+$$
+89 = 55 + 34
+$$
+
+
+
+$$
+55 = 34 + 21
+$$
+
+
+
+$$
+34 = 21 + 13
+$$
+
+
+
+$$
+21 = 13 + 8
+$$
+
+
+
+$$
+13 = 8 + 5
+$$
+
+
+
+$$
+8 = 5 + 3
+$$
+
+
+
+$$
+5 = 3 + 2
+$$
+
+
+
+$$
+3 = 2 + 1
+$$
 
 <a id="b10"></a>
 
@@ -54,7 +186,63 @@
 
 <a id="b11"></a>
 
-1 = 3 − 2<br>= 3 − (5 − 3) = 2 · 3 − 5<br>= 2 · (8 − 5) − 5 = 2 · 8 − 3 · 5<br>= 2 · 8 − 3 · (13 − 8) = 5 · 8 − 3 · 13<br>= 5 · (21 − 13) − 3 · 13 = 5 · 21 − 8 · 13<br>= 5 · 21 − 8 · (34 − 21) = 13 · 21 − 8 · 34<br>= 13 · (55 − 34) − 8 · 34 = 13 · 55 − 21 · 34<br>= 13 · 55 − 21 · (89 − 55) = 34 · 55 − 21 · 89<br>= 34 · (144 − 89) − 21 · 89 = 34 · 144 − 55 · 89<br>= 34 · 144 − 55 · (233 − 144) = 89 · 144 − 55 · 233
+$$
+1 = 3 - 2
+$$
+
+
+
+$$
+= 3 - (5 - 3) = 2 \cdot 3 - 5
+$$
+
+
+
+$$
+= 2 \cdot (8 - 5) - 5 = 2 \cdot 8 - 3 \cdot 5
+$$
+
+
+
+$$
+= 2 \cdot 8 - 3 \cdot (13 - 8) = 5 \cdot 8 - 3 \cdot 13
+$$
+
+
+
+$$
+= 5 \cdot (21 - 13) - 3 \cdot 13 = 5 \cdot 21 - 8 \cdot 13
+$$
+
+
+
+$$
+= 5 \cdot 21 - 8 \cdot (34 - 21) = 13 \cdot 21 - 8 \cdot 34
+$$
+
+
+
+$$
+= 13 \cdot (55 - 34) - 8 \cdot 34 = 13 \cdot 55 - 21 \cdot 34
+$$
+
+
+
+$$
+= 13 \cdot 55 - 21 \cdot (89 - 55) = 34 \cdot 55 - 21 \cdot 89
+$$
+
+
+
+$$
+= 34 \cdot (144 - 89) - 21 \cdot 89 = 34 \cdot 144 - 55 \cdot 89
+$$
+
+
+
+$$
+= 34 \cdot 144 - 55 \cdot (233 - 144) = 89 \cdot 144 - 55 \cdot 233
+$$
 
 <a id="b12"></a>
 
@@ -212,7 +400,7 @@ $$
 
 <a id="b41"></a>
 
-<strong>44.</strong> 对 k = 0, 1, 2, . . . , s，令 <img src="../../assets/dm-sup/08-019-001.svg" alt="Formula" width="180" style="width: 10.5627em; height: auto; vertical-align: -0.208em; max-width: 100%;">。由于 n 是素数且 n ∤ b，由费马小定理可知 x<sub>0</sub> = b<sup>n−1</sup> ≡ 1 (mod n)。根据练习 17，由于 <img src="../../assets/dm-sup/08-019-003.svg" alt="Formula" width="269" style="width: 15.7942em; height: auto; vertical-align: -0.301em; --legible: 11.214em; max-width: 100%;">，必有 x<sub>1</sub> ≡ −1 (mod n) 或 x<sub>1</sub> ≡ 1 (mod n)。若 x<sub>1</sub> ≡ 1 (mod n)，则由于 <img src="../../assets/dm-sup/08-019-004.svg" alt="Formula" width="162" style="width: 9.5585em; height: auto; vertical-align: -0.301em; max-width: 100%;">，必有 x<sub>2</sub> ≡ −1 (mod n) 或 x<sub>2</sub> ≡ 1 (mod n)。一般而言，若已经得到 x<sub>0</sub> ≡ x<sub>1</sub> ≡ x<sub>2</sub> ≡ · · · ≡ x<sub>k</sub> ≡ 1 (mod n)，其中 k &lt; s，那么由于 <img src="../../assets/dm-sup/08-019-005.svg" alt="Formula" width="181" style="width: 10.6277em; height: auto; vertical-align: -0.417em; max-width: 100%;">，必有 x<sub>k+1</sub> ≡ −1 (mod n) 或 x<sub>k+1</sub> ≡ 1 (mod n)。对 k = 1, 2, . . . , s 继续这一过程，可知或者 x<sub>s</sub> = b<sup>t</sup> ≡ 1 (mod n)，或者存在满足 0 ≤ k ≤ s 的某个整数 k，使得 x<sub>k</sub> ≡ −1 (mod n)。因此，n 通过了以 b 为底的米勒检验。
+<strong>44.</strong> 对 k = 0, 1, 2, . . . , s，令 $x_k=b^{(n-1)/2^k}=b^{2^{s-k}t}$。由于 n 是素数且 n ∤ b，由费马小定理可知 x<sub>0</sub> = b<sup>n−1</sup> ≡ 1 (mod n)。根据练习 17，由于 $x_1^2=(b^{(n-1)/2})^2=x_0\equiv 1\pmod n$，必有 x<sub>1</sub> ≡ −1 (mod n) 或 x<sub>1</sub> ≡ 1 (mod n)。若 x<sub>1</sub> ≡ 1 (mod n)，则由于 $x_2^2=x_1\equiv 1\pmod n$，必有 x<sub>2</sub> ≡ −1 (mod n) 或 x<sub>2</sub> ≡ 1 (mod n)。一般而言，若已经得到 x<sub>0</sub> ≡ x<sub>1</sub> ≡ x<sub>2</sub> ≡ · · · ≡ x<sub>k</sub> ≡ 1 (mod n)，其中 k &lt; s，那么由于 $x_{k+1}^2=x_k\equiv 1\pmod n$，必有 x<sub>k+1</sub> ≡ −1 (mod n) 或 x<sub>k+1</sub> ≡ 1 (mod n)。对 k = 1, 2, . . . , s 继续这一过程，可知或者 x<sub>s</sub> = b<sup>t</sup> ≡ 1 (mod n)，或者存在满足 0 ≤ k ≤ s 的某个整数 k，使得 x<sub>k</sub> ≡ −1 (mod n)。因此，n 通过了以 b 为底的米勒检验。
 
 [原题](dm-4-4.md#b217)
 
@@ -224,7 +412,7 @@ $$
 
 <a id="b43"></a>
 
-<strong>48.</strong> 设 b 为满足 gcd(b, n) = 1 的正整数。则对 j = 1, 2, . . . , k 有 gcd(b, p<sub>j</sub>) = 1，因而由费马小定理可知，对 j = 1, 2, . . . , k 有 <img src="../../assets/dm-sup/08-019-006.svg" alt="Formula" width="148" style="width: 8.7286em; height: auto; vertical-align: -0.343em; max-width: 100%;">。由于 p<sub>j</sub> − 1 | n − 1，存在整数 t<sub>j</sub> 使 t<sub>j</sub>(p<sub>j</sub> − 1) = n − 1。因此对每个 j 都有 <img src="../../assets/dm-sup/08-019-007.svg" alt="Formula" width="326" style="width: 19.1967em; height: auto; vertical-align: -0.343em; --legible: 13.630em; max-width: 100%;">。故 b<sup>n−1</sup> ≡ 1 (mod n)，即得所证。
+<strong>48.</strong> 设 b 为满足 gcd(b, n) = 1 的正整数。则对 j = 1, 2, . . . , k 有 gcd(b, p<sub>j</sub>) = 1，因而由费马小定理可知，对 j = 1, 2, . . . , k 有 $b^{p_j-1}\equiv 1\pmod{p_j}$。由于 p<sub>j</sub> − 1 | n − 1，存在整数 t<sub>j</sub> 使 t<sub>j</sub>(p<sub>j</sub> − 1) = n − 1。因此对每个 j 都有 $b^{n-1}=b^{(p_j-1)t_j}=(b^{(p_j-1)})^{t_j}\equiv 1\pmod{p_j}$。故 b<sup>n−1</sup> ≡ 1 (mod n)，即得所证。
 
 [原题](dm-4-4.md#b221)
 
@@ -268,7 +456,7 @@ $$
 
 <a id="b50"></a>
 
-<strong>56.</strong> 证明与实数的相应恒等式的证明相同。要证明 log<sub>r</sub>(ab) ≡ log<sub>r</sub> a + log<sub>r</sub> b (mod p − 1)，根据定义只需证明 <img src="../../assets/dm-sup/08-019-009.svg" alt="Formula" width="234" style="width: 13.7436em; height: auto; vertical-align: -0.3em; max-width: 100%;">。而 <img src="../../assets/dm-sup/08-019-010.svg" alt="Formula" width="354" style="width: 20.8199em; height: auto; vertical-align: -0.3em; --legible: 14.782em; max-width: 100%;">。
+<strong>56.</strong> 证明与实数的相应恒等式的证明相同。要证明 log<sub>r</sub>(ab) ≡ log<sub>r</sub> a + log<sub>r</sub> b (mod p − 1)，根据定义只需证明 $r^{\log_r a+\log_r b}\equiv ab\pmod{p-1}$。而 $r^{\log_r a+\log_r b}=r^{\log_r a}\cdot r^{\log_r b}\equiv a\cdot b\pmod{p-1}$。
 
 [原题](dm-4-4.md#b239)
 

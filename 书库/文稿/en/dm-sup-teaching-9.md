@@ -2,6 +2,8 @@
 
 原版第 27–30 页 · [中文](../zh/dm-sup-teaching-9.md) · [目录](../目录.md)
 
+[教材](dm-9-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> We study an important discrete structure in this chapter, namely the relation. We first define binary relations and relations on a set. We show how to use zero–one matrices and directed graphs to represent relations on a set. We study the different properties of binary relations and discuss in detail two important classes of binary relations: equivalence relations and partial orderings. We show how to find closures of binary relations with respect to various properties, devoting considerable attention to algorithms for constructing the transitive closure of a relation. We briefly study n-ary relations and describe the applications of these relations to models for data bases. The material in this chapter is straightforward with the exception of the material on transitive closures, some properties of equivalence relations, and some results concerning partial orderings.

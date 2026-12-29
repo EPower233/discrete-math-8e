@@ -2,6 +2,8 @@
 
 原版第 103–105 页 · [English](../en/dm-sup-bank-12-q.md) · [目录](../目录.md)
 
+[教材](dm-12-intro.md#b0) · [题库答案](dm-sup-bank-12-a.md#b0)
+
 <a id="b0"></a>
 
 在第 1–8 题中填空。
@@ -78,7 +80,11 @@
 
 <a id="b13"></a>
 
-<strong>12.</strong> x x x + x y + y y = x y
+<strong>12.</strong>
+
+$$
+x x x + x y + y y = x y
+$$
 
 [答案](dm-sup-bank-12-a.md#b11)
 
@@ -96,31 +102,51 @@
 
 <a id="b16"></a>
 
-<strong>15.</strong> x̅ y̅ = ((x|x)|(y|y)) | ((x|x)|(y|y))
+<strong>15.</strong>
+
+$$
+\bar{x} \bar{y} = ((x|x)|(y|y)) | ((x|x)|(y|y))
+$$
 
 [答案](dm-sup-bank-12-a.md#b14)
 
 <a id="b17"></a>
 
-<strong>16.</strong> x + y = x̅ | y̅
+<strong>16.</strong>
+
+$$
+x + y = \bar{x} | \bar{y}
+$$
 
 [答案](dm-sup-bank-12-a.md#b15)
 
 <a id="b18"></a>
 
-<strong>17.</strong> $x\downarrow y=\overline{x+y}$
+<strong>17.</strong>
+
+$$
+x\downarrow y=\overline{x+y}
+$$
 
 [答案](dm-sup-bank-12-a.md#b16)
 
 <a id="b19"></a>
 
-<strong>18.</strong> $\overline{x\downarrow y}=\overline{x}|\overline{y}$
+<strong>18.</strong>
+
+$$
+\overline{x\downarrow y}=\overline{x}|\overline{y}
+$$
 
 [答案](dm-sup-bank-12-a.md#b17)
 
 <a id="b20"></a>
 
-<strong>19.</strong> $\overline{x|y}=x\downarrow y$
+<strong>19.</strong>
+
+$$
+\overline{x|y}=x\downarrow y
+$$
 
 [答案](dm-sup-bank-12-a.md#b18)
 
@@ -314,73 +340,121 @@
 
 <a id="b53"></a>
 
-<strong>50.</strong> x + x y z = x
+<strong>50.</strong>
+
+$$
+x + x y z = x
+$$
 
 [答案](dm-sup-bank-12-a.md#b49)
 
 <a id="b54"></a>
 
-<strong>51.</strong> x + x y + x = x
+<strong>51.</strong>
+
+$$
+x + x y + x = x
+$$
 
 [答案](dm-sup-bank-12-a.md#b50)
 
 <a id="b55"></a>
 
-<strong>52.</strong> $\overline{x+y}=\overline{x}+\overline{y}$
+<strong>52.</strong>
+
+$$
+\overline{x+y}=\overline{x}+\overline{y}
+$$
 
 [答案](dm-sup-bank-12-a.md#b51)
 
 <a id="b56"></a>
 
-<strong>53.</strong> x(x + y) = x + y x
+<strong>53.</strong>
+
+$$
+x(x + y) = x + y x
+$$
 
 [答案](dm-sup-bank-12-a.md#b52)
 
 <a id="b57"></a>
 
-<strong>54.</strong> x̅ z + x z = z
+<strong>54.</strong>
+
+$$
+\bar{x} z + x z = z
+$$
 
 [答案](dm-sup-bank-12-a.md#b53)
 
 <a id="b58"></a>
 
-<strong>55.</strong> x + y + z = x y z
+<strong>55.</strong>
+
+$$
+x + y + z = x y z
+$$
 
 [答案](dm-sup-bank-12-a.md#b54)
 
 <a id="b59"></a>
 
-<strong>56.</strong> x + x y̅ = x y z + x(z̅ + y̅ z)
+<strong>56.</strong>
+
+$$
+x + x \bar{y} = x y z + x(\bar{z} + \bar{y} z)
+$$
 
 [答案](dm-sup-bank-12-a.md#b55)
 
 <a id="b60"></a>
 
-<strong>57.</strong> (x x + 1) = (x + 1)(x + 1)
+<strong>57.</strong>
+
+$$
+(x x + 1) = (x + 1)(x + 1)
+$$
 
 [答案](dm-sup-bank-12-a.md#b56)
 
 <a id="b61"></a>
 
-<strong>58.</strong> $\overline{z+xy}=\overline{z}+\overline{xy}$
+<strong>58.</strong>
+
+$$
+\overline{z+xy}=\overline{z}+\overline{xy}
+$$
 
 [答案](dm-sup-bank-12-a.md#b57)
 
 <a id="b62"></a>
 
-<strong>59.</strong> $\overline{y+xz}=\overline{y}\,\overline{x}+\overline{y}\,\overline{z}$
+<strong>59.</strong>
+
+$$
+\overline{y+xz}=\overline{y}\,\overline{x}+\overline{y}\,\overline{z}
+$$
 
 [答案](dm-sup-bank-12-a.md#b58)
 
 <a id="b63"></a>
 
-<strong>60.</strong> $\overline{yz+\overline{x}}=\overline{yz}x$
+<strong>60.</strong>
+
+$$
+\overline{yz+\overline{x}}=\overline{yz}x
+$$
 
 [答案](dm-sup-bank-12-a.md#b59)
 
 <a id="b64"></a>
 
-<strong>61.</strong> (0 + x)(1 + x) = x x
+<strong>61.</strong>
+
+$$
+(0 + x)(1 + x) = x x
+$$
 
 [答案](dm-sup-bank-12-a.md#b60)
 
@@ -398,7 +472,9 @@
 
 <a id="b67"></a>
 
-x = x + 0 = x + (x x̅) = (x + x)(x + x̅) = (x + x) · 1 = 1 · (x + x) = x + x.
+$$
+x = x + 0 = x + (x \bar{x}) = (x + x)(x + \bar{x}) = (x + x) \cdot 1 = 1 \cdot (x + x) = x + x.
+$$
 
 <a id="b68"></a>
 
@@ -408,7 +484,9 @@ x = x + 0 = x + (x x̅) = (x + x)(x + x̅) = (x + x) · 1 = 1 · (x + x) = x + x
 
 <a id="b69"></a>
 
-1 = x + x̅ = x + x̅ · 1 = (x + x̅)(x + 1) = 1 · (x + 1) = x + 1.
+$$
+1 = x + \bar{x} = x + \bar{x} \cdot 1 = (x + \bar{x})(x + 1) = 1 \cdot (x + 1) = x + 1.
+$$
 
 <a id="b70"></a>
 
@@ -418,7 +496,15 @@ x = x + 0 = x + (x x̅) = (x + x)(x + x̅) = (x + x) · 1 = 1 · (x + x) = x + x
 
 <a id="b71"></a>
 
-x + x y = x·1 + x y = x(y + y̅) + x y = (x y + x y̅) + x y = x y + (x y + x y̅) = (x y + x y) + x y̅ = x y + x y̅ =<br>x(y + y̅) = x · 1 = x.
+$$
+x + x y = x\cdot 1 + x y = x(y + \bar{y}) + x y = (x y + x \bar{y}) + x y = x y + (x y + x \bar{y}) = (x y + x y) + x \bar{y} = x y + x \bar{y} =
+$$
+
+
+
+$$
+x(y + \bar{y}) = x \cdot 1 = x.
+$$
 
 <a id="b72"></a>
 

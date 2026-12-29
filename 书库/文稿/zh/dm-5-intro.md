@@ -2,6 +2,8 @@
 
 原版第 355 页 · [English](../en/dm-5-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-5-1-q.md#b0) · [样卷 2](dm-sup-test-5-2-q.md#b0) · [题库](dm-sup-bank-5-q.md#b0) · [教学建议](dm-sup-teaching-5.md#b0)
+
 参校 · 中文第 8 版 · 第 5 章　归纳与递归 · 第 309 页
 
 <a id="b0"></a>

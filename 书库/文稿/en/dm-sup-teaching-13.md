@@ -2,6 +2,8 @@
 
 原版第 39–41 页 · [中文](../zh/dm-sup-teaching-13.md) · [目录](../目录.md)
 
+[教材](dm-13-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> This chapter is an introduction to the theory of computation. Phrase-structure grammars and finite-state automata are introduced and the connection between them demonstrated. There are several reasons for covering the topics of this chapter. First, they illustrate how discrete mathematics and discrete structures are used in computer science. Second, they introduce students to a fascinating area that is worthy of extensive further study. And third, they form an attractive set of topics, leading to one central result: Kleene’s Theorem. This chapter concludes with a section on Turing machines, which provide a model for essentially all computing machines. This chapter, including this last section, provides a gateway to further studies in the theory of computation.

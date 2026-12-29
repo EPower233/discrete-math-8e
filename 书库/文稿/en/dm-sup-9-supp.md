@@ -10,11 +10,37 @@
 
 <a id="b1"></a>
 
-<strong>a)</strong> {(a, a), (b, b), (c, c), (a, b), (b, a), (b, c), (c, b), (d, d)} <strong>b)</strong> ∅ <strong>c)</strong> {(a, b), (b, c)}
+<strong>a)</strong>
+
+$$
+\{ (a, a), (b, b), (c, c), (a, b), (b, a), (b, c), (c, b), (d, d)\}
+$$
+
+<strong>b)</strong>
+
+$$
+\emptyset
+$$
+
+<strong>c)</strong>
+
+$$
+\{ (a, b), (b, c)\}
+$$
 
 <a id="b2"></a>
 
-<strong>d)</strong> {(a, a), (b, b), (c, c), (a, b), (b, a), (c, a), (c, b), (d, d)} <strong>e)</strong> {(a, b), (b, a), (c, c), (c, a)}
+<strong>d)</strong>
+
+$$
+\{ (a, a), (b, b), (c, c), (a, b), (b, a), (c, a), (c, b), (d, d)\}
+$$
+
+<strong>e)</strong>
+
+$$
+\{ (a, b), (b, a), (c, c), (c, a)\}
+$$
 
 <a id="b3"></a>
 

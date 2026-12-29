@@ -10,11 +10,19 @@
 
 <a id="b1"></a>
 
-<strong>a)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-026-701" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>3</mn></mtd><mtd style="text-align:center;padding:0.330em 0.439em 0.330em 0.844em"><mn>9</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>a)</strong>
+
+$$
+\begin{bmatrix}0&3&9\\1&4&-1\\2&-5&-3\end{bmatrix}
+$$
 
 <a id="b2"></a>
 
-<strong>b)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-026-702" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>9</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>10</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.342em 0.330em 0.747em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>b)</strong>
+
+$$
+\begin{bmatrix}-4&9&2&10\\-4&-5&4&0\end{bmatrix}
+$$
 
 <a id="b3"></a>
 
@@ -24,15 +32,27 @@
 
 <a id="b4"></a>
 
-<strong>a)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-026-703" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.439em 0.330em 0.844em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>2</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.439em 0.330em 0.844em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>a)</strong>
+
+$$
+\begin{bmatrix}-1&1&0\\0&1&-1\\1&-2&1\end{bmatrix}
+$$
 
 <a id="b5"></a>
 
-<strong>b)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-026-704" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>7</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>6</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>7</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>8</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>5</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>7</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>b)</strong>
+
+$$
+\begin{bmatrix}4&-1&-7&6\\-7&-5&8&5\\4&0&7&3\end{bmatrix}
+$$
 
 <a id="b6"></a>
 
-<strong>c)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-026-705" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:min(.96em,5.2vw);margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 1.120em 0.330em 0.715em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.747em 0.330em 0.747em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.747em 0.330em 0.747em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.843em 0.330em 0.438em"><mn>24</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>7</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.843em 0.330em 0.843em"><mn>20</mn></mtd><mtd style="text-align:center;padding:0.330em 0.843em 0.330em 0.843em"><mn>29</mn></mtd><mtd style="text-align:center;padding:0.330em 0.439em 0.330em 0.844em"><mn>2</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>10</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>4</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>17</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>24</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>c)</strong>
+
+$$
+\begin{bmatrix}2&0&-3&-4&-1\\24&-7&20&29&2\\-10&4&-17&-24&-3\end{bmatrix}
+$$
 
 <a id="b7"></a>
 
@@ -42,7 +62,57 @@
 
 <a id="b8"></a>
 
-1 · a<sub>11</sub> + 3 · a<sub>21</sub> + 2 · a<sub>31</sub> = 7<br>1 · a<sub>12</sub> + 3 · a<sub>22</sub> + 2 · a<sub>32</sub> = 1<br>1 · a<sub>13</sub> + 3 · a<sub>23</sub> + 2 · a<sub>33</sub> = 3<br>2 · a<sub>11</sub> + 1 · a<sub>21</sub> + 1 · a<sub>31</sub> = 1<br>2 · a<sub>12</sub> + 1 · a<sub>22</sub> + 1 · a<sub>32</sub> = 0<br>2 · a<sub>13</sub> + 1 · a<sub>23</sub> + 1 · a<sub>33</sub> = 3<br>4 · a<sub>11</sub> + 0 · a<sub>21</sub> + 3 · a<sub>31</sub> = −1<br>4 · a<sub>12</sub> + 0 · a<sub>22</sub> + 3 · a<sub>32</sub> = −3<br>4 · a<sub>13</sub> + 0 · a<sub>23</sub> + 3 · a<sub>33</sub> = 7
+$$
+1 \cdot a_{11} + 3 \cdot a_{21} + 2 \cdot a_{31} = 7
+$$
+
+
+
+$$
+1 \cdot a_{12} + 3 \cdot a_{22} + 2 \cdot a_{32} = 1
+$$
+
+
+
+$$
+1 \cdot a_{13} + 3 \cdot a_{23} + 2 \cdot a_{33} = 3
+$$
+
+
+
+$$
+2 \cdot a_{11} + 1 \cdot a_{21} + 1 \cdot a_{31} = 1
+$$
+
+
+
+$$
+2 \cdot a_{12} + 1 \cdot a_{22} + 1 \cdot a_{32} = 0
+$$
+
+
+
+$$
+2 \cdot a_{13} + 1 \cdot a_{23} + 1 \cdot a_{33} = 3
+$$
+
+
+
+$$
+4 \cdot a_{11} + 0 \cdot a_{21} + 3 \cdot a_{31} = -1
+$$
+
+
+
+$$
+4 \cdot a_{12} + 0 \cdot a_{22} + 3 \cdot a_{32} = -3
+$$
+
+
+
+$$
+4 \cdot a_{13} + 0 \cdot a_{23} + 3 \cdot a_{33} = 7
+$$
 
 <a id="b9"></a>
 
@@ -50,7 +120,9 @@
 
 <a id="b10"></a>
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-027-002" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mi mathvariant="normal" style="font-weight:bold;font-style:italic">A</mi><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.844em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.844em 0.330em 0.439em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.470em"><mrow><mo lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow><mo stretchy="false">.</mo></mrow></math>
+$$
+\boldsymbol{A}=\begin{bmatrix}-1&0&1\\2&1&0\\1&-1&1\end{bmatrix}.
+$$
 
 <a id="b11"></a>
 
@@ -96,11 +168,19 @@
 
 <a id="b20"></a>
 
-<strong>a)</strong> <math><mo stretchy="false">(</mo><mi mathvariant="bold-italic">A</mi><mo lspace=".1em" rspace=".1em">+</mo><mi mathvariant="bold-italic">B</mi><mo stretchy="false">)</mo><mi mathvariant="bold-italic">C</mi></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">[</mo><mo>∑</mo><mo stretchy="false">(</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><mo lspace=".1em" rspace=".1em">+</mo><msub><mi>b</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><mo stretchy="false">)</mo><msub><mi>c</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub><mo stretchy="false">]</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">[</mo><mo>∑</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><msub><mi>c</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo>∑</mo><msub><mi>b</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><msub><mi>c</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub><mo stretchy="false">]</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi mathvariant="bold-italic">A</mi><mi mathvariant="bold-italic">C</mi><mo lspace=".1em" rspace=".1em">+</mo><mi mathvariant="bold-italic">B</mi><mi mathvariant="bold-italic">C</mi></math>
+<strong>a)</strong>
+
+$$
+{(\boldsymbol{A}+\boldsymbol{B})\boldsymbol{C}} {=[\sum (a_{iq}+b_{iq})c_{qj}]} {=[\sum a_{iq}c_{qj}} {+\sum b_{iq}c_{qj}]} {=\boldsymbol{A}\boldsymbol{C}+\boldsymbol{B}\boldsymbol{C}}
+$$
 
 <a id="b21"></a>
 
-<strong>b)</strong> <math><mi mathvariant="bold-italic">C</mi><mo stretchy="false">(</mo><mi mathvariant="bold-italic">A</mi><mo lspace=".1em" rspace=".1em">+</mo><mi mathvariant="bold-italic">B</mi><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">[</mo><mo>∑</mo><msub><mi>c</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>a</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub><mo lspace=".1em" rspace=".1em">+</mo><msub><mi>b</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub><mo stretchy="false">)</mo><mo stretchy="false">]</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo stretchy="false">[</mo><mo>∑</mo><msub><mi>c</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><msub><mi>a</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo>∑</mo><msub><mi>c</mi><mrow><mi>i</mi><mi>q</mi></mrow></msub><msub><mi>b</mi><mrow><mi>q</mi><mi>j</mi></mrow></msub><mo stretchy="false">]</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mi mathvariant="bold-italic">C</mi><mi mathvariant="bold-italic">A</mi><mo lspace=".1em" rspace=".1em">+</mo><mi mathvariant="bold-italic">C</mi><mi mathvariant="bold-italic">B</mi></math>
+<strong>b)</strong>
+
+$$
+{\boldsymbol{C}(\boldsymbol{A}+\boldsymbol{B})} {=[\sum c_{iq}(a_{qj}+b_{qj})]} {=[\sum c_{iq}a_{qj}} {+\sum c_{iq}b_{qj}]} {=\boldsymbol{C}\boldsymbol{A}+\boldsymbol{C}\boldsymbol{B}}
+$$
 
 <a id="b22"></a>
 
@@ -129,12 +209,12 @@
 <a id="b26"></a>
 
 $$
-\begin{bmatrix}-3/5&2/5\\1/5&1/5\end{bmatrix}.
+\begin{bmatrix}-\frac{3}{5}&\frac{2}{5}\\\frac{1}{5}&\frac{1}{5}\end{bmatrix}.
 $$
 
 <a id="b27"></a>
 
-<strong>b)</strong> 相乘得到 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-028-001" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msup><mi mathvariant="normal" style="font-weight:bold;font-style:italic">A</mi><mn>2</mn></msup><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>3</mn></mtd><mtd style="text-align:center;padding:0.330em 0.342em 0.330em 0.747em"><mn>4</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>2</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>11</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>，再相乘得到 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-028-002" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><msup><mi mathvariant="normal" style="font-weight:bold;font-style:italic">A</mi><mn>3</mn></msup><mo>=</mo><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>18</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>9</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>37</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。
+<strong>b)</strong> 相乘得到 ${\boldsymbol{A}}^{2}=\begin{bmatrix}3&4\\2&11\end{bmatrix}$，再相乘得到 ${\boldsymbol{A}}^{3}=\begin{bmatrix}1&18\\9&37\end{bmatrix}$。
 
 <a id="b28"></a>
 
@@ -168,31 +248,57 @@ $$
 
 <a id="b34"></a>
 
-<strong>a)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-028-701" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>a)</strong>
+
+$$
+\begin{bmatrix}1&1\\1&1\end{bmatrix}
+$$
 
 <a id="b35"></a>
 
-<strong>b)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-028-702" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>0</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>b)</strong>
+
+$$
+\begin{bmatrix}0&1\\0&0\end{bmatrix}
+$$
 
 <a id="b36"></a>
 
-<strong>c)</strong> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-028-703" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>
+<strong>c)</strong>
+
+$$
+\begin{bmatrix}1&1\\1&0\end{bmatrix}
+$$
 
 <a id="b37"></a>
 
-<strong>28.</strong> 根据定义得到 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" data-grid="06-028-007" style="font-family:Cambria Math,STIX Two Math,math;white-space:nowrap;line-height:1;font-size:.96em;margin-inline:.08em"><mrow><mrow><mo stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em">[</mo><mtable style="border-spacing:0"><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>0</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr><mtr><mtd style="text-align:center;padding:0.330em 0.470em 0.330em 0.065em"><mn>1</mn></mtd><mtd style="text-align:center;padding:0.330em 0.065em 0.330em 0.470em"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" symmetric="true" form="postfix" lspace="0em" rspace="0em">]</mo></mrow></mrow></math>。
+<strong>28.</strong> 根据定义得到 $\begin{bmatrix}1&0\\1&1\\1&1\end{bmatrix}$。
 
 [原题](dm-2-6.md#b170)
 
 <a id="b38"></a>
 
-<strong>30. a)</strong> <strong>A</strong> ∨ <strong>A</strong> = \[a<sub>ij</sub> ∨ a<sub>ij</sub>\] = \[a<sub>ij</sub>\] = <strong>A</strong> <strong>b)</strong> <strong>A</strong> ∧ <strong>A</strong> = \[a<sub>ij</sub> ∧ a<sub>ij</sub>\] = \[a<sub>ij</sub>\] = <strong>A</strong>
+<strong>30. a)</strong>
+
+$$
+\mathbf{A} \lor \mathbf{A} = [a_{ij} \lor a_{ij}] = [a_{ij}] = \mathbf{A}
+$$
+
+<strong>b)</strong>
+
+$$
+\mathbf{A} \land \mathbf{A} = [a_{ij} \land a_{ij}] = [a_{ij}] = \mathbf{A}
+$$
 
 [原题](dm-2-6.md#b178)
 
 <a id="b39"></a>
 
-<strong>32. a)</strong> (<strong>A</strong> ∨ <strong>B</strong>) ∨ <strong>C</strong> = \[(a<sub>ij</sub> ∨ b<sub>ij</sub>) ∨ c<sub>ij</sub>\] = \[a<sub>ij</sub> ∨ (b<sub>ij</sub> ∨ c<sub>ij</sub>)\] = <strong>A</strong> ∨ (<strong>B</strong> ∨ <strong>C</strong>)
+<strong>32. a)</strong>
+
+$$
+(\mathbf{A} \lor \mathbf{B}) \lor \mathbf{C} = [(a_{ij} \lor b_{ij}) \lor c_{ij}] = [a_{ij} \lor (b_{ij} \lor c_{ij})] = \mathbf{A} \lor (\mathbf{B} \lor \mathbf{C})
+$$
 
 [原题](dm-2-6.md#b184)
 

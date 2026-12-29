@@ -2,6 +2,8 @@
 
 原版第 28 页 · [English](../en/dm-sup-test-7-2-q.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0) · [整卷答案](dm-sup-test-7-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 一台计算机随机选出一个由六个数字组成的序列。

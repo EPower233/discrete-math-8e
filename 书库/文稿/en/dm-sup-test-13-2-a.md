@@ -2,6 +2,8 @@
 
 原版第 53 页 · [中文](../zh/dm-sup-test-13-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-13-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> The language is the set of all strings that consist of a 0 followed by an arbitrary number of 1’s (possibly none).

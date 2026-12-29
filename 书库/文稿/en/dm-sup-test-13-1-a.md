@@ -2,6 +2,8 @@
 
 原版第 51 页 · [中文](../zh/dm-sup-test-13-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-13-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> We first apply the production S → S1. Then we apply this production again to obtain S11. Next we apply the production S → 0A to obtain 0A11. Next we apply the production A → 1 to obtain 0111.
@@ -23,6 +25,8 @@
 <a id="b3"></a>
 
 ![Diagram · Chapter 13 · Test 1 Solutions · p. 51](../../assets/dm-sup/19-051-001.svg)
+
+$b$ = button, $n$ = nothing, $OJ$ = orange juice
 
 <a id="b4"></a>
 

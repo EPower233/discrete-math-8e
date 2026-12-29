@@ -2,6 +2,8 @@
 
 原版第 93–97 页 · [English](../en/dm-sup-bank-11-q.md) · [目录](../目录.md)
 
+[教材](dm-11-intro.md#b0) · [题库答案](dm-sup-bank-11-a.md#b0)
+
 <a id="b0"></a>
 
 第 1–26 题为填空题。

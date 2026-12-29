@@ -4,17 +4,29 @@
 
 <a id="b0"></a>
 
-<strong>2. a)</strong> f(1) = −2f(0) = −2 · 3 = −6, f(2) = −2f(1) = −2 · (−6) = 12, f(3) = −2f(2) = −2 · 12 = −24, f(4) = −2f(3) = −2 · (−24) = 48, f(5) = −2f(4) = −2 · 48 = −96
+<strong>2. a)</strong>
+
+$$
+f(1) = -2f(0) = -2 \cdot 3 = -6, f(2) = -2f(1) = -2 \cdot (-6) = 12, f(3) = -2f(2) = -2 \cdot 12 = -24, f(4) = -2f(3) = -2 \cdot (-24) = 48, f(5) = -2f(4) = -2 \cdot 48 = -96
+$$
 
 [原题](dm-5-3.md#b177)
 
 <a id="b1"></a>
 
-<strong>b)</strong> f(1) = 3f(0) + 7 = 3 · 3 + 7 = 16, f(2) = 3f(1) + 7 = 3 · 16 + 7 = 55, f(3) = 3f(2) + 7 = 3 · 55 + 7 = 172, f(4) = 3f(3) + 7 = 3 · 172 + 7 = 523, f(5) = 3f(4) + 7 = 3 · 523 + 7 = 1576
+<strong>b)</strong>
+
+$$
+f(1) = 3f(0) + 7 = 3 \cdot 3 + 7 = 16, f(2) = 3f(1) + 7 = 3 \cdot 16 + 7 = 55, f(3) = 3f(2) + 7 = 3 \cdot 55 + 7 = 172, f(4) = 3f(3) + 7 = 3 \cdot 172 + 7 = 523, f(5) = 3f(4) + 7 = 3 \cdot 523 + 7 = 1576
+$$
 
 <a id="b2"></a>
 
-<strong>c)</strong> f(1) = f(0)<sup>2</sup> − 2f(0) − 2 = 3<sup>2</sup> − 2 · 3 − 2 = 1, f(2) = f(1)<sup>2</sup> − 2f(1) − 2 = 1<sup>2</sup> − 2 · 1 − 2 = −3, f(3) = f(2)<sup>2</sup> − 2f(2) − 2 = (−3)<sup>2</sup> − 2 · (−3) − 2 = 13, f(4) = f(3)<sup>2</sup> − 2f(3) − 2 = 13<sup>2</sup> − 2 · 13 − 2 = 141, f(5) = f(4)<sup>2</sup> − 2f(4) − 2 = 141<sup>2</sup> − 2 · 141 − 2 = 19,597
+<strong>c)</strong>
+
+$$
+\begin{aligned}f(1) &= f(0)^{2} - 2f(0) - 2 = 3^{2} - 2 \cdot  3 - 2 = 1,\\f(2) &= f(1)^{2} - 2f(1) - 2 = 1^{2} - 2 \cdot  1 - 2 = -3,\\f(3) &= f(2)^{2} - 2f(2) - 2 = (-3)^{2} - 2 \cdot  (-3) - 2 = 13,\\f(4) &= f(3)^{2} - 2f(3) - 2 = 13^{2} - 2 \cdot  13 - 2 = 141,\\f(5) &= f(4)^{2} - 2f(4) - 2 = 141^{2} - 2 \cdot  141 - 2 = 19{,}597\end{aligned}
+$$
 
 <a id="b3"></a>
 
@@ -22,7 +34,11 @@
 
 <a id="b4"></a>
 
-<strong>4. a)</strong> f(2) = f(1) − f(0) = 1 − 1 = 0, f(3) = f(2) − f(1) = 0 − 1 = −1, f(4) = f(3) − f(2) = −1 − 0 = −1, f(5) = f(4) − f(3) = −1 − 1 = 0
+<strong>4. a)</strong>
+
+$$
+f(2) = f(1) - f(0) = 1 - 1 = 0, f(3) = f(2) - f(1) = 0 - 1 = -1, f(4) = f(3) - f(2) = -1 - 0 = -1, f(5) = f(4) - f(3) = -1 - 1 = 0
+$$
 
 [原题](dm-5-3.md#b187)
 
@@ -32,7 +48,11 @@
 
 <a id="b6"></a>
 
-<strong>c)</strong> f(2) = f(1)<sup>2</sup> +f(0)<sup>3</sup> = 1<sup>2</sup> +1<sup>3</sup> = 2, f(3) = f(2)<sup>2</sup> +f(1)<sup>3</sup> = 2<sup>2</sup> +1<sup>3</sup> = 5, f(4) = f(3)<sup>2</sup> +f(2)<sup>3</sup> = 5<sup>2</sup> +2<sup>3</sup> = 33, f(5) = f(4)<sup>2</sup> + f(3)<sup>3</sup> = 33<sup>2</sup> + 5<sup>3</sup> = 1214
+<strong>c)</strong>
+
+$$
+f(2) = f(1)^{2} +f(0)^{3} = 1^{2} +1^{3} = 2, f(3) = f(2)^{2} +f(1)^{3} = 2^{2} +1^{3} = 5, f(4) = f(3)^{2} +f(2)^{3} = 5^{2} +2^{3} = 33, f(5) = f(4)^{2} + f(3)^{3} = 33^{2} + 5^{3} = 1214
+$$
 
 <a id="b7"></a>
 
@@ -118,7 +138,27 @@ $$
 
 <a id="b24"></a>
 
-f<sub>0</sub> − f<sub>1</sub> + f<sub>2</sub> − · · · − f<sub>2n−1</sub> + f<sub>2n</sub> − f<sub>2n+1</sub> + f<sub>2n+2</sub> = f<sub>2n−1</sub> − 1 − f<sub>2n+1</sub> + f<sub>2n+2</sub><br>= f<sub>2n−1</sub> − 1 + f<sub>2n</sub><br>= f<sub>2n+1</sub> − 1<br>= f<sub>2(n+1)−1</sub> − 1 .
+$$
+f_{0} - f_{1} + f_{2} - \cdot \cdot \cdot - f_{2n-1} + f_{2n} - f_{2n+1} + f_{2n+2} = f_{2n-1} - 1 - f_{2n+1} + f_{2n+2}
+$$
+
+
+
+$$
+= f_{2n-1} - 1 + f_{2n}
+$$
+
+
+
+$$
+= f_{2n+1} - 1
+$$
+
+
+
+$$
+= f_{2(n+1)-1} - 1 .
+$$
 
 <a id="b25"></a>
 
@@ -144,7 +184,9 @@ as desired.
 
 <a id="b29"></a>
 
-max(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n+1</sub>) = max(max(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>), a<sub>n+1</sub>)
+$$
+\max (a_{1}, a_{2}, . . . , a_{n+1}) = \max (\max (a_{1}, a_{2}, . . . , a_{n}), a_{n+1})
+$$
 
 <a id="b30"></a>
 
@@ -152,7 +194,9 @@ and
 
 <a id="b31"></a>
 
-min(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n+1</sub>) = min(min(a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>n</sub>), a<sub>n+1</sub>) .
+$$
+\min (a_{1}, a_{2}, . . . , a_{n+1}) = \min (\min (a_{1}, a_{2}, . . . , a_{n}), a_{n+1}) .
+$$
 
 <a id="b32"></a>
 
@@ -290,7 +334,11 @@ Now to prove that (w<sup>R</sup>)<sup>i</sup> = (w<sup>i</sup>)<sup>R</sup>, we 
 
 <a id="b58"></a>
 
-<strong>d)</strong> A(2, 2) = A(1, A(2, 1)) = A(1, 2) = A(0, A(1, 1)) = A(0, 2) = 4
+<strong>d)</strong>
+
+$$
+A(2, 2) = A(1, A(2, 1)) = A(1, 2) = A(0, A(1, 1)) = A(0, 2) = 4
+$$
 
 <a id="b59"></a>
 
@@ -349,7 +397,9 @@ Now to prove that (w<sup>R</sup>)<sup>i</sup> = (w<sup>i</sup>)<sup>R</sup>, we 
 
 <a id="b69"></a>
 
+$$
 F(5) = F(14) = 1 + F(7) = 1 + F(20) = 1 + 1 + F(10) = 1 + 1 + 1 + F(5) .
+$$
 
 <a id="b70"></a>
 
@@ -367,11 +417,19 @@ This not only leaves us begging the question as to what F(5) is, but is a contra
 
 <a id="b73"></a>
 
-<strong>b)</strong> log<sup>(3)</sup> 256 = log log log 256 = log log 8 = log 3 ≈ 1.585
+<strong>b)</strong>
+
+$$
+\log ^{(3)} 256 = \log \log \log 256 = \log \log 8 = \log 3 \approx 1.585
+$$
 
 <a id="b74"></a>
 
-<strong>c)</strong> log<sup>(3)</sup> 2<sup>65536</sup> = log log log 2<sup>65536</sup> = log log 65536 = log 16 = 4
+<strong>c)</strong>
+
+$$
+\log ^{(3)} 2^{65536} = \log \log \log 2^{65536} = \log \log 65536 = \log 16 = 4
+$$
 
 <a id="b75"></a>
 

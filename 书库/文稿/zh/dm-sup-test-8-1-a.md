@@ -2,6 +2,8 @@
 
 原版第 31 页 · [English](../en/dm-sup-test-8-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-8-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 设 f(n) 是 n 周后的果蝇数，则对每个正整数 n 都有 f(n) = 6f(n − 1)，初始条件为 f(0) = 12。

@@ -168,9 +168,9 @@
 |   | <em>F</em><sup><em>d</em></sup> | <em>F</em> 的对偶式 | [852](dm-12-1.md#b59) |
 |   | <em>x</em> ∣ <em>y</em> | <em>x</em> <em>NAND</em> <em>y</em> | [857](dm-12-2.md#b26) |
 |   | <em>x</em> ↓ <em>y</em> | <em>x</em> <em>NOR</em> <em>y</em> | [857](dm-12-2.md#b26) |
-|   | <img src="../../assets/dm/p1119-eq151.svg" alt="x x" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | 反相器 | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
-|   | <img src="../../assets/dm/p1119-eq152.svg" alt="x y x + y" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | 或门 | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
-|   | <img src="../../assets/dm/p1119-eq153.svg" alt="x y xy" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | 与门 | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
+|   | <img src="../../assets/dm/p1119-eq151.svg" alt="非门（反相器）· x 取反" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | 反相器 | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
+|   | <img src="../../assets/dm/p1119-eq152.svg" alt="或门 · x + y" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | 或门 | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
+|   | <img src="../../assets/dm/p1119-eq153.svg" alt="与门 · xy" width="167" style="width: 9.828em; max-width: 100%; height: auto;"> | 与门 | [22](dm-1-2.md#b52), [859](dm-12-3.md#b2) |
 | LANGUAGES AND FINITE-STATE MACHINES | 𝜆 | 空串 | [166](dm-2-4.md#b14), [887](dm-13-1.md#b24) |
 |   | <em>xy</em> | <em>x</em> 和 <em>y</em> 的连接 | [371](dm-5-3.md#b71) |
 |   | <em>l</em>(<em>x</em>) | 串 <em>x</em> 的长度 | [371](dm-5-3.md#b71) |

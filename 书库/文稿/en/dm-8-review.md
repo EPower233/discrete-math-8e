@@ -62,7 +62,9 @@
 
 <a id="b14"></a>
 
-|<em>A</em> ∪ <em>B</em>| = |<em>A</em>| + |<em>B</em>| − |<em>A</em> ∩ <em>B</em>|
+$$
+|A \cup B| = |A| + |B| - |A \cap B|
+$$
 
 <a id="b15"></a>
 
@@ -70,7 +72,9 @@
 
 <a id="b16"></a>
 
-|<em>A</em> ∪ <em>B</em> ∪ <em>C</em>| = |<em>A</em>| + |<em>B</em>| + |<em>C</em>| − |<em>A</em> ∩ <em>B</em>| − |<em>A</em> ∩ <em>C</em>| − |<em>B</em> ∩ <em>C</em>| + |<em>A</em> ∩ <em>B</em> ∩ <em>C</em>|
+$$
+|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|
+$$
 
 <a id="b17"></a>
 
@@ -78,15 +82,21 @@
 
 <a id="b18"></a>
 
-$\displaystyle|A_1\cup A_2\cup\cdots\cup A_n|=\sum_{1\le i\le n}|A_i|-\sum_{1\le i<j\le n}|A_i\cap A_j|$
+$$
+|A_1\cup A_2\cup\cdots\cup A_n|=\sum_{1\le i\le n}|A_i|-\sum_{1\le i<j\le n}|A_i\cap A_j|
+$$
 
 <a id="b19"></a>
 
-$+\sum\limits_{1\leq i<j<k\leq n} |A_{i}\cap A_{j}\cap A_{k}|$
+$$
++\sum\limits_{1\leq i<j<k\leq n} |A_{i}\cap A_{j}\cap A_{k}|
+$$
 
 <a id="b20"></a>
 
-− ⋯ + (−1)<sup><em>n</em></sup><sup>+1</sup>|<em>A</em><sub>1</sub> ∩ <em>A</em><sub>2</sub> ∩ ⋯ ∩ <em>A</em><sub><em>n</em></sub>|
+$$
+- \cdots + (-1)^{n+1}|A_{1} \cap A_{2} \cap \cdots \cap A_{n}|
+$$
 
 <a id="b21"></a>
 
@@ -94,7 +104,9 @@ $+\sum\limits_{1\leq i<j<k\leq n} |A_{i}\cap A_{j}\cap A_{k}|$
 
 <a id="b22"></a>
 
-<em>n</em><sup><em>m</em></sup> − <em>C</em>(<em>n,</em> 1)(<em>n</em> − 1)<sup><em>m</em></sup> + <em>C</em>(<em>n,</em> 2)(<em>n</em> − 2)<sup><em>m</em></sup> − ⋯ + (−1)<sup><em>n</em></sup><sup>−1</sup><em>C</em>(<em>n, n</em> − 1) ⋅ 1<sup><em>m</em></sup>
+$$
+n^{m} - C(n, 1)(n - 1)^{m} + C(n, 2)(n - 2)^{m} - \cdots + (-1)^{n-1}C(n, n - 1) \cdot 1^{m}
+$$
 
 <a id="b23"></a>
 
@@ -538,11 +550,25 @@ Let {<em>a</em><sub><em>n</em></sub>} be a sequence of real numbers. The <strong
 
 <a id="b119"></a>
 
-<strong>a)</strong> <em>a</em><sub><em>n</em></sub> =3.
+<strong>a)</strong>
+
+$$
+a_{n} =3.
+$$
 
 <a id="b120"></a>
 
-<strong>b)</strong> <em>a</em><sub><em>n</em></sub> =4<em>n</em>+7. <strong>c)</strong> <em>a</em><sub><em>n</em></sub> =<em>n</em><sup>2</sup> +<em>n</em>+1.
+<strong>b)</strong>
+
+$$
+a_n=4n+7.
+$$
+
+<strong>c)</strong>
+
+$$
+a_n=n^2+n+1.
+$$
 
 <a id="b121"></a>
 
@@ -576,7 +602,9 @@ Let {<em>a</em><sub><em>n</em></sub>} be a sequence of real numbers. The <strong
 
 <a id="b127"></a>
 
-Δ(<em>a</em><sub><em>n</em></sub><em>b</em><sub><em>n</em></sub>) = <em>a</em><sub><em>n</em></sub><sub>+1</sub>(Δ<em>b</em><sub><em>n</em></sub>) + <em>b</em><sub><em>n</em></sub>(Δ<em>a</em><sub><em>n</em></sub>)<em>.</em>
+$$
+\Delta (a_{n}b_{n}) = a_{n+1}(\Delta b_{n}) + b_{n}(\Delta a_{n}).
+$$
 
 <a id="b128"></a>
 
@@ -592,7 +620,9 @@ Let {<em>a</em><sub><em>n</em></sub>} be a sequence of real numbers. The <strong
 
 <a id="b130"></a>
 
-(<em>n</em> + 1)<em>a</em><sub><em>n</em></sub><sub>+1</sub> = <em>a</em><sub><em>n</em></sub> + (1∕<em>n</em>!) for <em>n</em> ≥ 0 with initial condition <em>a</em><sub>0</sub> = 1.
+$$
+(n+1)a_{n+1}=a_n+\left(\frac{1}{n!}\right)\quad\text{for }n\ge 0\quad\text{with initial condition }a_0=1.
+$$
 
 <a id="b131"></a>
 

@@ -188,7 +188,29 @@
 
 <a id="b30"></a>
 
-<strong>a)</strong> xy <strong>b)</strong> x̅ + y̅ <strong>c)</strong> (x + y + z)(x̅ + y̅ + z̅) <strong>d)</strong> (x + z̅)(x + 1)(x̅ + 0)
+<strong>a)</strong>
+
+$$
+xy
+$$
+
+<strong>b)</strong>
+
+$$
+\bar{x} + \bar{y}
+$$
+
+<strong>c)</strong>
+
+$$
+(x + y + z)(\bar{x} + \bar{y} + \bar{z})
+$$
+
+<strong>d)</strong>
+
+$$
+(x + \bar{z})(x + 1)(\bar{x} + 0)
+$$
 
 <a id="b31"></a>
 
@@ -216,7 +238,69 @@
 
 <a id="b35"></a>
 
-y = y ∧ 1 = y ∧ (x ∨ x̅)<br>= (y ∧ x) ∨ (y ∧ x̅)<br>= (x ∧ y) ∨ (y ∧ x̅)<br>= 0 ∨ (y ∧ x̅)<br>= y ∧ x̅<br>= (y ∧ x̅) ∨ 0<br>= (y ∧ x̅) ∨ (x ∧ x̅)<br>= (x̅ ∧ y) ∨ (x̅ ∧ x)<br>= x̅ ∧ (y ∨ x)<br>= x̅ ∧ (x ∨ y)<br>= x̅ ∧ 1 = x̅
+$$
+y = y \land 1 = y \land (x \lor \bar{x})
+$$
+
+
+
+$$
+= (y \land x) \lor (y \land \bar{x})
+$$
+
+
+
+$$
+= (x \land y) \lor (y \land \bar{x})
+$$
+
+
+
+$$
+= 0 \lor (y \land \bar{x})
+$$
+
+
+
+$$
+= y \land \bar{x}
+$$
+
+
+
+$$
+= (y \land \bar{x}) \lor 0
+$$
+
+
+
+$$
+= (y \land \bar{x}) \lor (x \land \bar{x})
+$$
+
+
+
+$$
+= (\bar{x} \land y) \lor (\bar{x} \land x)
+$$
+
+
+
+$$
+= \bar{x} \land (y \lor x)
+$$
+
+
+
+$$
+= \bar{x} \land (x \lor y)
+$$
+
+
+
+$$
+= \bar{x} \land 1 = \bar{x}
+$$
 
 <a id="b36"></a>
 
@@ -232,7 +316,15 @@ y = y ∧ 1 = y ∧ (x ∨ x̅)<br>= (y ∧ x) ∨ (y ∧ x̅)<br>= (x ∧ y) �
 
 <a id="b38"></a>
 
-x ∧ (y ∨ (x ∧ z)) = (x ∧ y) ∨ (x ∧ x ∧ z)<br>= (x ∧ y) ∨ (x ∧ z).
+$$
+x \land (y \lor (x \land z)) = (x \land y) \lor (x \land x \land z)
+$$
+
+
+
+$$
+= (x \land y) \lor (x \land z).
+$$
 
 <a id="b39"></a>
 

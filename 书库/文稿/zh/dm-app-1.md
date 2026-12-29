@@ -2,6 +2,8 @@
 
 原版第 967–972 页 · [English](../en/dm-app-1.md) · [目录](../目录.md)
 
+[教学建议](dm-sup-teaching-a.md#b0)
+
 参校 · 中文第 8 版 · 附录 A 实数和正整数的公理 · 第 833 页
 
 <a id="b0"></a>
@@ -106,7 +108,9 @@
 
 <a id="b25"></a>
 
-(<em>x</em> + <em>y</em>) ⋅ <em>z</em> = <em>x</em> ⋅ <em>z</em> + <em>y</em> ⋅ <em>z</em>.
+$$
+(x + y) \cdot z = x \cdot z + y \cdot z.
+$$
 
 <a id="b26"></a>
 
@@ -146,7 +150,9 @@
 
 <a id="b35"></a>
 
-则 <em>x</em> ⋅ <em>z &gt; y</em> ⋅ <em>z</em>。
+$$
+\ \text{则}\ x \cdot z > y \cdot z.
+$$
 
 <a id="b36"></a>
 
@@ -186,23 +192,43 @@
 
 <a id="b45"></a>
 
-<em>y</em> = 0 + <em>y</em> 由加法恒等律
+$$
+y = 0 + y
+$$
+
+由加法恒等律
 
 <a id="b46"></a>
 
-= (<em>z</em> + <em>x</em>) + <em>y</em> 因为 <em>z</em> 是 <em>x</em> 的加法逆元
+$$
+= (z + x) + y
+$$
+
+因为 $z$ 是 $x$ 的加法逆元
 
 <a id="b47"></a>
 
-= <em>z</em> + (<em>x</em> + <em>y</em>) 由加法结合律
+$$
+= z + (x + y)
+$$
+
+由加法结合律
 
 <a id="b48"></a>
 
-= <em>z</em> + 0 因为 <em>y</em> 是 <em>x</em> 的加法逆元
+$$
+= z + 0
+$$
+
+因为 $y$ 是 $x$ 的加法逆元
 
 <a id="b49"></a>
 
-= <em>z</em> 由加法恒等律。
+$$
+= z
+$$
+
+由加法恒等律。
 
 <a id="b50"></a>
 
@@ -230,7 +256,9 @@
 
 <a id="b56"></a>
 
-0 = <em>x</em> ⋅ 0 + <em>y</em> = (<em>x</em> ⋅ 0 + <em>x</em> ⋅ 0) + <em>y</em><em>.</em>
+$$
+0 = x \cdot 0 + y = (x \cdot 0 + x \cdot 0) + y.
+$$
 
 <a id="b57"></a>
 
@@ -238,7 +266,9 @@
 
 <a id="b58"></a>
 
-(<em>x</em> ⋅ 0 + <em>x</em> ⋅ 0) + <em>y</em> = <em>x</em> ⋅ 0 + (<em>x</em> ⋅ 0 + <em>y</em>) = <em>x</em> ⋅ 0 + 0<em>.</em>
+$$
+(x \cdot 0 + x \cdot 0) + y = x \cdot 0 + (x \cdot 0 + y) = x \cdot 0 + 0.
+$$
 
 <a id="b59"></a>
 

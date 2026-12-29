@@ -2,6 +2,8 @@
 
 原版第 45 页 · [中文](../zh/dm-sup-test-11-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-11-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> (a) A full 3-ary tree with 100 internal vertices has l = (3 − 1) · 100 + 1 = 201 leaves.

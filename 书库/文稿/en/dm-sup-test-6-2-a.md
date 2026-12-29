@@ -2,6 +2,8 @@
 
 原版第 25 页 · [中文](../zh/dm-sup-test-6-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-6-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> Since there are seven days of the week, to guarantee that at least five students were born on the same day requires at least 7 · 4 + 1 = 29 students.
@@ -42,7 +44,11 @@
 
 <a id="b7"></a>
 
-(b) $\displaystyle C(n,r)=\frac{n!}{r!(n-r)!}=\frac{n!}{(n-r)!(n-(n-r))!}=C(n,n-r)$
+(b)
+
+$$
+C(n,r)=\frac{n!}{r!(n-r)!}=\frac{n!}{(n-r)!(n-(n-r))!}=C(n,n-r)
+$$
 
 <a id="b8"></a>
 

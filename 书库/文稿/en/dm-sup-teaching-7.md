@@ -2,6 +2,8 @@
 
 原版第 22–24 页 · [中文](../zh/dm-sup-teaching-7.md) · [目录](../目录.md)
 
+[教材](dm-7-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> The goal of [Chapter 7](dm-7-intro.md) is to develop basic concepts of discrete probability, including conditional probability and expected values, and we show how to use these concepts to study the average case complexity of an algorithm.

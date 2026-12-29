@@ -5,7 +5,15 @@ function mdPath(path,local=false){
  const hit=path.match(/^#read\/([^/]+)(?:\/(\d+))?$/)
  if(hit&&local)return hit[1]+'.md'+(hit[2]===undefined?'':'#b'+hit[2])
  if(local&&path.startsWith('书库/'))return '../../'+path.slice(3)
- return new URL(path,document.baseURI).href.replaceAll('(','%28').replaceAll(')','%29')
+ // A downloaded file is portable beside the offline reader. Never embed the
+ // machine's absolute path. The prebuilt manuscript has its own paths above.
+ const href=new URL(path,document.baseURI).href
+ if(!local&&href.startsWith('file:')){
+  const base=new URL('.',document.baseURI).href
+  if(!href.startsWith(base))return null
+  return './'+href.slice(base.length).replaceAll('(','%28').replaceAll(')','%29')
+ }
+ return href.replaceAll('(','%28').replaceAll(')','%29')
 }
 function mdEscape(s,cell=false){
  let v=s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
@@ -36,10 +44,10 @@ function fixMarkdownCopy(el,local){
    else tag.removeAttribute('href')
   }
   if(t==='SPAN'&&tag.dataset.tex){
-  tag.textContent='$'+tag.dataset.tex+'$'
-  tag.removeAttribute('data-tex');tag.removeAttribute('data-display');tag.removeAttribute('data-narrow')
- }
- if(tag.classList.contains('overline'))tag.style.textDecoration='overline'
+   tag.textContent='$'+tag.dataset.tex+'$'
+   tag.removeAttribute('data-tex');tag.removeAttribute('data-display');tag.removeAttribute('data-narrow')
+  }
+  if(tag.classList.contains('overline'))tag.style.textDecoration='overline'
   if(tag.classList.contains('blue')){tag.style.backgroundColor='#d7edfb';tag.style.color='#142f44'}
   if(tag.classList.contains('yellow')){tag.style.backgroundColor='#fff3c7';tag.style.color='#46391e'}
   if(tag.classList.contains('flip')){tag.style.color='#006599';tag.style.fontWeight='bold';tag.style.backgroundColor='#d7edfb'}
@@ -73,6 +81,11 @@ function markdownNode(el,inCell=false,local=false){
    if(el.classList.contains('inline-math')||inCell)return mdRaw(el,local,inCell)
    return `![${label}](${mdPath(el.getAttribute('src'),local)})`
   }
+  case 'PICTURE':{
+   const source=el.querySelector('source[srcset]'),attrs=source?.getAttribute('srcset')
+   return inner()+(attrs?'\n\n[窄屏图 · Narrow layout]('+mdPath(attrs,local)+')':'')
+  }
+  case 'FIGCAPTION':return '\n\n'+inner()+'\n\n'
   case 'BR':return '<br>'
   case 'math':case 'MATH':return mdRaw(el,local,inCell)
   case 'A':{
@@ -109,12 +122,19 @@ function markdownTable(t,local=false){
 }
 function readableCode(el){
  const c=el.cloneNode(true)
+ // Unrendered TeX placeholders have no text. A rendered KaTeX tree
+ // repeats it in HTML, MathML and an annotation. Use the source once.
+ for(const t of c.querySelectorAll('[data-tex]'))t.replaceWith(t.dataset.tex)
+ for(const br of c.querySelectorAll('br'))br.replaceWith('\n')
  for(const t of c.querySelectorAll('sub,sup')){
   const letters=t.tagName==='SUB'?'₀₁₂₃₄₅₆₇₈₉':'⁰¹²³⁴⁵⁶⁷⁸⁹'
   t.replaceWith(/^\d+$/.test(t.textContent)?t.textContent.replace(/\d/g,n=>letters[n]):(t.tagName==='SUB'?'_':'^')+'{'+t.textContent+'}')
  }
  for(const t of c.querySelectorAll('img'))t.replaceWith('⟦'+(t.alt||'图')+'⟧')
  return c.textContent.replaceAll('\u00a0',' ')
+}
+function mdQuote(value){
+ return value.split('\n').map(line=>line?'> '+line:'>').join('\n')
 }
 function mdRow(b,lang,local=false){
  const el=mdDOM.createElement('div')
@@ -128,28 +148,21 @@ function mdRow(b,lang,local=false){
   const fence='`'.repeat(Math.max(3,...(raw.match(/`+/g)||[]).map(s=>s.length+1)))
   return fence+'\n'+raw+'\n'+fence
  }
- let body=markdownNode(el,false,local).trim()
+ let body=markdownNode(el,false,local).trim().replace(/[ \t]+(?=\n)/g,'')
  if(b.k==='inference'){
-  const lines=body.split('<br>'),last=lines.pop()
-  return '> '+lines.join('  \n> ')+'\n>\n> ---\n>\n> '+last
+  const lines=body.split('<br>').map(line=>line.trim()),last=lines.pop()
+  return mdQuote([...lines,'---',last].join('\n\n'))
  }
  body=body.replace(/^(\d{1,9})([.)])(?=\s)/,'$1\\$2').replace(/^([#+>-])(?=\s)/,'\\$1')
  if(/^h[234]$/.test(b.k))return '#'.repeat(Number(b.k[1]))+' '+body
- if(['quote','note','aside','definition','theorem','footnote'].includes(b.k))return '> '+body.replaceAll('\n','\n> ')
+ if(['quote','note','aside','definition','theorem','footnote'].includes(b.k))return mdQuote(body)
  if(b.k==='li'&&body.startsWith('• '))return '- '+body.slice(2)
  return body
 }
 function mdOf(row,lang){return mdRow(blocks[row],lang)}
 function readingOrder(s,rows){
  const order=rows.map((b,i)=>i)
- if(s.k==='net'){
-  for(let i=0;i<rows.length-1;i++){
-   if(rows[i].k!=='caption'||rows[i+1].k!=='figure')continue
-   if(rows[i+1].a==='fig-5-4'&&rows[i+2]?.k==='table'){
-    order[i]=i+1;order[i+1]=i+2;order[i+2]=i;i+=2
-   }else{order[i]=i+1;order[i+1]=i;i++}
-  }
- }
+
  return order
 }
 function mdDocument(s,rows,lang='bi',local=false){
@@ -158,8 +171,14 @@ function mdDocument(s,rows,lang='bi',local=false){
  const resources=window.SHELF?.noRaw?'原版第 '+pages+' 页':`[PDF ${pages}](${mdPath('书库/original/'+s.d+'.pdf#page='+s.p,local)})`
  const pair=local?' · ['+(lang==='zh'?'English':'中文')+'](../'+(lang==='zh'?'en':'zh')+'/'+s.id+'.md) · [目录](../目录.md)':''
  const parts=['# '+mdEscape(title),resources+pair]
- const routePrefix=local?'../../../双语书架.html':new URL(location.pathname,location.href).href.split('#')[0]
- if(rows.some(x=>x.e.includes('data-gap=')))parts.push('> '+(lang==='en'?'[…] marks a gap in the source file. Dotted text is an editorial reading based on another passage.':'〔…〕表示原件缺口。点线内容是按同册文字或图表校补的读法。')+' ['+(lang==='en'?'Check in the reader':'在阅读版中核对依据')+']('+routePrefix+jump(s.id)+')')
+ if(!local&&location.protocol==='file:'){
+  const online='https://epower233.github.io/discrete-math-8e/'+jump(s.id)
+  parts.push(lang==='en'?
+   '> For offline images and links, place this file beside 双语书架.html. [Read online]('+online+')':
+   '> 离线查看插图和章节链接时，请把本文件放在「双语书架.html」旁。[在线阅读本节]('+online+')')
+ }
+ const links=items=>items.map(([label,id,n])=>'['+mdEscape(label)+']('+mdPath(jump(id,n),local)+')').join(' · ')
+ if(s.l?.length)parts.push(links(s.l))
  const order=readingOrder(s,rows)
  const key=s.k.split('-')[0],edition=window.SHELF?.versions?.[key]?.edition
  function reference(label,p){
@@ -169,7 +188,15 @@ function mdDocument(s,rows,lang='bi',local=false){
  for(const i of order){
   const b=rows[i],body=mdRow(b,lang,local)
   let v=body
-  if(lang==='bi'&&b.z&&b.z!==b.e){const en=mdRow(b,'en',local);if(en!==v)v+='\n\n'+en}
+  if(lang==='bi'&&b.z&&b.z!==b.e){
+   let en=mdRow(b,'en',local)
+   if(b.k==='figure'&&b.sharedDrawing){
+    const el=mdDOM.createElement('template');el.innerHTML=b.e
+    const caption=el.content.querySelector('figcaption.diagram-note')
+    en=caption?markdownNode(caption,false,local).trim():mdEscape(el.content.querySelector('img')?.alt||'')
+   }
+   if(en&&en!==v&&!v.endsWith(en))v+='\n\n'+en
+  }
   if(local)parts.push('<a id="b'+i+'"></a>')
   parts.push(v)
   if(b.tab){
@@ -181,7 +208,7 @@ function mdDocument(s,rows,lang='bi',local=false){
   for(const [p,body] of b.comparison||[]){
    parts.push('> '+reference('中文第 '+edition+' 版第 '+p+' 页',p)+'　'+mdEscape(body))
   }
-  if(b.l?.length)parts.push(b.l.map(([label,id,n])=>'['+mdEscape(label)+']('+mdPath(jump(id,n),local)+')').join(' · '))
+  if(b.l?.length)parts.push(links(b.l))
  }
  return parts.join('\n\n')+'\n'
 }

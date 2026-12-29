@@ -2,6 +2,8 @@
 
 原版第 6–9 页 · [中文](../zh/dm-sup-teaching-2.md) · [目录](../目录.md)
 
+[教材](dm-2-intro.md#b0)
+
 <a id="b0"></a>
 
 <strong>Overview:</strong> [Chapter 2](dm-2-intro.md) presents an introduction to basic discrete structures, namely sets, functions, sequences, summations, and matrices. Some, but likely not all, of this material may be review for your students. You should quickly cover, or not cover at all, material that your students already know. However, be sure to cover topics that your students may not already know, such as set identities, countability, the floor and ceiling functions, and summation formulae.

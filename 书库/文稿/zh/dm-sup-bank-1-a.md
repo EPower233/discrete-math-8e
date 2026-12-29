@@ -2,6 +2,8 @@
 
 原版第 10–16 页 · [English](../en/dm-sup-bank-1-a.md) · [目录](../目录.md)
 
+[题库](dm-sup-bank-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 艾比在 Facebook 上的好友少于 301 个。
@@ -22,7 +24,11 @@
 
 <a id="b3"></a>
 
-<strong>4.</strong> 4.5 + 2.5 ≠ 6
+<strong>4.</strong>
+
+$$
+4.5 + 2.5 \ne 6
+$$
 
 [原题](dm-sup-bank-1-q.md#b4)
 
@@ -77,43 +83,77 @@
 
 <a id="b11"></a>
 
-<strong>11.</strong> (a) ¬p ∧ q (b) ¬(p ∨ ¬q)
+<strong>11.</strong> (a)
+
+$$
+\neg p \land q
+$$
+
+(b)
+
+$$
+\neg (p \lor \neg q)
+$$
 
 [原题](dm-sup-bank-1-q.md#b12)
 
 <a id="b12"></a>
 
-<strong>12.</strong> p ∧ ¬q ∧ r
+<strong>12.</strong>
+
+$$
+p \land \neg q \land r
+$$
 
 [原题](dm-sup-bank-1-q.md#b15)
 
 <a id="b13"></a>
 
-<strong>13.</strong> (p ∧ ¬q ∧ ¬r) ∨ (¬p ∧ q ∧ ¬r) ∨ (¬p ∧ ¬q ∧ r) ∨ (¬p ∧ ¬q ∧ ¬r)
+<strong>13.</strong>
+
+$$
+(p \land \neg q \land \neg r) \lor (\neg p \land q \land \neg r) \lor (\neg p \land \neg q \land r) \lor (\neg p \land \neg q \land \neg r)
+$$
 
 [原题](dm-sup-bank-1-q.md#b16)
 
 <a id="b14"></a>
 
-<strong>14.</strong> (p ∧ ¬p) ∨ (q ∧ ¬q) ∨ (r ∧ ¬r)
+<strong>14.</strong>
+
+$$
+(p \land \neg p) \lor (q \land \neg q) \lor (r \land \neg r)
+$$
 
 [原题](dm-sup-bank-1-q.md#b17)
 
 <a id="b15"></a>
 
-<strong>15.</strong> ¬(¬p ∨ q) ∨ ¬(p ∨ ¬q)
+<strong>15.</strong>
+
+$$
+\neg (\neg p \lor q) \lor \neg (p \lor \neg q)
+$$
 
 [原题](dm-sup-bank-1-q.md#b18)
 
 <a id="b16"></a>
 
-<strong>16.</strong> p ∨ q
+<strong>16.</strong>
+
+$$
+p \lor q
+$$
 
 [原题](dm-sup-bank-1-q.md#b21)
 
 <a id="b17"></a>
 
-<strong>17.</strong> ¬p ∨ q
+<strong>17.</strong>
+
+$$
+\neg p \lor q
+$$
 
 [原题](dm-sup-bank-1-q.md#b22)
 
@@ -146,13 +186,21 @@
 
 <a id="b22"></a>
 
-<strong>21.</strong> ¬(¬p ∧ q)
+<strong>21.</strong>
+
+$$
+\neg (\neg p \land q)
+$$
 
 [原题](dm-sup-bank-1-q.md#b26)
 
 <a id="b23"></a>
 
-<strong>22.</strong> ¬(p ∨ q)
+<strong>22.</strong>
+
+$$
+\neg (p \lor q)
+$$
 
 [原题](dm-sup-bank-1-q.md#b27)
 
@@ -164,13 +212,21 @@
 
 <a id="b25"></a>
 
-<strong>24.</strong> ¬p ∨ q
+<strong>24.</strong>
+
+$$
+\neg p \lor q
+$$
 
 [原题](dm-sup-bank-1-q.md#b29)
 
 <a id="b26"></a>
 
-<strong>25.</strong> ¬(p ∧ ¬q)
+<strong>25.</strong>
+
+$$
+\neg (p \land \neg q)
+$$
 
 [原题](dm-sup-bank-1-q.md#b30)
 
@@ -200,7 +256,7 @@
 
 <a id="b31"></a>
 
-<strong>30.</strong> <math><mo stretchy="false">(</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∧</mo><mo stretchy="false">(</mo><mi>p</mi><mo lspace=".1em" rspace=".1em">→</mo><mo>¬</mo><mi>q</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">→</mo><mo>¬</mo><mi>p</mi></math> <math><mo lspace=".1em" rspace=".1em">⟺</mo><mo stretchy="false">(</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∧</mo><mo stretchy="false">(</mo><mo>¬</mo><mi>p</mi><mo lspace=".1em" rspace=".1em">∨</mo><mo>¬</mo><mi>q</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">→</mo><mo>¬</mo><mi>p</mi></math> <math><mo lspace=".1em" rspace=".1em">⟺</mo><mo stretchy="false">(</mo><mo stretchy="false">(</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∧</mo><mo>¬</mo><mi>p</mi><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">∨</mo><mo stretchy="false">(</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∧</mo><mo>¬</mo><mi>q</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">→</mo><mo>¬</mo><mi>p</mi></math> <math><mo lspace=".1em" rspace=".1em">⟺</mo><mo stretchy="false">(</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∧</mo><mo>¬</mo><mi>p</mi><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">→</mo><mo>¬</mo><mi>p</mi></math> <math><mo lspace=".1em" rspace=".1em">⟺</mo></math> <math><mo>¬</mo><mo stretchy="false">(</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∧</mo><mo>¬</mo><mi>p</mi><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">∨</mo><mo>¬</mo><mi>p</mi></math> <math><mo lspace=".1em" rspace=".1em">⟺</mo><mo stretchy="false">(</mo><mo>¬</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∨</mo><mi>p</mi><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">∨</mo><mo>¬</mo><mi>p</mi></math> <math><mo lspace=".1em" rspace=".1em">⟺</mo><mo>¬</mo><mi>q</mi><mo lspace=".1em" rspace=".1em">∨</mo><mo stretchy="false">(</mo><mi>p</mi><mo lspace=".1em" rspace=".1em">∨</mo><mo>¬</mo><mi>p</mi><mo stretchy="false">)</mo></math>，它恒为真。
+<strong>30.</strong> $(q\land (p\to \neg q))\to \neg p$ $\iff (q\land (\neg p\lor \neg q))$ $\to \neg p$ $\iff ((q\land \neg p)$ $\lor (q\land \neg q))\to \neg p$ $\iff (q\land \neg p)\to \neg p$ $\iff$ $\neg (q\land \neg p)\lor \neg p$ $\iff (\neg q\lor p)\lor \neg p$ $\iff \neg q\lor (p\lor \neg p)$，它恒为真。
 
 [原题](dm-sup-bank-1-q.md#b35)
 
@@ -296,25 +352,41 @@
 
 <a id="b47"></a>
 
-<strong>46.</strong> ¬c ∧ ¬d
+<strong>46.</strong>
+
+$$
+\neg c \land \neg d
+$$
 
 [原题](dm-sup-bank-1-q.md#b53)
 
 <a id="b48"></a>
 
-<strong>47.</strong> ¬c → r
+<strong>47.</strong>
+
+$$
+\neg c \to r
+$$
 
 [原题](dm-sup-bank-1-q.md#b54)
 
 <a id="b49"></a>
 
-<strong>48.</strong> w → c
+<strong>48.</strong>
+
+$$
+w \to c
+$$
 
 [原题](dm-sup-bank-1-q.md#b55)
 
 <a id="b50"></a>
 
-<strong>49.</strong> r → (w ∧ c)
+<strong>49.</strong>
+
+$$
+r \to (w \land c)
+$$
 
 [原题](dm-sup-bank-1-q.md#b56)
 
@@ -326,7 +398,11 @@
 
 <a id="b52"></a>
 
-<strong>51.</strong> (r ∧ t) → h
+<strong>51.</strong>
+
+$$
+(r \land t) \to h
+$$
 
 [原题](dm-sup-bank-1-q.md#b58)
 
@@ -374,13 +450,21 @@
 
 <a id="b60"></a>
 
-<strong>59.</strong> ¬(¬p ∨ q) ∧ r
+<strong>59.</strong>
+
+$$
+\neg (\neg p \lor q) \land r
+$$
 
 [原题](dm-sup-bank-1-q.md#b73)
 
 <a id="b61"></a>
 
-<strong>60.</strong> ¬(p ∧ ¬q) ∧ (q ∨ r)
+<strong>60.</strong>
+
+$$
+\neg (p \land \neg q) \land (q \lor r)
+$$
 
 [原题](dm-sup-bank-1-q.md#b75)
 
@@ -484,13 +568,21 @@
 
 <a id="b79"></a>
 
-<strong>76.</strong> ∃x((x ≤ −1) ∧ (x ≥ 1))
+<strong>76.</strong>
+
+$$
+\exists x((x \le -1) \land (x \ge 1))
+$$
 
 [原题](dm-sup-bank-1-q.md#b97)
 
 <a id="b80"></a>
 
-<strong>77.</strong> ∀x((3 ≥ x) ∨ (x &gt; 7))
+<strong>77.</strong>
+
+$$
+\forall x((3 \ge x) \lor (x > 7))
+$$
 
 [原题](dm-sup-bank-1-q.md#b98)
 
@@ -568,37 +660,61 @@
 
 <a id="b93"></a>
 
-<strong>90.</strong> ∀x F(x)
+<strong>90.</strong>
+
+$$
+\forall x F(x)
+$$
 
 [原题](dm-sup-bank-1-q.md#b117)
 
 <a id="b94"></a>
 
-<strong>91.</strong> ∀x (F(x)→B(x))
+<strong>91.</strong>
+
+$$
+\forall x (F(x)\to B(x))
+$$
 
 [原题](dm-sup-bank-1-q.md#b118)
 
 <a id="b95"></a>
 
-<strong>92.</strong> ∀y (M(y)→¬U(y))
+<strong>92.</strong>
+
+$$
+\forall y (M(y)\to \neg U(y))
+$$
 
 [原题](dm-sup-bank-1-q.md#b119)
 
 <a id="b96"></a>
 
-<strong>93.</strong> ∀x∃y T(x, y)
+<strong>93.</strong>
+
+$$
+\forall x\exists y T(x, y)
+$$
 
 [原题](dm-sup-bank-1-q.md#b123)
 
 <a id="b97"></a>
 
-<strong>94.</strong> ∃x∀y \[A(x) ∧ (M(y) → ¬T(x, y))\]
+<strong>94.</strong>
+
+$$
+\exists x\forall y [A(x) \land (M(y) \to \neg T(x, y))]
+$$
 
 [原题](dm-sup-bank-1-q.md#b124)
 
 <a id="b98"></a>
 
-<strong>95.</strong> ∀x∃y \[(F(x) ∧ A(x)) → (U(y) ∧ T(x, y))\]
+<strong>95.</strong>
+
+$$
+\forall x\exists y [(F(x) \land A(x)) \to (U(y) \land T(x, y))]
+$$
 
 [原题](dm-sup-bank-1-q.md#b125)
 
@@ -640,7 +756,11 @@
 
 <a id="b105"></a>
 
-<strong>102.</strong> 7 &lt; 3.
+<strong>102.</strong>
+
+$$
+7 < 3.
+$$
 
 [原题](dm-sup-bank-1-q.md#b141)
 
@@ -658,61 +778,103 @@
 
 <a id="b108"></a>
 
-<strong>105.</strong> ∀x (I(x)→E(x))
+<strong>105.</strong>
+
+$$
+\forall x (I(x)\to E(x))
+$$
 
 [原题](dm-sup-bank-1-q.md#b147)
 
 <a id="b109"></a>
 
-<strong>106.</strong> ∀x∀y (L(x, y)→¬Q(x, y))
+<strong>106.</strong>
+
+$$
+\forall x\forall y (L(x, y)\to \neg Q(x, y))
+$$
 
 [原题](dm-sup-bank-1-q.md#b148)
 
 <a id="b110"></a>
 
-<strong>107.</strong> ∀x∃y L(x, y)
+<strong>107.</strong>
+
+$$
+\forall x\exists y L(x, y)
+$$
 
 [原题](dm-sup-bank-1-q.md#b149)
 
 <a id="b111"></a>
 
-<strong>108.</strong> ∃x ¬G(x)
+<strong>108.</strong>
+
+$$
+\exists x \neg G(x)
+$$
 
 [原题](dm-sup-bank-1-q.md#b153)
 
 <a id="b112"></a>
 
-<strong>109.</strong> ¬∃x (I(x) ∧ E(x) ∧ ¬E(x)\])
+<strong>109.</strong>
+
+$$
+\neg \exists x (I(x) \land E(x) \land \neg E(x)])
+$$
+
+> 校注　题库第 475 页第 109 题答案的倒数第二个符号是右方括号，前面没有对应的左方括号。此处保留原式。
 
 [原题](dm-sup-bank-1-q.md#b154)
 
 <a id="b113"></a>
 
-<strong>110.</strong> ∃x ¬A(x)
+<strong>110.</strong>
+
+$$
+\exists x \neg A(x)
+$$
 
 [原题](dm-sup-bank-1-q.md#b158)
 
 <a id="b114"></a>
 
-<strong>111.</strong> ∀x (T(x)→F(x))
+<strong>111.</strong>
+
+$$
+\forall x (T(x)\to F(x))
+$$
 
 [原题](dm-sup-bank-1-q.md#b159)
 
 <a id="b115"></a>
 
-<strong>112.</strong> ∀x (F(x)→¬A(x))
+<strong>112.</strong>
+
+$$
+\forall x (F(x)\to \neg A(x))
+$$
 
 [原题](dm-sup-bank-1-q.md#b160)
 
 <a id="b116"></a>
 
-<strong>113.</strong> ∃x (T(x) ∧ A(x) ∧ F(x))
+<strong>113.</strong>
+
+$$
+\exists x (T(x) \land A(x) \land F(x))
+$$
 
 [原题](dm-sup-bank-1-q.md#b164)
 
 <a id="b117"></a>
 
-<strong>114.</strong> ∀x (F(x)→¬A(x))
+<strong>114.</strong>
+
+$$
+\forall x (F(x)\to \neg A(x))
+$$
 
 [原题](dm-sup-bank-1-q.md#b165)
 
@@ -736,31 +898,53 @@
 
 <a id="b121"></a>
 
-<strong>118.</strong> ∃y∀x (F(x)→T(x, y))
+<strong>118.</strong>
+
+$$
+\exists y\forall x (F(x)\to T(x, y))
+$$
 
 [原题](dm-sup-bank-1-q.md#b174)
 
 <a id="b122"></a>
 
-<strong>119.</strong> ¬∃x (F(x) ∧ S(x)\]
+<strong>119.</strong>
+
+$$
+\neg \exists x (F(x) \land S(x)]
+$$
+
+> 校注　题库第 475 页第 119 题答案中，量词后的左圆括号与式末的右方括号不配对。此处保留原式。
 
 [原题](dm-sup-bank-1-q.md#b175)
 
 <a id="b123"></a>
 
-<strong>120.</strong> ∃x∃y (F(x) ∧ A(y) ∧ T(x, y))
+<strong>120.</strong>
+
+$$
+\exists x\exists y (F(x) \land A(y) \land T(x, y))
+$$
 
 [原题](dm-sup-bank-1-q.md#b176)
 
 <a id="b124"></a>
 
-<strong>121.</strong> ¬∃x∀y (A(y)→T(x, y))
+<strong>121.</strong>
+
+$$
+\neg \exists x\forall y (A(y)\to T(x, y))
+$$
 
 [原题](dm-sup-bank-1-q.md#b180)
 
 <a id="b125"></a>
 
-<strong>122.</strong> ∀x (F(x)→P(x, calculus))
+<strong>122.</strong>
+
+$$
+\forall x (F(x)\to P(x, \mathrm{calculus}))
+$$
 
 [原题](dm-sup-bank-1-q.md#b181)
 
@@ -784,7 +968,11 @@
 
 <a id="b129"></a>
 
-<strong>126.</strong> ∀y (C(y)→¬A(y))
+<strong>126.</strong>
+
+$$
+\forall y (C(y)\to \neg A(y))
+$$
 
 [原题](dm-sup-bank-1-q.md#b190)
 
@@ -796,13 +984,21 @@
 
 <a id="b131"></a>
 
-<strong>128.</strong> ∃x∀y \[C(y)→S(x, y)\]
+<strong>128.</strong>
+
+$$
+\exists x\forall y [C(y)\to S(x, y)]
+$$
 
 [原题](dm-sup-bank-1-q.md#b192)
 
 <a id="b132"></a>
 
-<strong>129.</strong> ¬∃x∀y \[S(x, y)→L(x, y)\]
+<strong>129.</strong>
+
+$$
+\neg \exists x\forall y [S(x, y)\to L(x, y)]
+$$
 
 [原题](dm-sup-bank-1-q.md#b193)
 
@@ -958,25 +1154,41 @@
 
 <a id="b158"></a>
 
-<strong>155.</strong> ∃A ¬F(A)
+<strong>155.</strong>
+
+$$
+\exists A \neg F(A)
+$$
 
 [原题](dm-sup-bank-1-q.md#b238)
 
 <a id="b159"></a>
 
-<strong>156.</strong> ∀A ∀B \[(F(B) ∧ S(A, B))→F(A)\]
+<strong>156.</strong>
+
+$$
+\forall A \forall B [(F(B) \land S(A, B))\to F(A)]
+$$
 
 [原题](dm-sup-bank-1-q.md#b239)
 
 <a id="b160"></a>
 
-<strong>157.</strong> ¬∃A ∃B (¬F(A) ∧ F(B) ∧ S(A, B))
+<strong>157.</strong>
+
+$$
+\neg \exists A \exists B (\neg F(A) \land F(B) \land S(A, B))
+$$
 
 [原题](dm-sup-bank-1-q.md#b240)
 
 <a id="b161"></a>
 
-<strong>158.</strong> ∀A (F(A)→S(∅, A))
+<strong>158.</strong>
+
+$$
+\forall A (F(A)\to S(\emptyset , A))
+$$
 
 [原题](dm-sup-bank-1-q.md#b241)
 
@@ -1258,19 +1470,31 @@
 
 <a id="b211"></a>
 
-<strong>199.</strong> 假。取 x = 2, y = 1/2。
+<strong>199.</strong> 假。取
+
+$$
+x=2,\ y=\frac{1}{2}.
+$$
 
 [原题](dm-sup-bank-1-q.md#b307)
 
 <a id="b212"></a>
 
-<strong>200.</strong> 假。取 x = 1/2。
+<strong>200.</strong> 假。取
+
+$$
+x=\frac{1}{2}.
+$$
 
 [原题](dm-sup-bank-1-q.md#b308)
 
 <a id="b213"></a>
 
-<strong>201.</strong> 假。取 x = 3/2, y = 3/2。
+<strong>201.</strong> 假。取
+
+$$
+x=\frac{3}{2},\ y=\frac{3}{2}.
+$$
 
 [原题](dm-sup-bank-1-q.md#b309)
 

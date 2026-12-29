@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>第 8 章 · 高级计数技巧 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-teaching-8.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-teaching-8"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-teaching-8">全书目录</a>
+<a class="local" href="#outline">本节目录</a>
+<a class="switch" lang="en" href="../en/dm-sup-teaching-8.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2><a href="dm-sup-teaching.html">教学建议</a></h2><a href="dm-sup-teaching-1.html">第 1 章 · 基础知识——逻辑与证明</a>
+<a href="dm-sup-teaching-2.html">第 2 章 · 基本结构——集合、函数、序列、求和与矩阵</a>
+<a href="dm-sup-teaching-3.html">第 3 章 · 算法</a>
+<a href="dm-sup-teaching-4.html">第 4 章 · 数论与密码学</a>
+<a href="dm-sup-teaching-5.html">第 5 章 · 归纳与递归</a>
+<a href="dm-sup-teaching-6.html">第 6 章 · 计数</a>
+<a href="dm-sup-teaching-7.html">第 7 章 · 离散概率</a>
+<a href="dm-sup-teaching-8.html" aria-current="page">第 8 章 · 高级计数技巧</a>
+<a href="dm-sup-teaching-9.html">第 9 章 · 关系</a>
+<a href="dm-sup-teaching-10.html">第 10 章 · 图</a>
+<a href="dm-sup-teaching-11.html">第 11 章 · 树</a>
+<a href="dm-sup-teaching-12.html">第 12 章 · 布尔代数</a>
+<a href="dm-sup-teaching-13.html">第 13 章 · 计算建模</a>
+<a href="dm-sup-teaching-a.html">附录</a></nav>
+<nav class="outline" id="outline" aria-label="本节目录"><h2>本节目录</h2><a class="depth-h3" href="#b2">8.1 递推关系</a>
+<a class="depth-h3" href="#b8">8.2 求解线性递推关系</a>
+<a class="depth-h3" href="#b15">8.3 分治算法与递推关系</a>
+<a class="depth-h3" href="#b20">8.4 生成函数</a>
+<a class="depth-h3" href="#b27">8.5 容斥原理</a>
+<a class="depth-h3" href="#b32">8.6 容斥原理的应用</a><a class="close" href="#main">收起目录 ↑</a></nav>
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-teaching-8">← 返回交互阅读版</a>
+<div class="meta">教学建议 · 原版第 24–27 页</div>
+<h1>第 8 章 · 高级计数技巧</h1>
+<nav class="related"><a href="dm-8-intro.html#b0">教材 →</a></nav>
+<div id="flow"><div class="row k-p" id="b0"><p class="cell">【概述】本章介绍几种重要的计数技巧，尤其要说明如何利用递推关系解决计数问题，以及如何运用容斥原理解决各种计数问题。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b0" lang="en">English</a></div>
+<div class="row k-p" id="b1"><p class="cell">本章前三节专门讨论递推关系。<a href="dm-8-1.html">第 8.1 节</a>说明如何用递推关系解决计数问题，以及如何用迭代法求解某些递推关系。<a href="dm-8-2.html">第 8.2 节</a>系统介绍求解常系数线性递推关系的方法。<a href="dm-8-3.html">第 8.3 节</a>专门讨论分治算法以及用来研究其复杂度的递推关系。<a href="dm-8-4.html">第 8.4 节</a>介绍另一种高级技巧，即运用生成函数解决计数问题。本章最后两节讲授容斥原理及其众多应用。具体来说，<a href="dm-8-5.html">第 8.5 节</a>介绍这一原理并给出证明，<a href="dm-8-6.html">第 8.6 节</a>通过一些计数问题说明如何应用这一原理，例如计算不超过某个正整数的素数有多少个，从一个有限集到另一个有限集的满射有多少个，以及一个集合的错排有多少个。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b1" lang="en">English</a></div>
+<div class="row k-h3" id="b2" data-a="teaching-section8-1"><h3 class="cell">8.1 递推关系</h3><a class="pair" href="../en/dm-sup-teaching-8.html#b2" lang="en">English</a><nav class="related"><a href="dm-8-1.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b3"><p class="cell">【目标】说明如何利用递推关系为计数问题建模，并举例说明递推关系在动态规划算法中的应用。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b3" lang="en">English</a></div>
+<div class="row k-p" id="b4"><p class="cell">【预备知识】第 1–3 章，以及第 5.1–5.3、6.1、6.3 和 6.4 节。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b4" lang="en">English</a></div>
+<div class="row k-p" id="b5"><p class="cell">【教学建议】说明递推关系是一种递归定义，因而既需要给出初始条件，也需要给出求序列后续各项的规则。要让学生清楚理解，称一个序列为某个递推关系的解是什么意思。在例 2 中，我们确定了解开著名的汉诺塔谜题所需的移动次数。这个例子介绍了用迭代法求解递推关系的方法。汉诺塔问题推广到四根柱子之后（称为管家谜题），至今仍有问题尚未解决，学生会对此感兴趣。讲解例 3，它说明如何用递推关系求出具有特定长度且确实包含两个连续的 0 的比特串。若时间允许，可以讲解例 5，该例在枚举给若干数的乘积加括号以确定乘法次序的方法时引入了卡塔兰数。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b5" lang="en">English</a></div>
+<div class="row k-p" id="b6"><p class="cell">不妨介绍动态规划。这是一种重要的算法范式，利用递推关系，通过求解相互重叠的子问题来构造解。书中设计了一种安排报告时间的动态规划算法，使这些报告的听众总人次尽可能多。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b6" lang="en">English</a></div>
+<div class="row k-p" id="b7"><p class="cell">【练习】练习 2–5 让学生有机会建立一些较简单的递推关系。建议从练习 7–10 和 24–25 中选几道布置给学生。这些题很好地展示了如何为具有某些性质的比特串的数目建立递推关系。练习 33–37 是一组与约瑟夫问题有关的挑战题，练习 38–45 涉及把汉诺塔谜题推广到四根柱子的情形（管家谜题）。练习 46–52 介绍后向差分的概念，并把递推关系与差分方程联系起来。不妨布置其中几题。练习 56 和 57 要求设计动态规划算法。特别地，练习 57 要构造一个算法，求解<a href="dm-3-3.html">第 3.3 节</a>介绍的矩阵链乘法问题。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b7" lang="en">English</a></div>
+<div class="row k-h3" id="b8" data-a="teaching-section8-2"><h3 class="cell">8.2 求解线性递推关系</h3><a class="pair" href="../en/dm-sup-teaching-8.html#b8" lang="en">English</a><nav class="related"><a href="dm-8-2.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b9"><p class="cell">【目标】求解常系数线性递推关系。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b9" lang="en">English</a></div>
+<div class="row k-p" id="b10"><p class="cell">【预备知识】<a href="dm-8-1.html">第 8.1 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b10" lang="en">English</a></div>
+<div class="row k-p" id="b11"><p class="cell">【教学建议】本节给出求解常系数线性递推关系的方法并加以证明。我们从最简单的情形（齐次且特征方程无重根）开始，逐步推进到一般情形（定理 4 和定理 6）。既要举出具有相应性质的例子，也要举出不具有相应性质的例子，以此向学生说明递推关系具有线性、齐次性和常系数各是什么意思。务必讲清这类递推关系的阶的概念（例如，<span class="math">a<sub>n</sub> = a<sub>n−1</sub> + a<sub>n−8</sub></span> 是 8 阶的）。您可能需要简要复习多项式的因式分解。学过微分方程的学生会看出，这里介绍的方法与求解线性微分方程的方法很相似。若时间允许，可以讲授齐次递推关系的特征方程有重根的情形。解释如何求解非齐次线性递推关系，包括右边为常数的幂与多项式的乘积的情形。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b11" lang="en">English</a></div>
+<div class="row k-p" id="b12"><p class="cell">不妨讨论如何使用计算机代数系统（例如 Maple、Mathematica 或 Wolfram<span class="math">|</span>Alpha 等在线工具）。这些系统求解递推关系就像袖珍计算器做长除法一样轻松。事实上，它们有多种强大的功能，对离散数学很重要。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b12" lang="en">English</a></div>
+<div class="row k-p" id="b13"><p class="cell">不妨讲解例 4、例 5 和例 6。例 4 给出了斐波那契数的显式公式，例 5 说明特征方程有重根时应如何处理，例 6 说明如何求解阶数大于二的线性齐次递推关系。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b13" lang="en">English</a></div>
+<div class="row k-p" id="b14"><p class="cell">【练习】练习 38–39 涉及求解特征方程有复根的线性齐次递推关系。由于许多学生对复数运算还不熟练，本书其他地方大多避开了这种情形。练习 48–50 介绍系数非常数的情形。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b14" lang="en">English</a></div>
+<div class="row k-h3" id="b15" data-a="teaching-section8-3"><h3 class="cell">8.3 分治算法与递推关系</h3><a class="pair" href="../en/dm-sup-teaching-8.html#b15" lang="en">English</a><nav class="related"><a href="dm-8-3.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b16"><p class="cell">【目标】用满足某种特殊递推关系的函数研究分治算法的复杂度。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b16" lang="en">English</a></div>
+<div class="row k-p" id="b17"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>、<a href="dm-2-intro.html">第 2 章</a>、<a href="dm-3-intro.html">第 3 章</a>（尤其是<a href="dm-3-2.html">第 3.2 节</a>），以及第 5.1–5.3、6.1 和 8.1 节。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b17" lang="en">English</a></div>
+<div class="row k-p" id="b18"><p class="cell">【教学建议】逐一讲解不同的分治算法，包括二分查找、求整数集合的最大值（<span class="math">max</span>）和最小值、归并排序以及整数的快速乘法。这些算法见例 1–4。学生常常不易理解分治递推关系，即分析分治算法的复杂度时出现的递推关系。陈述定理 1 并说明其用法，也可以讲授定理 2（主定理）。对于满足形如 <span class="math">f(n) = af(n/b) + g(n)</span>、其中 <span class="math">g(n) = c</span> 或 <span class="math">g(n) = cn<sup>d</sup></span> 的分治递推关系的函数，这些定理给出了函数值的大 <span class="math">O</span> 估计。指出定理 1 的证明给出了当 <span class="math">n</span> 是 <span class="math">b</span> 的幂时 <span class="math">f(n)</span> 的公式。说明如何应用主定理给出各种算法复杂度的大 <span class="math">O</span> 估计（见例 9–11）。若时间允许，介绍例 12 中的最近点对算法，并解释如何用主定理估计其复杂度。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b18" lang="en">English</a></div>
+<div class="row k-p" id="b19"><p class="cell">【练习】练习 14、17、18、23 和 28 让学生有机会分析正文中没有讨论的分治算法。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b19" lang="en">English</a></div>
+<div class="row k-h3" id="b20" data-a="teaching-section8-4"><h3 class="cell">8.4 生成函数</h3><a class="pair" href="../en/dm-sup-teaching-8.html#b20" lang="en">English</a><nav class="related"><a href="dm-8-4.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b21"><p class="cell">【目标】介绍生成函数的概念，说明如何用生成函数为计数问题建模并求解，以及如何用生成函数求解递推关系。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b21" lang="en">English</a></div>
+<div class="row k-p" id="b22"><p class="cell">【预备知识】<a href="dm-8-2.html">第 8.2 节</a>及其所需的预备知识，另需熟悉无穷级数。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b22" lang="en">English</a></div>
+<div class="row k-p" id="b23"><p class="cell">【教学建议】与本书讨论的其他计数课题相比，学生更难理解生成函数，也更难体会它的价值。这很可惜，因为生成函数是非常强有力的枚举工具。要着重说明如何用生成函数为计数问题建模，从而获得一套按部就班的求解方法。学生在做本节练习时会发现表 1 极有用。事实上，他们一定会希望把其中一些生成函数掌握得足够熟练，免得每次都要查表或重新推算。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b23" lang="en">English</a></div>
+<div class="row k-p" id="b24"><p class="cell">不妨讨论计算机代数系统（如 Maple 或 Mathematica）的使用，它们是处理生成函数的强大工具。《学生解答指南》和《教师资源指南》在本章有关练习的解答中给出了使用 Maple 的一些细节。本教材在线学习中心学生版（<code>www.mhhe.com/rosen</code>）提供了《用 Maple 探索离散数学》和《用 Mathematica 探索离散数学》两份补充材料，其中更详细地讲解了如何用这些系统学习这部分内容。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b24" lang="en">English</a></div>
+<div class="row k-p" id="b25"><p class="cell">我们还举例说明如何用生成函数求解递推关系，见例 16–17。最后一个简短的选学小节说明可以用生成函数证明恒等式。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b25" lang="en">English</a></div>
+<div class="row k-p" id="b26"><p class="cell">【练习】练习 13–31 直指本节的核心，即用生成函数为计数问题建模并求解。练习 34–41 要求学生用生成函数求解递推关系，包括推导斐波那契数的显式公式。有时代数运算相当烦琐，不妨鼓励学生使用计算机代数系统。练习 44–45 要求用生成函数证明组合恒等式。练习 46 概述了推导前 <span class="math">n</span> 个平方数之和的显式公式的一种方法。练习 47 前的说明介绍了指数生成函数，练习 59 前的说明介绍了概率生成函数。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b26" lang="en">English</a></div>
+<div class="row k-h3" id="b27" data-a="teaching-section8-5"><h3 class="cell">8.5 容斥原理</h3><a class="pair" href="../en/dm-sup-teaching-8.html#b27" lang="en">English</a><nav class="related"><a href="dm-8-5.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b28"><p class="cell">【目标】介绍容斥原理，并说明如何用它解决一些简单的计数问题。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b28" lang="en">English</a></div>
+<div class="row k-p" id="b29"><p class="cell">【预备知识】<a href="dm-1-intro.html">第 1 章</a>、<a href="dm-2-intro.html">第 2 章</a>和第 4.1、5.1–5.3、6.1、6.3–6.5 节。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b29" lang="en">English</a></div>
+<div class="row k-p" id="b30"><p class="cell">【教学建议】从三个集合的情形入手，引出容斥原理的证明。说明无论元素属于其中一个、两个还是全部三个集合，都只被计数一次。仔细讲解容斥原理的证明，说明这些集合的并集中的每个元素都恰好被计数一次。这个原理也可以用数学归纳法证明（见练习 24）。可以考虑讲解涉及整数整除性的例 2。这个例子为<a href="dm-8-6.html">第 8.6 节</a>讨论埃拉托斯特尼筛法作了铺垫。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b30" lang="en">English</a></div>
+<div class="row k-p" id="b31"><p class="cell">【练习】练习 14 是一道很好的思考题，要求学生确定不超过 1000 且为完全平方数或完全立方数的正整数有多少个。由容斥原理给出的展开式中有 <span class="math">2<sup>n</sup> − 1</span> 项，练习 20、21 和 23 让学生有机会检查自己是否理解了这个一般性定理。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b31" lang="en">English</a></div>
+<div class="row k-h3" id="b32" data-a="teaching-section8-6"><h3 class="cell">8.6 容斥原理的应用</h3><a class="pair" href="../en/dm-sup-teaching-8.html#b32" lang="en">English</a><nav class="related"><a href="dm-8-6.html#b0">教材 →</a></nav></div>
+<div class="row k-p" id="b33"><p class="cell">【目标】运用容斥原理解决复杂的计数问题，如确定满射函数的个数、小于指定整数的素数个数，以及有限个物体的错排数。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b33" lang="en">English</a></div>
+<div class="row k-p" id="b34"><p class="cell">【预备知识】<a href="dm-8-5.html">第 8.5 节</a>及其所需的预备知识。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b34" lang="en">English</a></div>
+<div class="row k-p" id="b35"><p class="cell">【教学建议】务必讲清楚用性质来表述容斥原理的另一种形式。用例 1 说明这种表述的用法，该例计算一个带约束条件的线性方程的非负整数解的个数。我建议讲解容斥原理在埃拉托斯特尼筛法中的应用，用它计算小于 100 的素数个数（务必对不被 2、3、5、7 中任何一个数整除的整数个数作出调整，排除整数 1，但要计入这四个素数）。例 2 说明如何计算从一个有限集到另一个有限集的满射函数的个数。例 3 说明如何通过计算满射函数的个数来解决某些计数问题。若时间允许，可以讲解寄帽问题，学生可能会觉得很有趣。对于学过无穷级数的学生，值得向他们讲解当 <span class="math">n → ∞</span> 时，没有人拿到自己帽子的概率如何极其迅速地趋近 <span class="math">1/e</span>。</p><a class="pair" href="../en/dm-sup-teaching-8.html#b35" lang="en">English</a></div>
+<div class="row k-p" id="b36"><p class="cell">【练习】我建议布置练习 6 和 7，做这两道题除了列出容斥公式外，还需要学生稍作思考。练习 9–11 是通过计算满射函数的个数来解决的计数问题。练习 15 是一道很好的思考题，要求学生计算具有各种性质的排列（包括错排）的个数。练习 23 要求给出计算不超过 <span class="math">n</span> 且与 <span class="math">n</span> 互素的整数个数的公式，即求 <span class="math">φ(n)</span> 的公式。这是容斥原理的一个绝佳应用。（看来我对数论的热情在这里流露出来了。）</p><a class="pair" href="../en/dm-sup-teaching-8.html#b36" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-teaching-7.html" rel="prev"><small>← 上一节</small>第 7 章 · 离散概率</a><a href="dm-sup-teaching-9.html" rel="next"><small>下一节 →</small>第 9 章 · 关系</a></nav>
+<footer><a href="../index.html#dm-sup-teaching-8">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

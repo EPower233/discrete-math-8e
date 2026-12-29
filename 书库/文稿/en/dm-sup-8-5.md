@@ -4,13 +4,21 @@
 
 <a id="b0"></a>
 
-<strong>2.</strong> |C ∪ D| = |C| + |D| − |C ∩ D| = 345 + 212 − 188 = 369
+<strong>2.</strong>
+
+$$
+|C \cup D| = |C| + |D| - |C \cap D| = 345 + 212 - 188 = 369
+$$
 
 [原题](dm-8-5.md#b68)
 
 <a id="b1"></a>
 
-<strong>4.</strong> |P ∩ S| = |P| + |S| − |P ∪ S| = 650,000 + 1,250,000 − 1,450,000 = 450,000
+<strong>4.</strong>
+
+$$
+|P \cap S| = |P| + |S| - |P \cup S| = 650, 000 + 1, 250, 000 - 1, 450, 000 = 450, 000
+$$
 
 [原题](dm-8-5.md#b70)
 
@@ -26,17 +34,29 @@
 
 <a id="b4"></a>
 
-<strong>c)</strong> |A<sub>1</sub> ∪ A<sub>2</sub> ∪ A<sub>3</sub>| = |A<sub>1</sub>| + |A<sub>2</sub>| + |A<sub>3</sub>| − |A<sub>1</sub> ∩ A<sub>2</sub>| − |A<sub>1</sub> ∩ A<sub>3</sub>| − |A<sub>2</sub> ∩ A<sub>3</sub>| + |A<sub>1</sub> ∩ A<sub>2</sub> ∩ A<sub>3</sub>| = 100 + 1000 + 10000 − 2 − 2 − 2 + 1 = 11,095
+<strong>c)</strong>
+
+$$
+|A_{1} \cup A_{2} \cup A_{3}| = |A_{1}| + |A_{2}| + |A_{3}| - |A_{1} \cap A_{2}| - |A_{1} \cap A_{3}| - |A_{2} \cap A_{3}| + |A_{1} \cap A_{2} \cap A_{3}| = 100 + 1000 + 10000 - 2 - 2 - 2 + 1 = 11, 095
+$$
 
 <a id="b5"></a>
 
-<strong>8.</strong> 270 − 64 − 94 − 58 + 26 + 28 + 22 − 14 = 116
+<strong>8.</strong>
+
+$$
+270 - 64 - 94 - 58 + 26 + 28 + 22 - 14 = 116
+$$
 
 [原题](dm-8-5.md#b81)
 
 <a id="b6"></a>
 
-<strong>10.</strong> 100 − ⌊100/5⌋ − ⌊100/7⌋ + ⌊100/(5 · 7)⌋ = 100 − 20 − 14 + 2 = 68
+<strong>10.</strong>
+
+$$
+100 - \left\lfloor \frac{100}{5}\right\rfloor - \left\lfloor \frac{100}{7}\right\rfloor + \left\lfloor \frac{100}{5 \cdot 7}\right\rfloor = 100 - 20 - 14 + 2 = 68
+$$
 
 [原题](dm-8-5.md#b83)
 
@@ -66,7 +86,11 @@ $$
 
 <a id="b11"></a>
 
-<strong>18.</strong> 4 · 100 − 6 · 50 + 4 · 25 − 5 = 195
+<strong>18.</strong>
+
+$$
+4 \cdot 100 - 6 \cdot 50 + 4 \cdot 25 - 5 = 195
+$$
 
 [原题](dm-8-5.md#b91)
 
@@ -78,7 +102,11 @@ $$
 
 <a id="b13"></a>
 
-<strong>22.</strong> 5 · 10,000 − 10 · 1000 + 10 · 100 − 5 · 10 + 1 = 40,951
+<strong>22.</strong>
+
+$$
+5 \cdot 10, 000 - 10 \cdot 1000 + 10 \cdot 100 - 5 \cdot 10 + 1 = 40, 951
+$$
 
 [原题](dm-8-5.md#b95)
 
@@ -102,7 +130,9 @@ Next we apply the distributive law to each term on the right involving A<sub>n</
 
 <a id="b17"></a>
 
-<math><mo>∑</mo><mo lspace=".1em" rspace=".1em">|</mo><mo stretchy="false">(</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow></msub><mo lspace=".1em" rspace=".1em">∩</mo><mo>⋯</mo><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mi>m</mi></msub></mrow></msub><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">∩</mo><mo stretchy="false">(</mo><msub><mi>A</mi><mi>n</mi></msub><mo lspace=".1em" rspace=".1em">∪</mo><msub><mi>A</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">|</mo></math> <math><mo lspace=".1em" rspace=".1em">=</mo><mo>∑</mo><mo lspace=".1em" rspace=".1em">|</mo><mo stretchy="false">(</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow></msub><mo lspace=".1em" rspace=".1em">∩</mo><mo>⋯</mo><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mi>m</mi></msub></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mi>n</mi></msub><mo stretchy="false">)</mo></math> <math><mo lspace=".1em" rspace=".1em">∪</mo><mo stretchy="false">(</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow></msub><mo lspace=".1em" rspace=".1em">∩</mo><mo>⋯</mo><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mi>m</mi></msub></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo><mo lspace=".1em" rspace=".1em">|</mo><mo>.</mo></math>
+$$
+\sum |(A_{i_{1}}\cap \cdots \cap A_{i_{m}})\quad \cap (A_{n}\cup A_{n+1})|\quad =\sum |(A_{i_{1}}\cap \cdots \cap A_{i_{m}}\quad \cap A_{n})\quad \cup (A_{i_{1}}\cap \cdots \cap A_{i_{m}}\quad \cap A_{n+1})|.
+$$
 
 <a id="b18"></a>
 
@@ -110,7 +140,9 @@ Now we apply the basis step to rewrite each of these terms as
 
 <a id="b19"></a>
 
-<math><mo>∑</mo><mo lspace=".1em" rspace=".1em">|</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow></msub><mo lspace=".1em" rspace=".1em">∩</mo><mo>⋯</mo><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mi>m</mi></msub></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mi>n</mi></msub><mo lspace=".1em" rspace=".1em">|</mo></math> <math><mo lspace=".1em" rspace=".1em">+</mo><mo>∑</mo><mo lspace=".1em" rspace=".1em">|</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow></msub><mo lspace=".1em" rspace=".1em">∩</mo><mo>⋯</mo><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mi>m</mi></msub></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">|</mo></math> <math><mo lspace=".1em" rspace=".1em">−</mo><mo>∑</mo><mo lspace=".1em" rspace=".1em">|</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow></msub><mo lspace=".1em" rspace=".1em">∩</mo><mo>⋯</mo><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><msub><mi>i</mi><mi>m</mi></msub></mrow></msub></math> <math><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mi>n</mi></msub><mo lspace=".1em" rspace=".1em">∩</mo><msub><mi>A</mi><mrow><mi>n</mi><mo lspace=".1em" rspace=".1em">+</mo><mn>1</mn></mrow></msub><mo lspace=".1em" rspace=".1em">|</mo><mo>,</mo></math>
+$$
+\sum |A_{i_{1}}\cap \cdots \cap A_{i_{m}}\quad \cap A_{n}|\quad +\sum |A_{i_{1}}\cap \cdots \cap A_{i_{m}}\quad \cap A_{n+1}|\quad -\sum |A_{i_{1}}\cap \cdots \cap A_{i_{m}}\quad \cap A_{n}\cap A_{n+1}|,
+$$
 
 <a id="b20"></a>
 

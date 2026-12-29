@@ -2,6 +2,8 @@
 
 原版第 2 页 · [中文](../zh/dm-sup-test-1-1-q.md) · [目录](../目录.md)
 
+[教材](dm-1-intro.md#b0) · [整卷答案](dm-sup-test-1-1-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> What is the truth value of (p ∨ q) → (p ∧ q) when both p and q are false?

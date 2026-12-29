@@ -64,7 +64,7 @@ procedure last even location(a₁,a₂, … ,a_{n}: integers)
 k := 0
 for i := 1 to n
   if a_{i} is even then k := i
-return  if there are no evens
+return k\{k=0 if there are no evens\}
 ```
 
 <a id="b8"></a>
@@ -256,7 +256,7 @@ while i < j − 1
 if x = a_{i} then location := i
 else if x = a_{j} then location := j
 else location := 0
-return location  if not found
+return location \{0 if not found\}
 ```
 
 > 校注　第 3.1 节第 27 题的输入名 s 与比较时用的 x 应统一。三等分的是当前区间 \[i, j\]。原式在 i = 5、j = 7 时给出 l = 4、u = 8，两者均越界。可改为 l = i + ⌊(j − i)/3⌋、u = i + ⌊2(j − i)/3⌋。
@@ -387,7 +387,11 @@ while i < n and done = false
 
 <a id="b43"></a>
 
-<strong>47.</strong> 2 + 3 + 4 + ⋯ + <em>n</em> = (<em>n</em><sup>2</sup> +<em>n</em>−2)∕2
+<strong>47.</strong>
+
+$$
+2 + 3 + 4 + \cdots + n = \frac{n^{2} +n-2}{2}
+$$
 
 [原题](dm-3-1.md#b188)
 
@@ -586,7 +590,11 @@ for j := 1 to s
 
 <a id="b70"></a>
 
-<strong>21.</strong> 1000 log <em>n</em>; $\sqrt{n}$; <em>n</em> log <em>n</em>; <em>n</em><sup>2</sup>∕1,000,000; 2<sup><em>n</em></sup>; 3<sup><em>n</em></sup>; 2<em>n</em>!
+<strong>21.</strong>
+
+$$
+1000\log n;\quad\sqrt n;\quad n\log n;\quad\frac{n^2}{1{,}000{,}000};\quad2^n;\quad3^n;\quad2n!
+$$
 
 [原题](dm-3-2.md#b224)
 
@@ -598,13 +606,45 @@ for j := 1 to s
 
 <a id="b72"></a>
 
-<strong>25.</strong> <strong>a)</strong> <em>O</em>(<em>n</em><sup>3</sup>) <strong>b)</strong> <em>O</em>(<em>n</em><sup>5</sup>) <strong>c)</strong> <em>O</em>(<em>n</em><sup>3</sup> ⋅ <em>n</em>!)
+<strong>25.</strong> <strong>a)</strong>
+
+$$
+O(n^{3})
+$$
+
+<strong>b)</strong>
+
+$$
+O(n^{5})
+$$
+
+<strong>c)</strong>
+
+$$
+O(n^{3} \cdot n!)
+$$
 
 [原题](dm-3-2.md#b228)
 
 <a id="b73"></a>
 
-<strong>27.</strong> <strong>a)</strong> <em>O</em>(<em>n</em><sup>2</sup> log <em>n</em>) <strong>b)</strong> <em>O</em>(<em>n</em><sup>2</sup>(log <em>n</em>)<sup>2</sup>) <strong>c)</strong> $O(n^{2^{n}})$
+<strong>27.</strong> <strong>a)</strong>
+
+$$
+O(n^{2} \log n)
+$$
+
+<strong>b)</strong>
+
+$$
+O(n^{2}(\log n)^{2})
+$$
+
+<strong>c)</strong>
+
+$$
+O(n^{2^{n}})
+$$
 
 [原题](dm-3-2.md#b236)
 
@@ -724,7 +764,29 @@ for j := 1 to s
 
 <a id="b93"></a>
 
-<strong>63.</strong> a) lim<sub><em>x</em></sub><sub>→∞</sub> <em>x</em><sup>2</sup>∕<em>x</em><sup>3</sup> = lim<sub><em>x</em></sub><sub>→∞</sub> 1∕<em>x</em> = 0<br>b) $\lim_{x\to\infty}\frac{x\log x}{x^{2}}=$ $\lim\nolimits_{x\to\infty}\frac{\log x}{x}=\lim\nolimits_{x\to\infty}\frac{1}{x\ln2}=0$（用洛必达法则）<br>c) $\lim\nolimits_{x\to\infty}\frac{x^2}{2^x}=\lim\nolimits_{x\to\infty}\frac{2x}{2^x\cdot\ln2}=\lim\nolimits_{x\to\infty}$ $\frac{2}{2^{x}\cdot(\ln2)^{2}}=0$（用洛必达法则）<br>d) $\lim_{x\to\infty}\frac{x^{2}+x+1}{x^{2}}=\lim_{x\to\infty}$ $\Big(1+\frac{1}{x}+\frac{1}{x^{2}}\Big)$ = 1 ≠ 0
+<strong>63.</strong> <strong>a)</strong>
+
+$$
+\lim_{x\to\infty}\frac{x^2}{x^3}=\lim_{x\to\infty}\frac1x=0
+$$
+
+<strong>b)</strong>
+
+$$
+\lim_{x\to\infty}\frac{x\log x}{x^{2}}=\lim_{x\to\infty}\frac{\log x}{x}=\lim_{x\to\infty}\frac{1}{x\ln2}=0\quad\text{（用洛必达法则）}
+$$
+
+<strong>c)</strong>
+
+$$
+\lim_{x\to\infty}\frac{x^2}{2^x}=\lim_{x\to\infty}\frac{2x}{2^x\cdot\ln2}=\lim_{x\to\infty}\frac{2}{2^{x}\cdot(\ln2)^{2}}=0\quad\text{（用洛必达法则）}
+$$
+
+<strong>d)</strong>
+
+$$
+\lim_{x\to\infty}\frac{x^{2}+x+1}{x^{2}}=\lim_{x\to\infty}\Big(1+\frac{1}{x}+\frac{1}{x^{2}}\Big)=1\ne 0
+$$
 
 [原题](dm-3-2.md#b284)
 
@@ -780,19 +842,31 @@ for j := 1 to s
 
 <a id="b103"></a>
 
-<strong>1.</strong> <em>O</em>(1)
+<strong>1.</strong>
+
+$$
+O(1)
+$$
 
 [原题](dm-3-3.md#b114)
 
 <a id="b104"></a>
 
-<strong>3.</strong> <em>O</em>(<em>n</em><sup>2</sup>)
+<strong>3.</strong>
+
+$$
+O(n^{2})
+$$
 
 [原题](dm-3-3.md#b116)
 
 <a id="b105"></a>
 
-<strong>5.</strong> 2<em>n</em> − 1
+<strong>5.</strong>
+
+$$
+2n - 1
+$$
 
 [原题](dm-3-3.md#b120)
 
@@ -804,7 +878,11 @@ for j := 1 to s
 
 <a id="b107"></a>
 
-<strong>9.</strong> <em>O</em>(<em>n</em>)
+<strong>9.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-3-3.md#b125)
 
@@ -837,7 +915,11 @@ a) procedure disjointpair(S₁, S₂, … , S_{n} :
 
 <a id="b111"></a>
 
-<strong>b)</strong> <em>O</em>(<em>n</em><sup>3</sup>)
+<strong>b)</strong>
+
+$$
+O(n^{3})
+$$
 
 <a id="b112"></a>
 
@@ -847,7 +929,41 @@ a) procedure disjointpair(S₁, S₂, … , S_{n} :
 
 <a id="b113"></a>
 
-<strong>15.</strong> <strong>a)</strong> $2^{10^{9}}\approx10^{3\times10^{8}}$ <strong>b)</strong> 10<sup>9</sup> <strong>c)</strong> 3<em>.</em>96 × 10<sup>7</sup> <strong>d)</strong> 3<em>.</em>16 × 10<sup>4</sup> <strong>e)</strong> 29 <strong>f)</strong> 12
+<strong>15.</strong> <strong>a)</strong>
+
+$$
+2^{10^{9}}\approx10^{3\times10^{8}}
+$$
+
+<strong>b)</strong>
+
+$$
+10^9
+$$
+
+<strong>c)</strong>
+
+$$
+3.96\times10^7
+$$
+
+<strong>d)</strong>
+
+$$
+3.16\times10^4
+$$
+
+<strong>e)</strong>
+
+$$
+29
+$$
+
+<strong>f)</strong>
+
+$$
+12
+$$
 
 [原题](dm-3-3.md#b145)
 
@@ -877,31 +993,51 @@ a) procedure disjointpair(S₁, S₂, … , S_{n} :
 
 <a id="b118"></a>
 
-<strong>25.</strong> <em>O</em>(log <em>n</em>)
+<strong>25.</strong>
+
+$$
+O(\log n)
+$$
 
 [原题](dm-3-3.md#b202)
 
 <a id="b119"></a>
 
-<strong>27.</strong> <em>O</em>(<em>n</em>)
+<strong>27.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-3-3.md#b204)
 
 <a id="b120"></a>
 
-<strong>29.</strong> <em>O</em>(<em>n</em><sup>2</sup>)
+<strong>29.</strong>
+
+$$
+O(n^{2})
+$$
 
 [原题](dm-3-3.md#b206)
 
 <a id="b121"></a>
 
-<strong>31.</strong> <em>O</em>(<em>n</em>)
+<strong>31.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-3-3.md#b208)
 
 <a id="b122"></a>
 
-<strong>33.</strong> <em>O</em>(<em>n</em>)
+<strong>33.</strong>
+
+$$
+O(n)
+$$
 
 [原题](dm-3-3.md#b210)
 
@@ -915,7 +1051,11 @@ a) procedure disjointpair(S₁, S₂, … , S_{n} :
 
 <a id="b124"></a>
 
-<strong>37.</strong> <em>O</em>(<em>m</em>(<em>n</em> − <em>m</em>))
+<strong>37.</strong>
+
+$$
+O(m(n - m))
+$$
 
 > 校注　第 3.3 节第 37 题中，朴素匹配算法检查的偏移量从 0 到 n − m，共 n − m + 1 个。最坏情况下的比较次数应写成 O(m(n − m + 1))。当 n = m 时仍须检查一个位置，原式却给出 0。
 
@@ -923,13 +1063,27 @@ a) procedure disjointpair(S₁, S₂, … , S_{n} :
 
 <a id="b125"></a>
 
-<strong>39.</strong> <strong>a)</strong> <em>O</em>(<em>n</em><sup>2</sup>) <strong>b)</strong> <em>O</em>(<em>n</em> log <em>n</em>)
+<strong>39.</strong> <strong>a)</strong>
+
+$$
+O(n^{2})
+$$
+
+<strong>b)</strong>
+
+$$
+O(n \log n)
+$$
 
 [原题](dm-3-3.md#b216)
 
 <a id="b126"></a>
 
-<strong>41.</strong> <em>O</em>(<em>n</em><sup>2</sup>2<sup><em>n</em></sup>)
+<strong>41.</strong>
+
+$$
+O(n^{2}2^{n})
+$$
 
 [原题](dm-3-3.md#b219)
 
@@ -947,13 +1101,21 @@ a) procedure disjointpair(S₁, S₂, … , S_{n} :
 
 <a id="b129"></a>
 
-<strong>47.</strong> <em>n</em>(<em>n</em> + 1)(<em>n</em> + 2)∕6
+<strong>47.</strong>
+
+$$
+\frac{n(n + 1)(n + 2)}{6}
+$$
 
 [原题](dm-3-3.md#b232)
 
 <a id="b130"></a>
 
-<strong>49.</strong> <strong>A</strong>((<strong>BC</strong>)<strong>D</strong>)
+<strong>49.</strong>
+
+$$
+\mathbf{A}((\mathbf{BC})\mathbf{D})
+$$
 
 [原题](dm-3-3.md#b235)
 
@@ -1009,7 +1171,11 @@ a) procedure pair zeros(b₁b₂ … b_{n}: bit string, n ≥ 2)
 
 <a id="b137"></a>
 
-<strong>b)</strong> <em>O</em>(<em>n</em>)
+<strong>b)</strong>
+
+$$
+O(n)
+$$
 
 <a id="b138"></a>
 
@@ -1038,7 +1204,11 @@ for i := 2 to n
 
 <a id="b141"></a>
 
-<strong>c)</strong> 2<em>n</em> − 2
+<strong>c)</strong>
+
+$$
+2n - 2
+$$
 
 <a id="b142"></a>
 
@@ -1061,9 +1231,9 @@ for i := 2 to n
 ```
 procedure equal sums(a₁, a₂, … , a_{n})
 for i := 1 to n
-  for j := i + 1 to since we want 
+  for j := i + 1 to n\{since we want i<j\}
    for k := 1 to n
-     for l := k + 1 to since we want 
+     for l := k + 1 to n\{since we want k<l\}
        if a_{i} + a_{j} = a_{k} + a_{l} and (i, j) ≠ (k, l)
           then output these pairs
 ```
@@ -1088,7 +1258,11 @@ for i := 1 to n
 
 <a id="b149"></a>
 
-<strong>17.</strong> <em>O</em>(<em>x</em><sup>2</sup>2<sup><em>x</em></sup>)
+<strong>17.</strong>
+
+$$
+O(x^{2}2^{x})
+$$
 
 [原题](dm-3-review.md#b87)
 
@@ -1106,13 +1280,21 @@ for i := 1 to n
 
 <a id="b152"></a>
 
-<strong>23.</strong> 2<sup>107</sup>
+<strong>23.</strong>
+
+$$
+2^{107}
+$$
 
 [原题](dm-3-review.md#b93)
 
 <a id="b153"></a>
 
-<strong>25.</strong> $(\log n)^2,\ 2^{\sqrt{\log_2 n}},\ n(\log n)^{1001}$, <em>n</em><sup>1</sup><sup>.</sup><sup>0001</sup>, 1<em>.</em>0001<sup><em>n</em></sup>, <em>n</em><sup><em>n</em></sup>
+<strong>25.</strong>
+
+$$
+(\log n)^2,\ 2^{\sqrt{\log_2 n}},\ n(\log n)^{1001},\ n^{1.0001},\ 1.0001^n,\ n^n
+$$
 
 [原题](dm-3-review.md#b95)
 
@@ -1141,7 +1323,11 @@ a) procedure brute(a₁, a₂, … , a_{n} : integers)
 
 <a id="b157"></a>
 
-<strong>b)</strong> <em>O</em>(<em>n</em><sup>3</sup>)
+<strong>b)</strong>
+
+$$
+O(n^{3})
+$$
 
 <a id="b158"></a>
 

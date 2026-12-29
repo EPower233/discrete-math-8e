@@ -2,6 +2,8 @@
 
 原版第 19 页 · [中文](../zh/dm-sup-test-5-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-5-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> The basis step follows since $\displaystyle \sum_{j=0}^0(j+1)=0+1=(0+1)(0+2)/2$. For the inductive step assume that
@@ -15,7 +17,7 @@ $\displaystyle \sum_{j=0}^k(j+1)=(k+1)(k+2)/2$. It follows that
 <a id="b2"></a>
 
 $$
-\begin{aligned}\sum_{j=0}^{k+1}(j+1)&=\sum_{j=0}^k(j+1)+[(k+1)+1]\\&=(k+1)(k+2)/2+[(k+1)+1]\\&=(k+1)(k+2)/2+(k+2)\\&=(k+2)[(k+1)/2+1]\\&=(k+2)(k+3)/2\\&=[(k+1)+1][(k+1)+2]/2.\end{aligned}
+\begin{aligned}\sum_{j=0}^{k+1}(j+1)&=\sum_{j=0}^k(j+1)+[(k+1)+1]\\&=\frac{(k+1)(k+2)}{2}+[(k+1)+1]\\&=\frac{(k+1)(k+2)}{2}+(k+2)\\&=(k+2)\left[\frac{k+1}{2}+1\right]\\&=\frac{(k+2)(k+3)}{2}\\&=\frac{[(k+1)+1][(k+1)+2]}{2}.\end{aligned}
 $$
 
 <a id="b3"></a>
@@ -36,7 +38,7 @@ This completes the proof by mathematical induction.
 
 <a id="b6"></a>
 
-<strong>4.</strong> We have <math><msub><mi>a</mi><mn>0</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><mn>2</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>1</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mi>a</mi><mn>0</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>2</mn><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">=</mo><mn>3</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>2</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mi>a</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>3</mn><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">=</mo><mn>8</mn><mo>,</mo></math> <math><msub><mi>a</mi><mn>3</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mi>a</mi><mn>2</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>8</mn><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">=</mo><mn>63</mn></math>, and <math><msub><mi>a</mi><mn>4</mn></msub><mo lspace=".1em" rspace=".1em">=</mo><msubsup><mi>a</mi><mn>3</mn><mn>2</mn></msubsup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn></math> <math><mo lspace=".1em" rspace=".1em">=</mo><msup><mn>63</mn><mn>2</mn></msup><mo lspace=".1em" rspace=".1em">−</mo><mn>1</mn><mo lspace=".1em" rspace=".1em">=</mo><mn>3968</mn></math>.
+<strong>4.</strong> We have $a_{0}=2,$ $a_{1}=a_{0}^{2}-1$ $=2^{2}-1=3,$ $a_{2}=a_{1}^{2}-1$ $=3^{2}-1=8,$ $a_{3}=a_{2}^{2}-1$ $=8^{2}-1=63$, and $a_{4}=a_{3}^{2}-1$ $={63}^{2}-1=3968$.
 
 [原题](dm-sup-test-5-1-q.md#b3)
 

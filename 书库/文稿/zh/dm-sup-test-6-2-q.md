@@ -2,6 +2,8 @@
 
 原版第 24 页 · [English](../en/dm-sup-test-6-2-q.md) · [目录](../目录.md)
 
+[教材](dm-6-intro.md#b0) · [整卷答案](dm-sup-test-6-2-a.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 一个班至少要有多少名学生，才能保证其中至少五名学生出生在一周中的同一天？

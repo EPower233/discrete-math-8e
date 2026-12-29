@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Crect%20width=%2224%22%20height=%2224%22%20rx=%225%22%20fill=%22%233451b2%22/%3E%3Cpath%20d=%22M4%205Q9%204%2012%207Q15%204%2020%205V18Q16%2017%2012%2020Q8%2017%204%2018Z%22%20fill=%22white%22/%3E%3C/svg%3E">
+<title>6.6 生成排列与组合 · 离散数学及其应用（第 8 版）</title>
+<link rel="alternate" hreflang="en" href="../en/dm-sup-6-6.html">
+<link rel="stylesheet" href="../static.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="bar">
+<a class="brand" href="../index.html#dm-sup-6-6"><span class="book" aria-hidden="true"></span>离散数学<span class="edition">第 8 版</span></a>
+<nav aria-label="阅读">
+<a href="../index.html#dm-sup-6-6">全书目录</a>
+
+<a class="switch" lang="en" href="../en/dm-sup-6-6.html">English</a>
+</nav>
+</div></header>
+<div class="layout">
+<nav class="rail" aria-label="本章目录"><h2>第 6 章 · 计数</h2><a href="dm-sup-6-1.html">6.1 计数基础</a>
+<a href="dm-sup-6-2.html">6.2 鸽巢原理</a>
+<a href="dm-sup-6-3.html">6.3 排列与组合</a>
+<a href="dm-sup-6-4.html">6.4 二项式系数</a>
+<a href="dm-sup-6-5.html">6.5 广义排列与组合</a>
+<a href="dm-sup-6-6.html" aria-current="page">6.6 生成排列与组合</a>
+<a href="dm-sup-6-supp.html">第 6 章补充练习</a></nav>
+
+<main id="main">
+<article>
+<a class="interactive" href="../../../index.html#read/dm-sup-6-6">← 返回交互阅读版</a>
+<div class="meta">第 6 章 · 计数 · 原版第 20–21 页</div>
+<h1>6.6 生成排列与组合</h1>
+
+<div id="flow"><div class="row k-exercise" id="b0" data-a="ex-6-6-2"><div class="cell"><strong>2.</strong> 156423, 165432, 231456, 231465, 234561, 314562, 432561, 435612, 541236, 543216, 654312, 654321</div><a class="pair" href="../en/dm-sup-6-6.html#b0" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b33">原题 →</a></nav></div>
+<div class="row k-exercise" id="b1" data-a="ex-6-6-4"><div class="cell"><strong>4.</strong> 表中共有 <span class="math">3<sup>3</sup> · 2<sup>2</sup> = 108</span> 项。按字典序列出如下：000aa, 000ab, 000ba, 000bb, 001aa, 001ab, 001ba, 001bb, 002aa, 002ab, 002ba, 002bb, 010aa, 010ab, 010ba, 010bb, 011aa, 011ab, 011ba, 011bb, 012aa, 012ab, 012ba, 012bb, 020aa, 020ab, 020ba, 020bb, 021aa, 021ab, 021ba, 021bb, 022aa, 022ab, 022ba, 022bb, 100aa, 100ab, 100ba, 100bb, 101aa, 101ab, 101ba, 101bb, 102aa, 102ab, 102ba, 102bb, 110aa, 110ab, 110ba, 110bb, 111aa, 111ab, 111ba, 111bb, 112aa, 112ab, 112ba, 112bb, 120aa, 120ab, 120ba, 120bb, 121aa, 121ab, 121ba, 121bb, 122aa, 122ab, 122ba, 122bb, 200aa, 200ab, 200ba, 200bb, 201aa, 201ab, 201ba, 201bb, 202aa, 202ab, 202ba, 202bb, 210aa, 210ab, 210ba, 210bb, 211aa, 211ab, 211ba, 211bb, 212aa, 212ab, 212ba, 212bb, 220aa, 220ab, 220ba, 220bb, 221aa, 221ab, 221ba, 221bb, 222aa, 222ab, 222ba, 222bb。</div><a class="pair" href="../en/dm-sup-6-6.html#b1" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b35">原题 →</a></nav></div>
+<div class="row k-exercise" id="b2" data-a="ex-6-6-6"><div class="cell"><strong>6.</strong> 可以利用算法 1 或例 2 解答这些小题。下面详细说明 (a) 小题，其余各题类似。本题最后四个小题中，只需交换最后两个元素就得到下一个排列。</div><a class="pair" href="../en/dm-sup-6-6.html#b2" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b43">原题 →</a></nav></div>
+<div class="row k-li" id="b3"><div class="cell"><strong>a)</strong> 满足 <span class="math">a<sub>j</sub> &lt; a<sub>j+1</sub></span> 的最后一对整数 <span class="math">a<sub>j</sub></span> 和 <span class="math">a<sub>j+1</sub></span> 是 <span class="math">a<sub>2</sub> = 3</span> 和 <span class="math">a<sub>3</sub> = 4</span>。位于 3 右边且大于 3 的最小整数是 4。因此将 4 放在第二个位置。然后按序将整数 2 和 3 放在最后两个位置，得到排列 1423。</div><a class="pair" href="../en/dm-sup-6-6.html#b3" lang="en">English</a></div>
+<div class="row k-li" id="b4"><div class="cell"><strong>b)</strong> 51234 <strong>c)</strong> 13254 <strong>d)</strong> 612354 <strong>e)</strong> 1623574 <strong>f)</strong> 23587461</div><a class="pair" href="../en/dm-sup-6-6.html#b4" lang="en">English</a></div>
+<div class="row k-exercise" id="b5" data-a="ex-6-6-8"><div class="cell"><strong>8.</strong> 第一个子集对应于比特串 0000，即空集。下一个子集对应于比特串 0001，即集合 <span class="math">{4}</span>。下一个比特串是 0010，对应于集合 <span class="math">{3}</span>，然后是 0011，对应于集合 <span class="math">{3, 4}</span>。照此继续，得到其余集合：<span class="math">{2}, {2, 4}</span>，<span class="math">{2, 3}, {2, 3, 4}, {1}, {1, 4}, {1, 3}, {1, 3, 4}, {1, 2}, {1, 2, 4}, {1, 2, 3}, {1, 2, 3, 4}</span>。</div><a class="pair" href="../en/dm-sup-6-6.html#b5" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b51">原题 →</a></nav></div>
+<div class="row k-exercise" id="b6" data-a="ex-6-6-10"><div class="cell"><strong>10.</strong> 新旧排列在第 1 到第 <span class="math">j − 1</span> 个位置上完全相同，而第 <span class="math">j</span> 个位置上新排列为 <span class="math">a<sub>k</sub></span>，旧排列为 <span class="math">a<sub>j</sub></span>，且 <span class="math">a<sub>k</sub> &gt; a<sub>j</sub></span>，因此按字典序，新排列排在旧排列之后。此外，新排列是第 1 到第 <span class="math">j</span> 个位置依次为 <span class="math">a<sub>1</sub>, a<sub>2</sub></span>，<span class="math">. . . , a<sub>j−1</sub>, a<sub>k</sub></span> 的所有排列中按字典序排在最前面的一个，旧排列则是这些位置依次为 <span class="math">a<sub>1</sub>, a<sub>2</sub>, . . . , a<sub>j−1</sub>, a<sub>j</sub></span> 的所有排列中排在最后面的一个。由于所选的 <span class="math">a<sub>k</sub></span> 是 <span class="math">a<sub>j+1</sub>, a<sub>j+2</sub>, . . . , a<sub>n</sub></span> 中大于 <span class="math">a<sub>j</sub></span> 的最小的数，所以两个排列之间不可能还有其他排列。</div><a class="pair" href="../en/dm-sup-6-6.html#b6" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b53">原题 →</a></nav></div>
+<div class="row k-exercise" id="b7" data-a="ex-6-6-12"><div class="cell"><strong>12.</strong> 一种算法是将算法 3 与算法 1 结合起来。先利用算法 3 生成含 <span class="math">n</span> 个元素的集合的全部 <span class="math">r</span> 组合。在每一步中，每找到一个 <span class="math">r</span> 组合，就取 <span class="math">n = r</span>，利用算法 1（待排列的集合不同于 <span class="math">{1, 2, . . . , n})</span>，生成这个组合中各元素的所有排列。例子见练习 13 的解答。</div><a class="pair" href="../en/dm-sup-6-6.html#b7" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b55">原题 →</a></nav></div>
+<div class="row k-exercise" id="b8" data-a="ex-6-6-14"><div class="cell"><strong>14. a)</strong> 算得 <span class="math">a<sub>1</sub> = 1, a<sub>2</sub> = 1, a<sub>3</sub> = 2, a<sub>4</sub> = 2</span> 和 <span class="math">a<sub>5</sub> = 3</span>。因此所求的数为 <span class="math">1 · 1! + 1 · 2! + 2 · 3! +</span> <span class="math">2 · 4! + 3 · 5! = 1 + 2 + 12 + 48 + 360 = 423</span>。</div><a class="pair" href="../en/dm-sup-6-6.html#b8" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b60">原题 →</a></nav></div>
+<div class="row k-li" id="b9"><div class="cell"><strong>b)</strong> 每个系数都满足 <span class="math">a<sub>k</sub> = 0</span>，所以所求的数为 0。</div><a class="pair" href="../en/dm-sup-6-6.html#b9" lang="en">English</a></div>
+<div class="row k-li" id="b10"><div class="cell"><strong>c)</strong> 算得 <span class="math">a<sub>1</sub> = 1, a<sub>2</sub> = 2, a<sub>3</sub> = 3, a<sub>4</sub> = 4</span> 和 <span class="math">a<sub>5</sub> = 5</span>。因此所求的数为 <span class="math">1 · 1! + 2 · 2! + 3 · 3! +</span> <span class="math">4 · 4! + 5 · 5! = 1 + 4 + 18 + 96 + 600 = 719 = 6! − 1</span>。由于这是最后一个排列，结果正如所料。</div><a class="pair" href="../en/dm-sup-6-6.html#b10" lang="en">English</a></div>
+<div class="row k-exercise" id="b11" data-a="ex-6-6-16"><div class="cell"><strong>16. a)</strong> 算得 3 的康托展开式为 <span class="math">1 · 1! + 1 · 2!</span>。因此可知 <span class="math">a<sub>4</sub> = 0, a<sub>3</sub> = 0, a<sub>2</sub> = 1</span>，且 <span class="math">a<sub>1</sub> = 1</span>。按照练习 15 的解答所给的算法，将 5 放在位置 <span class="math">5 − 0 = 5</span>，将 4 放在位置 <span class="math">4 − 0 = 4</span>，将 3 放在位置 <span class="math">3 − 1 = 2</span>，再将 2 放在从右边数跳过 1 个空位后所到的空位，即位置 1。因此答案为 23145。</div><a class="pair" href="../en/dm-sup-6-6.html#b11" lang="en">English</a><nav class="related"><a href="dm-6-6.html#b65">原题 →</a></nav></div>
+<div class="row k-li" id="b12"><div class="cell"><strong>b)</strong> 算得 <span class="math">89 = 1 · 1! + 2 · 2! + 2 · 3! + 3 · 4!</span>。因此依次插入 5、4、3 和 2，插入时从右向左分别跳过 3、2、2 和 1 个空位，得到 35421。</div><a class="pair" href="../en/dm-sup-6-6.html#b12" lang="en">English</a></div>
+<div class="row k-li" id="b13"><div class="cell"><strong>c)</strong> 算得 <span class="math">111 = 1 · 1! + 1 · 2! + 2 · 3! + 4 · 4!</span>。因此依次插入 5、4、3 和 2，插入时从右向左分别跳过 4、2、1 和 1 个空位，得到 52431。</div><a class="pair" href="../en/dm-sup-6-6.html#b13" lang="en">English</a></div></div>
+</article>
+<nav class="pager" aria-label="相邻章节"><a href="dm-sup-6-5.html" rel="prev"><small>← 上一节</small>6.5 广义排列与组合</a><a href="dm-sup-6-supp.html" rel="next"><small>下一节 →</small>第 6 章补充练习</a></nav>
+<footer><a href="../index.html#dm-sup-6-6">全书目录</a><a href="#top">回到页首 ↑</a></footer>
+</main></div></body></html>

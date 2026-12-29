@@ -2,6 +2,8 @@
 
 原版第 5 页 · [English](../en/dm-sup-test-1-2-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-1-2-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> 假设 p 为假，q 为真，r 为假。则 (p → q) → r 为假，因为它的前件 p → q 为真，而后件 r 为假。另一方面，此时 p → (q → r) 为真，因为它的前件 p 为假。因此 (p → q) → r 与 p → (q → r) 不等价。

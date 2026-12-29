@@ -68,7 +68,11 @@
 
 <a id="b14"></a>
 
-<strong>h)</strong> $\lceil 0+1+\frac12\rceil =\lceil \frac32\rceil =2$
+<strong>h)</strong>
+
+$$
+\lceil 0+1+\frac12\rceil =\lceil \frac32\rceil =2
+$$
 
 <a id="b15"></a>
 
@@ -162,7 +166,17 @@
 
 <a id="b35"></a>
 
-<strong>20. a)</strong> f(n) = n + 17 <strong>b)</strong> f(n) = ⌈n/2⌉
+<strong>20. a)</strong>
+
+$$
+f(n) = n + 17
+$$
+
+<strong>b)</strong>
+
+$$
+f(n) = \left\lceil \frac{n}{2}\right\rceil
+$$
 
 [原题](dm-2-3.md#b268)
 
@@ -172,7 +186,11 @@
 
 <a id="b37"></a>
 
-<strong>d)</strong> f(n) = 17
+<strong>d)</strong>
+
+$$
+f(n) = 17
+$$
 
 <a id="b38"></a>
 
@@ -352,7 +370,29 @@
 
 <a id="b72"></a>
 
-<strong>a)</strong> ⌈4/8⌉ = 1 <strong>b)</strong> ⌈10/8⌉ = 2 <strong>c)</strong> ⌈500/8⌉ = 63 <strong>d)</strong> ⌈3000/8⌉ = 375
+<strong>a)</strong>
+
+$$
+\left\lceil \frac{4}{8}\right\rceil = 1
+$$
+
+<strong>b)</strong>
+
+$$
+\left\lceil \frac{10}{8}\right\rceil = 2
+$$
+
+<strong>c)</strong>
+
+$$
+\left\lceil \frac{500}{8}\right\rceil = 63
+$$
+
+<strong>d)</strong>
+
+$$
+\left\lceil \frac{3000}{8}\right\rceil = 375
+$$
 
 <a id="b73"></a>
 

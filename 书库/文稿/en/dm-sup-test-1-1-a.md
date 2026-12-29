@@ -2,6 +2,8 @@
 
 原版第 3 页 · [中文](../zh/dm-sup-test-1-1-a.md) · [目录](../目录.md)
 
+[试卷](dm-sup-test-1-1-q.md#b0)
+
 <a id="b0"></a>
 
 <strong>1.</strong> When p and q are both false, so are (p ∨ q) and (p ∧ q). Hence (p ∨ q) → (p ∧ q) is true.

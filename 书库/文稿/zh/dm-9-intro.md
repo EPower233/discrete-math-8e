@@ -2,6 +2,8 @@
 
 原版第 623 页 · [English](../en/dm-9-intro.md) · [目录](../目录.md)
 
+[样卷 1](dm-sup-test-9-1-q.md#b0) · [样卷 2](dm-sup-test-9-2-q.md#b0) · [题库](dm-sup-bank-9-q.md#b0) · [教学建议](dm-sup-teaching-9.md#b0)
+
 参校 · 中文第 8 版 · 第 9 章　关系 · 第 531 页
 
 <a id="b0"></a>

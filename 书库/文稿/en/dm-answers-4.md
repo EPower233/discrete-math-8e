@@ -104,7 +104,11 @@
 
 <a id="b17"></a>
 
-<strong>33.</strong> −1, −26, −51, −76, 24, 49, 74, 99
+<strong>33.</strong>
+
+$$
+-1, -26, -51, -76, 24, 49, 74, 99
+$$
 
 [原题](dm-4-1.md#b209)
 
@@ -210,7 +214,11 @@
 
 <a id="b35"></a>
 
-<strong>11.</strong> (B7B)<sub>16</sub>
+<strong>11.</strong>
+
+$$
+(B7B)_{16}
+$$
 
 [原题](dm-4-2.md#b180)
 
@@ -294,13 +302,17 @@
 
 <a id="b48"></a>
 
-<strong>37.</strong> The base <em>b</em> representation of <em>n</em> has <em>k</em> digits iff <em>b</em><sup><em>k</em></sup><sup>−1</sup> ≤ <em>n &lt; b</em><sup><em>k</em></sup> iff <em>k</em> − 1 ≤ log<sub><em>b</em></sub> <em>n &lt; k</em> iff ⌊log<sub><em>b</em></sub> <em>n</em>⌋ + 1 = <em>k</em>.
+<strong>37.</strong> The base <em>b</em> representation of <em>n</em> has <em>k</em> digits iff $b^{k-1}\le n<b^k$ iff $k-1\le\log_b n<k$ iff ⌊log<sub><em>b</em></sub> <em>n</em>⌋ + 1 = <em>k</em>.
 
 [原题](dm-4-2.md#b238)
 
 <a id="b49"></a>
 
-<strong>39.</strong> 5(8<sup><em>n</em></sup> − 1)∕7
+<strong>39.</strong>
+
+$$
+\frac{5(8^{n} - 1)}{7}
+$$
 
 [原题](dm-4-2.md#b240)
 
@@ -342,7 +354,11 @@
 
 <a id="b56"></a>
 
-<strong>53.</strong> 4<em>n</em>
+<strong>53.</strong>
+
+$$
+4n
+$$
 
 [原题](dm-4-2.md#b264)
 
@@ -425,7 +441,11 @@ if a_{k} < b_{k} then print “a is less than b”
 
 <a id="b65"></a>
 
-<strong>63.</strong> <em>O</em>(log <em>n</em>)
+<strong>63.</strong>
+
+$$
+O(\log n)
+$$
 
 [原题](dm-4-2.md#b283)
 
@@ -447,13 +467,51 @@ if a_{k} < b_{k} then print “a is less than b”
 
 <a id="b69"></a>
 
-<strong>3.</strong> <strong>a)</strong> 2<sup>3</sup> ⋅ 11 <strong>b)</strong> 2 ⋅ 3<sup>2</sup> ⋅ 7 <strong>c)</strong> 3<sup>6</sup> <strong>d)</strong> 7 ⋅ 11 ⋅ 13 <strong>e)</strong> 11 ⋅ 101 <strong>f)</strong> 2 ⋅ 3<sup>3</sup>⋅ 5 ⋅ 7 ⋅ 13 ⋅ 37
+<strong>3.</strong> <strong>a)</strong>
+
+$$
+2^{3} \cdot 11
+$$
+
+<strong>b)</strong>
+
+$$
+2 \cdot 3^{2} \cdot 7
+$$
+
+<strong>c)</strong>
+
+$$
+3^{6}
+$$
+
+<strong>d)</strong>
+
+$$
+7 \cdot 11 \cdot 13
+$$
+
+<strong>e)</strong>
+
+$$
+11 \cdot 101
+$$
+
+<strong>f)</strong>
+
+$$
+2 \cdot 3^{3}\cdot 5 \cdot 7 \cdot 13 \cdot 37
+$$
 
 [原题](dm-4-3.md#b245)
 
 <a id="b70"></a>
 
-<strong>5.</strong> 2<sup>8</sup> ⋅ 3<sup>4</sup> ⋅ 5<sup>2</sup> ⋅ 7
+<strong>5.</strong>
+
+$$
+2^{8} \cdot 3^{4} \cdot 5^{2} \cdot 7
+$$
 
 [原题](dm-4-3.md#b259)
 
@@ -469,7 +527,7 @@ if a_{k} < b_{k} then print “a is less than b”
 procedure primetester(n : integer greater than 1)
 isprime := true
 d := 2
-while isprime and 
+while isprime and d\leq\sqrt{n}
   if n mod d = 0 then isprime := false
   else d := d + 1
 return isprime
@@ -519,7 +577,11 @@ return isprime
 
 <a id="b80"></a>
 
-<strong>23.</strong> 𝜙(<em>p</em><sup><em>k</em></sup>) = <em>p</em><sup><em>k</em></sup> − <em>p</em><sup><em>k</em></sup><sup>−1</sup>
+<strong>23.</strong>
+
+$$
+\phi (p^{k}) = p^{k} - p^{k-1}
+$$
 
 [原题](dm-4-3.md#b295)
 
@@ -577,13 +639,21 @@ Because the exponents involved in the calculation are <em>b</em> and <em>a</em> 
 
 <a id="b90"></a>
 
-<strong>41.</strong> (−3) ⋅ 26 + 1 ⋅ 91 = 13
+<strong>41.</strong>
+
+$$
+(-3) \cdot 26 + 1 \cdot 91 = 13
+$$
 
 [原题](dm-4-3.md#b355)
 
 <a id="b91"></a>
 
-<strong>43.</strong> 34 ⋅ 144 + (−55) ⋅ 89 = 1
+<strong>43.</strong>
+
+$$
+34 \cdot 144 + (-55) \cdot 89 = 1
+$$
 
 [原题](dm-4-3.md#b357)
 
@@ -659,7 +729,11 @@ while y ≠ 0
 
 <a id="b101"></a>
 
-<strong>1.</strong> 15 ⋅ 7 = 105 ≡ 1 (mod 26)
+<strong>1.</strong>
+
+$$
+15 \cdot 7 = 105 \equiv 1 (\mathrm{mod}\,26)
+$$
 
 [原题](dm-4-4.md#b147)
 
@@ -747,7 +821,7 @@ for k := 1 to n
   m := m ⋅ m_{k}
 for k := 1 to n
   M_{k} := m∕m_{k}
-  y_{k} : mod m_{k}
+  y_{k} :=M^{-1}_{k} mod m_{k}
 x := 0
 for k := 1 to n
   x := x + a_{k}M_{k}y_{k}
@@ -771,7 +845,11 @@ return x {the smallest solution to the system
 
 <a id="b117"></a>
 
-<strong>31.</strong> <em>x</em> ≡ 1 (mod 6)
+<strong>31.</strong>
+
+$$
+x \equiv 1 (\mathrm{mod}\,6)
+$$
 
 [原题](dm-4-4.md#b199)
 
@@ -783,7 +861,11 @@ return x {the smallest solution to the system
 
 <a id="b119"></a>
 
-<strong>35.</strong> <em>a</em><sup><em>p</em></sup><sup>−2</sup> ⋅<em>a</em> = <em>a</em>⋅<em>a</em><sup><em>p</em></sup><sup>−2</sup> = <em>a</em><sup><em>p</em></sup><sup>−1</sup> ≡ 1 (mod <em>p</em>)
+<strong>35.</strong>
+
+$$
+a^{p-2} \cdot a = a\cdot a^{p-2} = a^{p-1} \equiv 1 (\mathrm{mod}\,p)
+$$
 
 [原题](dm-4-4.md#b203)
 
@@ -843,7 +925,11 @@ return x {the smallest solution to the system
 
 <a id="b129"></a>
 
-<strong>55.</strong> log<sub>2</sub> 5 = 16, log<sub>2</sub> 6 = 14
+<strong>55.</strong>
+
+$$
+\log _{2} 5 = 16, \log _{2} 6 = 14
+$$
 
 [原题](dm-4-4.md#b238)
 
@@ -901,7 +987,11 @@ return x {the smallest solution to the system
 
 <a id="b139"></a>
 
-<strong>5.</strong> 1, 5, 4, 1, 5, 4, 1, 5, 4, …
+<strong>5.</strong>
+
+$$
+1, 5, 4, 1, 5, 4, 1, 5, 4, \ldots
+$$
 
 [原题](dm-4-5.md#b92)
 
@@ -919,7 +1009,11 @@ return x {the smallest solution to the system
 
 <a id="b142"></a>
 
-<strong>11.</strong> 2, 1, 1, 1, …
+<strong>11.</strong>
+
+$$
+2, 1, 1, 1, \ldots
+$$
 
 [原题](dm-4-5.md#b100)
 
@@ -1031,7 +1125,11 @@ return x {the smallest solution to the system
 
 <a id="b161"></a>
 
-<strong>11.</strong> <em>p</em> = 7<em>c</em> + 13 <strong>mod</strong> 26
+<strong>11.</strong>
+
+$$
+p = 7c + 13 \bmod  26
+$$
 
 [原题](dm-4-6.md#b180)
 
@@ -1103,7 +1201,7 @@ return x {the smallest solution to the system
 
 <a id="b173"></a>
 
-<strong>35.</strong> Working modulo <img src="../../assets/dm/p1019-in01.svg" alt="n2, E(m1 + m2) = gm1+m2 (r1r2)n" width="242" style="width: 14.2639em; height: auto; vertical-align: -0.558em; --legible: 10.127em; max-width: 100%;"> = <img src="../../assets/dm/p1019-in02.svg" alt="(gm1 rn1)(gm2 rn2) = E(m1) ⋅ E(m2)" width="217" style="width: 12.773em; height: auto; vertical-align: -0.691em; max-width: 100%;">.
+<strong>35.</strong> Working modulo $n^2$, $E(m_1+m_2)=g^{m_1+m_2}(r_1r_2)^n=(g^{m_1}r_1^n)(g^{m_2}r_2^n)=E(m_1)\cdot E(m_2)$.
 
 [原题](dm-4-6.md#b216)
 
@@ -1119,7 +1217,11 @@ return x {the smallest solution to the system
 
 <a id="b176"></a>
 
-<strong>3.</strong> 5, 22, −12, −29
+<strong>3.</strong>
+
+$$
+5, 22, -12, -29
+$$
 
 [原题](dm-4-review.md#b93)
 
@@ -1223,7 +1325,11 @@ return x {the smallest solution to the system
 
 <a id="b193"></a>
 
-<strong>37.</strong> <em>x</em> ≡ 28 (mod 30)
+<strong>37.</strong>
+
+$$
+x \equiv 28\quad (\mathrm{mod}\,30)
+$$
 
 [原题](dm-4-review.md#b134)
 

@@ -110,11 +110,15 @@
 
 <a id="b25"></a>
 
-$p(F\mid E)=\dfrac{p(E\mid F)p(F)}{p(E\mid F)p(F)+p(E\mid\overline F)p(\overline F)}$<em>.</em>
+$$
+p(F\mid E)=\dfrac{p(E\mid F)p(F)}{p(E\mid F)p(F)+p(E\mid\overline F)p(\overline F)}.
+$$
 
 <a id="b26"></a>
 
-$E(X)=\sum_{r\in X(S)}p(X=r)r$.
+$$
+E(X)=\sum_{r\in X(S)}p(X=r)r.
+$$
 
 <a id="b27"></a>
 
@@ -502,7 +506,9 @@ $E(X)=\sum_{r\in X(S)}p(X=r)r$.
 
 <a id="b115"></a>
 
-<em>p</em>(<em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∩ ⋯ ∩ <em>E</em><sub><em>n</em></sub>) = <em>p</em>(<em>E</em><sub>1</sub>)<em>p</em>(<em>E</em><sub>2</sub> ∣ <em>E</em><sub>1</sub>)<em>p</em>(<em>E</em><sub>3</sub> ∣ <em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub>) ⋯ <em>p</em>(<em>E</em><sub><em>n</em></sub> ∣ <em>E</em><sub>1</sub> ∩ <em>E</em><sub>2</sub> ∩ ⋯ ∩ <em>E</em><sub><em>n</em></sub><sub>−1</sub>)<em>.</em>
+$$
+p(E_{1} \cap E_{2} \cap \cdots \cap E_{n}) = p(E_{1})p(E_{2} \mid E_{1})p(E_{3} \mid E_{1} \cap E_{2}) \cdots p(E_{n} \mid E_{1} \cap E_{2} \cap \cdots \cap E_{n-1}).
+$$
 
 <a id="b116"></a>
 
@@ -710,7 +716,9 @@ $E(X)=\sum_{r\in X(S)}p(X=r)r$.
 
 <a id="b158"></a>
 
-(<em>p</em> ∨ <em>q</em>) ∧ (<em>p</em> ∨ ¬<em>q</em>) ∧ (¬<em>p</em> ∨ <em>r</em>) ∧ (¬<em>p</em> ∨ ¬<em>r</em>)
+$$
+(p \lor q) \land (p \lor \neg q) \land (\neg p \lor r) \land (\neg p \lor \neg r)
+$$
 
 <a id="b159"></a>
 
@@ -730,7 +738,7 @@ $E(X)=\sum_{r\in X(S)}p(X=r)r$.
 
 <a id="b163"></a>
 
-<strong>d)</strong> 利用 (c) 的结果证明，对于每个用合取范式表示的复合命题，都存在一种给变量指派真值的方法，使至少 3/4 的子句为真。
+<strong>d)</strong> 利用 (c) 的结果证明，对于每个用合取范式表示的复合命题，都存在一种给变量指派真值的方法，使至少 $3/4$ 的子句为真。
 
 <a id="b164"></a>
 

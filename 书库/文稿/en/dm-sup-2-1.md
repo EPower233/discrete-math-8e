@@ -22,7 +22,11 @@
 
 <a id="b4"></a>
 
-<strong>4. a)</strong> a
+<strong>4. a)</strong>
+
+$$
+a
+$$
 
 [原题](dm-2-1.md#b173)
 
@@ -218,19 +222,35 @@
 
 <a id="b45"></a>
 
-<strong>a)</strong> {(a, x, 0), (a, x, 1), (a, y, 0), (a, y, 1), (b, x, 0), (b, x, 1), (b, y, 0), (b, y, 1), (c, x, 0), (c, x, 1), (c, y, 0), (c, y, 1)}
+<strong>a)</strong>
+
+$$
+\{ (a, x, 0), (a, x, 1), (a, y, 0), (a, y, 1), (b, x, 0), (b, x, 1), (b, y, 0), (b, y, 1), (c, x, 0), (c, x, 1), (c, y, 0), (c, y, 1)\}
+$$
 
 <a id="b46"></a>
 
-<strong>b)</strong> {(0, x, a), (0, x, b), (0, x, c), (0, y, a), (0, y, b), (0, y, c), (1, x, a), (1, x, b), (1, x, c), (1, y, a), (1, y, b), (1, y, c)}
+<strong>b)</strong>
+
+$$
+\{ (0, x, a), (0, x, b), (0, x, c), (0, y, a), (0, y, b), (0, y, c), (1, x, a), (1, x, b), (1, x, c), (1, y, a), (1, y, b), (1, y, c)\}
+$$
 
 <a id="b47"></a>
 
-<strong>c)</strong> {(0, a, x), (0, a, y), (0, b, x), (0, b, y), (0, c, x), (0, c, y), (1, a, x), (1, a, y), (1, b, x), (1, b, y), (1, c, x), (1, c, y)}
+<strong>c)</strong>
+
+$$
+\{ (0, a, x), (0, a, y), (0, b, x), (0, b, y), (0, c, x), (0, c, y), (1, a, x), (1, a, y), (1, b, x), (1, b, y), (1, c, x), (1, c, y)\}
+$$
 
 <a id="b48"></a>
 
-<strong>d)</strong> {(x, x, x), (x, x, y), (x, y, x), (x, y, y), (y, x, x), (y, x, y), (y, y, x), (y, y, y)}
+<strong>d)</strong>
+
+$$
+\{ (x, x, x), (x, x, y), (x, y, x), (x, y, y), (y, x, x), (y, x, y), (y, y, x), (y, y, y)\}
+$$
 
 <a id="b49"></a>
 
@@ -240,7 +260,17 @@
 
 <a id="b50"></a>
 
-<strong>a)</strong> {(a, a, a)} <strong>b)</strong> {(0, 0, 0), (0, 0, a), (0, a, 0), (0, a, a), (a, 0, 0), (a, 0, a), (a, a, 0), (a, a, a)}
+<strong>a)</strong>
+
+$$
+\{ (a, a, a)\}
+$$
+
+<strong>b)</strong>
+
+$$
+\{ (0, 0, 0), (0, 0, a), (0, a, 0), (0, a, a), (a, 0, 0), (a, 0, a), (a, a, 0), (a, a, a)\}
+$$
 
 <a id="b51"></a>
 
