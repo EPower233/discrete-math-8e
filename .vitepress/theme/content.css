@@ -1,0 +1,259 @@
+/* The reader supplies the page, type scale, bilingual rows, plates, tables and
+   math. The selectors below describe only structures in the manuscripts. */
+.book-row:has(> .book-ref-target) { position: relative }
+.book-row .book-ref-target {
+  display: block;
+  position: absolute;
+  inset-block-start: 0;
+  height: 0;
+  scroll-margin-top: calc(var(--vp-nav-height, 64px) + 1.5rem);
+}
+.book-row[data-kind="merged"] { margin: 0; min-height: 0; padding: 0 }
+.book-row[data-kind="merged"]:target { height: auto }
+.book-row:not(:target) .book-merged,
+html[data-book-language="en"] .book-row .book-local-zh,
+html:not([data-book-language="en"]) .book-row .book-local-en { display: none }
+html[data-book-language="bi"] .book-row .diagram-note .book-local-en,
+html:not([data-book-language]) .book-print .book-row .diagram-note .book-local-en { display: block }
+.book-row :is(.book-local-zh,.book-local-en,.book-original) { min-width: 0 }
+.vp-doc .book-row :is(.book-source,.book-variant) { margin-block: .25em }
+.vp-doc .book-row .book-editorial details:not([open]) { display: inline-block; margin-inline-end: 1.2em }
+.book-row :is(.book-steps,.book-figure-data,.book-source,.book-variant) > summary {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  font-size: .88em;
+  cursor: pointer;
+  color: var(--vp-c-text-2);
+}
+.book-row :is(.book-steps,.book-figure-data,.book-source,.book-variant) > summary:hover { color: var(--vp-c-brand-1) }
+.book-row :is(.book-source,.book-variant) :is(p,li),
+.book-row :is(.book-footnote,.book-note,.book-aside) p,
+.book-row .book-verbatim {
+  font-size: .91em;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+.book-row .book-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25em 1.15em;
+  margin: .25em 0 .72em;
+  font-size: .88em;
+  line-height: 1.65;
+}
+.book-row .book-links a { overflow-wrap: anywhere; text-decoration-thickness: 1px }
+.book-row .book-merged { font-size: .88em }
+.book-row .book-footnote,
+.book-row .book-note,
+.book-row .book-aside { margin: .9em 0; padding-inline-start: 1em; border-inline-start: 2px solid var(--vp-c-divider) }
+.book-row .book-note strong { color: var(--vp-c-text-1) }
+.book-row .gap { color: var(--vp-c-warning-1); white-space: nowrap }
+.book-row .book-source strong { font-variant-numeric: tabular-nums }
+.vp-doc .book-row .book-list {
+  list-style: none;
+  margin: .55em 0;
+  padding-inline-start: 1.4em;
+}
+.vp-doc .book-row .book-list > li { margin: 0; line-height: inherit }
+.book-row :is(.book-theorem,.book-definition,.book-example,.book-exercise) { break-after: avoid }
+.book-row :is(.book-theorem,.book-definition,.book-example,.book-exercise) > strong:first-child { margin-inline-end: .25em }
+.book-row .book-biblio { overflow-wrap: anywhere }
+.book-row .book-figure picture { display: block; max-width: 100% }
+.vp-doc .book-row .book-figure :is(picture,.book-local-zh,.book-local-en) img[data-plate] { margin: 0 auto }
+.book-row :is(.book-steps,.book-figure-data) { margin: .55em 0 1.2em }
+.book-row .book-steps > div { display: grid; gap: 1em; grid-template-columns: repeat(auto-fit,minmax(min(100%,17em),1fr)) }
+.book-row .book-steps figure { min-width: 0; margin: 0 }
+.book-row .book-steps img { width: 100%; height: auto }
+.book-row figure .diagram-note { margin-bottom: 0 }
+.book-row:has(+ [data-kind="caption"]) .book-figure { margin-bottom: .35em }
+.book-row[data-kind="caption"] + .book-row .book-figure { margin-top: .35em }
+
+.book-row .book-code {
+  padding: .85em 1em;
+  margin: 1.35em 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior-inline: contain;
+  tab-size: 4;
+  font: .92em/1.65 var(--vp-font-family-mono, monospace);
+  background: var(--vp-code-block-bg, var(--vp-c-bg-soft));
+  color: var(--vp-c-text-1);
+  border-radius: 6px;
+}
+.vp-doc .book-row .book-code > code {
+  display: block;
+  font: inherit;
+  width: max-content;
+  min-width: 100%;
+  padding: 0;
+  color: inherit;
+  white-space: pre;
+  background: none;
+  letter-spacing: 0;
+}
+.book-row .book-code :is(.comment,.ln) { color: var(--vp-c-text-2) }
+.book-row .book-code .ln { display: inline-block; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums }
+.book-row .overline { text-decoration: overline }
+.book-row .book-math-block, .book-row .eq-item {
+  container-type: inline-size;
+  min-width: 0;
+  max-width: 100%;
+}
+.book-row .book-math-block { text-align: center; margin: 1em 0 }
+.book-row .eq-item {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .28em .55em;
+}
+.book-row .eq-item > * { max-width: 100%; min-width: 0 }
+.book-row .eq-item > .katex-display { margin: 0; flex: 1 1 auto }
+.book-row .eq-item > .eq-label { flex: 0 0 auto }
+.book-row .eq-why { text-align: start; line-height: 1.55; font-size: .96em }
+.book-row .book-inference > br { display: none }
+.book-row .book-inference > .katex-display { margin-block: .2em }
+.book-row .book-inference > .katex-display:last-child { border-top: 1px solid currentColor; padding-top: .35em }
+.book-row .book-inference { width: min(100%, 20em); margin-inline: auto }
+.book-row .instruction.level-1 { padding-inline-start: 1.6em }
+.book-row .instruction.level-2 { padding-inline-start: 3.2em }
+
+/* Color keys live in the data cells, also in the dynamic-programming and
+   Karnaugh tables. Keep every diagram local to its own scroll area. */
+.book-row :is(.book-table,.clrs-trace) {
+  --page: var(--vp-c-bg, white);
+  --green: var(--vp-c-green-1, #23774b);
+  --green2: var(--vp-c-green-2, #3d9263);
+  --accent: var(--vp-c-brand-1, #2856ac);
+  --warn: var(--vp-c-warning-1, #b56719);
+  --dim: var(--vp-c-text-2, #626262);
+  --diagram-tan: color-mix(in srgb, #dbb479 32%, var(--page));
+  --diagram-sky: color-mix(in srgb, #299ee2 34%, var(--page));
+  --diagram-sun: color-mix(in srgb, #f7d548 48%, var(--page));
+  --diagram-rose: color-mix(in srgb, #e7806b 44%, var(--page));
+}
+.vp-doc .book-row :is(.book-table,.clrs-trace) :is(td,th).tan { background: var(--diagram-tan) }
+.vp-doc .book-row :is(.book-table,.clrs-trace) :is(td,th):is(.sky,.blue) { background: var(--diagram-sky) }
+.vp-doc .book-row :is(.book-table,.clrs-trace) :is(td,th):is(.sun,.yellow) { background: var(--diagram-sun) }
+.book-row .book-table :is(.changed-weight,.match-weight) { font-weight: 700; color: var(--vp-c-brand-1) }
+.book-row .book-table .equal-weight { text-decoration: underline; text-underline-offset: .15em }
+.book-row .clrs-trace, .book-row .clrs-trace .cfpair {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25em 1.5em;
+  min-width: 0;
+  max-width: 100%;
+}
+.book-row .clrs-trace .cfp {
+  overflow: auto;
+  max-width: 100%;
+  min-width: 0;
+  padding: .35em;
+  scrollbar-width: thin;
+  overscroll-behavior-inline: contain;
+}
+.vp-doc .book-row .clrs-trace .cfp > img { margin: 0 auto }
+.book-row .clrs-trace .cflabel { margin-top: .45em; font-style: italic; text-align: center }
+.vp-doc .book-row .clrs-trace table {
+  display: table;
+  width: max-content;
+  max-width: none;
+  margin: .35em auto;
+  overflow: visible;
+  border-collapse: collapse;
+  font: .91em/1.35 var(--vp-font-family-base, sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+.vp-doc .book-row .clrs-trace :is(tr,td,th) { background: transparent; color: inherit; border: 0 }
+.vp-doc .book-row .clrs-trace :is(th,td) {
+  min-width: 1.64em;
+  height: 1.75em;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  font: inherit;
+  padding: .12em .32em;
+}
+.vp-doc .book-row .clrs-trace :is(td:not(.blank,.section), th:is(.tan,.sky,.sun)) {
+  border: 1px solid color-mix(in srgb,currentColor 75%,transparent);
+}
+.vp-doc .book-row .clrs-trace :is(.index th, th[scope="row"]) { padding-inline: .28em }
+.vp-doc .book-row .clrs-trace td.section { height: .76em }
+.vp-doc .book-row .clrs-trace :is(td,th).boundary { border-inline-end: 2px solid currentColor }
+.vp-doc .book-row .clrs-trace .cfpad td:not(.blank) { min-width: 1.92em }
+.vp-doc .book-row .clrs-trace td.pointer { position: relative; vertical-align: top; height: 2.9em }
+.book-row .clrs-trace .pointer span {
+  position: absolute;
+  top: 1.6em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: .9em;
+}
+.book-row .clrs-trace .pointer.last span { right: 0; left: auto; transform: none }
+.book-row .clrs-trace .disc { display: inline-grid; width: 1.45em; height: 1.45em; place-items: center; border: 1px solid; border-radius: 50% }
+.book-row .clrs-trace .arrow { padding-right: .23em }
+.vp-doc .book-row .clrs-trace .stacks td:not(.slot) { border-inline: 1px solid }
+.vp-doc .book-row .clrs-trace .stacks td.u { border-bottom: 1px solid }
+.vp-doc .book-row .clrs-trace .capacity td.blocked {
+  background: repeating-linear-gradient(135deg,transparent 0 4px,var(--vp-c-divider) 4px 6px);
+}
+.vp-doc .book-row .clrs-trace .matrix td { border: 0 }
+.vp-doc .book-row .clrs-trace .matrix .mfirst { border-left: 1px solid }
+.vp-doc .book-row .clrs-trace .matrix .mlast { border-right: 1px solid }
+.vp-doc .book-row .clrs-trace .decomp .side { border-right: 1px solid }
+.vp-doc .book-row .clrs-trace .decomp .under { border-bottom: 1px solid }
+.book-row .clrs-trace .cfswap, .book-row .clrs-trace .curve { font-size: 1.5em }
+.vp-doc .book-row .clrs-trace tr.links td { height: 1.1em; line-height: 1; padding-block: 0 }
+.book-row .clrs-trace td.link::before { content: "│" }
+.book-row .clrs-trace td.zap::before { content: "×" }
+.book-row .clrs-trace td.brace { box-shadow: inset 0 1px currentColor; border-radius: .45em }
+.book-row .clrs-trace td.shift { text-align: end }
+.book-row .clrs-trace .reduction .unit { border: 2px solid currentColor }
+
+/* These five triangular tables carry the source grid coordinates directly.
+   Each cell spans two tracks. Two inset diamonds draw the rule and fill. */
+.vp-doc .book-row .clrs-trace table.diamonds {
+  --half: calc(var(--unit) * .78);
+  display: grid;
+  grid-template-columns: repeat(var(--n), var(--half));
+  grid-auto-rows: 1.5em;
+  font-size: .85em;
+}
+.vp-doc .book-row .clrs-trace .diamonds :is(thead,tbody,tr) { display: contents }
+.vp-doc .book-row .clrs-trace .diamonds :is(th,td) {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  grid-column: var(--x) / span 2;
+  grid-row: var(--y) / span 2;
+  height: auto;
+  line-height: 3em;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.vp-doc .book-row .clrs-trace .diamonds td.sky { --fill: var(--diagram-sky); background: none }
+.vp-doc .book-row .clrs-trace .diamonds td.sun { --fill: var(--diagram-sun); background: none }
+.vp-doc .book-row .clrs-trace .diamonds td.salmon { --fill: var(--diagram-rose) }
+.book-row .clrs-trace .diamonds td::before,
+.book-row .clrs-trace .diamonds td::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  clip-path: polygon(0 50%,50% 0,100% 50%,50% 100%);
+  background: currentColor;
+}
+.book-row .clrs-trace .diamonds td::after { inset: 1px 1.75px; background: var(--fill, var(--page)) }
+@media print {
+  .book-row .book-code, .book-row .clrs-trace .cfp { overflow: visible }
+  .vp-doc .book-row .book-code > code { white-space: pre-wrap; width: auto; overflow-wrap: anywhere }
+  .book-row .book-figure-data::details-content { display: block; content-visibility: visible }
+  .book-row .book-figure-data > summary { display: none }
+  .book-row .clrs-trace { break-inside: auto; print-color-adjust: exact }
+  .book-row .clrs-trace .cfp { break-inside: avoid }
+}

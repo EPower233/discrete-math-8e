@@ -1,42 +1,36 @@
-# 离散数学及其应用（原书第 8 版）· 中英双语离线阅读版
+# 离散数学及其应用（原书第 8 版）
 
-[在线阅读](https://epower233.github.io/discrete-math-8e/) · [无脚本版目录](https://epower233.github.io/discrete-math-8e/书库/静态/index.html) · [校对记录](https://epower233.github.io/discrete-math-8e/校对记录.html) · [Markdown 目录](./书库/文稿/目录.md)
+[在线阅读](https://epower233.github.io/discrete-math-8e/) · [版本说明与校对记录](https://epower233.github.io/discrete-math-8e/proof/index.html) · [无脚本版目录](https://epower233.github.io/discrete-math-8e/书库/静态/index.html) · [Markdown 文稿](./public/书库/文稿/目录.md) · [EPower 的计算机书架](https://github.com/EPower233/EPower-Books)
 
-主书 13 章与配套讲义、题库共用目录和检索。主书的索引与符号表可按页码跳回正文。39 处保留英文原文，页面上有相应提示。
+Kenneth H. Rosen 著。教材和配套资料以英文第 8 版为底本，中文为新译。中文第 8 版的页码仅供参校。教材共 13 章，含书前资料与附录在内共 133 节，另有 196 节配套资料。
 
-## 阅读方式
+## 习题与配套资料
 
-- 中文、English、中英对照随时可切换。对照模式在宽屏上并排显示，窄屏按段落排列。左侧目录可查章节、图表和习题。
-- 按 Ctrl+K、⌘K 或 / 搜索全书、当前章或本节。输入 `§3.1.2`、`图 1.2-1`、`表 1.1-1`、`习题 1.1-2` 或 `答案 A.1-1` 可按编号定位。样卷和题库中的题号会重复，请先打开相应材料，再从本节的习题速查输入题号。带有对应答案的题目支持就地预览和往返跳转。
-- 点插图可放大、适宽或查看细节。中英分别绘制的图片在对照模式下可单独切换图中文字。点带 TeX 的公式可放大或复制源码。表格在窄屏下可逐行查看。
-- 打开 Aa 可调整字号、行距、纸色和聚光灯，也可打印或导出当前节。按 M 标记当前段落。笔记和进度保存在当前浏览器。换设备前请从书签面板导出笔记。
-- 离线阅读请下载并解压仓库，保持目录结构，双击 [双语书架.html](./双语书架.html) 或 [index.html](./index.html)。无需启动服务器。离线文件和在线站点使用各自的浏览器存储。
-- 禁用 JavaScript 时打开[无脚本版目录](https://epower233.github.io/discrete-math-8e/书库/静态/index.html)，离线时打开 `书库/静态/index.html`。可按节阅读，在已定位的段落切换语言，或在原题与答案间跳转。公式已预先排版。宽表、代码和无法拆分的长公式可在区域内横向滚动。仓库不含原书 PDF 与整页扫描件。
+以 [1.1 命题逻辑](https://epower233.github.io/discrete-math-8e/read/dm-1-1.html)为例，[第 1 题](https://epower233.github.io/discrete-math-8e/read/dm-1-1.html#b193)可查[书后答案](https://epower233.github.io/discrete-math-8e/read/dm-answers-1.html#b1)，[第 2 题](https://epower233.github.io/discrete-math-8e/read/dm-1-1.html#b200)可查[配套题解](https://epower233.github.io/discrete-math-8e/read/dm-sup-1-1.html#b0)。答案旁的“原题”可带你回到题面。
 
-## 内容统计
+[教学建议](https://epower233.github.io/discrete-math-8e/read/dm-sup-teaching-1.html) · [样卷](https://epower233.github.io/discrete-math-8e/read/dm-sup-tests.html) · [第 1 章题库](https://epower233.github.io/discrete-math-8e/read/dm-sup-bank-1-q.html) · [符号表](https://epower233.github.io/discrete-math-8e/read/dm-symbols.html)
 
-| 指标 | 数值 |
-| --- | ---: |
-| 章节与配套条目 | 329 节（主书 133 节、配套 196 节） |
-| 对应原版教材体量 | 1,703 页（22 份文档） |
-| 正文图像文件 | 1,028 份（944 份 SVG、84 份 PNG，中英及窄屏版本分开计数） |
-| 原生表格 | 355 张（含图中表格） |
-| 编号速查 | 452 个章节和小节、303 幅图、83 张表 |
-| 题答及讲义跳转 | 12,040 条关联链接，含 5,852 组题答 |
-| 原书校注 | 143 条 |
-| 无脚本版正文 | 658 页 |
-| 便携 Markdown 文稿 | 658 份 |
+## 版本与出处
 
-## 维护和复验
+[143 条原书校注](https://epower233.github.io/discrete-math-8e/proof/notes-1.html)、[39 处保留英文的段落](https://epower233.github.io/discrete-math-8e/proof/kept-1.html)和[版本对应表](https://epower233.github.io/discrete-math-8e/proof/catalog-1.html)均可跳回正文。各份资料的页码分别从第 1 页算起。译文和推导尚未逐项复核。
 
-阅读所需文件均已生成。维护时从 [tools/reader-theme](./tools/reader-theme) 执行以下命令。
+[版权页](https://epower233.github.io/discrete-math-8e/read/dm-3-front.html)注明 © 2019 McGraw-Hill Education，并将各页及书末署名与来源说明列为版权页的延续。另见[作者简介](https://epower233.github.io/discrete-math-8e/read/dm-8-front.html)和[致谢](https://epower233.github.io/discrete-math-8e/read/dm-15-front.html)。
 
-    npm ci
-    npx playwright install chromium
-    npm run build
-    npm run sync
-    npm test
+## 阅读与检索
 
-构建使用 VitePress、Teek 和本地 KaTeX，生成主题、编号索引和无脚本版。编辑章节后运行 `npm run build`，再用 `npm run sync` 同步文稿和全文检索索引。已有兼容的 Chromium 时可通过环境变量 `CHROME_PATH` 指定可执行文件。
+有两种语言的章节可选“中文”“English”或“中英对照”。对照时，宽屏左右并排，窄屏上下排列，两种语言随页面一起滚动。
 
-`npm test` 逐段核对锚点、双语链接、题答、校注、图片及 TeX 源码。它还会比对文稿和检索索引，并实际查找每个图表、章节和题答编号。浏览器测试使用临时配置，覆盖图片与图注、聚光灯、笔记冲突、存储受限、网络中断恢复、打印和导出。运行 `node verify.cjs chromium file` 检查离线入口，或运行 `node audit-static.cjs 320` 逐页检查窄屏无脚本版。多个屏宽可用逗号分隔，如 `node audit-static.cjs 320,390,1280`。
+按 `Ctrl+K`、`⌘K` 或 `/` 搜索全书。打开 **Aa** 可调字号、行距和纸色，也可打开“单页与打印版”。用“书签与笔记”标记段落，回到首页可继续阅读。进度、书签和笔记保存在当前浏览器。
+
+## 本地预览
+
+在仓库根目录使用 Node.js 22，以下命令适用于 Bash。
+
+```sh
+npm ci
+export PAGES_BASE_PATH=/discrete-math-8e/
+npm run build
+npm run preview
+```
+
+打开终端显示的预览地址。若从网站根路径提供内容，将 `PAGES_BASE_PATH` 设为 `/`。

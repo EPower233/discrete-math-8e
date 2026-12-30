@@ -1,0 +1,46 @@
+name: Build and publish reading edition
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/configure-pages@v5
+        id: pages
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - run: npm test
+      - name: Render and verify book
+        env:
+          BOOK_BUILD_WORKERS: '1'
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
+        run: |
+          base="/${SITE_BASE#/}"
+          export PAGES_BASE_PATH="${base%/}/"
+          npm run build
+          node .vitepress/check-site.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .vitepress/dist
+  publish:
+    needs: book
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4

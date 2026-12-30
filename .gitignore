@@ -1,5 +1,12 @@
+node_modules/
+.vitepress/dist/
+.vitepress/dist-gh/
+.vitepress/cache/
+.vitepress/.temp/
 .DS_Store
 Thumbs.db
-书库/original/
-书库/pages/
-书库/references/
+*.pdf
+*.log
+.env
+.env.*
+dist/
