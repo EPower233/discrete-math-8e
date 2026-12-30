@@ -958,7 +958,7 @@ $$
 
 <a id="b104"></a>
 
-<strong>51.</strong> Write the real number <em>x</em> as ⌊<em>x</em>⌋ + 𝜖, where 𝜖 is a real number with 0 ≤ <em>𝜖 &lt;</em> 1. Because 𝜖 = <em>x</em> − ⌊<em>x</em>⌋, it follows that 0 ≤ −⌊<em>x</em>⌋ <em>&lt;</em> 1. The first two inequalities, <em>x</em> − 1 <em>&lt;</em> ⌊<em>x</em>⌋ and ⌊<em>x</em>⌋ ≤ <em>x</em>, follow directly. For the other two inequalities, write <em>x</em> = ⌈<em>x</em>⌉ − 𝜖<sup>′</sup>, where 0 ≤ 𝜖<sup>′</sup> <em>&lt;</em> 1. Then 0 ≤ ⌈<em>x</em>⌉ − <em>x &lt;</em> 1, and the desired inequality follows.
+<strong>51.</strong> Write the real number <em>x</em> as ⌊<em>x</em>⌋ + 𝜖, where 𝜖 is a real number with 0 ≤ <em>𝜖 &lt;</em> 1. Because 𝜖 = <em>x</em> − ⌊<em>x</em>⌋, it follows that 0 ≤ <em>x</em> − ⌊<em>x</em>⌋ <em>&lt;</em> 1. The first two inequalities, <em>x</em> − 1 <em>&lt;</em> ⌊<em>x</em>⌋ and ⌊<em>x</em>⌋ ≤ <em>x</em>, follow directly. For the other two inequalities, write <em>x</em> = ⌈<em>x</em>⌉ − 𝜖<sup>′</sup>, where 0 ≤ 𝜖<sup>′</sup> <em>&lt;</em> 1. Then 0 ≤ ⌈<em>x</em>⌉ − <em>x &lt;</em> 1, and the desired inequality follows.
 
 > 校注　第 51 题解答中的不等式漏了 x。由 𝜖 = x − ⌊x⌋ 及 0 ≤ 𝜖 &lt; 1，应得 0 ≤ x − ⌊x⌋ &lt; 1。
 

@@ -403,7 +403,7 @@ while n > 0
 procedure subtract(a, b: positive integers, a > b,
   a = (a_{n}_{−1}a_{n}_{−2} … a₁a₀)₂,
   b = (b_{n}_{−1}b_{n}_{−2} … b₁b₀)₂)
-B := 0 {B is the borrow}
+B := 0  {B is the borrow}
 for j := 0 to n − 1
   if a_{j} ≥ b_{j} + B then
     s_{j} := a_{j} − b_{j} − B
@@ -411,7 +411,7 @@ for j := 0 to n − 1
   else
     s_{j} := a_{j} + 2 − b_{j} − B
     B := 1
-{(s_{n}_{−1}s_{n}_{−2} … s₁s₀)₂ is the difference}
+{(s_{n}₋₁s_{n}₋₂ … s₁s₀)₂ is the difference}
 ```
 
 <a id="b62"></a>

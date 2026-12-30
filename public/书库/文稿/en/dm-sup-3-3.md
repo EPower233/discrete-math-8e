@@ -62,7 +62,7 @@ for j := 2 to 4
 
 <a id="b9"></a>
 
-<strong>b)</strong> We follow the hint, not worrying about the fractions that might result from roundoff when dividing by 2 or 4 (these don’t affect the final answer in big-Omega terms). The outer loop is executed at least n/4 times, once for each value of i from 1 to n/4 (we ignore the rest of the values of i). The middle loop is executed at least n/4 times, once for each value of j from 3n/4 to n. The inner loop for these values of i and j is executed at least (3n/4) − (n/4) = n/2 times. Therefore the statement within the inner loop, which requires one comparison, is executed at least (n/4)(n/4)(n/2) = n/32 times, which is Ω(n<sup>3</sup>). The second statement follows by definition.
+<strong>b)</strong> We follow the hint, not worrying about the fractions that might result from roundoff when dividing by 2 or 4 (these don’t affect the final answer in big-Omega terms). The outer loop is executed at least n/4 times, once for each value of i from 1 to n/4 (we ignore the rest of the values of i). The middle loop is executed at least n/4 times, once for each value of j from 3n/4 to n. The inner loop for these values of i and j is executed at least (3n/4) − (n/4) = n/2 times. Therefore the statement within the inner loop, which requires one comparison, is executed at least (n/4)(n/4)(n/2) = n<sup>3</sup>/32 times, which is Ω(n<sup>3</sup>). The second statement follows by definition.
 
 > 校注　三个循环次数相乘应得 (n/4)(n/4)(n/2) = n³/32，原页右端漏印了指数 3。后面的 Ω(n³) 正确。
 

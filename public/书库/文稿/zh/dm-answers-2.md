@@ -958,7 +958,7 @@ $$
 
 <a id="b104"></a>
 
-<strong>51.</strong> 把实数 <em>x</em> 写成 ⌊<em>x</em>⌋ + 𝜖，其中 𝜖 是满足 0 ≤ <em>𝜖 &lt;</em> 1 的实数。因为 𝜖 = <em>x</em> − ⌊<em>x</em>⌋，所以 0 ≤ −⌊<em>x</em>⌋ <em>&lt;</em> 1。由此直接得到前两个不等式 <em>x</em> − 1 <em>&lt;</em> ⌊<em>x</em>⌋ 和 ⌊<em>x</em>⌋ ≤ <em>x</em>。为证明另外两个不等式，令 <em>x</em> = ⌈<em>x</em>⌉ − 𝜖<sup>′</sup>，其中 0 ≤ 𝜖<sup>′</sup> <em>&lt;</em> 1。于是 0 ≤ ⌈<em>x</em>⌉ − <em>x &lt;</em> 1，由此即得所要证明的不等式。
+<strong>51.</strong> 把实数 <em>x</em> 写成 ⌊<em>x</em>⌋ + 𝜖，其中 𝜖 是满足 0 ≤ <em>𝜖 &lt;</em> 1 的实数。因为 𝜖 = <em>x</em> − ⌊<em>x</em>⌋，所以 0 ≤ <em>x</em> − ⌊<em>x</em>⌋ <em>&lt;</em> 1。由此直接得到前两个不等式 <em>x</em> − 1 <em>&lt;</em> ⌊<em>x</em>⌋ 和 ⌊<em>x</em>⌋ ≤ <em>x</em>。为证明另外两个不等式，令 <em>x</em> = ⌈<em>x</em>⌉ − 𝜖<sup>′</sup>，其中 0 ≤ 𝜖<sup>′</sup> <em>&lt;</em> 1。于是 0 ≤ ⌈<em>x</em>⌉ − <em>x &lt;</em> 1，由此即得所要证明的不等式。
 
 > 校注　第 51 题解答中的不等式漏了 x。由 𝜖 = x − ⌊x⌋ 及 0 ≤ 𝜖 &lt; 1，应得 0 ≤ x − ⌊x⌋ &lt; 1。
 

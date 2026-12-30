@@ -262,7 +262,7 @@ for i := 1 to n
      set the value of v to the larger of the values of its
        children and its label to be the label of the child
        with the larger value
-{c₁, … , c_{n} is the list in nonincreasing order}
+{c₁, …, c_{n} 是按非递增顺序排列的表}
 ```
 
 <a id="b42"></a>
@@ -896,7 +896,7 @@ $$
 
 <a id="b138"></a>
 
-<strong>17.</strong> 先求有 <em>n</em> 条边的图 <em>G</em> 的一棵最小生成树 <em>T</em>。然后从 <em>i</em> = 1 到 <em>n</em> − 1，依次只从 <em>G</em> 中删除 <em>T</em> 的第 <em>i</em> 条边，求出剩余图的一棵最小生成树。在这 <em>n</em>−1 棵树中选出长度最短的一棵。
+<strong>17.</strong> 先求有 <em>n</em> 个顶点的图 <em>G</em> 的一棵最小生成树 <em>T</em>。然后从 <em>i</em> = 1 到 <em>n</em> − 1，依次只从 <em>G</em> 中删除 <em>T</em> 的第 <em>i</em> 条边，求出剩余图的一棵最小生成树。在这 <em>n</em>−1 棵树中选出长度最短的一棵。
 
 > 校注　第 11.5 节第 17 题把 n 写成了图 G 的边数。后文枚举生成树 T 的 n − 1 条边，故 n 应指 G 的顶点数。若删去某条边后图不再连通，这一次便没有候选生成树。
 

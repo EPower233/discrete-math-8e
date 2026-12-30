@@ -39,7 +39,7 @@ return sum
 ```
 procedure duplicates(a₁, a₂, … , a_{n}: integers in
    nondecreasing order)
-k := 0 {this counts the duplicates}
+k := 0  {k 记录重复项的个数}
 j := 2
 while j ≤ n
   if a_{j} = a_{j}_{−1} then
@@ -48,7 +48,7 @@ while j ≤ n
    while j ≤ n and a_{j} = c_{k}
      j := j + 1
   j := j + 1
-{c₁, c₂, … , c_{k} is the desired list}
+{c₁, c₂, …, c_{k} 是所求的表}
 ```
 
 <a id="b6"></a>
@@ -64,7 +64,7 @@ procedure last even location(a₁,a₂, … ,a_{n}: integers)
 k := 0
 for i := 1 to n
   if a_{i} is even then k := i
-return k\{k=0 if there are no evens\}
+return k  {若没有偶数，则 k = 0}
 ```
 
 <a id="b8"></a>
@@ -118,7 +118,7 @@ y := z
 
 ```
 procedure insert(x, a₁, a₂, … , a_{n}: integers)
-{the list is in order: a₁ ≤ a₂ ≤ ⋯ ≤ a_{n}}
+{表已排好序，a₁ ≤ a₂ ≤ ⋯ ≤ a_{n}}
 a_{n}_{+1} := x + 1
 i := 1
 while x > a_{i}
@@ -126,7 +126,7 @@ while x > a_{i}
 for j := 0 to n − i
   a_{n}_{−}_{j}_{+1} := a_{n}_{−}_{j}
 a_{i} := x
-{x has been inserted into correct position}
+{x 已插入正确的位置}
 ```
 
 <a id="b16"></a>
@@ -159,8 +159,7 @@ return location
 ```
 procedure mean-median-max-min(a, b, c: integers)
 mean := (a + b + c)∕ 3
-{the six different orderings of a, b, c with respect
-  to ≥ will be handled separately}
+{按 ≥ 关系分别处理 a, b, c 的六种排列}
 if a ≥ b then
   if b ≥ c then median := b; max := a; min := c
   ⋮
@@ -256,7 +255,7 @@ while i < j − 1
 if x = a_{i} then location := i
 else if x = a_{j} then location := j
 else location := 0
-return location \{0 if not found\}
+return location  {若未找到，则返回 0}
 ```
 
 > 校注　第 3.1 节第 27 题的输入名 s 与比较时用的 x 应统一。三等分的是当前区间 \[i, j\]。原式在 i = 5、j = 7 时给出 l = 4、u = 8，两者均越界。可改为 l = i + ⌊(j − i)/3⌋、u = i + ⌊2(j − i)/3⌋。
@@ -313,8 +312,7 @@ while i ≤ n and location = 0
    else j := j + 1
   i := i + 1
 return location
-{location is the subscript of the first value that
- repeats a previous value in the sequence}
+{location 是序列中第一个与先前某项相等的项的下标}
 ```
 
 <a id="b35"></a>
@@ -334,8 +332,7 @@ while i ≤ n and location = 0
   if a_{i} < a_{i}_{−1} then location := i
   else i := i + 1
 return location
-{location is the subscript of the first value less than
- the immediately preceding one}
+{location 是第一个小于其前一项的项的下标}
 ```
 
 <a id="b37"></a>
@@ -362,7 +359,7 @@ while i < n and done = false
      interchange a_{j} and a_{j}_{+1}
      done : = false
   i : = i + 1
-{a₁, … , a_{n} is in increasing order}
+{a₁, …, a_{n} 已按非递减顺序排列}
 ```
 
 <a id="b40"></a>
@@ -413,7 +410,7 @@ $$
 procedure binary insertion sort(a₁, a₂, … , a_{n}:
    real numbers with n ≥ 2)
 for j := 2 to n
-  {binary search for insertion location i}
+  {用二分查找确定插入位置 i}
   left := 1
   right := j − 1
   while left < right
@@ -421,13 +418,12 @@ for j := 2 to n
    if a_{j} > a_{middle} then left := middle + 1
    else right := middle
   if a_{j} < a_{left} then i := left else i := left + 1
-  {insert a_{j} in location i by moving a_{i} through a_{j}_{−1}
-     toward back of list}
+  {将 a_{i} 到 a_{j−1} 的各项后移一位，把 a_{j} 插入位置 i}
   m := a_{j}
   for k := 0 to j − i − 1
    a_{j}_{−}_{k} := a_{j}_{−}_{k}_{−1}
   a_{i} := m
-{a₁, a₂, … , a_{n} are sorted}
+{a₁, a₂, …, a_{n} 已排好序}
 ```
 
 <a id="b47"></a>
@@ -497,7 +493,7 @@ while rejected men remain
       him as rejected and add j to his rejection list
 for j := 1 to s
   match j with the one man on j’s proposal list
-{This matching is stable.}
+{该匹配是稳定的}
 ```
 
 <a id="b55"></a>
@@ -1192,8 +1188,7 @@ max := a₁
 for i := 2 to n
   if a_{i} < min then min := a_{i}
   if a_{i} > max then max := a_{i}
-{min is the smallest integer among the input, and max is the
-  largest}
+{min 是输入的最小整数，max 是输入的最大整数}
 ```
 
 <a id="b140"></a>
@@ -1231,9 +1226,9 @@ $$
 ```
 procedure equal sums(a₁, a₂, … , a_{n})
 for i := 1 to n
-  for j := i + 1 to n\{since we want i<j\}
+  for j := i + 1 to n  {只考察 i < j 的情形}
    for k := 1 to n
-     for l := k + 1 to n\{since we want k<l\}
+     for l := k + 1 to n  {只考察 k < l 的情形}
        if a_{i} + a_{j} = a_{k} + a_{l} and (i, j) ≠ (k, l)
           then output these pairs
 ```

@@ -272,7 +272,7 @@ replace each 0 by <strong>F</strong>, 1 by <strong>T</strong>, Boolean sum by �
 
 <a id="b36"></a>
 
-<strong>37.</strong> Because 0 ∨ 1 = 1 and 0 ∧ 1 = 0 by the identity and commutative laws, it follows that $\overline{0}=1$. Similarly, because 1 ∨ 0 = 1 and 1 ∧ 0 = 1, it follows that $\overline{1}=0$.
+<strong>37.</strong> Because 0 ∨ 1 = 1 and 0 ∧ 1 = 0 by the identity and commutative laws, it follows that $\overline{0}=1$. Similarly, because 1 ∨ 0 = 1 and 1 ∧ 0 = 0, it follows that $\overline{1}=0$.
 
 > 校注　第 12.1 节第 37 题的第二组等式中，1 ∧ 0 的值应为 0，原页印成了 1。由交换律可直接与前一句的 0 ∧ 1 = 0 对照。
 

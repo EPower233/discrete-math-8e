@@ -18,7 +18,7 @@ Note that we didn’t use strong induction exactly as stated in the text. Instea
 
 <a id="b3"></a>
 
-<strong>4. a)</strong> P(18) is true, because we can form 18 cents of postage with one 4-cent stamp and two 7-cent stamps. P(19) is true, because we can form 19 cents of postage with three 4-cent stamps and one 7-cent stamp. P(20) is true, because we can form 20 cents of postage with five 4-cent stamps. P(21) is true, because we can form 20 cents of postage with three 7-cent stamps.
+<strong>4. a)</strong> P(18) is true, because we can form 18 cents of postage with one 4-cent stamp and two 7-cent stamps. P(19) is true, because we can form 19 cents of postage with three 4-cent stamps and one 7-cent stamp. P(20) is true, because we can form 20 cents of postage with five 4-cent stamps. P(21) is true, because we can form 21 cents of postage with three 7-cent stamps.
 
 > 校注　本句验证 P(21)，三张 7 美分邮票共计 21 美分。原页把金额重复印成了上一句的 20 美分。
 

@@ -1243,7 +1243,7 @@ H := G
    circuit := circuit with e, w added
    v := w
    H := H − e
- return circuit {circuit is an Euler circuit}
+ return circuit  {circuit 是一条欧拉回路}
 ```
 
 <a id="b195"></a>
@@ -1254,7 +1254,7 @@ H := G
 
 <a id="b196"></a>
 
-<strong>55.</strong> 设 <em>G</em> = (<em>V, E</em>) 是二分图，<em>V</em> = <em>V</em><sub>1</sub> ∪ <em>V</em><sub>2</sub>，其中 <em>V</em><sub>1</sub> ∩ <em>V</em><sub>2</sub> = ∅，且没有边连接 <em>V</em><sub>1</sub> 中的顶点和 <em>V</em><sub>2</sub> 中的顶点。假设 <em>G</em> 有哈密顿回路。这样的回路必具有形式 <em>a</em><sub>1</sub><em>, b</em><sub>1</sub><em>, a</em><sub>2</sub><em>, b</em><sub>2</sub>, … <em>, a</em><sub><em>k</em></sub><em>, b</em><sub><em>k</em></sub><em>, a</em><sub>1</sub>，其中对 <em>i</em> = 1, 2, … <em>, k</em> 都有 <em>a</em><sub><em>i</em></sub> ∈ <em>V</em><sub>1</sub> 且 <em>b</em><sub><em>i</em></sub> ∈ <em>V</em><sub>2</sub>。由于哈密顿回路除起点兼终点 <em>v</em><sub>1</sub> 外，恰好经过每个顶点一次，故图中的顶点数为 2<em>k</em>，是偶数。因此，顶点数为奇数的二分图不可能有哈密顿回路。
+<strong>55.</strong> 设 <em>G</em> = (<em>V, E</em>) 是二分图，<em>V</em> = <em>V</em><sub>1</sub> ∪ <em>V</em><sub>2</sub>，其中 <em>V</em><sub>1</sub> ∩ <em>V</em><sub>2</sub> = ∅，且每条边都连接 <em>V</em><sub>1</sub> 中的顶点和 <em>V</em><sub>2</sub> 中的顶点。假设 <em>G</em> 有哈密顿回路。这样的回路必具有形式 <em>a</em><sub>1</sub><em>, b</em><sub>1</sub><em>, a</em><sub>2</sub><em>, b</em><sub>2</sub>, … <em>, a</em><sub><em>k</em></sub><em>, b</em><sub><em>k</em></sub><em>, a</em><sub>1</sub>，其中对 <em>i</em> = 1, 2, … <em>, k</em> 都有 <em>a</em><sub><em>i</em></sub> ∈ <em>V</em><sub>1</sub> 且 <em>b</em><sub><em>i</em></sub> ∈ <em>V</em><sub>2</sub>。由于哈密顿回路除起点兼终点 <em>v</em><sub>1</sub> 外，恰好经过每个顶点一次，故图中的顶点数为 2<em>k</em>，是偶数。因此，顶点数为奇数的二分图不可能有哈密顿回路。
 
 > 校注　第 10.5 节第 55 题把二分图的条件写反了。每条边都连接 V₁ 中的一个顶点和 V₂ 中的一个顶点，因而回路上的顶点交替属于这两个集合。回路首尾重复的顶点按所列序列应为 a₁，原页写作 v₁。
 

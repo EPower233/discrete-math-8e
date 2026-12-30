@@ -244,7 +244,7 @@ $$
 
 <a id="b35"></a>
 
-<strong>b)</strong> There are C(16, 5) ways to select a committee if there are no restrictions. There are C(9, 5) ways to select a committee from just the 9 men. There are C(7, 5) ways to select a committee from just the 7 men. These two possibilities do not overlap, since there are no ways to select a committee containing neither men nor women. Therefore there are C(16, 5) − C(9, 5) − C(7, 5) = 4368 − 126 − 21 = 4221 committees with at least one woman and at least one man.
+<strong>b)</strong> There are C(16, 5) ways to select a committee if there are no restrictions. There are C(9, 5) ways to select a committee from just the 9 men. There are C(7, 5) ways to select a committee from just the 7 women. These two possibilities do not overlap, since there are no ways to select a committee containing neither men nor women. Therefore there are C(16, 5) − C(9, 5) − C(7, 5) = 4368 − 126 − 21 = 4221 committees with at least one woman and at least one man.
 
 > 校注　原页把 7 名女性误写为 7 名男性。这里 C(7, 5) 计算的是全部由女性组成的委员会数，与前面的全男性委员会数分开扣除。
 

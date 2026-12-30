@@ -1243,7 +1243,7 @@ H := G
    circuit := circuit with e, w added
    v := w
    H := H − e
- return circuit {circuit is an Euler circuit}
+ return circuit  {circuit is an Euler circuit}
 ```
 
 <a id="b195"></a>
@@ -1254,7 +1254,7 @@ H := G
 
 <a id="b196"></a>
 
-<strong>55.</strong> Suppose <em>G</em> = (<em>V, E</em>) is a bipartite graph with <em>V</em> = <em>V</em><sub>1</sub> ∪ <em>V</em><sub>2</sub>, where <em>V</em><sub>1</sub> ∩ <em>V</em><sub>2</sub> = ∅ and no edge connects a vertex in <em>V</em><sub>1</sub> and a vertex in <em>V</em><sub>2</sub>. Suppose that <em>G</em> has a Hamilton circuit. Such a circuit must be of the form <em>a</em><sub>1</sub><em>, b</em><sub>1</sub><em>, a</em><sub>2</sub><em>, b</em><sub>2</sub>, … <em>, a</em><sub><em>k</em></sub><em>, b</em><sub><em>k</em></sub><em>, a</em><sub>1</sub>, where <em>a</em><sub><em>i</em></sub> ∈ <em>V</em><sub>1</sub> and <em>b</em><sub><em>i</em></sub> ∈ <em>V</em><sub>2</sub> for <em>i</em> = 1, 2, … <em>, k</em>. Because the Hamilton circuit visits each vertex exactly once, except for <em>v</em><sub>1</sub>, where it begins and ends, the number of vertices in the graph equals 2<em>k</em>, an even number. Hence, a bipartite graph with an odd number of vertices cannot have a Hamilton circuit.
+<strong>55.</strong> Suppose <em>G</em> = (<em>V, E</em>) is a bipartite graph with <em>V</em> = <em>V</em><sub>1</sub> ∪ <em>V</em><sub>2</sub>, where <em>V</em><sub>1</sub> ∩ <em>V</em><sub>2</sub> = ∅ and every edge connects a vertex in <em>V</em><sub>1</sub> and a vertex in <em>V</em><sub>2</sub>. Suppose that <em>G</em> has a Hamilton circuit. Such a circuit must be of the form <em>a</em><sub>1</sub><em>, b</em><sub>1</sub><em>, a</em><sub>2</sub><em>, b</em><sub>2</sub>, … <em>, a</em><sub><em>k</em></sub><em>, b</em><sub><em>k</em></sub><em>, a</em><sub>1</sub>, where <em>a</em><sub><em>i</em></sub> ∈ <em>V</em><sub>1</sub> and <em>b</em><sub><em>i</em></sub> ∈ <em>V</em><sub>2</sub> for <em>i</em> = 1, 2, … <em>, k</em>. Because the Hamilton circuit visits each vertex exactly once, except for <em>v</em><sub>1</sub>, where it begins and ends, the number of vertices in the graph equals 2<em>k</em>, an even number. Hence, a bipartite graph with an odd number of vertices cannot have a Hamilton circuit.
 
 > 校注　第 10.5 节第 55 题把二分图的条件写反了。每条边都连接 V₁ 中的一个顶点和 V₂ 中的一个顶点，因而回路上的顶点交替属于这两个集合。回路首尾重复的顶点按所列序列应为 a₁，原页写作 v₁。
 

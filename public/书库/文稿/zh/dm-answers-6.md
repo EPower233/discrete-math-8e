@@ -386,8 +386,8 @@ $$
 
 ```
 procedure long(a₁, … , a_{n}: positive integers)
-{first find longest increasing subsequence}
-max := 0; set := 00 … 00 {n bits}
+{先找最长递增子序列}
+max := 0; set := 00 … 00  {共 n 位}
 for i := 1 to 2^{n}
   last := 0; count := 0, OK := true
   for j := 1 to n
@@ -399,10 +399,8 @@ for i := 1 to 2^{n}
     max := count
     best := set
   set := set + 1 (binary addition)
-{max is length and best indicates the sequence}
-{repeat for decreasing subsequence with only
-  changes being a_{j} < last instead of a_{j} > last
-  and last := ∞ instead of last := 0}
+{max 是子序列的长度，best 标明选中的项}
+{求最长递减子序列时重复上述步骤，只需将 a_{j} > last 改为 a_{j} < last，并将 last := 0 改为 last := ∞}
 ```
 
 <a id="b56"></a>
@@ -1128,7 +1126,7 @@ h := 1
 while p_{h} ≠ 0
   h := h + 1
 p_{h} := 1
-{p₁p₂ … p_{n} is the permutation corresponding to i}
+{p₁p₂ … p_{n} 是与 i 对应的排列}
 ```
 
 <a id="b165"></a>
@@ -1340,8 +1338,7 @@ while a_{i} = n
   a_{i} := 1
   i := i − 1
 a_{i} := a_{i} + 1
-{a₁a₂ … a_{r} is the next permutation in lexicographic
-  order}
+{a₁a₂ … a_{r} 是按字典序排列的下一个排列}
 ```
 
 <a id="b196"></a>

@@ -760,7 +760,7 @@ else return
 
 ```
 procedure gcd(a, b: nonnegative integers)
-\{a<b assumed to hold\}
+{假设 a < b 成立}
 if a = 0 then return b
 else if a = b − a then return a
 else if a < b − a then return gcd(a, b − a)
@@ -872,7 +872,7 @@ else
 x := y
    y := z
    z := w
-return z\{z is the nth term of the sequence\}
+return z  {z 是序列的第 n 项}
 ```
 
 <a id="b137"></a>
@@ -904,7 +904,7 @@ else
    x := y
    y := z
    z := w
-return z\{z is the nth term of the sequence\}
+return z  {z 是序列的第 n 项}
 ```
 
 <a id="b140"></a>
@@ -925,8 +925,7 @@ n := length(w)
 if n ≤ 1 then return w
 else return
   substr(w, n, n)reverse (substr (w, 1, n − 1))
-{substr(w, a, b) is the substring of w consisting of
-   the symbols in the ath through bth positions}
+{substr(w, a, b) 是由 w 的第 a 到第 b 个符号组成的子串}
 ```
 
 <a id="b143"></a>
@@ -1284,17 +1283,17 @@ $$
 ```
 procedure generate(n: nonnegative integer)
 if n is odd then
-     S := S(n − 1) {the S constructed by generate(n − 1)}
-     T := T(n − 1) {the T constructed by generate(n − 1)}
+     S := S(n − 1)  {由 generate(n − 1) 构造的 S}
+     T := T(n − 1)  {由 generate(n − 1) 构造的 T}
 else if n = 0 then
      S := ∅
      T := {𝜆}
 else
-    S^{′} := S(n − 2) {the S constructed by generate(n − 2)}
-    T^{′} := T(n − 2) {the T constructed by generate(n − 2)}
+    S^{′} := S(n − 2)  {由 generate(n − 2) 构造的 S}
+    T^{′} := T(n − 2)  {由 generate(n − 2) 构造的 T}
     T := T^{′} ∪ {(x)|x ∈ T^{′} ∪ S^{′} ∧ length(x) = n − 2}
     S := S^{′} ∪ {xy|x ∈ T^{′} ∧ y ∈ T^{′} ∪ S^{′} ∧ length(xy) = n}
-{T ∪ S is the set of balanced strings of length at most n}
+{T ∪ S 是由所有长度不超过 n 的平衡串组成的集合}
 ```
 
 <a id="b198"></a>

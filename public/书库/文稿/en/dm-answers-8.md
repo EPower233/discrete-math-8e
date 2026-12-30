@@ -720,14 +720,13 @@ $$
 
 ```
 a) procedure largest sum(a₁, … , a_{n})
-   best := 0 {empty subsequence has sum 0}
+   best := 0  {empty subsequence has sum 0}
    for i := 1 to n
      sum := 0
      for j := i + 1 to n
       sum := sum + a_{j}
       if sum > best then best := sum
-   {best is the maximum possible sum of numbers
-      in the list}
+   {best is the maximum possible sum of numbers in the list}
 ```
 
 <a id="b77"></a>

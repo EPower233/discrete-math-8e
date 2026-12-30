@@ -387,7 +387,7 @@ $$
 ```
 procedure long(a₁, … , a_{n}: positive integers)
 {first find longest increasing subsequence}
-max := 0; set := 00 … 00 {n bits}
+max := 0; set := 00 … 00  {n bits}
 for i := 1 to 2^{n}
   last := 0; count := 0, OK := true
   for j := 1 to n
@@ -400,9 +400,7 @@ for i := 1 to 2^{n}
     best := set
   set := set + 1 (binary addition)
 {max is length and best indicates the sequence}
-{repeat for decreasing subsequence with only
-  changes being a_{j} < last instead of a_{j} > last
-  and last := ∞ instead of last := 0}
+{repeat for decreasing subsequence with only changes being a_{j} < last instead of a_{j} > last and last := ∞ instead of last := 0}
 ```
 
 <a id="b56"></a>
@@ -1340,8 +1338,7 @@ while a_{i} = n
   a_{i} := 1
   i := i − 1
 a_{i} := a_{i} + 1
-{a₁a₂ … a_{r} is the next permutation in lexicographic
-  order}
+{a₁a₂ … a_{r} is the next permutation in lexicographic order}
 ```
 
 <a id="b196"></a>

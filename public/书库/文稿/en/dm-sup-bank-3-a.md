@@ -113,8 +113,7 @@ for i := 2 to n
     for j := 1 to i − 1
         if a_{i} · a_{j} < N then
             if a_{i} · a_{j} > largestproduct then largestproduct := a_{i} · a_{j}
-return largestproduct {largestproduct is the largest product of two numbers in the list that
-            is less than N, or − ∞ if all products are greater than or equal to N}
+return largestproduct  {largestproduct is the largest product of two numbers in the list that is less than N, or − ∞ if all products are greater than or equal to N}
 ```
 
 <a id="b12"></a>

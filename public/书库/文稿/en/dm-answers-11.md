@@ -896,7 +896,7 @@ $$
 
 <a id="b138"></a>
 
-<strong>17.</strong> First find a minimum spanning tree <em>T</em> of the graph <em>G</em> with <em>n</em> edges. Then for <em>i</em> = 1 to <em>n</em> − 1, delete only the <em>i</em>th edge of <em>T</em> from <em>G</em> and find a minimum spanning tree of the remaining graph. Pick the one of these <em>n</em>−1 trees with the shortest length.
+<strong>17.</strong> First find a minimum spanning tree <em>T</em> of the graph <em>G</em> with <em>n</em> vertices. Then for <em>i</em> = 1 to <em>n</em> − 1, delete only the <em>i</em>th edge of <em>T</em> from <em>G</em> and find a minimum spanning tree of the remaining graph. Pick the one of these <em>n</em>−1 trees with the shortest length.
 
 > 校注　第 11.5 节第 17 题把 n 写成了图 G 的边数。后文枚举生成树 T 的 n − 1 条边，故 n 应指 G 的顶点数。若删去某条边后图不再连通，这一次便没有候选生成树。
 

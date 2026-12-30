@@ -720,14 +720,13 @@ $$
 
 ```
 a) procedure largest sum(a₁, … , a_{n})
-   best := 0 {empty subsequence has sum 0}
+   best := 0  {空子序列的和为 0}
    for i := 1 to n
      sum := 0
      for j := i + 1 to n
       sum := sum + a_{j}
       if sum > best then best := sum
-   {best is the maximum possible sum of numbers
-      in the list}
+   {best 是表中符合条件的数所能达到的最大和}
 ```
 
 <a id="b77"></a>

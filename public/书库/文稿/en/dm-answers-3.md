@@ -39,7 +39,7 @@ return sum
 ```
 procedure duplicates(a₁, a₂, … , a_{n}: integers in
    nondecreasing order)
-k := 0 {this counts the duplicates}
+k := 0  {this counts the duplicates}
 j := 2
 while j ≤ n
   if a_{j} = a_{j}_{−1} then
@@ -64,7 +64,7 @@ procedure last even location(a₁,a₂, … ,a_{n}: integers)
 k := 0
 for i := 1 to n
   if a_{i} is even then k := i
-return k\{k=0 if there are no evens\}
+return k  {k=0 if there are no evens}
 ```
 
 <a id="b8"></a>
@@ -159,8 +159,7 @@ return location
 ```
 procedure mean-median-max-min(a, b, c: integers)
 mean := (a + b + c)∕ 3
-{the six different orderings of a, b, c with respect
-  to ≥ will be handled separately}
+{the six different orderings of a, b, c with respect to ≥ will be handled separately}
 if a ≥ b then
   if b ≥ c then median := b; max := a; min := c
   ⋮
@@ -256,7 +255,7 @@ while i < j − 1
 if x = a_{i} then location := i
 else if x = a_{j} then location := j
 else location := 0
-return location \{0 if not found\}
+return location  {0 if not found}
 ```
 
 > 校注　第 3.1 节第 27 题的输入名 s 与比较时用的 x 应统一。三等分的是当前区间 \[i, j\]。原式在 i = 5、j = 7 时给出 l = 4、u = 8，两者均越界。可改为 l = i + ⌊(j − i)/3⌋、u = i + ⌊2(j − i)/3⌋。
@@ -313,8 +312,7 @@ while i ≤ n and location = 0
    else j := j + 1
   i := i + 1
 return location
-{location is the subscript of the first value that
- repeats a previous value in the sequence}
+{location is the subscript of the first value that repeats a previous value in the sequence}
 ```
 
 <a id="b35"></a>
@@ -334,8 +332,7 @@ while i ≤ n and location = 0
   if a_{i} < a_{i}_{−1} then location := i
   else i := i + 1
 return location
-{location is the subscript of the first value less than
- the immediately preceding one}
+{location is the subscript of the first value less than the immediately preceding one}
 ```
 
 <a id="b37"></a>
@@ -421,8 +418,7 @@ for j := 2 to n
    if a_{j} > a_{middle} then left := middle + 1
    else right := middle
   if a_{j} < a_{left} then i := left else i := left + 1
-  {insert a_{j} in location i by moving a_{i} through a_{j}_{−1}
-     toward back of list}
+  {insert a_{j} in location i by moving a_{i} through a_{j}₋₁ toward back of list}
   m := a_{j}
   for k := 0 to j − i − 1
    a_{j}_{−}_{k} := a_{j}_{−}_{k}_{−1}
@@ -1192,8 +1188,7 @@ max := a₁
 for i := 2 to n
   if a_{i} < min then min := a_{i}
   if a_{i} > max then max := a_{i}
-{min is the smallest integer among the input, and max is the
-  largest}
+{min is the smallest integer among the input, and max is the largest}
 ```
 
 <a id="b140"></a>
@@ -1231,9 +1226,9 @@ $$
 ```
 procedure equal sums(a₁, a₂, … , a_{n})
 for i := 1 to n
-  for j := i + 1 to n\{since we want i<j\}
+  for j := i + 1 to n  {since we want i<j}
    for k := 1 to n
-     for l := k + 1 to n\{since we want k<l\}
+     for l := k + 1 to n  {since we want k<l}
        if a_{i} + a_{j} = a_{k} + a_{l} and (i, j) ≠ (k, l)
           then output these pairs
 ```

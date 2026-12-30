@@ -918,7 +918,7 @@ $$
 
 <a id="b126"></a>
 
-<strong>39.</strong> <strong>a)</strong> \[(1, 2)\] = {(<em>a, b</em>) ∣ <em>a</em> − <em>b</em> = −1} = {(1, 2), (3, 4), (4, 5), (5, 6), …} <strong>b)</strong> Each equivalence class can be interpreted as an integer (negative, positive, or zero); specifically, \[(<em>a, b</em>)\] can be interpreted as <em>a</em> − <em>b</em>.
+<strong>39.</strong> <strong>a)</strong> \[(1, 2)\] = {(<em>a, b</em>) ∣ <em>a</em> − <em>b</em> = −1} = {(1, 2), (2, 3), (3, 4), (4, 5), (5, 6), …} <strong>b)</strong> Each equivalence class can be interpreted as an integer (negative, positive, or zero); specifically, \[(<em>a, b</em>)\] can be interpreted as <em>a</em> − <em>b</em>.
 
 > 校注　第 9.5 节第 39 题 (a) 的列举漏了 (2, 3)。按同一行给出的 a − b = −1，开头依次应为 (1, 2)、(2, 3)、(3, 4)、(4, 5)。
 
