@@ -96,6 +96,28 @@ html:not([data-book-language]) .book-print .book-row .diagram-note .book-local-e
 }
 .book-row .book-code :is(.comment,.ln) { color: var(--vp-c-text-2) }
 .book-row .book-code .ln { display: inline-block; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums }
+/* Preserve the source's leading spaces and hang soft wraps two columns
+   further in. The newline between blocks stays available to the clipboard. */
+.vp-doc .reading-text .book-row pre[data-pseudocode] > code { white-space: normal }
+.book-row .pseudo-line {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  padding-inline-start: calc(var(--indent) + 2ch);
+  text-indent: calc(-2ch - var(--indent));
+  min-height: 1.64em;
+}
+.book-row .pseudo-signature { white-space: normal }
+.book-row .pseudo-line .katex { text-indent: 0 }
+.book-row .pseudo-line strong { color: var(--vp-c-brand-1); font-weight: 650 }
+.book-row .pseudo-token { font-variant-ligatures: none }
+.vp-doc .reading-text .book-listing.fixed-code pre[data-pseudocode] > code { white-space: normal }
+.book-listing.fixed-code .pseudo-line { white-space: pre; padding-inline-start: 0; text-indent: 0 }
+.book-listing.fixed-code .pseudo-signature { white-space: nowrap }
+@media print {
+  .book-row .pseudo-line { break-inside: avoid }
+}
 .book-row .overline { text-decoration: overline }
 .book-row .book-math-block, .book-row .eq-item {
   container-type: inline-size;

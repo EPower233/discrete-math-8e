@@ -165,6 +165,38 @@ function extraTable(tab, env) {
   return `<details class="book-figure-data"${tab.expanded ? ' open' : ''}><summary>${parallel('图中数据', 'Figure data')}</summary>${data}</details>`
 }
 
+// In these listings the legacy exporter marked even individual identifiers
+// and parts of := as formulas. Keep simple code tokens in the original Unicode.
+// In particular KaTeX builds ≠ from a private-use overlay and an equals sign.
+// Authored TeX, roots and other compound expressions still use the math reader.
+function pseudocode(html) {
+  const lines = html.replace(/<span class="math">((?:[^<\n]|<\/?(?:em|sub|sup)>)+)<\/span>/g,
+    (raw, body) => {
+      if (!/[≠∉≢]/.test(body) && (/<(?:sub|sup)>/.test(body) ||
+          /[^\w\s.,:(){}=+−≤≥&;<>/]/.test(body))) return raw
+      return `<span class="pseudo-token">${body}</span>`
+    }).split('\n')
+  const result = []
+  for (let i = 0; i < lines.length; i++) {
+    let line = lines[i]
+    const indent = line.match(/^ */)[0].length
+    // Printed continuation lines inside a procedure's parameter list are
+    // whitespace, never a new statement. Keep the manuscript intact in DOM.
+    if (/^ *<strong>(?:[a-z]\) )?procedure<\/strong>/.test(line)) {
+      const balance = s => (s.match(/\(/g) || []).length - (s.match(/\)/g) || []).length
+      let depth = balance(line.replace(/<[^>]+>/g, '').replace(/^[a-z]\) /, ''))
+      let end = i
+      while (depth > 0 && end + 1 < lines.length) depth += balance(lines[++end].replace(/<[^>]+>/g, ''))
+      if (depth === 0 && end > i) {
+        line = `<span class="pseudo-signature">${lines.slice(i, end + 1).join('\n')}</span>`
+        i = end
+      }
+    }
+    result.push(`<span class="pseudo-line" style="--indent:${indent}ch">${line}</span>`)
+  }
+  return result.join('\n')
+}
+
 function element(b, s, language, attrs, titleId, i, env) {
   if (!s) return ''
   const html = fragment(s, env)
@@ -187,6 +219,9 @@ function element(b, s, language, attrs, titleId, i, env) {
     case 'caption':
       return `<p class="figure-caption book-caption${caption > i ? ' figure-caption--before' : ''}"${attrs}>${html}</p>`
     case 'code':
+      if (env.page.id.startsWith('dm-') && html.includes('<span class="math">')) {
+        return `<pre class="book-code" tabindex="0"${attrs} data-pseudocode="true"><code>${pseudocode(html)}</code></pre>`
+      }
       return `<pre class="book-code" tabindex="0"${attrs}><code>${html}</code></pre>`
     case 'math':
     case 'inference':
